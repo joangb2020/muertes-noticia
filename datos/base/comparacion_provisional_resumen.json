@@ -1,0 +1,150 @@
+{
+ "celdas_provisional": 4598,
+ "celdas_cerrada_once_medios_2024_2025": 4598,
+ "difieren_en_z_corte": 362,
+ "difieren_solo_en_tipo": 1109,
+ "por_origen": {
+  "regla de borde de la tipología": 1099,
+  "OTRO (revisar)": 193,
+  "adjudicación del cierre": 169,
+  "adjudicación del cierre (mismo z_corte)": 10
+ },
+ "cambios_z_corte": [
+  {
+   "anio": "2024",
+   "cambio_z_corte": "0 a 1",
+   "celdas": 21
+  },
+  {
+   "anio": "2024",
+   "cambio_z_corte": "NA a 0",
+   "celdas": 77
+  },
+  {
+   "anio": "2024",
+   "cambio_z_corte": "NA a 1",
+   "celdas": 56
+  },
+  {
+   "anio": "2025",
+   "cambio_z_corte": "0 a 1",
+   "celdas": 23
+  },
+  {
+   "anio": "2025",
+   "cambio_z_corte": "NA a 0",
+   "celdas": 134
+  },
+  {
+   "anio": "2025",
+   "cambio_z_corte": "NA a 1",
+   "celdas": 51
+  }
+ ],
+ "provisional": {
+  "2024": {
+   "unos": 419,
+   "ceros": 1447,
+   "NA": 290
+  },
+  "2025": {
+   "unos": 505,
+   "ceros": 1654,
+   "NA": 283
+  }
+ },
+ "cerrada": {
+  "2024": {
+   "unos": 496,
+   "ceros": 1503,
+   "NA": 157
+  },
+  "2025": {
+   "unos": 579,
+   "ceros": 1765,
+   "NA": 98
+  }
+ },
+ "regla_sin_texto_visible": [
+  {
+   "anio": "2022",
+   "capa": "nacional",
+   "pares_sin_texto": 0,
+   "celdas_con_pares_sin_texto": 0,
+   "celdas_que_cambian_de_estado": 0,
+   "cambios": {}
+  },
+  {
+   "anio": "2023",
+   "capa": "nacional",
+   "pares_sin_texto": 0,
+   "celdas_con_pares_sin_texto": 0,
+   "celdas_que_cambian_de_estado": 0,
+   "cambios": {}
+  },
+  {
+   "anio": "2024",
+   "capa": "nacional",
+   "pares_sin_texto": 0,
+   "celdas_con_pares_sin_texto": 0,
+   "celdas_que_cambian_de_estado": 0,
+   "cambios": {}
+  },
+  {
+   "anio": "2025",
+   "capa": "nacional",
+   "pares_sin_texto": 0,
+   "celdas_con_pares_sin_texto": 0,
+   "celdas_que_cambian_de_estado": 0,
+   "cambios": {}
+  },
+  {
+   "anio": "2026",
+   "capa": "nacional",
+   "pares_sin_texto": 0,
+   "celdas_con_pares_sin_texto": 0,
+   "celdas_que_cambian_de_estado": 0,
+   "cambios": {}
+  },
+  {
+   "anio": "2022",
+   "capa": "regional",
+   "pares_sin_texto": 0,
+   "celdas_con_pares_sin_texto": 0,
+   "celdas_que_cambian_de_estado": 0,
+   "cambios": {}
+  },
+  {
+   "anio": "2023",
+   "capa": "regional",
+   "pares_sin_texto": 0,
+   "celdas_con_pares_sin_texto": 0,
+   "celdas_que_cambian_de_estado": 0,
+   "cambios": {}
+  },
+  {
+   "anio": "2024",
+   "capa": "regional",
+   "pares_sin_texto": 0,
+   "celdas_con_pares_sin_texto": 0,
+   "celdas_que_cambian_de_estado": 0,
+   "cambios": {}
+  },
+  {
+   "anio": "2025",
+   "capa": "regional",
+   "pares_sin_texto": 0,
+   "celdas_con_pares_sin_texto": 0,
+   "celdas_que_cambian_de_estado": 0,
+   "cambios": {}
+  },
+  {
+   "anio": "2026",
+   "capa": "regional",
+   "pares_sin_texto": 0,
+   "celdas_con_pares_sin_texto": 0,
+   "celdas_que_cambian_de_estado": 0,
+   "cambios": {}
+  }
+ ]
+}

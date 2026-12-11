@@ -1,0 +1,184 @@
+{
+ "fecha": "2026-12-03T20:46:20",
+ "antes_de_adjudicar": false,
+ "regla_de_festivos": "festivo",
+ "festivos_celdas_que_vuelve_observadas": {
+  "2024 nacional": 44,
+  "2025 nacional": 28
+ },
+ "heraldo_wayback": {
+  "activo": true,
+  "pares": 2892,
+  "pares_con_1": 40,
+  "victimas_con_un_1_en_ventana": 33,
+  "celdas_sin_archivo_2024_que_siguen": 110,
+  "celdas_a_1": 33,
+  "celdas_con_1_que_ya_eran_1": 0,
+  "celdas_con_1_en_otro_estado (revisar)": {},
+  "pares_sin_codigo_final": 2229
+ },
+ "celdas": 20200,
+ "celdas_que_cambian_frente_a_la_cerrada": 1422,
+ "celdas_que_cambian_frente_a_la_dirigida": 1030,
+ "cambios_frente_a_la_dirigida_por_marca": {
+  "bloque_B": {
+   "0_corte a 0_leido": 3
+  },
+  "bloque_D": {
+   "0_corte a 0_leido": 3
+  },
+  "colateral": {
+   "0_corte a 0_leido": 719,
+   "0_corte a 1": 23,
+   "NA_pendiente a 0_leido": 14,
+   "NA_pendiente a 1": 25,
+   "NA_sin_archivo a 0_leido": 21,
+   "NA_sin_archivo a 1": 2,
+   "NA_sin_archivo a NA_pendiente": 1
+  },
+  "mapa_recuperado": {
+   "NA_sin_archivo a NA_pendiente": 3
+  },
+  "nucleo_completo": {
+   "0_corte a 0_leido": 122,
+   "0_corte a 1": 2,
+   "NA_pendiente a 0_corte": 1,
+   "NA_pendiente a 0_leido": 7,
+   "NA_pendiente a 1": 9,
+   "NA_sin_archivo a 0_leido": 11
+  },
+  "regla_volumen": {
+   "NA_sin_archivo a 0_leido": 28,
+   "NA_sin_archivo a 0_sin_candidatas": 3
+  },
+  "wayback_heraldo": {
+   "NA_sin_archivo a 1": 33
+  }
+ },
+ "control_celdas_que_cambian_sin_marca_frente_a_la_cerrada": 0,
+ "control_celdas_que_cambian_sin_marca_frente_a_la_dirigida": 0,
+ "control_pares_solo_en_la_dirigida": 0,
+ "pares_solo_en_la_ampliada (registrados en esta ampliación)": 3493,
+ "control_pares_solo_en_la_ampliada_sin_registro_de_esta_ampliacion": 0,
+ "control_pares_leidos_en_el_cierre_que_cambian_de_codigo_final": 16,
+ "control_pares_leidos_en_la_dirigida_que_cambian_de_codigo_final": 16,
+ "control_laopinion_con_adjudicacion_sobre_texto_vacio": 0,
+ "pares_leidos_en_esta_ampliacion": {
+  "colateral": {
+   "pares": 3656,
+   "codigo_final": {
+    "0": 3627,
+    "1": 24,
+    "X": 3,
+    "M": 1,
+    "(sin código)": 1
+   },
+   "fuente_codigo": {
+    "cuerpo": 3620,
+    "doble": 31,
+    "adjudicado": 4,
+    "pendiente_adjudicacion": 1
+   }
+  },
+  "mapa_recuperado": {
+   "pares": 50,
+   "codigo_final": {
+    "0": 50
+   },
+   "fuente_codigo": {
+    "cuerpo": 47,
+    "doble": 3
+   }
+  },
+  "nucleo_completo": {
+   "pares": 2344,
+   "codigo_final": {
+    "0": 2263,
+    "1": 59,
+    "X": 12,
+    "(sin código)": 7,
+    "M": 3
+   },
+   "fuente_codigo": {
+    "cuerpo": 2166,
+    "doble": 156,
+    "adjudicado": 15,
+    "pendiente_adjudicacion": 7
+   }
+  }
+ },
+ "desacuerdos_pendientes_en_pares_de_esta_ampliacion": 8,
+ "nucleo": {
+  "cerrada": {
+   "victimas": 418,
+   "sin_nota": 77,
+   "sin_nota_once_observados": 25,
+   "de_esas_sin_ningun_cero_por_corte": 0,
+   "celdas_que_deciden_la_cota (NA de victimas sin nota)": 75,
+   "por_clase": {
+    "NA_sin_archivo": 65,
+    "NA_pendiente": 10
+   },
+   "por_clase_y_medio": {
+    "NA_pendiente | blu": 1,
+    "NA_pendiente | espectador": 1,
+    "NA_pendiente | infobae": 8,
+    "NA_sin_archivo | blu": 1,
+    "NA_sin_archivo | cambio": 2,
+    "NA_sin_archivo | caracol": 11,
+    "NA_sin_archivo | heraldo": 34,
+    "NA_sin_archivo | lasilla": 11,
+    "NA_sin_archivo | vanguardia": 6
+   },
+   "celdas_con_nota": 966,
+   "cero_por_corte": 1319,
+   "sin_archivo": 311,
+   "pendiente": 108,
+   "victimas_con_una_sola_celda_con_nota": 97
+  },
+  "dirigida": {
+   "victimas": 418,
+   "sin_nota": 65,
+   "sin_nota_once_observados": 26,
+   "de_esas_sin_ningun_cero_por_corte": 21,
+   "celdas_que_deciden_la_cota (NA de victimas sin nota)": 53,
+   "por_clase": {
+    "NA_sin_archivo": 53
+   },
+   "por_clase_y_medio": {
+    "NA_sin_archivo | blu": 1,
+    "NA_sin_archivo | cambio": 2,
+    "NA_sin_archivo | caracol": 8,
+    "NA_sin_archivo | heraldo": 30,
+    "NA_sin_archivo | lasilla": 8,
+    "NA_sin_archivo | vanguardia": 4
+   },
+   "celdas_con_nota": 981,
+   "cero_por_corte": 971,
+   "sin_archivo": 311,
+   "pendiente": 98,
+   "victimas_con_una_sola_celda_con_nota": 106
+  },
+  "ampliada": {
+   "victimas": 418,
+   "sin_nota": 64,
+   "sin_nota_once_observados": 28,
+   "de_esas_sin_ningun_cero_por_corte": 24,
+   "celdas_que_deciden_la_cota (NA de victimas sin nota)": 40,
+   "por_clase": {
+    "NA_sin_archivo": 40
+   },
+   "por_clase_y_medio": {
+    "NA_sin_archivo | blu": 1,
+    "NA_sin_archivo | cambio": 2,
+    "NA_sin_archivo | caracol": 7,
+    "NA_sin_archivo | heraldo": 30
+   },
+   "celdas_con_nota": 1075,
+   "cero_por_corte": 100,
+   "sin_archivo": 209,
+   "pendiente": 46,
+   "victimas_con_una_sola_celda_con_nota": 91
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "base": "base ampliada v12, 2022 a 2026",
+ "fecha_de_la_base": "2026-12-03",
+ "regla_de_festivos": "festivo",
+ "heraldo_archivo_de_internet": true,
+ "lectura": "automática: lector de reglas (A), modelo de lenguaje local qwen3:8b con la instrucción b_v3 (B) y adjudicador automático de desacuerdos (modelo de lenguaje; ver METODO.md); ninguna lectura humana",
+ "distribucion": "reservada: identificadores y atributos derivados de la lista de Indepaz (ver DATOS.md)",
+ "archivos": [
+  {
+   "archivo": "celdas_v10.csv",
+   "bytes": 4002330,
+   "sha256": "cc9244f109c0ea64f2100f5885d908995da9d77c511022cd5bac297c91d88d74",
+   "filas": 20200
+  },
+  {
+   "archivo": "cifras_anio.csv",
+   "bytes": 1819,
+   "sha256": "b2272217f112374febb38b6c63b03d8910d961a071d4cdf11d5624ff2d61a4ac",
+   "filas": 20
+  },
+  {
+   "archivo": "cifras_medio_anio.csv",
+   "bytes": 5827,
+   "sha256": "41b2c79cfd2dad38f3065df16ff01fc117693ae94021d39871e5d210cb85a24b",
+   "filas": 100
+  },
+  {
+   "archivo": "comparacion_cerrada.csv",
+   "bytes": 136463,
+   "sha256": "0b5dcf23b18b4a226fe2f0a2c3bef43317d1ac320ce320c79cb1b8c6fea05da1",
+   "filas": 1422
+  },
+  {
+   "archivo": "comparacion_dirigida.csv",
+   "bytes": 100909,
+   "sha256": "31e124dc747d7758c7b6fe70d8d63840fa0751e1d5f276f629239da8a646ea43",
+   "filas": 1030
+  },
+  {
+   "archivo": "comparacion_provisional_2024_2025.csv",
+   "bytes": 145229,
+   "sha256": "2d2e5c6aad8d271399b028a3742c55e11b785f2c31886c28ae53accb36b84934",
+   "filas": 1471
+  },
+  {
+   "archivo": "comparacion_provisional_resumen.json",
+   "bytes": 2931,
+   "sha256": "859666bd7b80a7e786cedf2f583189f3a467b9031d8b36e3d306988a8038e93e",
+   "filas": null
+  },
+  {
+   "archivo": "comparacion_resumen.json",
+   "bytes": 4663,
+   "sha256": "ac291fd3e37bfab521a99809787c1c5ef0cb709f42637205dbea3fc33cc040c4",
+   "filas": null,
+   "nota": "cuatro claves de texto renombradas (el rótulo de tanda pasa a «ampliación»); valores sin cambios; SHA-256 del archivo de origen: 3c059d0d9d25775bcd0e5b81dba4fb649f4c3753569ac81aeef7d3830716fc00"
+  },
+  {
+   "archivo": "hechos_v10.csv",
+   "bytes": 60545,
+   "sha256": "748330e8adb86ae06349b089ee9710e984f5f01b514903878def23f4bb60392a",
+   "filas": 969
+  },
+  {
+   "archivo": "medios_v10.csv",
+   "bytes": 2886,
+   "sha256": "e27c0034354ba0daaea95224521b1df19c67d2c3ab069c8d559a9522df25886a",
+   "filas": 20
+  },
+  {
+   "archivo": "pares_v10.csv",
+   "bytes": 11391359,
+   "sha256": "e7be3ecefa42367b8314017c8f7a29d42231ad0016e47cfa93911cbdc97c91c7",
+   "filas": 50553
+  },
+  {
+   "archivo": "victimas_v10.csv",
+   "bytes": 211746,
+   "sha256": "c83cb051d03591079d149b2edd9846ab41d798878617ff40dfa59c82ef3c6e4d",
+   "filas": 1010
+  }
+ ]
+}
