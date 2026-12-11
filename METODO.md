@@ -60,7 +60,8 @@ Toda la lectura de notas es automática. Ninguna persona leyó las notas, salvo 
 
 La adjudicación no tiene guion que la repita: corrió como lectura de un modelo de lenguaje sobre los lotes. Se
 conservan sus entradas (los lotes, fuera del repositorio porque llevan texto de las notas), su instrucción (en este
-repositorio) y sus salidas con huella. Lo que se repite con guion es la unión de las respuestas con la base
+repositorio) y sus salidas; la huella SHA-256 de cada lote, respuesta y clave está en
+`insumos/05_adjudicacion_y_cierre/MANIFIESTO_adjudicacion.csv` (376 archivos). Lo que se repite con guion es la unión de las respuestas con la base
 (`cierre_v10/f4_unir.py`, `ampliada_v12/a8_unir.py`, con el argumento `--modelo`).
 
 **Acuerdo.** Entre los lectores A y B, sobre 4 286 pares leídos por los dos, kappa de 0,85 (nota frente a no nota).
