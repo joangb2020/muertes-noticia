@@ -3,12 +3,12 @@
 # coordinados entre procesos, tope por tarea, vetos y bitacora en 02_datos/bitacoras/<tarea>.csv).
 import sys, re, html, pathlib, datetime as dt
 
-RAIZ = pathlib.Path(r"D:\Maestria2024\Clases\Redes\Proyecto\MuertesNoticia")
+RAIZ = pathlib.Path(r"D:\proyecto\MuertesNoticia")
 DATOS = RAIZ / "02_datos"
 MAPAS = DATOS / "crudos" / "mapas"                      # mapas/<anio>/<medio>.csv
 INTER = DATOS / "intermedios" / "medios_nacionales"     # cobertura, celdas, evidencia, cuerpos
 SCRIPTS = DATOS / "scripts" / "medios_nacionales"
-PROP = pathlib.Path(r"D:\Maestria2024\Clases\Redes\Proyecto\propuestas")   # solo lectura
+PROP = pathlib.Path(r"D:\proyecto\propuestas")   # solo lectura
 V9 = PROP / "pruebas_v9" / "A"
 EXT24 = V9 / "ext2024"
 PIL = PROP / "pruebas_v6" / "noticia" / "ronda2"

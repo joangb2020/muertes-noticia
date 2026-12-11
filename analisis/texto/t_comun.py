@@ -3,7 +3,7 @@
 # salvo los agregados que escriben los guiones t1, t2 y t4 (con la regla de casillas de cinco o mas).
 import argparse, csv, gzip, json, os, re, time, unicodedata, collections, hashlib
 
-MN = r"D:\Maestria2024\Clases\Redes\Proyecto\MuertesNoticia"
+MN = r"D:\proyecto\MuertesNoticia"
 INTER = os.path.join(MN, "02_datos", "intermedios")
 CORPUS = os.path.join(INTER, "corpus_v10")
 TEXTO = os.path.join(CORPUS, "texto_LOCAL")

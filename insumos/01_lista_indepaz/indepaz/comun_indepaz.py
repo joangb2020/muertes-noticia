@@ -2,13 +2,13 @@
 # Toda peticion de red pasa por herramientas/prensa_web.py (robots.txt por URL, agente de usuario genérico, 3,5 s por sitio, tope y bitacora).
 import sys, pathlib, hashlib, csv, datetime as dt, re, unicodedata
 
-RAIZ = pathlib.Path(r"D:\Maestria2024\Clases\Redes\Proyecto\MuertesNoticia")
+RAIZ = pathlib.Path(r"D:\proyecto\MuertesNoticia")
 DATOS = RAIZ / "02_datos"
 CRUDOS = DATOS / "crudos" / "indepaz"
 INTER = DATOS / "intermedios"
 SCRIPTS = DATOS / "scripts" / "indepaz"
 TRABAJO = CRUDOS / "_trabajo"          # tablas parseadas por anio (con nombres; locales, no se redistribuyen)
-PROP = pathlib.Path(r"D:\Maestria2024\Clases\Redes\Proyecto\propuestas")   # solo lectura
+PROP = pathlib.Path(r"D:\proyecto\propuestas")   # solo lectura
 V6 = PROP / "pruebas_v6" / "noticia"
 V9 = PROP / "pruebas_v9" / "A"
 GEONAMES = V6 / "datos" / "geonames"

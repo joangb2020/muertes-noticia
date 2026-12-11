@@ -79,19 +79,19 @@ puede haber cambiado desde entonces; el enlace «copia» abre la que usé.
 
 | Años | Qué es | En el sitio | Copia local | Consulta | Bytes | SHA-256 (inicio) |
 |---|---|---|---|---|---|---|
-| 2024, 2025 y 2026 | Página con seis tablas: líderes y firmantes de cada año (fuente del núcleo) | [Indepaz](https://indepaz.org.co/?p=18125) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/html/2024_2026_lideres_y_firmantes.html) | 2026-11-27 | 384 165 | `475b70e91393` |
-| 2023 | Página anual de líderes y firmantes | [Indepaz](https://indepaz.org.co/lideres-sociales-defensores-de-dd-hh-y-firmantes-de-acuerdo-asesinados-en-2023/) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/html/2023_lideres_y_firmantes.html) | 2026-11-27 | 361 645 | `3081e227efb6` |
-| 2022 | Página anual de líderes y firmantes | [Indepaz](https://indepaz.org.co/lideres-sociales-defensores-de-dd-hh-y-firmantes-de-acuerdo-asesinados-en-2022/) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/html/2022_lideres_y_firmantes.html) | 2026-11-27 | 327 938 | `4709409ec4d0` |
-| 2021 | Página anual de líderes, defensores y firmantes | [Indepaz](https://indepaz.org.co/lideres-sociales-y-defensores-de-derechos-humanos-asesinados-en-2021/) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/html/2021_lideres_y_defensores.html) | 2026-11-27 | 338 779 | `346c6342f9cb` |
-| 2020 | Página del observatorio de 2020 | [Indepaz](https://indepaz.org.co/observatorio-de-derechos-humanos-y-conflictividades/lideres/) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/html/2020_observatorio_lideres.html) | 2026-11-27 | 242 846 | `745cf23e0d87` |
-| 2017 a 2019 (líderes) | Listado desde la firma del Acuerdo, agosto de 2020 (PDF de 348 pp.) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2020/08/1.-Listado-líderes-para-publicar.pdf) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/pdf/2020_listado_lideres_para_publicar_ago.pdf) | 2026-11-27 | 1 724 066 | `f32037da9b7e` |
-| 2016 (líderes) y firmantes hasta abril de 2018 | «Todos los nombres, todos los rostros», junio de 2018 (PDF) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2020/07/1.-INFORME-ESPECIAL-Todos-los-nombres-todos-los-rostros.-5-de-junio-2018-Indepaz-Marcha-Cumbre.pdf) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/pdf/2018_todos_los_nombres_5jun.pdf) | 2026-11-27 | 6 390 023 | `ea273981ae7d` |
-| 2020 a 2022 | Tabla única «desde 2020» | [Indepaz](https://indepaz.org.co/listado-lideres-y-defensores-de-ddhh-asesinados-desde-2020/) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/html/2020_desde_2020.html) | 2026-11-27 | 354 245 | `5a675ff9b96c` |
-| 2020 | Informe de líderes del 21 de diciembre de 2020 (PDF) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2021/04/Informe-Líderes.pdf) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/pdf/2020_informe_lideres_21dic.pdf) | 2026-11-27 | 2 498 699 | `034ee6943888` |
-| 2019 | Violaciones a los derechos humanos, septiembre de 2019 (PDF) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2020/07/2.-Informe-Violaciones-a-los-Derechos-Humanos-en-tiempos-de-Paz.-Septiembre-de-2019-18-09-19.pdf) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/pdf/2019_violaciones_ddhh_sep.pdf) | 2026-11-27 | 2 657 482 | `d09cef29ddbd` |
-| 2018 | Separata del 19 de noviembre de 2018 (PDF) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2018/11/Separata-de-actualización-de-INFORME-ESPECIAL-Todos-los-nombres-todos-los-rostros.-19-de-noviembre-2018-2.pdf) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/pdf/2018_separata_19nov.pdf) | 2026-11-27 | 1 425 357 | `848f0c3df3b3` |
-| 2016 | Informe final de 2016 (PDF) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2017/02/Informe-final-2016-Indepaz-L.pdf) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/pdf/2016_informe_final_L.pdf) | 2026-11-27 | 566 298 | `08d6986266b6` |
-| 2016 a 2026 | Balance de cien días, noviembre de 2026 (PDF; serie anual vigente de Indepaz) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2026/11/Los-primeros-100-dias-del-gobierno-de-Abelardo-de-la-Espriella.pdf) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/pdf/2026_100_dias_balance_2016_2026.pdf) | 2026-11-27 | 1 693 748 | `ccb58e6c7c5f` |
+| 2024, 2025 y 2026 | Página con seis tablas: líderes y firmantes de cada año (fuente del núcleo) | [Indepaz](https://indepaz.org.co/?p=18125) | `02_datos/crudos/indepaz/html/2024_2026_lideres_y_firmantes.html` | 2026-11-27 | 384 165 | `475b70e91393` |
+| 2023 | Página anual de líderes y firmantes | [Indepaz](https://indepaz.org.co/lideres-sociales-defensores-de-dd-hh-y-firmantes-de-acuerdo-asesinados-en-2023/) | `02_datos/crudos/indepaz/html/2023_lideres_y_firmantes.html` | 2026-11-27 | 361 645 | `3081e227efb6` |
+| 2022 | Página anual de líderes y firmantes | [Indepaz](https://indepaz.org.co/lideres-sociales-defensores-de-dd-hh-y-firmantes-de-acuerdo-asesinados-en-2022/) | `02_datos/crudos/indepaz/html/2022_lideres_y_firmantes.html` | 2026-11-27 | 327 938 | `4709409ec4d0` |
+| 2021 | Página anual de líderes, defensores y firmantes | [Indepaz](https://indepaz.org.co/lideres-sociales-y-defensores-de-derechos-humanos-asesinados-en-2021/) | `02_datos/crudos/indepaz/html/2021_lideres_y_defensores.html` | 2026-11-27 | 338 779 | `346c6342f9cb` |
+| 2020 | Página del observatorio de 2020 | [Indepaz](https://indepaz.org.co/observatorio-de-derechos-humanos-y-conflictividades/lideres/) | `02_datos/crudos/indepaz/html/2020_observatorio_lideres.html` | 2026-11-27 | 242 846 | `745cf23e0d87` |
+| 2017 a 2019 (líderes) | Listado desde la firma del Acuerdo, agosto de 2020 (PDF de 348 pp.) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2020/08/1.-Listado-líderes-para-publicar.pdf) | `02_datos/crudos/indepaz/pdf/2020_listado_lideres_para_publicar_ago.pdf` | 2026-11-27 | 1 724 066 | `f32037da9b7e` |
+| 2016 (líderes) y firmantes hasta abril de 2018 | «Todos los nombres, todos los rostros», junio de 2018 (PDF) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2020/07/1.-INFORME-ESPECIAL-Todos-los-nombres-todos-los-rostros.-5-de-junio-2018-Indepaz-Marcha-Cumbre.pdf) | `02_datos/crudos/indepaz/pdf/2018_todos_los_nombres_5jun.pdf` | 2026-11-27 | 6 390 023 | `ea273981ae7d` |
+| 2020 a 2022 | Tabla única «desde 2020» | [Indepaz](https://indepaz.org.co/listado-lideres-y-defensores-de-ddhh-asesinados-desde-2020/) | `02_datos/crudos/indepaz/html/2020_desde_2020.html` | 2026-11-27 | 354 245 | `5a675ff9b96c` |
+| 2020 | Informe de líderes del 21 de diciembre de 2020 (PDF) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2021/04/Informe-Líderes.pdf) | `02_datos/crudos/indepaz/pdf/2020_informe_lideres_21dic.pdf` | 2026-11-27 | 2 498 699 | `034ee6943888` |
+| 2019 | Violaciones a los derechos humanos, septiembre de 2019 (PDF) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2020/07/2.-Informe-Violaciones-a-los-Derechos-Humanos-en-tiempos-de-Paz.-Septiembre-de-2019-18-09-19.pdf) | `02_datos/crudos/indepaz/pdf/2019_violaciones_ddhh_sep.pdf` | 2026-11-27 | 2 657 482 | `d09cef29ddbd` |
+| 2018 | Separata del 19 de noviembre de 2018 (PDF) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2018/11/Separata-de-actualización-de-INFORME-ESPECIAL-Todos-los-nombres-todos-los-rostros.-19-de-noviembre-2018-2.pdf) | `02_datos/crudos/indepaz/pdf/2018_separata_19nov.pdf` | 2026-11-27 | 1 425 357 | `848f0c3df3b3` |
+| 2016 | Informe final de 2016 (PDF) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2017/02/Informe-final-2016-Indepaz-L.pdf) | `02_datos/crudos/indepaz/pdf/2016_informe_final_L.pdf` | 2026-11-27 | 566 298 | `08d6986266b6` |
+| 2016 a 2026 | Balance de cien días, noviembre de 2026 (PDF; serie anual vigente de Indepaz) | [Indepaz](https://indepaz.org.co/wp-content/uploads/2026/11/Los-primeros-100-dias-del-gobierno-de-Abelardo-de-la-Espriella.pdf) | `02_datos/crudos/indepaz/pdf/2026_100_dias_balance_2016_2026.pdf` | 2026-11-27 | 1 693 748 | `ccb58e6c7c5f` |
 
 Enlaces que respondieron 404 el día de la consulta:
 
@@ -99,7 +99,7 @@ Enlaces que respondieron 404 el día de la consulta:
 - [pdf/2018_informe_lideres_y_defensores_mayo.pdf](https://indepaz.org.co/wp-content/uploads/2018/05/Informe-l%C3%ADderes-y-defensores-2018.pdf) (PDF de Indepaz con listado nominal)
 - [pdf/2021_listado_desde_firma_acuerdo.pdf](https://indepaz.org.co/wp-content/uploads/2021/11/Listado-líderes-desde-firma-del-acuerdo.pdf) (PDF de Indepaz con listado nominal)
 
-Copias usadas en la tabla de contraste y de descubrimiento: [carpeta html](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/html), [carpeta pdf](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/pdf), [mapas del sitio de Indepaz](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/descubrimiento), [consultas al archivo de Internet](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/wayback), [manifiesto](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz/MANIFIESTO.csv).
+Copias usadas en la tabla de contraste y de descubrimiento: `02_datos/crudos/indepaz/html`, `02_datos/crudos/indepaz/pdf`, `02_datos/crudos/indepaz/descubrimiento`, `02_datos/crudos/indepaz/wayback`, `02_datos/crudos/indepaz/MANIFIESTO.csv`.
 
 Para hallar las listas recorrí el índice de mapas del sitio de Indepaz y sus seis mapas de entradas y de páginas (2 403
 direcciones); dos páginas de balance de noviembre de 2026 no las tomó el filtro de palabras y las hallé por enlaces
@@ -235,11 +235,11 @@ fecha es la de última modificación; el instrumento lo corrige (sección 6).
 | Verdad Abierta | ídem; [canal general](https://verdadabierta.com/feed/) paginado | por consulta de fechas | 109 | 84 | Su mapa está ordenado por última modificación |
 | Pulzo (fuera del marco) | [mapa mensual](https://www.pulzo.com/sitemap/sitemap-pt-post-2024-05.xml) | por mes | 6 658 | 1 094 | Truncado: por eso queda fuera del marco |
 
-Copias locales: [mapas de 2024](file:///D:/Maestria2024/Clases/Redes/Proyecto/propuestas/pruebas_v9/A/ext2024/datos/sitemaps),
-[mapas de 2025](file:///D:/Maestria2024/Clases/Redes/Proyecto/propuestas/pruebas_v6/noticia/ronda2/datos/sitemaps),
-[mapa completo de Infobae 2025](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/mapas/2025),
-[mapas de 2022, 2023 y 2026](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/mapas) y
-[mapas regionales](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/mapas_regionales).
+Copias locales: `propuestas/pruebas_v9/A/ext2024/datos/sitemaps`,
+`propuestas/pruebas_v6/noticia/ronda2/datos/sitemaps`,
+`02_datos/crudos/mapas/2025`,
+`02_datos/crudos/mapas` y
+`02_datos/crudos/mapas_regionales`.
 Cada mapa es un CSV por medio (`<medio>.csv`) y, en los mapas diarios, un registro de la respuesta de cada día
 (`<medio>_dias.csv`: día, código de respuesta y número de direcciones).
 
@@ -341,33 +341,33 @@ listados y notas) están permitidas según la copia.
 
 | Sitio | robots.txt en vivo | Copia local | Fecha de la copia | Respuesta | Rutas vetadas para «*» | Mapas declarados | Demora pedida | Rutas usadas permitidas |
 |---|---|---|---|---|---|---|---|---|
-| El Espectador | [robots.txt](https://www.elespectador.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.elespectador.com.txt) | 2026-12-10 | 200 | 73 | 7 | no | sí |
-| Caracol Radio | [robots.txt](https://caracol.com.co/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/caracol.com.co.txt) | 2026-12-10 | 200 | 27 | 6 | no | sí |
-| Infobae | [robots.txt](https://www.infobae.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.infobae.com.txt) | 2026-12-10 | 200 | 2 | 17 | no | sí |
-| El Heraldo | [robots.txt](https://www.elheraldo.co/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.elheraldo.co.txt) | 2026-12-10 | 200 | 15 | 3 | no | sí |
-| Vanguardia | [robots.txt](https://www.vanguardia.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.vanguardia.com.txt) | 2026-12-10 | 200 | 29 | 3 | no | sí |
-| Blu Radio | [robots.txt](https://www.bluradio.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.bluradio.com.txt) | 2026-12-10 | 200 | 3 | 8 | no | sí |
-| Cambio | [robots.txt](https://cambiocolombia.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/cambiocolombia.com.txt) | 2026-12-10 | 405 | ninguna | no | no | sí |
-| La Silla Vacía | [robots.txt](https://www.lasillavacia.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.lasillavacia.com.txt) | 2026-12-10 | 200 | 2 | 1 | no | sí |
-| Las2orillas | [robots.txt](https://www.las2orillas.co/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.las2orillas.co.txt) | 2026-12-10 | 200 | 1 | 3 | no | sí |
-| Colombia Informa | [robots.txt](https://www.colombiainforma.info/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.colombiainforma.info.txt) | 2026-12-10 | 200 | 1 | 1 | no | sí |
-| Verdad Abierta | [robots.txt](https://verdadabierta.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/verdadabierta.com.txt) | 2026-12-10 | 404 | ninguna | no | no | sí |
-| Pulzo | [robots.txt](https://www.pulzo.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.pulzo.com.txt) | 2026-12-10 | 200 | 10 | 36 | no | sí |
-| Chocó 7 Días | [robots.txt](https://choco7dias.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/choco7dias.com.txt) | 2026-11-27 | 200 | ninguna | no | 20 s | sí |
-| Proclama del Cauca | [robots.txt](https://proclamadelpacifico.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/proclamadelpacifico.com.txt) | 2026-11-27 | 200 | ninguna | 1 | no | sí |
-| Radio Nacional | [robots.txt](https://www.radionacional.co/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.radionacional.co.txt) | 2026-11-27 | 200 | 34 | no | no | sí |
-| Minuto30 | [robots.txt](https://www.minuto30.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.minuto30.com.txt) | 2026-12-10 | 200 | 5 | 2 | no | sí |
-| La Opinión (índice) | [robots.txt](https://www.laopinion.co/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.laopinion.co.txt) | 2026-11-27 | 200 | 34 | no | no | sí |
-| La Opinión (notas) | [robots.txt](https://laopinion.com.co/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/laopinion.com.co.txt) | 2026-11-27 | 200 | 34 | no | no | sí |
-| Periódico del Meta | [robots.txt](https://periodicodelmeta.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/periodicodelmeta.com.txt) | 2026-11-27 | 200 | 1 | 1 | no | sí |
-| La Nación | [robots.txt](https://www.lanacion.com.co/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.lanacion.com.co.txt) | 2026-12-10 | 200 | 4 | 1 | no | sí |
-| La Última | [robots.txt](https://periodicolaultima.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/periodicolaultima.com.txt) | 2026-11-27 | 200 | 15 | no | 10 s | sí |
-| La Última (www) | [robots.txt](https://www.periodicolaultima.com/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.periodicolaultima.com.txt) | 2026-11-27 | 200 | 15 | no | 10 s | sí |
-| Indepaz | [robots.txt](https://indepaz.org.co/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/indepaz.org.co.txt) | 2026-12-11 | 200 | 2 | 1 | no | sí |
-| Indepaz (www) | [robots.txt](https://www.indepaz.org.co/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.indepaz.org.co.txt) | 2026-12-10 | 200 | 2 | 1 | no | sí |
-| Archivo de Internet (Wayback) | [robots.txt](https://web.archive.org/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/web.archive.org.txt) | 2026-12-10 | 404 | ninguna | no | no | sí |
-| Archivo de Internet | [robots.txt](https://archive.org/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/archive.org.txt) | 2026-12-10 | 200 | 2 | 1 | no | sí |
-| Archivo de Internet (www) | [robots.txt](https://www.archive.org/robots.txt) | [copia](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots/www.archive.org.txt) | 2026-12-10 | 200 | 2 | 1 | no | sí |
+| El Espectador | [robots.txt](https://www.elespectador.com/robots.txt) | `02_datos/robots/www.elespectador.com.txt` | 2026-12-10 | 200 | 73 | 7 | no | sí |
+| Caracol Radio | [robots.txt](https://caracol.com.co/robots.txt) | `02_datos/robots/caracol.com.co.txt` | 2026-12-10 | 200 | 27 | 6 | no | sí |
+| Infobae | [robots.txt](https://www.infobae.com/robots.txt) | `02_datos/robots/www.infobae.com.txt` | 2026-12-10 | 200 | 2 | 17 | no | sí |
+| El Heraldo | [robots.txt](https://www.elheraldo.co/robots.txt) | `02_datos/robots/www.elheraldo.co.txt` | 2026-12-10 | 200 | 15 | 3 | no | sí |
+| Vanguardia | [robots.txt](https://www.vanguardia.com/robots.txt) | `02_datos/robots/www.vanguardia.com.txt` | 2026-12-10 | 200 | 29 | 3 | no | sí |
+| Blu Radio | [robots.txt](https://www.bluradio.com/robots.txt) | `02_datos/robots/www.bluradio.com.txt` | 2026-12-10 | 200 | 3 | 8 | no | sí |
+| Cambio | [robots.txt](https://cambiocolombia.com/robots.txt) | `02_datos/robots/cambiocolombia.com.txt` | 2026-12-10 | 405 | ninguna | no | no | sí |
+| La Silla Vacía | [robots.txt](https://www.lasillavacia.com/robots.txt) | `02_datos/robots/www.lasillavacia.com.txt` | 2026-12-10 | 200 | 2 | 1 | no | sí |
+| Las2orillas | [robots.txt](https://www.las2orillas.co/robots.txt) | `02_datos/robots/www.las2orillas.co.txt` | 2026-12-10 | 200 | 1 | 3 | no | sí |
+| Colombia Informa | [robots.txt](https://www.colombiainforma.info/robots.txt) | `02_datos/robots/www.colombiainforma.info.txt` | 2026-12-10 | 200 | 1 | 1 | no | sí |
+| Verdad Abierta | [robots.txt](https://verdadabierta.com/robots.txt) | `02_datos/robots/verdadabierta.com.txt` | 2026-12-10 | 404 | ninguna | no | no | sí |
+| Pulzo | [robots.txt](https://www.pulzo.com/robots.txt) | `02_datos/robots/www.pulzo.com.txt` | 2026-12-10 | 200 | 10 | 36 | no | sí |
+| Chocó 7 Días | [robots.txt](https://choco7dias.com/robots.txt) | `02_datos/robots/choco7dias.com.txt` | 2026-11-27 | 200 | ninguna | no | 20 s | sí |
+| Proclama del Cauca | [robots.txt](https://proclamadelpacifico.com/robots.txt) | `02_datos/robots/proclamadelpacifico.com.txt` | 2026-11-27 | 200 | ninguna | 1 | no | sí |
+| Radio Nacional | [robots.txt](https://www.radionacional.co/robots.txt) | `02_datos/robots/www.radionacional.co.txt` | 2026-11-27 | 200 | 34 | no | no | sí |
+| Minuto30 | [robots.txt](https://www.minuto30.com/robots.txt) | `02_datos/robots/www.minuto30.com.txt` | 2026-12-10 | 200 | 5 | 2 | no | sí |
+| La Opinión (índice) | [robots.txt](https://www.laopinion.co/robots.txt) | `02_datos/robots/www.laopinion.co.txt` | 2026-11-27 | 200 | 34 | no | no | sí |
+| La Opinión (notas) | [robots.txt](https://laopinion.com.co/robots.txt) | `02_datos/robots/laopinion.com.co.txt` | 2026-11-27 | 200 | 34 | no | no | sí |
+| Periódico del Meta | [robots.txt](https://periodicodelmeta.com/robots.txt) | `02_datos/robots/periodicodelmeta.com.txt` | 2026-11-27 | 200 | 1 | 1 | no | sí |
+| La Nación | [robots.txt](https://www.lanacion.com.co/robots.txt) | `02_datos/robots/www.lanacion.com.co.txt` | 2026-12-10 | 200 | 4 | 1 | no | sí |
+| La Última | [robots.txt](https://periodicolaultima.com/robots.txt) | `02_datos/robots/periodicolaultima.com.txt` | 2026-11-27 | 200 | 15 | no | 10 s | sí |
+| La Última (www) | [robots.txt](https://www.periodicolaultima.com/robots.txt) | `02_datos/robots/www.periodicolaultima.com.txt` | 2026-11-27 | 200 | 15 | no | 10 s | sí |
+| Indepaz | [robots.txt](https://indepaz.org.co/robots.txt) | `02_datos/robots/indepaz.org.co.txt` | 2026-12-11 | 200 | 2 | 1 | no | sí |
+| Indepaz (www) | [robots.txt](https://www.indepaz.org.co/robots.txt) | `02_datos/robots/www.indepaz.org.co.txt` | 2026-12-10 | 200 | 2 | 1 | no | sí |
+| Archivo de Internet (Wayback) | [robots.txt](https://web.archive.org/robots.txt) | `02_datos/robots/web.archive.org.txt` | 2026-12-10 | 404 | ninguna | no | no | sí |
+| Archivo de Internet | [robots.txt](https://archive.org/robots.txt) | `02_datos/robots/archive.org.txt` | 2026-12-10 | 200 | 2 | 1 | no | sí |
+| Archivo de Internet (www) | [robots.txt](https://www.archive.org/robots.txt) | `02_datos/robots/www.archive.org.txt` | 2026-12-10 | 200 | 2 | 1 | no | sí |
 
 Qué vetan que importe aquí: los grandes (El Espectador, Caracol, El Heraldo, Vanguardia) vetan su buscador interno, sus
 interfaces internas de programación y, en algunos casos, una lista de notas concretas (El Espectador y Vanguardia vetan
@@ -716,7 +716,7 @@ cada librería estaba instalada el día de cada descarga.
 
 # Anexo A. Etapa por etapa: guiones, entradas y salidas
 
-MN = `D:\Maestria2024\Clases\Redes\Proyecto\MuertesNoticia`; P = `D:\Maestria2024\Clases\Redes\Proyecto\propuestas`.
+MN = `D:\proyecto\MuertesNoticia`; P = `D:\proyecto\propuestas`.
 
 | Etapa | Guion | Entradas | Salidas |
 |---|---|---|---|
@@ -737,18 +737,18 @@ MN = `D:\Maestria2024\Clases\Redes\Proyecto\MuertesNoticia`; P = `D:\Maestria202
 | Conteos de este documento | `MN\documentacion_insumos_2026-12-11\guiones\g01` a `g06` | Base, bitácoras, robots, mapas | `MN\documentacion_insumos_2026-12-11\conteos\` |
 
 Enlaces a las carpetas:
-[lista de Indepaz](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/crudos/indepaz),
-[guiones de Indepaz](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/scripts/indepaz),
-[copias de robots.txt](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/robots),
-[bitácoras](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/bitacoras),
-[librería](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/herramientas/prensa_web.py),
-[instrumento](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/scripts/instrumento_v10),
-[lectura](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/scripts/codificacion_v10),
-[libro de códigos](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/03_documentacion/libro_de_codigos_v10.md),
-[base](file:///D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/base_v12_ampliada),
-[registros de mapas de 2024](file:///D:/Maestria2024/Clases/Redes/Proyecto/propuestas/pruebas_v9/A/ext2024/resultados),
-[robots.txt de los mapas de 2024](file:///D:/Maestria2024/Clases/Redes/Proyecto/propuestas/pruebas_v9/A/ext2024/datos/robots),
-[robots.txt de los mapas de 2025](file:///D:/Maestria2024/Clases/Redes/Proyecto/propuestas/pruebas_v6/noticia/ronda2/datos/robots).
+`02_datos/crudos/indepaz`,
+`02_datos/scripts/indepaz`,
+`02_datos/robots`,
+`02_datos/bitacoras`,
+`herramientas/prensa_web.py`,
+`02_datos/scripts/instrumento_v10`,
+`02_datos/scripts/codificacion_v10`,
+`03_documentacion/libro_de_codigos_v10.md`,
+`02_datos/base_v12_ampliada`,
+`propuestas/pruebas_v9/A/ext2024/resultados`,
+`propuestas/pruebas_v9/A/ext2024/datos/robots`,
+`propuestas/pruebas_v6/noticia/ronda2/datos/robots`.
 
 # Anexo B. Glosario breve
 

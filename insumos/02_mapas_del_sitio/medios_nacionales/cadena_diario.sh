@@ -8,7 +8,7 @@
 #   hace que la segunda corrida no repita peticiones).
 m=$1
 PY="${PY:-python}"
-cd "/d/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/scripts/medios_nacionales"
+cd "/d/proyecto/MuertesNoticia/02_datos/scripts/medios_nacionales"
 I=../../intermedios/medios_nacionales
 L=$I/logs
 until grep -q -E "$m 2023 (filas|TOPE)" $L/mapas_$m.log && [ -f $I/celdas_2026_provisional.csv ]; do sleep 30; done

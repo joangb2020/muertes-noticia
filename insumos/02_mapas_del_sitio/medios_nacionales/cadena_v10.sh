@@ -11,7 +11,7 @@
 #   r2022: tras los mapas diarios de 2022: regenera y reintenta 2022 -> provisional v9 -> correr.py 2022 -> cuerpos v10.
 #   cierre: une cuerpos por anio, une pendientes de la v9, resumen.
 PY="${PY:-python}"
-S="/d/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/scripts"
+S="/d/proyecto/MuertesNoticia/02_datos/scripts"
 cd "$S/medios_nacionales"
 L=../../intermedios/medios_nacionales/logs
 V=$L/v10.log

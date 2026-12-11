@@ -2,7 +2,7 @@
 # Se corre al final, después de escribir LEEME.md. Uso: python -I f6_manifiesto.py
 import hashlib, json, pathlib, datetime as dt
 
-OUT = pathlib.Path(r"D:\Maestria2024\Clases\Redes\Proyecto\MuertesNoticia\02_datos\base_v10_cerrada")
+OUT = pathlib.Path(r"D:\proyecto\MuertesNoticia\02_datos\base_v10_cerrada")
 archivos = []
 for f in sorted(OUT.iterdir()):
     if not f.is_file() or f.name == "MANIFIESTO.json":

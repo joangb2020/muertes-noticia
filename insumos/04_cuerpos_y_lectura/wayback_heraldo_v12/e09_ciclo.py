@@ -4,7 +4,7 @@
 import sys, subprocess, time, pathlib
 AQUI = pathlib.Path(__file__).resolve().parent
 PY = __import__("sys").executable
-LOG = pathlib.Path(r"D:\Maestria2024\Clases\Redes\Proyecto\MuertesNoticia\02_datos\intermedios\wayback_heraldo_v12\log_ciclo.txt")
+LOG = pathlib.Path(r"D:\proyecto\MuertesNoticia\02_datos\intermedios\wayback_heraldo_v12\log_ciclo.txt")
 ENFRIAR, MAX_CICLOS = 600, 6
 def opcion(n, d):
     global argv

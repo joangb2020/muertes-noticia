@@ -8,7 +8,7 @@
 #   3. cuerpos: lo que falte de cada anio (la cache no repite peticiones; se re-extraen todas las filas), candidatas extra y
 #      pendientes de la v9; union por anio; resumen.
 PY="${PY:-python}"
-cd "/d/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/scripts/medios_nacionales"
+cd "/d/proyecto/MuertesNoticia/02_datos/scripts/medios_nacionales"
 I=../../intermedios/medios_nacionales
 L=$I/logs
 n_hechas() { grep -c "terminada" $L/cadenas.log 2>/dev/null || echo 0; }

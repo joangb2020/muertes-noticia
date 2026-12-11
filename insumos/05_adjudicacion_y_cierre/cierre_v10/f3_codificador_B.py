@@ -9,7 +9,7 @@ import sys, subprocess, pathlib, time, csv, datetime as dt
 
 PY = __import__("sys").executable
 CV = pathlib.Path(__file__).resolve().parent.parent / "codificacion_v10"
-COD = pathlib.Path(r"D:\Maestria2024\Clases\Redes\Proyecto\MuertesNoticia\02_datos\intermedios\codificacion_v10")
+COD = pathlib.Path(r"D:\proyecto\MuertesNoticia\02_datos\intermedios\codificacion_v10")
 LOGS = COD / "logs"
 LISTAS = [  # (nombre, entrada, salida)
     ("pri2026", "pares_prioritarios_2026.csv", "pares_B_2026.csv"),

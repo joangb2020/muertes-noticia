@@ -9,7 +9,7 @@ import sys, pathlib, zipfile, re, unicodedata
 import pandas as pd
 
 AQUI = pathlib.Path(__file__).resolve().parent
-GEO = pathlib.Path(r"D:\Maestria2024\Clases\Redes\Proyecto\propuestas\pruebas_v6\noticia\datos\geonames")
+GEO = pathlib.Path(r"D:\proyecto\propuestas\pruebas_v6\noticia\datos\geonames")
 VIC = AQUI.parents[1] / "intermedios" / "victimas_2016_2026.csv"
 
 

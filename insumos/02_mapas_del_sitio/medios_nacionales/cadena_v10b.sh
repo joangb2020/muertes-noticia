@@ -10,7 +10,7 @@
 #     provisional v9, comparacion y correr.py 2022.
 #   cierre: cobertura y provisional de los tres anios, union de cuerpos por anio y de pendientes, resumen.
 PY="${PY:-python}"
-S="/d/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/scripts"
+S="/d/proyecto/MuertesNoticia/02_datos/scripts"
 cd "$S/medios_nacionales"
 L=../../intermedios/medios_nacionales/logs
 V=$L/v10.log

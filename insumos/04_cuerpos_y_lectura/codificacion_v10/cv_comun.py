@@ -4,7 +4,7 @@ import sys, re, json, gzip, hashlib, pathlib, unicodedata, urllib.parse
 
 import pandas as pd
 
-RAIZ = pathlib.Path(r"D:\Maestria2024\Clases\Redes\Proyecto\MuertesNoticia")
+RAIZ = pathlib.Path(r"D:\proyecto\MuertesNoticia")
 DATOS = RAIZ / "02_datos"
 AQUI = pathlib.Path(__file__).resolve().parent                     # 02_datos\scripts\codificacion_v10
 CORPUS = DATOS / "intermedios" / "corpus_v10"
@@ -12,7 +12,7 @@ COD = DATOS / "intermedios" / "codificacion_v10"
 TEXTO = CORPUS / "texto_LOCAL"                                      # texto limpio por nota: NO redistribuir
 INST = DATOS / "intermedios" / "instrumento_v10"
 NAC = DATOS / "intermedios" / "medios_nacionales"
-PROP = pathlib.Path(r"D:\Maestria2024\Clases\Redes\Proyecto\propuestas")
+PROP = pathlib.Path(r"D:\proyecto\propuestas")
 V9 = PROP / "pruebas_v9" / "A"; EXT = V9 / "ext2024"; PIL = PROP / "pruebas_v6" / "noticia" / "ronda2"
 REV = RAIZ / "00_revision" / "construccion" / "lectura_codificacion" / "salidas"
 for d in (CORPUS, COD, TEXTO):

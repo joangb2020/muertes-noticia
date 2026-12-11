@@ -4,7 +4,7 @@
 # viven en el registro acumulado paginas_fechas_regionales.csv, que solo crece: el proceso converge. Despues de cada r05 corre r06,
 # asi las tablas de cuerpos quedan exactamente con las candidatas finales. Maximo 5 vueltas.
 PY=__import__("sys").executable
-D="D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos"
+D="D:/proyecto/MuertesNoticia/02_datos"
 cd "$D/scripts/medios_regionales"
 cuerpos() { (./cadena_cuerpos.sh choco7dias periodicodelmeta & ./cadena_cuerpos.sh proclama & ./cadena_cuerpos.sh radionacional & ./cadena_cuerpos.sh minuto30 & ./cadena_cuerpos.sh laopinion & ./cadena_cuerpos.sh laultima lanacion & wait) >/dev/null 2>&1; }
 for v in 1 2 3 4 5; do

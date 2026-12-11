@@ -3,7 +3,7 @@
 # sitios sin proceso de mapas en curso (un solo proceso de Python para esos sitios, que se intercalan).
 ms=$1
 PY="${PY:-python}"
-cd "/d/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/scripts/medios_nacionales"
+cd "/d/proyecto/MuertesNoticia/02_datos/scripts/medios_nacionales"
 I=../../intermedios/medios_nacionales
 L=$I/logs
 etq=$(echo $ms | tr ',' '_')

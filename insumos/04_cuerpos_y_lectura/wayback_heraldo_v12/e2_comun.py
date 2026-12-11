@@ -5,7 +5,7 @@
 import sys, json, gzip, hashlib, pathlib, urllib.parse, time
 import pandas as pd, numpy as np
 
-RAIZ = pathlib.Path("D:/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia")
+RAIZ = pathlib.Path("D:/proyecto/MuertesNoticia")
 DATOS = RAIZ / "02_datos"
 BASE = DATOS / "base_v12_dirigida"
 SAL = DATOS / "intermedios" / "wayback_heraldo_v12"

@@ -4,7 +4,7 @@
 # proceso nuevo porque la conexion del anterior quedo colgada con http 0 desde las 06:47) y la muestra de 2022, y hace el cierre:
 # cobertura y provisional de los tres anios, union de cuerpos por anio y de pendientes, resumen y la marca "cierre terminado".
 PY="${PY:-python}"
-cd "/d/Maestria2024/Clases/Redes/Proyecto/MuertesNoticia/02_datos/scripts/medios_nacionales"
+cd "/d/proyecto/MuertesNoticia/02_datos/scripts/medios_nacionales"
 L=../../intermedios/medios_nacionales/logs
 V=$L/v10.log
 marca() { echo "$1 $(date +%H:%M:%S)" >> $V; }
