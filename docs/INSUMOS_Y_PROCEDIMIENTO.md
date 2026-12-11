@@ -5,6 +5,12 @@ date: "11 de diciembre de 2026"
 lang: es
 ---
 
+> **Nota de versión.** Este documento es del 11 de diciembre de 2026. Algunas de sus afirmaciones las desmintió el código y se corrigieron en su sitio
+> (hora de Bogotá en el corpus, regla de pago nacional, pausa de los mapas de 2025, `Crawl-delay`, diseño de la lectura
+> humana, 14 736 frente a 14 729, 476 frente a 474, quién decide las ampliadas sin nombre). El detalle de cada corrección está en
+> [COMO_SE_HIZO_LA_BASE.md](COMO_SE_HIZO_LA_BASE.md) y [CONSULTAS.md](CONSULTAS.md), secciones de diferencias. Si
+> difieren, valen esos documentos y el código.
+
 # Propósito y alcance de este documento
 
 Este documento describe, paso por paso, de dónde sale cada dato de la base con la que estudio qué asesinatos de líderes
@@ -23,7 +29,7 @@ Tres advertencias van al frente porque condicionan todo lo demás:
 1. **Toda la lectura de las notas es automática.** Las notas las leen tres instrumentos automáticos (un lector de reglas de
    texto, un modelo de lenguaje local y un segundo modelo de lenguaje que adjudica los desacuerdos). A mano solo revisé
    cinco pares, como ilustración. Lo que llamo acuerdo entre lectores es acuerdo entre instrumentos automáticos, no
-   validez frente a una lectura humana. Esa validación, una lectura a ciegas de 60 pares, está diseñada y es el primer
+   validez frente a una lectura humana. Esa validación, una lectura a ciegas de 400 pares en tres tandas más una búsqueda a mano de 15 víctimas, está preparada (sin aplicar) y es el primer
    paso del plan de la sección 11.
 2. **Un cero no es una ausencia demostrada.** Una celda en cero quiere decir que, con el archivo del medio que pude
    recorrer y las reglas que describo, no localicé ninguna nota de esa víctima. Hay celdas que no se pudieron observar y
@@ -33,7 +39,7 @@ Tres advertencias van al frente porque condicionan todo lo demás:
    uso analítico local.
 
 Las rutas completas de cada archivo están en el anexo A; las fuentes de cada cifra, en el archivo aparte
-`FUENTES_DE_CADA_CIFRA.md`. Uso coma decimal y espacio para los miles. Las celdas de una tabla con 1 a 4 casos van como
+`FUENTES_DE_CADA_CIFRA.md` (fuera de este repositorio; aquí, cada cifra lleva su guion en `docs/PREGUNTAS_Y_RESPUESTAS.md`). Uso coma decimal y espacio para los miles. Las celdas de una tabla con 1 a 4 casos van como
 «<5» cuando se refieren a víctimas.
 
 # 1. El flujo en una página
@@ -319,9 +325,7 @@ Toda petición de red de este trabajo, salvo los mapas del núcleo de 2024 y 202
 - Si la dirección no está permitida, no la pide: escribe en la bitácora una fila con código −1 y motivo «vetado o
   robots.txt».
 
-Los mapas de 2024 y 2025 del núcleo los bajé con guiones anteriores a la librería que aplican las mismas reglas de fondo
-(mismo agente de usuario, 3,5 segundos entre peticiones a un mismo sitio, `robots.txt` bajado y verificado para las rutas
-de los mapas); sus copias de `robots.txt` y sus registros están en sus carpetas (anexo A).
+Los mapas de 2024 y 2025 del núcleo los bajé con guiones anteriores a la librería, con `curl` y el mismo agente de usuario. Los de 2024 respetaron 3,5 segundos entre peticiones a un mismo sitio y evaluaron `robots.txt` por dirección; los de 2025 usaron 1,2 segundos y comprobaron `robots.txt` con una sola ruta de prueba por sitio. Esos guiones y sus registros no están en el repositorio (ver `CONSULTAS.md`, sección 1.8).
 
 Hay dos limitaciones que declaro:
 
@@ -389,7 +393,7 @@ la tarea:
 
 - **Pausa mínima por sitio.** 3,5 segundos entre dos peticiones al mismo sitio, coordinada entre procesos: un candado en
   disco reparte turnos por orden de llegada, de modo que dos procesos nunca piden al mismo sitio a la vez. Para el archivo
-  de Internet la pausa es de 4 segundos. En los sitios que piden demora, la pausa es la que piden.
+  de Internet la pausa es de 4 segundos. En los sitios que piden demora, la pausa es la que piden (esto lo aplica la capa regional; la librería no lee `Crawl-delay`).
 - **Reintentos con espera creciente.** Ante 429 (demasiadas peticiones), 503 o falta de respuesta, espera 30, 90 y 270
   segundos antes de reintentar; cada intento cuenta. Tiempo máximo de espera por respuesta: 40 segundos.
 - **Tope por tarea.** Cada tarea de descarga declara un número máximo de peticiones de red; al llegar a él se detiene. En
@@ -474,7 +478,7 @@ palabra de violencia.
 
 Una nota es candidata de una víctima si su fecha cae entre **tres días antes y veintiún días después del hecho**
 (`[t − 3, t + 21]`). Los tres días antes absorben errores de fecha de la lista y del mapa. La fecha de la nota se toma en
-este orden: la fecha de publicación de la página ya leída, en hora de Bogotá; la de publicación del mapa con su zona
+este orden: la fecha de publicación de la página ya leída, tal como la trae la página (sin convertir la zona horaria; ver 7.3); la de publicación del mapa con su zona
 pasada a Bogotá; la fecha de la ruta (`/AAAA/MM/DD/`); el día pedido del mapa diario; la fecha del mapa. Donde medí que la
 fecha sin la página no es fiable (menos del 95 % de coincidencia exacta con al menos 20 notas leídas), las notas justo
 fuera de la ventana entran como candidatas «fecha por confirmar»: un día a cada lado si la fuente falla por un día, y
@@ -529,8 +533,7 @@ la base no guarda el motivo par por par, pero el ciclo de lectura deja de leer u
 
 Cada candidata se baja con la librería. La respuesta se guarda comprimida en una **caché** local: un archivo por
 dirección, nombrado con el SHA-1 de la dirección. Si la misma dirección se pide otra vez, se sirve de la caché y no hay
-petición de red. El **identificador estable de nota** (`id_nota`) es el SHA-1 de la dirección canónica: esquema https,
-servidor sin «www.», ruta decodificada, sin parámetros, fragmento, sufijo AMP ni barra final. No depende del contenido
+petición de red. El **identificador estable de nota** (`id_nota`) es el SHA-1 de la dirección canónica: servidor sin «www.», ruta decodificada, sin parámetros, fragmento, sufijo AMP ni barra final. No depende del contenido
 descargado.
 
 ## 7.2 Extracción del texto y papel de los párrafos
@@ -545,15 +548,15 @@ calculé una vez y las congelé (35 plantillas en 8 medios). Los lectores ven so
 
 La fecha de publicación sale, en orden, del JSON-LD de la página (`datePublished`), de la meta
 `article:published_time`, y de `htmldate` en modo de fecha original. En el núcleo, de los 17 506 pares con fecha de
-página, 17 231 la toman del JSON-LD, 274 de `htmldate` y 1 de la meta. Las fechas con hora se pasan a la hora de Bogotá (UTC − 5) antes de
+página, 17 231 la toman del JSON-LD, 274 de `htmldate` y 1 de la meta. **Corrección:** en el corpus nacional la fecha se toma con los diez primeros caracteres de la marca, sin pasarla a la hora de Bogotá (UTC − 5) antes de
 cortar al día: una nota publicada a las 9 de la noche en Bogotá es del día siguiente en UTC, y sin esa corrección cae un
 día después. Esto pesa en Caracol, cuyo mapa da la hora en UTC (13,0 % de sus filas de 2026 quedan un día corridas).
 
 ## 7.4 Notas de pago y notas con solo titular
 
-Una nota que se declara de pago (`isAccessibleForFree` falso en el JSON-LD, o una meta de nivel de contenido «locked» o
+Una nota que se declara de pago (`isAccessibleForFree` falso en el JSON-LD o un elemento con la clase exacta `paywall` en la capa nacional; en la capa regional, además, una meta de nivel de contenido «locked» o
 «metered») no se usa por su cuerpo, aunque el HTML llegue completo: conservo solo lo que el sitio muestra sin pagar
-(titular, descripción, fechas y sección). En el núcleo, 2 148 pares leídos quedaron con solo el titular, 14 736 con el
+(titular, descripción, fechas y sección). En el núcleo, 2 148 pares leídos quedaron con solo el titular, 14 729 con el
 cuerpo y 662 con el cuerpo de la copia del archivo de Internet.
 
 # 8. Lectura y adjudicación
@@ -583,7 +586,7 @@ token (clave fonética o razón de Levenshtein de 85 o más, en tokens de cinco 
 léxico ampliado y otras víctimas de la lista nombradas. Da 1 si en un mismo bloque hay dos o más posiciones del nombre con
 un token que no es nombre de pila común y un término de muerte; M sin término de muerte; X si hay un solo token fuerte y
 el municipio; 0 en lo demás. Lee todos los pares leídos (17 539). En la búsqueda ampliada, una candidata sin el nombre en
-el cuerpo queda con el código de A (0, o X si identifica sin nombre) y no pasa al lector B.
+el cuerpo queda con el código de la confirmación por el cuerpo del instrumento (0, o X si identifica sin nombre) y no pasa al lector B.
 
 **Lector B, modelo de lenguaje local.** `qwen3:8b` servido con Ollama 0.40.18 en el computador (huella del modelo
 `500a1f067a9f`), sin modo de razonamiento, temperatura 0, `top_k` 1, semilla 20261127, contexto de 16 384 tokens, hasta
@@ -610,11 +613,11 @@ de esa tanda salieron de acuerdos entre A y B.
 
 En los 4 286 pares del núcleo con los dos lectores, A y B coinciden en 82,1 % de los pares (769 desacuerdos). El kappa de
 Cohen es **0,85 para la decisión binaria** (1 frente a todo lo demás) y **0,67 con los cuatro códigos**: la mayor parte
-del desacuerdo está en distinguir 0, M y X, no en decidir si hay nota. El adjudicador eligió el código de A en 235 pares,
+del desacuerdo está en distinguir 0, M y X, no en decidir si hay nota. Sobre los 390 desacuerdos con código adjudicado vigente, el adjudicador eligió el código de A en 232 pares,
 el de B en 116 y otro en 45. Códigos finales en el núcleo: 1 373 pares en 1, 31 en M, 15 646 en 0, 114 en X y 4 313 sin
 código (no leídos o pendientes).
 
-Antes de usar B lo calibré en una partición de desarrollo y lo evalué en una partición reservada de 476 pares (sin
+Antes de usar B lo calibré en una partición de desarrollo y lo evalué en una partición reservada de 474 pares (sin
 ninguna nota en las dos), contra referencias que también son automáticas: frente al código final de la versión anterior
 de la base, kappa binario 0,93, sensibilidad 0,95 y especificidad 0,98; frente a las etiquetas de un revisor automático
 (65 pares), kappa binario 0,87. El código final tras adjudicar llega a kappa binario de 0,96 y 0,94 frente a esas
@@ -625,7 +628,7 @@ referencias.
 - La lectura es automática en todos los pares. A mano revisé cinco, como ilustración (cuatro hechos; los cinco eran 1).
 - Todos los acuerdos de 8.3 son entre instrumentos automáticos. No son sensibilidad ni especificidad respecto de una
   lectura humana.
-- La lectura humana a ciegas de 60 pares (8 hechos, dos lectores) está **diseñada** y es el primer paso del plan (sección
+- La lectura humana a ciegas (400 pares en tres tandas, submuestra del 20 % para un segundo lector y búsqueda a mano de 15 víctimas) está **preparada** y es el primer paso del plan (sección
   11). Con ella se estima la tasa de error de la lectura automática, que hoy no tiene estimación.
 - Los campos de encuadre no están validados para análisis.
 
@@ -700,7 +703,7 @@ cada librería estaba instalada el día de cada descarga.
 
 # 11. Límites y plan antes de publicar
 
-1. **Lectura humana.** Hacer la lectura a ciegas de 60 pares y estimar con ella la sensibilidad y especificidad de la
+1. **Lectura humana.** Hacer la lectura a ciegas preparada (400 pares) y estimar con ella la sensibilidad y especificidad de la
    lectura automática; sin eso, la cifra de 64 es «sin nota localizada bajo un protocolo automático».
 2. **El cero sin candidatas** depende de que el slug o el titular den una pista. Las notas sin nombre, rol ni lugar en
    el titular son el punto ciego del instrumento.

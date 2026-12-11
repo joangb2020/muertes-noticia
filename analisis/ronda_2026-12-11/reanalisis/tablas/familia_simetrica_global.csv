@@ -1,0 +1,4 @@
+"familia","m","umbral_bonferroni","p_min_alcanzable","rechazos_05","esperados_05_nulo_mc","q95_rechazos_nulo","max_rechazos_nulo","p_global_rechazos","pasan_bonferroni","pasan_holm","pasan_wy"
+"Fam24",24,0.00208333333333333,9.99950002499875e-05,16,1.123,4,10,4.99975001249937e-05,2,3,3
+"Fam25",25,0.002,9.99950002499875e-05,17,1.15145,4,10,4.99975001249937e-05,3,4,4
+"Fam25G",25,0.002,9.99950002499875e-05,17,1.15145,4,10,4.99975001249937e-05,4,5,5

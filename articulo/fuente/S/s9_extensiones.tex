@@ -1,0 +1,51 @@
+\section{Extensiones piloto}\label{s:extensiones}
+
+Dos extensiones usan otras fuentes para preguntar por el hecho y por el territorio. Las dos son pilotos: se informan con sus límites y ninguna conclusión principal depende de ellas.
+
+\subsection{Las masacres como segunda lista}\label{s:masacres}
+
+Indepaz publica también una tabla de masacres, definidas como el homicidio de tres o más personas en estado de indefensión en un mismo hecho: fecha, departamento, municipio y número de víctimas, sin nombres. De 2020 a 2026 son 641 masacres; en 2024 y 2025, 76 y 78, con 267 y 256 víctimas.
+
+\paragraph{Primer cruce con la lista.} Una víctima de la lista «murió en una masacre» si la tabla registra una en su municipio el mismo día o a un día. El cruce es por municipio y fecha, sin lectura de los casos. Así, 22 de las 418 víctimas murieron en una masacre, en 12 hechos (con la misma fecha exacta son 18; con tres días de margen, 23). Tienen 4,77 medios con nota en promedio, frente a 2,45 de las demás, y 9 de las 22 tienen nota en seis medios o más; menos de cinco quedaron sin nota. Es coherente con la coincidencia dentro del hecho del artículo: la cobertura de un ataque con varias víctimas llega a todas a la vez. El dato más útil es otro: 9 de esas 22 víctimas figuran en la lista como hecho de una sola víctima, porque los demás muertos no eran líderes ni firmantes. La tabla de masacres mide el tamaño real del hecho, que la lista no ve, y puede entrar como covariable del hecho en los modelos.
+
+\paragraph{Contexto municipal.} Las víctimas de municipios sin masacre ese año quedan sin nota en el 16,7\,\% (293 víctimas; 2,39 medios con nota en promedio), y las de municipios con al menos una masacre, en el 12,0\,\% (125 víctimas; 2,99 medios); el número de medios crece con el número de masacres del municipio. La diferencia entre municipios con y sin masacre no se distingue del azar al permutar municipios ($p=0{,}31$).
+
+\paragraph{Una segunda red.} Con el mismo procedimiento se armó una segunda red: las 154 masacres de 2024 y 2025 (en 114 municipios) por los mismos once medios. Como la lista de masacres no trae nombres, la regla «ningún 1 sin el nombre» se reemplaza por una equivalente: un 1 exige a la vez el municipio de la masacre en la nota, una marca de hecho colectivo («masacre», «triple homicidio», un número de víctimas de tres o más), la fecha de publicación en la ventana y que la nota trate del hecho; si otra masacre ocurrió en el mismo municipio a 30 días o menos, el número de víctimas que da la nota tiene que distinguirlas, y los recuentos de varios municipios son M. Las candidatas salen del mismo instrumento con anclas de masacre sobre la dirección y el titular. Hay dos diferencias con la base: la lectura la hace solo un lector de reglas, sin el modelo local ni el adjudicador, y un titular basta para un 1 si cumple todas las condiciones (así salen el 68\,\% de los unos). Un segundo lector automático, en una muestra de 32 pares no usada para ajustar la regla, coincide en 27 (kappa binario de 0,67); ese segundo lector lo diseñó la misma persona que fijó la regla, así que no es un lector independiente.
+
+\begin{table}[ht]
+\centering
+\caption{La red de masacres por medio frente a la de líderes y firmantes (2024 y 2025, once medios). Nulo: el mismo de márgenes fijos por año, 1\,000 redes.}\label{s:tab:masacres}
+\footnotesize
+\begin{tabular}{lrr}
+\toprule
+ & Masacres (piloto) & Líderes y firmantes \\
+\midrule
+Nodos; celdas observadas & 154; 1\,499 de 1\,694 & 418; 4\,343 de 4\,598 \\
+Celdas con nota; densidad sobre observadas & 526; 0,351 & 1\,075; 0,248 \\
+Sin nota localizada & 17 (11,0\,\%) & 64 (15,3\,\%) \\
+Medios con nota, media (desviación) & 3,42 (2,14) & 2,57 (2,05) \\
+Con seis medios o más & 30 (19,5\,\%) & 43 (10,3\,\%) \\
+NODF observado; nulo; $p$ & 66,46; 66,79; 0,46 & 56,74; 57,41; 0,028 \\
+Asortatividad observada; nulo; $p$ & $-0{,}260$; $-0{,}253$; 0,70 & $-0{,}274$; $-0{,}293$; 0,12 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La Tabla~\ref{s:tab:masacres} pone las dos redes lado a lado. Una masacre tiene nota en 3,4 medios en promedio, frente a 2,5 del asesinato de un líder o un firmante. A igual año y departamento, en un modelo logístico por celda con efectos fijos de año, departamento y medio y errores agrupados por hecho, las odds de que un medio tenga nota de una masacre son 2,19 veces las de un hecho de la lista (de 1,72 a 2,80). Como los dos instrumentos reconocen la nota de forma distinta (lugar y marca colectiva frente a nombre) y la lista de masacres también se arma en parte con prensa, esa razón no mide cuánto más se cubre una masacre; lo comparable entre las dos redes es el orden de los medios. Los medios se ordenan casi igual en las dos redes (Spearman 0,96 entre la proporción de hechos con nota de cada medio), y la distancia crece en los grandes medios comerciales. La red de masacres no muestra más estructura que la que dictan sus grados: ni el anidamiento ni la asortatividad se apartan del nulo. De las 22 víctimas de la lista que murieron en una masacre, en el 71\,\% de sus medios con nota el mismo medio tiene también nota de la masacre, pero solo el 42\,\% de esas notas es la misma: la cobertura del hecho colectivo y la de la persona se solapan sin coincidir.
+
+Las 17 masacres sin nota no son una cifra firme: ninguna tiene todas sus celdas observadas y resueltas, de modo que sin restricciones el intervalo de completaciones va de 0 a 17; si solo se resuelven las 370 celdas por corte, las 100 sin decidir y las 95 sin archivo como nota, quedan 6. Los dos instrumentos no son iguales: una masacre se reconoce por el titular con más facilidad que una víctima por su nombre, y a la vez el de masacres pierde las notas tituladas con el nombre de una víctima (36 de 81 notas en el cruce no fueron candidatas). No se sabe cuál de los dos efectos pesa más.
+
+Reservas del primer cruce: 22 víctimas es poco y la comparación de medias es descriptiva y sin intervalo; un asesinato y una masacre el mismo día en el mismo municipio se cuentan como el mismo hecho aunque no lo sean; y las víctimas en masacres están en hechos con varias víctimas, que ya se sabía más cubiertos, de modo que no es un hallazgo independiente del hecho colectivo, sino otra forma de medirlo.
+
+\subsection{Los grupos armados como tercer modo}\label{s:grupos}
+
+La pregunta es si se cubre menos donde hay más control armado, si cambian los medios según el grupo y si la prensa nombra al grupo que opera en la zona. Uniendo a cada víctima los grupos armados de su territorio, la red pasa a tener tres modos: medios, víctimas y grupos. Presencia en un territorio no es autoría.
+
+\paragraph{La red que arma la prensa.} Con un diccionario de once grupos específicos y dos genéricos, aplicado al texto sin las palabras del rol (para que «FARC» como pasado del firmante no cuente), 504 de las 1\,142 notas nombran algún grupo y 399 uno específico. De las 354 víctimas con nota con cuerpo, 213 (60,2\,\%) tienen un grupo específico nombrado, y 98 con una señal de atribución cerca. El ELN (132 víctimas), el Estado Mayor Central (96) y el Clan del Golfo (94) concentran las menciones. La red bipartita departamento por grupo tiene 29 departamentos, 11 grupos y 87 aristas; el Clan del Golfo y el ELN aparecen en 21 departamentos cada uno y comparten 18 (Jaccard 0,75). La red no tiene comunidades distinguibles del azar: modularidad de 0,236 frente a 0,226 en 300 redes barajadas con los mismos grados ($p=0{,}19$).
+
+\paragraph{Presencia registrada por una fuente externa.} La lista de Indepaz no trae presunto responsable, y los informes de presencia por municipio se publican en documentos PDF que este piloto no usó. La fuente utilizable fue la base georreferenciada de eventos de Uppsala, versión 26.1 \citep{sundberg2013,hogbladh2026ged}: un grupo se da por «presente» si tiene al menos un evento letal registrado en el municipio de la víctima en el año previo al hecho, sin la semana previa. 247 víctimas tienen al menos un grupo presente. La presencia así medida no separa a las víctimas sin nota: quedan sin nota el 14,0\,\% sin grupo presente, el 17,6\,\% con uno y el 14,3\,\% con dos o más; con año y rol, la razón de odds para dos o más grupos es 0,98 (0,46 a 2,11, remuestreo de 1\,000 réplicas por hecho), y tampoco cambia el número de medios (Spearman 0,01). El 78\,\% de las víctimas con dos o más grupos presentes son de municipios PDET, y con PDET en el modelo la razón de odds pasa a 0,66 (0,28 a 1,55): con estos datos la presencia armada y la marca PDET no se separan, y los intervalos solo descartan efectos grandes.
+
+\paragraph{Concordancia entre la mención y la presencia registrada.} Entre las 149 víctimas con grupo nombrado y grupo presente, en el 91,9\,\% al menos uno coincide; pero barajando los grupos de la base externa entre víctimas del mismo departamento ya se obtiene 90,5\,\% ($p=0{,}23$). Solo cuando la nota trae una señal de atribución el acuerdo supera al azar dentro del departamento (87,1\,\% frente a 81,8\,\%; 70 víctimas; $p=0{,}02$, una de cinco pruebas, sin corregir, de modo que no es evidencia corregida). Las dos redes departamento por grupo, la de la prensa y la de la base externa, coinciden mucho más que al azar (Jaccard 0,57 frente a 0,35 con los grados fijos), y el alcance de cada grupo es casi el mismo (Spearman 0,96).
+
+Reservas: la base externa registra muertes con actor identificado, no control territorial, y se construye en parte con prensa, así que el acuerdo puede ser en parte circular; el diccionario cuenta menciones, no atribuciones, y las cuenta por reglas. La pregunta de si se cubre menos donde hay más control armado queda abierta hasta contar con una medida de presencia que no dependa de muertes.
+

@@ -1,0 +1,27 @@
+{
+ "pares": 4286,
+ "hechos": 386,
+ "victimas": 406,
+ "kappa_binario": 0.851,
+ "acuerdo_binario": 0.933,
+ "azar_binario": 0.551,
+ "kappa_binario_ic95_hechos": [
+  0.801,
+  0.894
+ ],
+ "kappa_4": 0.67,
+ "acuerdo_4": 0.821,
+ "azar_4": 0.456,
+ "kappa_4_ic95_hechos": [
+  0.584,
+  0.763
+ ],
+ "desacuerdos_4": 769,
+ "desacuerdos_binarios": 287,
+ "por_tipo_de_candidata": {
+  "instrumento": 3269,
+  "extra": 703,
+  "ampliada": 181,
+  "wayback": 133
+ }
+}

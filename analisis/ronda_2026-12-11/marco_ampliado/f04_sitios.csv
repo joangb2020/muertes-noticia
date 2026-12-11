@@ -1,0 +1,18 @@
+sitio,departamento_zona,estado,peticiones,hojas,urls,urls_periodo_nucleo,fecha_min,fecha_max,robots_permite_raiz
+lavozdelcinaruco.com,Arauca,ok,0,25,44578,35094,2009-07,2026-12,1
+meridiano70.co,Arauca,ok,0,2,1277,717,2023-03,2026-12,1
+canalcncarauca.com,Arauca,sin mapa,0,0,0,0,,,0
+elnuevoliberal.com,Cauca,ok,0,1,240,237,2024-12,2026-06,1
+diariodelcauca.com.co,Cauca,ok,0,1,507,0,2026-12,2026-12,1
+comarcadigital.com,Cauca,sin respuesta (robots),0,0,0,0,,,1
+llanoalmundo.com,Meta,ok,0,12,11370,5630,2018-03,2026-12,1
+eldiariodelllano.com,Meta,sin mapa,3,0,0,0,,,1
+villavonoticias.com,Meta,ok,0,8,5185,0,<![CDAT,<![CDAT,1
+viveelmeta.com,Meta,ok,0,7,6706,2192,2016-04,2026-12,1
+tucaqueta.com,Caquetá,ok,1,1,1,0,,,1
+ellider.com.co,Caquetá,sin mapa,0,0,0,0,,,1
+noticiasuraba.com,Antioquia,sin respuesta (521),1,0,0,0,,,1
+elnordeste.com,Antioquia,ok,0,1,308,0,2026-08,2026-08,1
+wichosinforma.com,Norte de Santander,ok,0,1,1064,0,2026-12,2026-12,1
+asiescucuta.com,Norte de Santander,ok,0,1,8,0,2026-12,2026-12,1
+casanarenoticias.com,Casanare,sin mapa,0,0,0,0,,,0

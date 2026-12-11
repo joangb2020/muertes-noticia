@@ -1,0 +1,116 @@
+medio,tipo,nota
+blu,dentro del marco,radio nacional
+cambio,dentro del marco,revista nacional
+caracol,dentro del marco,radio nacional
+colombiainforma,dentro del marco,alternativo nacional
+espectador,dentro del marco,diario nacional
+heraldo,dentro del marco,diario regional (Barranquilla)
+infobae,dentro del marco,nativo digital nacional
+las2orillas,dentro del marco,alternativo nacional
+lasilla,dentro del marco,nativo digital nacional
+vanguardia,dentro del marco,diario regional (Bucaramanga)
+verdadabierta,dentro del marco,alternativo nacional
+eltiempo.com,nacional fuera del marco,diario nacional
+semana.com,nacional fuera del marco,revista nacional
+wradio.com.co,nacional fuera del marco,radio nacional
+rcnradio.com,nacional fuera del marco,radio nacional
+noticiasrcn.com,nacional fuera del marco,televisión nacional
+caracoltv.com,nacional fuera del marco,televisión nacional
+lafm.com.co,nacional fuera del marco,radio nacional
+elnuevosiglo.com.co,nacional fuera del marco,diario nacional
+pulzo,nacional fuera del marco,nativo digital nacional (medio del proyecto fuera de los once)
+colombia.com,nacional fuera del marco,portal nacional
+publimetro.co,nacional fuera del marco,diario gratuito nacional
+diarioadn.co,nacional fuera del marco,diario gratuito nacional con ediciones de ciudad
+kienyke.com,nacional fuera del marco,nativo digital nacional
+larepublica.co,nacional fuera del marco,diario económico nacional
+portafolio.co,nacional fuera del marco,diario económico nacional
+losirreverentes.com,nacional fuera del marco,portal de opinión nacional
+laotracara.co,nacional fuera del marco,portal político nacional
+contagioradio.com,nacional fuera del marco,alternativo nacional
+arcoiris.com.co,nacional fuera del marco,portal de una organización de análisis del conflicto
+colombiacheck.com,nacional fuera del marco,verificación de datos nacional
+colombiapress.co,nacional fuera del marco,portal nacional
+confidencialcolombia.com,nacional fuera del marco,portal nacional
+elperiodicodeportivo.com.co,nacional fuera del marco,deportivo nacional
+thecitypaperbogota.com,nacional fuera del marco,periódico en inglés de Bogotá
+elpais.com,nacional fuera del marco,diario internacional con sección de Colombia
+extra.com.co,regional,cadena de diarios populares con ediciones regionales
+elpais.com.co,regional,diario regional (Cali)
+eluniversal.com.co,regional,diario regional (Cartagena)
+elinformador.com.co,regional,diario regional (Santa Marta)
+hoydiariodelmagdalena.com.co,regional,diario regional (Santa Marta)
+elpilon.com.co,regional,diario regional (Valledupar)
+elnuevodia.com.co,regional,diario regional (Ibagué)
+diariodelsur.com.co,regional,diario regional (Pasto)
+elcolombiano.com,regional,diario regional (Medellín)
+lanacion,regional,diario regional (Neiva; medio del proyecto fuera de los once)
+laopinion,regional,diario regional (Cúcuta; medio del proyecto fuera de los once)
+minuto30,regional,nativo digital regional (Medellín; medio del proyecto fuera de los once)
+lapatria.com,regional,diario regional (Manizales)
+diariodelhuila.com,regional,diario regional (Neiva)
+cronicadelquindio.com,regional,diario regional (Armenia)
+diariodelnorte.net,regional,diario regional (Riohacha)
+diariolalibertad.com,regional,diario regional (Barranquilla)
+elmeridiano.co,regional,diario regional (Montería)
+elnuevoliberal.com,regional,diario regional (Popayán)
+diariodelcauca.com.co,regional,diario regional (Popayán)
+eldiario.com.co,regional,diario regional (Pereira)
+occidente.co,regional,diario regional (Cali)
+teleantioquia.co,regional,canal regional de televisión (Antioquia)
+choco7dias,local pequeño,semanario departamental (Chocó)
+45segundos.com,local pequeño,nativo digital local
+90minutos.co,local pequeño,nativo digital local
+alertapaisa.com,local pequeño,nativo digital local
+alertatolima.com,local pequeño,nativo digital local
+areacucuta.com,local pequeño,nativo digital local
+bcnoticias.com.co,local pequeño,nativo digital local
+centronoticias.co,local pequeño,nativo digital local
+chicanoticias.com,local pequeño,nativo digital local
+confidencialnoticias.com,local pequeño,nativo digital local
+dontamalio.com,local pequeño,nativo digital local
+eje21.com.co,local pequeño,nativo digital subregional
+elexpediente.co,local pequeño,nativo digital local
+elpaisvallenato.com,local pequeño,nativo digital local
+eltabloide.com.co,local pequeño,periódico local
+h13n.com,local pequeño,nativo digital local
+hsbnoticias.com,local pequeño,nativo digital local
+laguajirahoy.com,local pequeño,nativo digital local
+lalenguacaribe.co,local pequeño,nativo digital local
+lalinternaazul2.wordpress.com,local pequeño,bitácora local
+lapiragua.co,local pequeño,nativo digital local
+meridiano70.co,local pequeño,nativo digital local
+noticordoba.com,local pequeño,nativo digital local
+notiriosucio.com,local pequeño,nativo digital municipal
+opinioncaribe.com,local pequeño,nativo digital local
+periodicodebate.com,local pequeño,periódico local
+periodicolacampana.com,local pequeño,periódico local
+periodicovirtual.com,local pequeño,nativo digital local
+politicaheroica.co,local pequeño,nativo digital local
+prensalibrecasanare.com,local pequeño,nativo digital local
+quintopoder.com.co,local pequeño,nativo digital local
+rionoticias.co,local pequeño,nativo digital municipal
+santamartaaldia.co,local pequeño,nativo digital local
+seguimiento.co,local pequeño,nativo digital local
+trochandosinfronteras.info,local pequeño,alternativo local
+villavicenciodiaadia.com,local pequeño,nativo digital local
+viveelmeta.com,local pequeño,nativo digital local
+vivirenelpoblado.com,local pequeño,nativo digital barrial
+voces.co,local pequeño,nativo digital local
+radionacional,nacional fuera del marco,radio pública nacional (capa regional de la base)
+laultima,local pequeño,periódico local (capa regional de la base)
+proclama,local pequeño,periódico local (capa regional de la base)
+periodicodelmeta,local pequeño,periódico local (capa regional de la base)
+lavozdelcinaruco.com,local pequeño,medio local de los mapas del sitio de este estudio
+canalcncarauca.com,local pequeño,medio local de los mapas del sitio de este estudio
+comarcadigital.com,local pequeño,medio local de los mapas del sitio de este estudio
+llanoalmundo.com,local pequeño,medio local de los mapas del sitio de este estudio
+eldiariodelllano.com,local pequeño,medio local de los mapas del sitio de este estudio
+villavonoticias.com,local pequeño,medio local de los mapas del sitio de este estudio
+tucaqueta.com,local pequeño,medio local de los mapas del sitio de este estudio
+ellider.com.co,local pequeño,medio local de los mapas del sitio de este estudio
+noticiasuraba.com,local pequeño,medio local de los mapas del sitio de este estudio
+elnordeste.com,local pequeño,medio local de los mapas del sitio de este estudio
+wichosinforma.com,local pequeño,medio local de los mapas del sitio de este estudio
+asiescucuta.com,local pequeño,medio local de los mapas del sitio de este estudio
+casanarenoticias.com,local pequeño,medio local de los mapas del sitio de este estudio

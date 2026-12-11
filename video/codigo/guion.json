@@ -1,0 +1,293 @@
+{
+ "titulo": "¿Qué muertes son noticia?",
+ "nota": "Tiempos en segundos dentro de cada escena. Las frases son los subtítulos y el texto de locución.",
+ "escenas": [
+  {
+   "clave": "e01",
+   "clase": "E01Pregunta",
+   "num": "01",
+   "rotulo": "La pregunta",
+   "dur": 10.0,
+   "frases": [
+    {
+     "t": 0.6,
+     "fin": 4.8,
+     "texto": "Indepaz lista a los líderes sociales y firmantes de paz asesinados en Colombia.",
+     "fuente": "`README.md`; `datos/base/victimas_v10.csv`"
+    },
+    {
+     "t": 5.0,
+     "fin": 9.7,
+     "texto": "En 2024 y 2025 son 418. ¿Cuáles de esas muertes llegaron a la prensa digital?",
+     "fuente": "`datos/base/victimas_v10.csv`; `analisis/cifras_ancla.py` (`resultados/cifras_ancla.json`)"
+    }
+   ]
+  },
+  {
+   "clave": "e02",
+   "clase": "E02Red",
+   "num": "02",
+   "rotulo": "La red",
+   "dur": 13.5,
+   "frases": [
+    {
+     "t": 0.3,
+     "fin": 4.1,
+     "texto": "Buscamos cada una en el archivo de once medios digitales.",
+     "fuente": "`README.md`; `datos/base/victimas_v10.csv`"
+    },
+    {
+     "t": 4.3,
+     "fin": 8.6,
+     "texto": "Cada víctima frente a cada medio es una celda: 4 598 en total.",
+     "fuente": "`datos/base/celdas_v10.csv`; `analisis/cifras_ancla.py` (`resultados/cifras_ancla.json`)"
+    },
+    {
+     "t": 8.8,
+     "fin": 13.3,
+     "texto": "Si se localiza al menos una nota, hay arista: son 1 075.",
+     "fuente": "`datos/base/celdas_v10.csv`; `analisis/cifras_ancla.py` (`resultados/cifras_ancla.json`)"
+    }
+   ]
+  },
+  {
+   "clave": "e03",
+   "clase": "E03Cifra",
+   "num": "03",
+   "rotulo": "La cifra",
+   "dur": 13.0,
+   "frases": [
+    {
+     "t": 0.3,
+     "fin": 4.6,
+     "texto": "64 víctimas, el 15,3 %, quedan sin nota localizada en los once medios.",
+     "fuente": "`analisis/cifras_ancla.py` (`resultados/cifras_ancla.json`)"
+    },
+    {
+     "t": 4.8,
+     "fin": 8.6,
+     "texto": "En 36 de ellas falta algún archivo que no se pudo observar.",
+     "fuente": "`analisis/cifras_ancla.py` (`resultados/cifras_ancla.json`)"
+    },
+    {
+     "t": 8.8,
+     "fin": 12.8,
+     "texto": "Por eso la cifra va con dos cotas: entre 6,7 % y 15,3 %.",
+     "fuente": "`analisis/cifras_ancla.py` (`resultados/cifras_ancla.json`)"
+    }
+   ]
+  },
+  {
+   "clave": "e04",
+   "clase": "E04Escalera",
+   "num": "04",
+   "rotulo": "Más medios",
+   "dur": 12.5,
+   "frases": [
+    {
+     "t": 0.3,
+     "fin": 4.4,
+     "texto": "Leer más a fondo bajó la cifra de 77 a 65; el último paso, de 65 a 64.",
+     "fuente": "`datos/base/comparacion_resumen.json`, clave `nucleo` (77, 65, 64)"
+    },
+    {
+     "t": 4.6,
+     "fin": 8.9,
+     "texto": "Sumar medios la baja más: con marcos cada vez más amplios, 38, el 9,1 %.",
+     "fuente": "`analisis/ronda_2026-12-11/marco_ampliado/escalera.csv`; `docs/ronda_2026-12-11/MARCO_AMPLIADO.md`"
+    },
+    {
+     "t": 9.1,
+     "fin": 12.3,
+     "texto": "Ampliar el marco cambia lo que se mide.",
+     "fuente": "`analisis/ronda_2026-12-11/marco_ampliado/escalera.csv`; `docs/ronda_2026-12-11/MARCO_AMPLIADO.md` (26 ganan nota: 11 regionales, 8 nacionales fuera del marco, 6 locales)"
+    }
+   ]
+  },
+  {
+   "clave": "e05",
+   "clase": "E05Limites",
+   "num": "05",
+   "rotulo": "Límites",
+   "dur": 11.0,
+   "frases": [
+    {
+     "t": 0.3,
+     "fin": 5.0,
+     "texto": "Prensa y lista no son independientes: un tercio de las notas nombra a Indepaz.",
+     "fuente": "`analisis/texto/` (requiere el corpus local); valores en `video/datos/agregados.json`"
+    },
+    {
+     "t": 5.3,
+     "fin": 10.8,
+     "texto": "Puede haber notas que el instrumento no halló: se revisan los ceros y se suman medios.",
+     "fuente": "`docs/ronda_2026-12-11/REVISION_DE_CEROS.md` (22 celdas, 0,67 %; 61 es un escenario, no la base); `analisis/ronda_2026-12-11/marco_ampliado/escalera.csv`; `docs/ronda_2026-12-11/MARCO_AMPLIADO.md`"
+    }
+   ]
+  },
+  {
+   "clave": "e06",
+   "clase": "E06Azar",
+   "num": "06",
+   "rotulo": "Frente al azar",
+   "dur": 15.0,
+   "frases": [
+    {
+     "t": 0.3,
+     "fin": 2.8,
+     "texto": "¿Y si la cobertura fuera al azar?",
+     "fuente": "`analisis/red/04_modelos_simples.R`; `video/codigo/datos_video.py` (2 000 redes)"
+    },
+    {
+     "t": 3.0,
+     "fin": 7.2,
+     "texto": "Con una sola probabilidad habría 22 víctimas sin nota y 10 muy cubiertas.",
+     "fuente": "`analisis/red/04_modelos_simples.R`; `video/codigo/datos_video.py` (2 000 redes)"
+    },
+    {
+     "t": 7.4,
+     "fin": 10.4,
+     "texto": "Hay 64 y 43: unas muertes son mucho más noticia que otras.",
+     "fuente": "`analisis/cifras_ancla.py` (`resultados/cifras_ancla.json`)"
+    },
+    {
+     "t": 10.6,
+     "fin": 14.8,
+     "texto": "Sobre los grados quedan dos señales firmes: el mismo hecho y la región.",
+     "fuente": "`analisis/ronda_2026-12-11/reanalisis/cifras_canonicas.csv`; `docs/ronda_2026-12-11/REANALISIS.md` (20 000 redes; pasan Bonferroni, Holm y Westfall y Young)"
+    }
+   ]
+  },
+  {
+   "clave": "e07",
+   "clase": "E07Cercania",
+   "num": "07",
+   "rotulo": "Cercanía",
+   "dur": 12.0,
+   "frases": [
+    {
+     "t": 0.3,
+     "fin": 3.8,
+     "texto": "Una de esas señales es la cercanía regional.",
+     "fuente": "`analisis/ronda_2026-12-11/reanalisis/cifras_canonicas.csv`; `docs/ronda_2026-12-11/REANALISIS.md`"
+    },
+    {
+     "t": 4.0,
+     "fin": 11.8,
+     "texto": "De las notas de El Heraldo y Vanguardia, el 28,2 % va a víctimas de su región; con los mismos grados, el 13,4 %.",
+     "fuente": "`analisis/ronda_2026-12-11/reanalisis/cifras_canonicas.csv`; `docs/ronda_2026-12-11/REANALISIS.md` (44 de 156 aristas; 20 000 redes; razón de odds 9,1, de 5,0 a 17,6)"
+    }
+   ]
+  },
+  {
+   "clave": "e08",
+   "clase": "E08Palabras",
+   "num": "08",
+   "rotulo": "El texto como red",
+   "dur": 20.0,
+   "frases": [
+    {
+     "t": 0.3,
+     "fin": 4.0,
+     "texto": "Ahora el texto, también como red: cada palabra es un nodo.",
+     "fuente": "`analisis/texto/` (requiere el corpus local); valores en `video/datos/agregados.json`"
+    },
+    {
+     "t": 4.2,
+     "fin": 9.0,
+     "texto": "Dos palabras se unen si aparecen juntas en más notas de lo que daría el azar.",
+     "fuente": "`analisis/texto/` (requiere el corpus local); valores en `video/datos/agregados.json`"
+    },
+    {
+     "t": 9.2,
+     "fin": 14.0,
+     "texto": "Una comunidad: palabras muy unidas entre sí y poco con el resto. Salen seis.",
+     "fuente": "`analisis/texto/` (requiere el corpus local); valores en `video/datos/agregados.json`"
+    },
+    {
+     "t": 14.2,
+     "fin": 19.8,
+     "texto": "Las notas de firmantes usan más el vocabulario del conflicto armado: 34 % frente a 16 %.",
+     "fuente": "`analisis/texto/` (requiere el corpus local); valores en `video/datos/agregados.json`"
+    }
+   ]
+  },
+  {
+   "clave": "e09",
+   "clase": "E09Notas",
+   "num": "09",
+   "rotulo": "El hecho manda",
+   "dur": 12.0,
+   "frases": [
+    {
+     "t": 0.3,
+     "fin": 4.4,
+     "texto": "¿Qué acerca a dos notas? Sobre todo, el hecho que cuentan.",
+     "fuente": "`analisis/texto/` (requiere el corpus local); valores en `video/datos/agregados.json`"
+    },
+    {
+     "t": 4.6,
+     "fin": 9.0,
+     "texto": "Cerca del 40 % de sus vecinos cuenta el mismo hecho; al azar, menos del 1 %.",
+     "fuente": "`analisis/texto/` (requiere el corpus local); valores en `video/datos/agregados.json`"
+    },
+    {
+     "t": 9.2,
+     "fin": 11.8,
+     "texto": "El medio que las publica casi no las separa.",
+     "fuente": "`analisis/texto/` (requiere el corpus local); valores en `video/datos/agregados.json`"
+    }
+   ]
+  },
+  {
+   "clave": "e10",
+   "clase": "E10Sigue",
+   "num": "10",
+   "rotulo": "Lo que sigue",
+   "dur": 13.0,
+   "frases": [
+    {
+     "t": 0.3,
+     "fin": 4.6,
+     "texto": "Masacres: quien muere en una tiene casi el doble de medios, 4,8 frente a 2,5.",
+     "fuente": "`docs/ronda_2026-12-11/MASACRES.md` (cruce descriptivo)"
+    },
+    {
+     "t": 4.8,
+     "fin": 8.6,
+     "texto": "Grupos armados como tercer modo: ¿se cubre menos donde hay más control?",
+     "fuente": "`docs/ronda_2026-12-11/GRUPOS_ARMADOS.md`"
+    },
+    {
+     "t": 8.8,
+     "fin": 12.7,
+     "texto": "Y un registro oficial de muertes, que no nace de la prensa.",
+     "fuente": "`docs/LIMITES_Y_VALIDEZ.md`, sección 5"
+    }
+   ]
+  },
+  {
+   "clave": "e11",
+   "clase": "E11Cierre",
+   "num": "11",
+   "rotulo": "Lo que se sostiene",
+   "dur": 13.5,
+   "frases": [
+    {
+     "t": 0.3,
+     "fin": 2.6,
+     "texto": "Tres cosas se sostienen.",
+     "fuente": "`analisis/cifras_ancla.py` (`resultados/cifras_ancla.json`); `analisis/ronda_2026-12-11/marco_ampliado/escalera.csv`; `docs/ronda_2026-12-11/MARCO_AMPLIADO.md`; `analisis/ronda_2026-12-11/reanalisis/cifras_canonicas.csv`; `docs/ronda_2026-12-11/REANALISIS.md`"
+    }
+   ]
+  },
+  {
+   "clave": "e12",
+   "clase": "E12Final",
+   "num": "",
+   "rotulo": "",
+   "dur": 4.0,
+   "frases": []
+  }
+ ]
+}

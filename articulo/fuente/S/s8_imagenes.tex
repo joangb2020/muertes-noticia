@@ -1,0 +1,33 @@
+\section{Las imágenes de las notas}\label{s:imagenes}
+
+Además del texto, cada nota declara una imagen principal en sus metadatos. Esta sección es descriptiva y exploratoria.
+
+\subsection{Reparo ético con las imágenes}\label{s:etica_imagenes}
+
+Las imágenes son de víctimas, de sus familias y de los lugares de su muerte. Este trabajo no reproduce ninguna, ni siquiera recortada o difuminada, y solo informa conteos. Mostrar la fotografía de una víctima para ilustrar un método tiene un costo para su familia que ningún hallazgo de este tipo justifica. Las imágenes se procesaron solo en la caché local.
+
+\subsection{La misma fotografía en varios medios}
+
+\emph{Pregunta.} ¿Los medios usan la misma foto de una víctima? \emph{Construcción.} Se tomaron las imágenes principales de 902 notas de nueve medios (dos medios no declaran una imagen disponible). Comparar archivos no sirve, porque cada medio recorta la foto a su formato, la pasa a blanco y negro o le pone un marco. Para cada par de notas de la misma víctima en medios distintos (2\,612 pares) se calculó una correlación normalizada que busca el mejor recorte entre las dos imágenes: por encima de 0,75 se acepta como la misma foto, por debajo de 0,60 se descarta y los 74 pares intermedios se decidieron a la vista. Dos medios quedan unidos en una red de 11 nodos si publicaron la misma foto de al menos una víctima.
+
+\emph{Lectura.} De las 226 víctimas con imagen en dos o más medios, 53 con el criterio principal, casi una de cada cuatro, aparecen con la misma fotografía en al menos dos medios. No es casualidad. Para descartar que la coincidencia venga de fotos genéricas que cada medio reusa, se barajaron las imágenes entre las notas de cada medio (cada medio conserva su conjunto de fotos y cada nota sus víctimas) 1\,000 veces, midiendo la coincidencia con una huella perceptual aplicada igual al observado y al nulo: según el umbral de la huella se observan de 11 a 34 víctimas con la misma foto, frente a 0,2 a 1,4 en promedio en las barajas ($p=0{,}002$, el mínimo posible). La huella es más estricta que el criterio principal, y por eso da menos víctimas. Cuando la víctima está en seis medios o más, las parejas de medios con la misma foto pasan de una de cada diez a una de cada cinco; ahí hay solo 12 víctimas.
+
+\paragraph{La foto casi siempre llega sola, pero no al azar.} De los 144 pares de notas con la misma foto, menos de diez comparten además el texto (entre 3 y 9 según la regla de texto compartido; un recálculo independiente da 8). Esos pares comparten texto entre 2,3 y 2,7 veces más que los demás pares de notas de la misma víctima en medios distintos. Con tan pocos casos y pares que comparten notas y víctimas, no se da un valor $p$: la asociación entre foto y texto compartidos es una descripción.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.9\textwidth]{F15_misma_foto.pdf}
+\caption{Red medio a medio de la misma fotografía. Gris: víctimas con imagen principal en ambos medios; verde: víctimas con la misma fotografía en ambos. 902 notas de nueve medios.}\label{s:fig:foto}
+\end{figure}
+
+Una foto muy editada puede escaparse del comparador y dos medios no declaran imagen; a la vez, el comparador puede unir dos fotos distintas de una misma escena. Sin la revisión a la vista, el número de víctimas con la misma foto depende mucho del umbral (de 26 a 65 entre 0,90 y 0,60); con ella queda en 53 para umbrales de 0,60 a 0,80.
+
+\subsection{Qué muestra la imagen}
+
+\emph{Pregunta.} ¿La imagen muestra a la víctima, o un lugar, una escena o una autoridad? \emph{Construcción.} Se tomó una muestra estratificada por medio de hasta 40 imágenes distintas por medio (265 en total) y cada una se clasificó de forma automática en seis categorías según lo que domina la imagen: retrato de una persona; comunidad, protesta o duelo; montaje o pieza gráfica; autoridad o figura pública; escena del hecho o fuerza pública; y genérica, lugar u objeto. \emph{Lectura.} Poco más de un tercio son retratos (102 de 265, el 38,5\,\%). Infobae usa retrato en 8 de 40, frente a 35\,\% a 52\,\% en los demás medios con 15 imágenes o más, y en más de la mitad de sus imágenes muestra una escena del hecho o una imagen genérica. En las notas de firmantes el retrato baja a 6 de 31, frente a 96 de 234 en las de líderes. Con 31 imágenes no se concluye nada sobre los firmantes. El 38,5\,\% es una proporción de la muestra con tope por medio, no del conjunto de 902 notas, y la clasificación es automática.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.8\textwidth]{F16_que_muestra.pdf}
+\caption{Categoría dominante de la imagen principal en una muestra estratificada por medio (hasta 40 imágenes por medio; $n=265$). Clasificación automática en seis categorías.}\label{s:fig:quemuestra}
+\end{figure}

@@ -1,0 +1,12 @@
+catalogo,medio,ceros_observados,unos_observados,sensibilidad_nombre,sensibilidad_cierta,ceros_con_nombre,ceros_con_cierta,contradicciones_confirmadas,tasa,ic95_sup_bruto,n_efectivo,ic95_sup_corregido
+GDELT,caracol,149,222,0.077,0.176,0,3,0,0.0,0.0245,11.5,0.2849
+GDELT,espectador,239,150,0.053,0.073,0,2,0,0.0,0.0153,12.7,0.2646
+GDELT,heraldo,164,81,0.247,0.58,1,7,0,0.0,0.0222,40.5,0.0881
+GDELT,infobae,212,182,0.005,0.005,0,0,0,0.0,0.0172,1.1,0.975
+GDELT,las2orillas,394,2,0.5,0.5,1,3,0,0.0,0.0093,197.0,0.0186
+GDELT,lasilla,352,36,0.222,0.361,0,0,0,0.0,0.0104,78.1,0.0462
+GDELT,vanguardia,292,98,0.276,0.49,2,5,0,0.0,0.0126,80.6,0.0451
+GDELT,todos,1802,771,0.106,0.208,4,20,0,0.0,0.002,191.0,0.0191
+Media Cloud,infobae,74,80,0.038,0.275,0,7,0,0.0,0.0486,2.8,0.8419
+Media Cloud,las2orillas,414,3,0.333,0.333,1,2,0,0.0,0.0089,137.9,0.0266
+Media Cloud,todos,488,83,0.048,0.277,1,9,0,0.0,0.0075,23.4,0.1482

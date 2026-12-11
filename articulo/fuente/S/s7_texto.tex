@@ -1,0 +1,175 @@
+\section{El texto de las notas}\label{s:texto}
+
+Esta sección describe el texto de las notas localizadas. No mide un sesgo de descripción: para eso haría falta contrastar lo que dicen las notas con una referencia independiente de lo ocurrido, y aquí no la hay. Cada análisis se presenta en el mismo orden: qué pregunta responde, cómo se construye y cómo se lee. Todos están condicionados a haber sido cubierto, y todos son descriptivos. Las notas son las que recuperó el instrumento, que deja de leer una celda cuando la confirma con un 1; los conteos de notas por medio, el seguimiento y la primera nota son, por eso, de notas recuperadas.
+
+\subsection{El corpus}\label{s:corpus}
+
+Hay 1\,195 notas con código 1 sobre víctimas del núcleo. De cada nota se extrajo el texto principal y se separaron los párrafos por su papel (cuerpo, pie de foto, «lea también», avisos, plantillas del sitio); los análisis usan titular, entradilla y cuerpo. 48 notas están detrás de un muro de pago y solo dejan ver el titular y la entradilla: por regla del proyecto no se usa su cuerpo aunque el HTML llegue completo. Las 1\,142 notas con 80 palabras de cuerpo o más son el corpus de los análisis de texto. Una nota puede contar a varias víctimas: 1\,109 de las 1\,195 nombran a una sola víctima, 46 reúnen víctimas de varios hechos y las demás nombran a varias víctimas de un mismo hecho.
+
+\paragraph{Una advertencia sobre el titular.} Contar cuántas notas ponen el nombre de la víctima en el titular parece una medida de atención, pero aquí mide con qué regla se halló la nota: de los pares hallados por la regla de nombre, el 91,8\,\% (de 342) lleva el nombre en el titular; de los hallados por lugar, rol o búsqueda ampliada, el 0,8\,\% (de 921). La regla N busca justamente el nombre en el titular. Por eso esa medida no se usa como atención.
+
+\subsection{Indepaz como fuente: la prensa y la lista no son independientes}\label{s:indepaz}
+
+\emph{Pregunta.} ¿Cuántas notas usan la lista que define el denominador? \emph{Construcción.} Una regla de texto busca el nombre de Indepaz en el cuerpo, y una regla más estrecha exige además una señal de atribución cerca («según Indepaz», «informó Indepaz»). Se aplica a las 2\,935 notas de 80 palabras o más sobre víctimas de la lista en los diecinueve medios leídos de 2022 a 2026, y se dan intervalos del 95\,\% por remuestreo de hechos. \emph{Lectura.} El 34,8\,\% de las notas nombra a Indepaz y el 26,3\,\% lo cita como fuente (Figura~\ref{s:fig:indepaz}). Un recálculo independiente, con una regla de atribución más estrecha, da 34,9\,\% y 22,6\,\%.
+
+Este resultado pesa en el diseño. La prensa usa la lista, y la lista se arma en parte con revisión de prensa. Las dos fuentes no son independientes, y por eso no se pueden usar como dos muestras independientes para estimar cuántas muertes faltan en las dos. La respuesta de fondo sería cruzar la lista con una fuente que no nazca de la prensa, como un registro oficial de defunciones; ese registro no dice quién era líder o firmante, de modo que el rol seguiría viniendo de las listas. Este trabajo no hace ese cruce.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.7\textwidth]{indepaz_por_medio.png}
+\caption{Proporción de las notas de cada medio (20 notas o más) que nombran a Indepaz, con intervalo del 95\,\% por remuestreo de hechos. Notas de 80 palabras o más, 2022 a 2026. Se omite un medio con muy pocas notas que lo nombran.}\label{s:fig:indepaz}
+\end{figure}
+
+\subsection{Texto compartido entre medios}\label{s:compartido}
+
+\emph{Pregunta.} ¿Los medios repiten el mismo texto? \emph{Construcción.} Cada nota se parte en «tejas»: secuencias de cinco palabras seguidas \citep{broder1997}. Para dos notas $A$ y $B$ con conjuntos de tejas $S(A)$ y $S(B)$, la contención es
+\begin{equation}\label{s:eq:contencion}
+C(A,B)=\frac{|S(A)\cap S(B)|}{\min\{|S(A)|,|S(B)|\}},
+\end{equation}
+la fracción de las tejas de la nota más corta que aparecen en la otra. Dos notas comparten texto si $C\ge0{,}2$, y son casi iguales si $C\ge0{,}5$. Se comparan todas las parejas de notas de medios distintos sobre un mismo hecho, y como referencia las parejas de hechos distintos. \emph{Lectura.} De 4\,144 parejas de notas del mismo hecho en medios distintos, 133 comparten texto (3,2\,\%, en 83 hechos) y 17 son casi iguales; entre hechos distintos, menos del 0,1\,\%. Con umbrales de 0,1 a 0,5 la proporción va de 8,2\,\% a 0,4\,\%. La red de texto compartido entre medios se parece mucho a la red de quién cubre a quién (Spearman 0,78 con la co-cobertura; $p=0{,}0004$ en una prueba de permutación de matrices), y con el hecho fijo las diferencias entre parejas de medios no alcanzan a ser claras ($p=0{,}07$). Eso es compatible con cubrir lo mismo con las mismas fuentes; con estos datos no se separa de una copia ocasional, y no se dice que los medios no se copien.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.85\textwidth]{F7_texto_compartido.pdf}
+\caption{Texto compartido entre notas de medios distintos sobre un mismo hecho (contención de tejas de cinco palabras), núcleo.}\label{s:fig:compartido}
+\end{figure}
+
+\subsection{Seguimiento de las muertes muy cubiertas}\label{s:seguimiento}
+
+\emph{Pregunta.} ¿Las víctimas con muchos medios reciben también notas más largas o más seguimiento? \emph{Construcción.} Se separan las víctimas con nota en un medio, en dos a cinco y en seis o más, y se miden notas por medio, nota después del séptimo día, día de la primera nota y palabras (Tabla~\ref{s:tab:seguimiento}); la asociación con el número de medios se mide con Spearman e intervalos por remuestreo de hechos (1\,000 réplicas). \emph{Lectura.} La longitud apenas se asocia con el número de medios (0,11, de $-0{,}01$ a 0,22). Lo que cambia es el seguimiento: más de un tercio de las muy cubiertas tiene nota después de la primera semana, cada medio les dedica 1,6 notas frente a 1,1, y la primera nota llega antes (Spearman con el día de la primera nota, $-0{,}50$). Una parte es mecánica: más medios dan más ocasiones de una nota tardía y de una primera nota temprana; por eso se miran también las notas por medio. Y como la lectura se detiene en la primera nota que confirma una celda, las notas por medio son notas recuperadas, no todas las publicadas.
+
+\begin{table}[ht]
+\centering
+\caption{Seguimiento según el número de medios con nota (núcleo).}\label{s:tab:seguimiento}
+\small
+\begin{tabular}{lrrr}
+\toprule
+ & Un medio & Intermedias & Muy cubiertas \\
+\midrule
+Víctimas & 91 & 220 & 43 \\
+Medios con nota & 1 & 2 a 5 & 6 o más \\
+Notas por medio (media) & 1,05 & 1,10 & 1,61 \\
+Con nota después del día 7 & $<5$ & 8,2\,\% & 37,2\,\% \\
+Día de la primera nota (mediana) & 2 & 1 & 0 \\
+Palabras por nota (mediana) & 279 & 338 & 370 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Quién publica primero: el modelo de Bradley y Terry}\label{s:bt}
+
+\emph{Pregunta.} ¿Qué medios llegan primero a un hecho? \emph{Construcción.} Para cada hecho y cada medio se toma la hora de publicación de su primera nota, la que declara la página en sus datos estructurados, con su zona horaria; si un medio declarara como publicación la hora de una actualización, su fuerza quedaría subestimada. Cada hecho cubierto por varios medios es un torneo: un hecho con $k$ medios aporta $k(k-1)/2$ comparaciones, y gana el que publicó antes. Las comparaciones con menos de una hora de diferencia se cuentan como empate y quedan fuera. Hay 239 hechos con dos medios o más con hora, 1\,305 comparaciones y 150 empates. El modelo de \citet{bradley1952} le da a cada medio una fuerza $\lambda_j$ y supone que
+\begin{equation}\label{s:eq:bt}
+\pr(j \text{ antes que } l)=\frac{e^{\lambda_j}}{e^{\lambda_j}+e^{\lambda_l}}=\frac{1}{1+e^{-(\lambda_j-\lambda_l)}} .
+\end{equation}
+Solo importan las diferencias de fuerza: una diferencia de 1 es ganar 73 de cada 100 comparaciones ($e/(1+e)=0{,}73$). Es una regresión logística sobre los pares, pariente del modelo de sociabilidad de la red (allí víctima frente a medio; aquí medio frente a medio). Con $w_j$ victorias del medio $j$ y $n_{jl}$ comparaciones entre $j$ y $l$, las fuerzas se estiman con el algoritmo MM de \citet{hunter2004}, con una previa débil que equivale a una victoria y una derrota frente a un rival de fuerza cero:
+\begin{equation}\label{s:eq:mm}
+p_j^{(t+1)}=\frac{w_j+1}{\sum_{l\ne j}\dfrac{n_{jl}}{p_j^{(t)}+p_l^{(t)}}+\dfrac{2}{p_j^{(t)}+1}},\qquad \lambda_j=\log p_j,
+\end{equation}
+con $p_j=e^{\lambda_j}$. La actualización \eqref{s:eq:mm} viene de minorizar la log-posterior: cada paso la aumenta, y su punto fijo es el máximo a posteriori \citep{hunter2004}. La previa (una victoria y una derrota frente a un rival de fuerza $p=1$) ya fija la escala de las fuerzas. La implementación usada normaliza además, en cada paso, la media geométrica de los $p_j$ a uno; con un rival fijo esa normalización no es una invariancia del problema, y el punto fijo resultante difiere ligeramente del máximo a posteriori. Con 1\,305 comparaciones la previa pesa poco y la diferencia es pequeña frente a los intervalos. Las fuerzas se informan centradas: $\lambda=0$ es el medio promedio, y $\lambda_j$ está en escala logarítmica. Entran los diez medios que quedan con comparaciones fechadas fuera de los empates; el undécimo no tiene ninguna. Se muestran fuerzas y no porcentajes porque el porcentaje de victorias depende de contra quién compite cada medio: uno que solo coincide con medios lentos gana mucho sin ser rápido. El intervalo del 95\,\% remuestrea hechos completos, 500 veces, porque las comparaciones de un mismo hecho no son independientes: comparten la hora de cada medio.
+
+\emph{Lectura.} Caracol Radio y Blu Radio llegan primero (Figura~\ref{s:fig:bt}). Caracol tiene fuerza 1,54 (de 1,01 a 1,91) y gana el 72\,\% de sus comparaciones (320 de 442); Blu, 1,22 (de 0,66 a 1,57) y el 63\,\%. La fuerza de Caracol supera a la de Blu en el 96\,\% de las réplicas por remuestreo y a la de cualquier otro medio en el 99\,\% o más; son frecuencias de remuestreo, no probabilidades posteriores. Romper cada hecho en todos sus pares trata como independientes comparaciones que salen de un mismo orden: el remuestreo de hechos corrige los intervalos, no el estimador, y excluir los empates de menos de una hora deja fuera las comparaciones más reñidas. Cuando dos notas comparten texto, la de la radio suele salir antes: Caracol publica antes en el 85\,\% de esos casos (2022 a 2026). Un recálculo independiente da el mismo orden en cabeza, con Caracol ganando el 69\,\%.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.8\textwidth]{bradley_terry.png}
+\caption{Fuerza de cada medio para llegar primero a un hecho (modelo de Bradley y Terry, escala logarítmica; 0 es el medio promedio), con intervalo del 95\,\% por remuestreo de hechos completos (500 réplicas). Diez de los once medios, 2024 y 2025.}\label{s:fig:bt}
+\end{figure}
+
+\subsection{La nota como tercer modo: firmantes contados en listas}\label{s:listas}
+
+\emph{Pregunta.} ¿La víctima es la protagonista de la nota o un nombre más en un recuento? \emph{Construcción.} La celda dice que hay nota, pero no cuál. Si la nota entra como tercer tipo de nodo, se ve si una misma nota sostiene a varias víctimas. Un par nota y víctima está «en una lista» si la base asigna a la nota cuatro víctimas o más, o víctimas de dos hechos o más, y la víctima no va en el titular ni en la entradilla. Intervalos por remuestreo de 334 hechos (2\,000 réplicas). \emph{Lectura.} El 34,7\,\% de los pares de firmantes está en una lista, frente al 7,7\,\% de los de líderes. No es un trato general: en 2024 la brecha es de 5,4 puntos ($-1{,}8$ a 15,5) y en 2025 de 41,0 (13,9 a 62,6). Los 69 pares de firmantes en lista están en 22 hechos, 41 de ellos en los tres mayores; sin esos tres hechos la brecha baja a 10,6 puntos y su intervalo toca el cero ($-0{,}5$ a 21,1). Un solo medio no la explica (dejando fuera uno, de 19,6 a 30,6 puntos), ni las notas de pago. Se lee como lo que pasó con las masacres y los recuentos de 2025, no como una actitud de los medios hacia los firmantes.
+
+\subsection{Encuadre: dos campos estables de trece}\label{s:encuadre}
+
+\emph{Pregunta.} ¿Quién tiene voz en la nota, a quién se atribuye la muerte, si se habla de conflicto? \emph{Construcción.} El modelo de lenguaje local codificó trece campos de encuadre en 1\,318 pares, dos veces. Un campo entra solo si cumple tres condiciones: kappa entre las dos pasadas de 0,6 o más (estabilidad del mismo lector, no acuerdo entre dos), menos del 5\,\% de fallos en controles sobre el texto, y 80\,\% o más de coincidencia con un segundo modelo de lenguaje en una muestra. Pasar la regla es un mínimo, no validez. \emph{Lectura.} Entran dos de trece campos. La voz del partido o de la reincorporación (kappa 0,84) aparece en el 18,2\,\% de los pares de firmantes y en menos de cinco de 1\,118 de líderes. La voz de un organismo de derechos humanos (kappa 0,78) parece más frecuente en los de firmantes (64,4\,\% frente a 40,8\,\%), pero la diferencia desaparece al quitar las notas que solo dan una cifra general (15,3\,\% frente a 19,1\,\%): es otra vez el recuento. El campo de quién mató tiene kappa 0,69 y aun así queda fuera, porque falla los controles y coincide poco con el segundo modelo.
+
+\subsection{La segunda bipartita: notas por términos}\label{s:cocluster}
+
+\emph{Pregunta.} ¿Hay grupos de notas que comparten vocabulario, y esos grupos siguen al medio, al rol o al hecho? \emph{Construcción.} El texto es otra red bipartita. Sea $\mathbf{A}$ la matriz binaria de 1\,142 notas por 250 términos: los más frecuentes entre los que aparecen en el 3\,\% al 50\,\% de las notas, sin nombres propios. No se proyecta: se le buscan bloques de notas y de términos a la vez con el coagrupamiento espectral de \citet{dhillon2001}. Con $\mathbf{D}_1$ y $\mathbf{D}_2$ las matrices diagonales de los grados de notas y de términos, se normaliza por grado,
+\begin{equation}\label{s:eq:dhillon}
+\mathbf{A}_n=\mathbf{D}_1^{-1/2}\,\mathbf{A}\,\mathbf{D}_2^{-1/2},
+\end{equation}
+para que no manden las notas largas ni las palabras comunes; se toman $\ell=\lceil\log_2K\rceil=3$ vectores singulares izquierdos y derechos de $\mathbf{A}_n$ siguientes al primero, se reescalan por $\mathbf{D}_1^{-1/2}$ y $\mathbf{D}_2^{-1/2}$, y se aplica $k$ medias con $K$ grupos a notas y términos juntos. El número de bloques se fija: $K=6$ (se ajustó también de 3 a 10). Los nombres de los bloques se ponen después, mirando sus términos. La asociación de los bloques con el rol, el medio o el hecho se mide con la información mutua normalizada (NMI), que vale 0 si la partición no dice nada de la etiqueta y 1 si la determina.
+
+\emph{Lectura.} Salen seis bloques de vocabulario: crónica policial; comunidad, justicia y rechazo; liderazgo social y derechos humanos; territorio y seguridad (el más grande y general); uno pequeño de firmantes, FARC y Acuerdo de paz, con quince términos; y uno que es un solo caso. Los bloques casi no dependen del medio (NMI 0,045). Con el rol hay que tener cuidado: la NMI es 0,224 y el 83,5\,\% de las notas de firmantes cae en el bloque pequeño (2,3\,\% de las de líderes), pero ese bloque contiene las palabras «firmante» y «Acuerdo de paz». Si se quitan las doce palabras que nombran el rol y se repite el coagrupamiento, la NMI con el rol baja a 0,040, al nivel de la del medio (0,048), y el bloque de firmantes se deshace. Lo que distingue a esas notas en los bloques es, sobre todo, cómo se nombra a la víctima. Un recálculo independiente da una NMI con el rol algo menor (0,148 a 0,153) y la misma caída sin las palabras de rol.
+
+Un modelo de bloques sin corrección de grado sobre esta misma bipartita agrupó las notas por su longitud (NMI con la longitud 0,431, con el medio 0,144): por eso la normalización por grado de \eqref{s:eq:dhillon} no es un detalle.
+
+\subsection{El mapa de las notas, paso a paso}\label{s:mapa}
+
+\emph{Pregunta.} Sin agrupar, ¿qué notas se parecen entre sí, y se parecen más por el hecho que cuentan, por el medio que las publica o por quién era la víctima? \emph{Construcción.} Aquí no hay algoritmo de grupos: hay una representación de cada nota y una medida de vecindad. Son cuatro pasos.
+
+\begin{enumerate}
+\item \textbf{Cada nota se vuelve un vector de pesos TF-IDF} \citep{salton1988} sobre palabras y pares de palabras seguidas (8\,467 términos que aparecen en al menos 5 notas y en no más de la mitad). El peso del término $t$ en la nota $d$ es
+\begin{equation}\label{s:eq:tfidf}
+w_{td}=\big(1+\log \mathrm{tf}_{td}\big)\cdot\Big(1+\log\frac{1+N}{1+\mathrm{df}_t}\Big),
+\end{equation}
+con peso cero si $\mathrm{tf}_{td}=0$, $\mathrm{tf}_{td}$ las veces que $t$ aparece en $d$, $\mathrm{df}_t$ las notas que lo contienen y $N=1\,142$; cada vector se normaliza a largo uno. Un término pesa más si es frecuente en la nota y raro en el corpus.
+\item \textbf{Se reduce a 100 dimensiones con análisis semántico latente} \citep{deerwester1990}: la descomposición en valores singulares truncada de la matriz TF-IDF. Las 100 dimensiones conservan el 29,7\,\% de la varianza y juntan términos que suelen aparecer juntos. Cada nota queda como un punto de 100 coordenadas, normalizado; la similitud entre dos notas es el coseno.
+\item \textbf{Los vecinos se miden en las 100 dimensiones.} Para cada nota se buscan sus diez notas más parecidas y se cuenta qué fracción comparte hecho, medio, rol o año. El azar sale de 999 permutaciones de las etiquetas entre notas.
+\item \textbf{UMAP solo dibuja} \citep{mcinnes2018}. Para ver el mapa, las 100 dimensiones se proyectan a dos con UMAP (15 vecinos, distancia de coseno, distancia mínima 0,25). UMAP conserva vecindades, no distancias ni varianza como el análisis de componentes principales: en el dibujo se leen vecindades, no ejes ni distancias largas. Ninguna cifra se calcula en el dibujo.
+\end{enumerate}
+
+\emph{Lectura.} De los diez vecinos de cada nota, el 40,9\,\% son notas del mismo hecho, cuando al azar sería el 0,8\,\% (Figura~\ref{s:fig:mapa}). Los medios cuentan un mismo hecho con palabras parecidas, y eso es lo que más ordena el mapa. La cifra depende del número de vecinos: con 5 es 56\,\%, con 20 es 27\,\% y con 30 es 20\,\%, siempre muy por encima del azar; por eso se dice «de los diez vecinos». Las notas de firmantes ocupan una zona propia del mapa (en la figura, la del bloque de vocabulario de firmantes); las de cada tipo de medio no se separan.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.62\textwidth]{mapa_notas.png}
+\caption{Mapa de las 1\,142 notas: cada punto es una nota, en dos dimensiones dibujadas con UMAP desde las 100 dimensiones del análisis semántico latente. El color es el bloque de vocabulario del coagrupamiento (Sección~\ref{s:cocluster}), con el número de notas de cada bloque. Se leen vecindades, no ejes.}\label{s:fig:mapa}
+\end{figure}
+
+\paragraph{Las notas de firmantes.} Buena parte de la isla son las propias palabras «firmante» y «excombatiente». Para medir lo que queda se tapan las palabras que nombran el rol y los nombres propios, y el rol se baraja entre grupos de hechos completos dentro del año (999 veces), de modo que las notas de un mismo hecho viajen juntas. Con el texto sin tapar, el 94,8\,\% de los vecinos de otros hechos de una nota de firmante de 2025 son de firmantes (nulo, 14,0\,\%); con el texto enmascarado, 54,8\,\% (nulo, 14,7\,\%); con solo notas de una víctima, 44,8\,\%; quitando además palabras de trayectoria, departamentos y grupos armados, 31,4\,\%, siempre por encima del azar. Un recálculo independiente, en 72 combinaciones razonables de dimensiones, vecinos y máscara, da entre 47,6\,\% y 68,3\,\% frente a un nulo de 10\,\% a 14\,\%. La cifra exacta no es estable; lo que se sostiene es «cerca de la mitad, entre 45\,\% y 65\,\% según cómo se mida, frente a 10\,\% a 15\,\% al azar». Y es poca base: entre 21 y 31 notas de 11 a 15 grupos de hechos. Las notas de líderes, en cambio, no se parecen entre sí más que a las de firmantes.
+
+\paragraph{Pares de notas.} La misma pregunta, en promedio sobre pares, con el texto enmascarado y notas de un solo hecho y una víctima (1\,054 notas, 308 hechos; intervalos por 999 remuestreos de hechos; Figura~\ref{s:fig:hecho}). Dos notas del mismo hecho se parecen más que dos de hechos distintos del mismo año: 0,124 de diferencia de coseno (0,093 a 0,190), sobre una base de 0,042. El rol, medido sobre todos los pares, no acerca nada; solo acerca a las notas de firmantes entre sí: 0,022 (0,015 a 0,030), el 18\,\% del efecto del hecho. El medio, entre hechos, pesa 0,005, y dentro de un mismo hecho, no se detecta que ser del mismo medio haga a dos notas más parecidas ($-0{,}007$; de $-0{,}024$ a 0,016), lo que no equivale a mostrar que el medio no importe. Los tres efectos salen de contrastes y conjuntos de pares distintos, de modo que el 18\,\% es un cociente entre dos contrastes, no una fracción de varianza. El orden hecho, rol de firmante y medio se mantiene en las veinte variantes de vocabulario probadas; los números exactos no.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{F25_texto_hecho.pdf}
+\caption{Izquierda: diferencia de coseno medio entre pares de notas según compartan hecho, rol o medio, con intervalos del 95\,\% por remuestreo de hechos. Derecha: de los diez vecinos de otros hechos de cada nota de firmante de 2025, cuántos son de firmantes, con texto cada vez más enmascarado; las líneas marcan el rol barajado entre hechos.}\label{s:fig:hecho}
+\end{figure}
+
+\subsection{La red de palabras}\label{s:redpalabras}
+
+\emph{Pregunta.} ¿Qué palabras van juntas en las notas, y forman temas? \emph{Construcción.} Los nodos son los 160 términos de contenido más frecuentes (entre 30 notas y la mitad de ellas, sin nombres de personas ni de municipios). Para cada par de términos $a$ y $b$, con $d_a$ y $d_b$ notas que los contienen y $c_{ab}$ notas que contienen los dos, si los términos se repartieran al azar entre las $N$ notas, $c_{ab}$ seguiría una hipergeométrica. Se pone arista si
+\begin{equation}\label{s:eq:hiper}
+\pr\big(X\ge c_{ab}\big)<\frac{0{,}01}{12\,720},\qquad X\sim\text{Hipergeométrica}(N,d_a,d_b),
+\end{equation}
+es decir, si coocurren en más notas de lo esperado, con corrección de Bonferroni sobre los $160\cdot159/2=12\,720$ pares al 1\,\%. El peso de la arista es $\log_2\big(c_{ab}/\mathbb{E}[X]\big)$, con $\mathbb{E}[X]=d_ad_b/N$. Las comunidades se buscan con el algoritmo de Leiden \citep{traag2019}, que maximiza la modularidad con pesos; se corre con 100 semillas y se conserva la mejor partición. El número de comunidades no se fija de antemano.
+
+\emph{Lectura.} Quedan 148 términos y 828 aristas (densidad 0,076). Las comunidades son seis: crónica policial e investigación; liderazgo social, riesgo y cifras, donde está Indepaz; comunidad, territorio y garantías; conflicto armado y grupos; el hallazgo del cuerpo; y el ataque. La modularidad es 0,482, y en 500 redes recableadas con los mismos grados y los pesos barajados no pasa de 0,271. La red cierra la mitad de sus triángulos: la transitividad es 0,499, frente a 0,076 en redes de Erdős y Rényi con las mismas aristas (máximo 0,095 en 1\,000) y 0,213 en redes con los mismos grados (máximo 0,235). La distancia media es 3,25, mayor que en las dos referencias (2,32 y 2,40): es una red de grupos densos unidos por pocos puentes. Una parte de esos triángulos viene de que la red es una proyección de la bipartita nota por término; el filtro hipergeométrico lo atenúa, no lo elimina, porque fija la frecuencia de cada par de términos pero no la longitud de las notas ni la dependencia entre notas de un mismo hecho. La red de palabras es una descripción filtrada, no una prueba de asociación léxica. Para comprobar que los triángulos son reales: de las notas del par más débil de cada triángulo, la mediana que contiene también la tercera palabra es 0,694, frente a 0,408 en 200 matrices nota por término barajadas con márgenes fijos ($p=0{,}010$).
+
+El coeficiente de participación de \citet{guimera2005}, $P_a=1-\sum_c(k_{ac}/k_a)^2$ con $k_{ac}$ las aristas del término $a$ hacia la comunidad $c$, mide qué parte de sus vecinos está en otras comunidades. El 32,6\,\% de las aristas une comunidades distintas, y de los diez términos con más participación, cinco son del conflicto armado («grupos armados», con 46 vecinos en cuatro comunidades, «FARC», «Clan del Golfo»). Las notas de firmantes usan más términos de la comunidad del conflicto armado que las de líderes (34\,\% frente a 16\,\%); con una selección de términos que deja fuera las siglas en mayúscula, un recálculo independiente da una brecha menor (30\,\% frente a 21\,\%), así que esa cifra depende de qué términos entran. La red de palabras no la reproduce ningún modelo de la familia: el que más se acerca, el espacio latente con sociabilidad, cierra 0,451 de los triángulos.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.85\textwidth]{W_terminos.pdf}
+\caption{Red de coocurrencia de términos: 148 términos y 828 aristas (coocurrencia mayor que la esperada, prueba hipergeométrica con Bonferroni al 1\,\%), coloreada por las seis comunidades de Leiden.}\label{s:fig:terminos}
+\end{figure}
+
+\subsection{El número de grupos: seis bloques y seis comunidades}\label{s:seis}
+
+El número seis aparece dos veces y conviene separar los dos métodos, porque responden preguntas distintas.
+
+\begin{itemize}
+\item \textbf{Los seis bloques del coagrupamiento} (Sección~\ref{s:cocluster}) agrupan a la vez \emph{notas y términos} sobre la bipartita nota por término. El número $K=6$ lo fijó el autor. Ningún criterio lo elige: la modularidad bipartita baja de 0,162 con $K=3$ a 0,111 con $K=10$ y la brecha de valores singulares apunta a tres o cuatro bloques; la partición cambia mucho con $K$ (Rand ajustado de 0,35 a 0,65 frente a $K=6$). Lo estable no es el número: es que el medio y la longitud no separan las notas con ningún $K$ (NMI de 0,03 a 0,05) y que el bloque de firmantes, que aparece con $K$ de 5 a 7, lo arman las palabras que nombran el rol.
+\item \textbf{Las seis comunidades de Leiden} (Sección~\ref{s:redpalabras}) agrupan solo \emph{términos} sobre la red proyectada de coocurrencias. El número no se fija: sale del algoritmo con la resolución habitual. Con resolución 0,5, 1 y 1,5 salen 3, 6 y 10 comunidades, siempre con más modularidad que las redes recableadas; con umbrales de arista al 0,1\,\% y al 5\,\% salen 9 y 6, con modularidad de 0,46 a 0,50 frente a 0,22 a 0,28 con los mismos grados. Con la resolución 1 las particiones de distintas semillas se parecen mucho (Rand ajustado mediano 0,89).
+\end{itemize}
+
+En los dos casos se defiende lo que no cambia con el número: que el hecho y el vocabulario del rol ordenan más que el medio, y que la red de palabras tiene más estructura que redes con sus mismos grados. El número de grupos es una elección descriptiva, y su sensibilidad está en el Apéndice~\ref{s:sensibilidad}.
+
+\subsection{Palabras distintivas}\label{s:distintivas}
+
+\emph{Pregunta.} ¿Qué palabras distinguen a un grupo de notas de otro? \emph{Construcción.} Para cada palabra $w$ y dos grupos $i$ y $j$ se usa la razón de odds logarítmica con previa de Dirichlet informativa de \citet{monroe2008}:
+\begin{equation}\label{s:eq:monroe}
+\hat\delta_w=\log\frac{y_w^{i}+\alpha_w}{n^{i}+\alpha_0-y_w^{i}-\alpha_w}-\log\frac{y_w^{j}+\alpha_w}{n^{j}+\alpha_0-y_w^{j}-\alpha_w},\qquad \hat\sigma^2(\hat\delta_w)\approx\frac{1}{y_w^{i}+\alpha_w}+\frac{1}{y_w^{j}+\alpha_w},
+\end{equation}
+con $y_w^{i}$ las apariciones de $w$ en el grupo $i$, $n^{i}$ su total de palabras y $\alpha_w$ la previa, proporcional a la frecuencia de $w$ en todo el corpus, que encoge las palabras raras. La palabra se juzga por $\hat\delta_w/\hat\sigma$. El error estándar que se usa es el mayor entre el del método y el de 200 remuestreos de hechos, y solo se resalta lo que pasa Bonferroni sobre todo el vocabulario. \emph{Lectura.} El contraste más claro es entre medios: los alternativos escriben «paramilitares», «lideresas», «denuncian» y «fuerzas militares»; los nacionales, «autoridades», «víctima» y «hechos». No es porque cubran muertes distintas: mirando solo los hechos que cubrieron los dos tipos de medio, 23 de las 24 palabras siguen del mismo lado. Los alternativos son 76 notas, casi todas de dos medios. Entre regionales y nacionales casi nada pasa la corrección. Entre firmantes y líderes, con el hecho como unidad, separan de 18 a 30 términos según el filtro: a los firmantes se les cuenta con el proceso de paz y la reincorporación (78,4\,\% de los hechos de firmantes tienen «reincorporación», frente a 3,7\,\% de los de líderes), y a los líderes con la crónica local.
+
+\subsection{¿Quién mata en el texto?}\label{s:quienmata}
+
+\emph{Pregunta.} ¿La nota dice quién mató? \emph{Construcción.} Reglas sobre el texto de las 1\,142 notas: si el titular lleva agente gramatical, si el cuerpo nombra un grupo armado de un diccionario y si hay una señal de atribución cerca; intervalos por remuestreo de hechos. \emph{Lectura.} En el titular casi nunca hay agente: el 4,5\,\% dice quién asesinó; lo demás es activa sin sujeto («asesinan a»), pasiva sin agente o una forma nominal («el asesinato de»). En el cuerpo sí aparece: entre el 46\,\% y el 49\,\% de las notas nombra un grupo armado (según la lista de nombres), y el 25,1\,\% lo hace con una señal de atribución cerca. El nombre llega tarde, hacia el 40\,\% del texto, y solo el 6,8\,\% de los titulares lo lleva. Depende de quién era la víctima y de quién publica: se nombra un grupo armado en cerca del 72\,\% de las notas de firmantes frente al 42\,\% a 45\,\% de las de líderes, y en cerca del 70\,\% de las de medios alternativos frente al 46\,\% de las nacionales. Son reglas: miden que el grupo se nombra, no que se le atribuya el hecho.
+
+\subsection{Lo que dice el texto}
+
+En el texto recuperado, lo que más acerca a dos notas es el hecho que cuentan. Con el hecho fijo no se detecta que el medio separe las notas, y el rol solo acerca a las de firmantes entre sí, sobre todo por cómo se describe su trayectoria; con el hecho como unidad y el texto enmascarado, el vocabulario no lo ordena más quién era la víctima que quién publica. La prensa nombra a Indepaz en un tercio de las notas y comparte poco texto; las radios publican primero según la hora que declaran sus páginas; a las víctimas muy cubiertas se vuelve más veces. Una pregunta propia sobre la descripción periodística, con codificación humana del contenido, queda fuera de este trabajo.

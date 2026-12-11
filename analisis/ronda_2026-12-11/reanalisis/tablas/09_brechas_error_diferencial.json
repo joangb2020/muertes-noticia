@@ -1,0 +1,69 @@
+{
+ "PDET": {
+  "1": {
+   "victimas": 219,
+   "sin_nota": 43,
+   "pct_sin_nota": 19.6,
+   "cota_inferior": 20,
+   "celdas": 2409,
+   "pct_cero_sin_candidata": 21.9,
+   "pct_cero_por_corte": 2.32,
+   "pct_sin_observar": 6.4,
+   "con_nota_sin_doble_lectura_sobre_cuerpo": 3
+  },
+  "0": {
+   "victimas": 199,
+   "sin_nota": 21,
+   "pct_sin_nota": 10.6,
+   "cota_inferior": 8,
+   "celdas": 2189,
+   "pct_cero_sin_candidata": 20.4,
+   "pct_cero_por_corte": 2.01,
+   "pct_sin_observar": 4.6,
+   "con_nota_sin_doble_lectura_sobre_cuerpo": 1
+  },
+  "brecha_puntos": 9.1,
+  "borra_falsos_negativos_en_1": {
+   "fraccion_de_las_cubiertas": 0.102,
+   "victimas": 19.9
+  },
+  "victimas_sin_nota_del_grupo_alto_que_deberian_tener_nota_para_igualar": 19.9,
+  "victimas_con_nota_del_grupo_bajo_que_deberian_ser_falsas_para_igualar": 18.1,
+  "brecha_ic95_municipios": [
+   1.2,
+   17.0
+  ],
+  "municipios": 207
+ },
+ "rol": {
+  "Firmante": {
+   "victimas": 70,
+   "sin_nota": 9,
+   "pct_sin_nota": 12.9,
+   "cota_inferior": 4,
+   "celdas": 770,
+   "pct_cero_sin_candidata": 21.3,
+   "pct_cero_por_corte": 2.47,
+   "pct_sin_observar": 7.3,
+   "con_nota_sin_doble_lectura_sobre_cuerpo": 0
+  },
+  "Líder": {
+   "victimas": 348,
+   "sin_nota": 55,
+   "pct_sin_nota": 15.8,
+   "cota_inferior": 24,
+   "celdas": 3828,
+   "pct_cero_sin_candidata": 21.2,
+   "pct_cero_por_corte": 2.12,
+   "pct_sin_observar": 5.2,
+   "con_nota_sin_doble_lectura_sobre_cuerpo": 4
+  },
+  "brecha_puntos": -2.9,
+  "borra_falsos_negativos_en_Líder": {
+   "fraccion_de_las_cubiertas": 0.034,
+   "victimas": 10.3
+  },
+  "victimas_sin_nota_del_grupo_alto_que_deberian_tener_nota_para_igualar": 10.3,
+  "victimas_con_nota_del_grupo_bajo_que_deberian_ser_falsas_para_igualar": 2.1
+ }
+}

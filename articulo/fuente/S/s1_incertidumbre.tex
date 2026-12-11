@@ -1,0 +1,78 @@
+\section{Cómo se calcula cada intervalo}\label{s:incertidumbre}
+
+Esta sección explica, para cada intervalo o valor $p$ del artículo y del suplemento, qué se calcula, con qué procedimiento y a qué variación se refiere. La Tabla~\ref{s:tab:incertidumbre} es el resumen.
+
+\subsection{A qué variación se refieren los intervalos}
+
+La lista de 2024 y 2025 es un conjunto finito y el marco de medios es de conveniencia, de modo que ningún intervalo de este trabajo es variación muestral de un conteo completo. Se usan tres tipos de cantidades. Las \emph{cotas} del conteo central son un intervalo de identificación: recorren lo no observado y no tienen nivel. Los \emph{intervalos por remuestreo} describen cuánto cambiaría un estadístico si los hechos (o los municipios) fueran una muestra de una superpoblación con la misma estructura; miden la estabilidad del estadístico frente a la composición de hechos, no garantizan nada sobre el universo. Los \emph{valores $p$ contra redes barajadas} contrastan un modelo nulo condicional sobre la red observada y no requieren una superpoblación.
+
+\subsection{Por qué se remuestrea el hecho}
+
+Las víctimas de un mismo hecho comparten la nota: en 42 de los 43 pares de víctimas de un mismo hecho, el patrón de sus celdas observadas es idéntico. Las notas de un mismo hecho se parecen mucho más entre sí que las de hechos distintos (\verS{s:texto}), y las comparaciones de quién publica primero dentro de un hecho comparten la hora de cada medio. Si se remuestrearan víctimas, celdas o notas sueltas, cada réplica trataría como independientes observaciones que no lo son, y los intervalos saldrían más estrechos de lo que los datos permiten \citep{davison1997}. El remuestreo de hechos no resuelve toda la dependencia: 46 notas reúnen víctimas de varios hechos, y hechos del mismo municipio o del mismo episodio pueden depender entre sí. Cuando el regresor de interés se asigna por municipio, como la marca PDET, el intervalo principal remuestrea municipios \citep{abadie2023}. En un diseño cruzado víctima por medio, el remuestreo por un solo factor no recoge la dependencia por el otro \citep{mccullagh2000,owen2007}; los intervalos de este trabajo condicionan en los once medios.
+
+\subsection{El remuestreo por conglomerados, paso a paso}
+
+Sea $\hat\theta$ el estadístico (una proporción, una diferencia de proporciones, un coeficiente de Spearman, una fuerza de Bradley y Terry, una diferencia de cosenos). El procedimiento \citep{efron1993,davison1997} es:
+\begin{enumerate}
+\item se sortean, con reemplazo, tantos conglomerados (hechos o municipios) como hay en el universo del análisis;
+\item cada conglomerado sorteado arrastra a todas sus víctimas, celdas (incluidas las sin observar), notas o comparaciones, y un conglomerado sorteado dos veces entra dos veces;
+\item en la muestra así armada se recalcula $\hat\theta^{*}_b$;
+\item se repite $B$ veces con semilla fija;
+\item el intervalo del 95\,\% es el de percentiles, de los cuantiles 2,5\,\% y 97,5\,\% de $\hat\theta^{*}_1,\dots,\hat\theta^{*}_B$.
+\end{enumerate}
+Si en una réplica un medio no tiene ninguna comparación (en Bradley y Terry), su valor queda faltante en esa réplica. Con $B=200$ cada extremo del intervalo se apoya en unas cinco réplicas, y por eso esos intervalos se informan con dos cifras significativas. Dos corridas con otra semilla dieron, por ejemplo, de 2,3 a 16,2 y de 2,1 a 15,9 puntos para la brecha PDET remuestreando hechos.
+
+\subsection{Las cotas no son un intervalo de confianza}
+
+El conteo central se da como $\nCotaInf\le n_0^{c}\le\nSinNota$. Es el rango de los valores posibles de un conteo cuando las 40 celdas que deciden la distancia pueden valer 0 o 1, suponiendo bien clasificadas las celdas observadas. No sale de un modelo ni tiene un nivel, y no cubre los errores del instrumento en lo observado.
+
+\subsection{Valores $p$ de Monte Carlo y su error}
+
+En las pruebas contra redes barajadas, el valor $p$ de dos colas es
+\begin{equation}\label{s:eq:pmc}
+p=\min\Big\{1,\ 2\min\Big[\frac{1+c_{\ge}}{B+1},\ \frac{1+c_{\le}}{B+1}\Big]\Big\},
+\end{equation}
+con $c_{\ge}$ y $c_{\le}$ las redes con estadístico mayor o igual (o menor o igual) que el observado. El $+1$ cuenta la red observada como una más \citep{phipson2010}; el mínimo posible es $2/(B+1)$ en dos colas (0,004 con $B=500$; 0,002 con $B=1\,000$) y $1/(B+1)$ en una cola (0,0002 con $B=5\,000$). Si $p=2q$, con $q$ la cola activa, y las redes fueran independientes, el error de Monte Carlo de $p$ es aproximadamente $2\sqrt{q(1-q)/B}$: con $p=0{,}04$ y $B=1\,000$, unos 0,009. Las redes guardadas salen de una cadena y tienen autocorrelación (de retardo uno, 0,10 en el NODF), que aumenta ese error. Por eso un valor $p$ cercano a un umbral se lee con su error, y un contraste cuya cola no se puede resolver con el $B$ usado se lee por su distancia al nulo.
+
+En la bondad de ajuste de los modelos el valor $p$ tiene la misma forma con $B=500$ redes simuladas del modelo, y su mínimo es 0,004. La simulación usa los parámetros estimados sin reajustar el modelo en cada red, de modo que el valor $p$ es aproximado en las dos direcciones.
+
+\subsection{Corrección por comparaciones múltiples}
+
+Con $m$ contrastes, la corrección de Bonferroni exige $p\le0{,}05/m$; con $m=24$, 0,0021. La de \citet{holm1979} ordena los valores $p$ de menor a mayor y compara el $k$-ésimo con $0{,}05/(m-k+1)$, deteniéndose en el primero que no pasa; controla la misma tasa de error con más potencia. Una corrección solo puede rechazar un contraste si el número de redes permite valores $p$ por debajo de su umbral: con $B=500$ el menor $p$ posible (0,004) es mayor que $0{,}05/24$. Se usa Holm para los contrastes por medio y Bonferroni sobre el vocabulario distintivo.
+
+\subsection{Pruebas de permutación}
+
+Cuando la pregunta es si una etiqueta se asocia con algo, la etiqueta se baraja respetando la estructura que no se quiere romper: la marca PDET entre los 207 municipios (10\,000 barajas; las víctimas de un municipio la conservan juntas), las etiquetas de rol, medio o hecho entre notas (999), el rol entre grupos de hechos completos dentro del año (999) y las imágenes entre las notas de cada medio (1\,000). La permutación de la marca PDET supone municipios intercambiables respecto a ella, lo que no se cumple en general porque PDET se asocia con conflicto y territorio; por eso el intervalo por remuestreo de municipios es el principal.
+
+\subsection{Intervalos de modelos}
+
+En las regresiones logísticas de la brecha PDET, los intervalos son de Wald con errores estándar robustos agrupados por municipio, o de Wald del modelo mixto con efecto aleatorio de municipio. En el modelo logístico condicional de la cercanía regional, el intervalo del modelo se contrasta con 200 réplicas que remuestrean víctimas. En la predicción fuera de muestra, el área bajo la curva lleva un intervalo por 200 remuestreos de hechos de las predicciones ya obtenidas, sin reajustar el modelo en cada réplica. En el modelo bayesiano (\verS{s:bayes}) los intervalos son de credibilidad. En captura y recaptura, cada estimador lleva su propio intervalo (\verS{s:captura}).
+
+\begin{table}[t]
+\centering
+\caption{Qué intervalo lleva cada resultado y cómo se calcula.}\label{s:tab:incertidumbre}
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{3.6cm}L}
+\toprule
+Resultado & Procedimiento & Unidad y réplicas \\
+\midrule
+Cifra central (\nCotaInf{} a \nSinNota) & Cotas, sin modelo & Celdas sin observar como 0 o como 1 \\
+Brecha PDET & Remuestreo; permutación; Wald robusto & Municipios, 5\,000 (principal); hechos, 5\,000; permutación entre municipios, 10\,000 \\
+Notas que nombran a Indepaz & Remuestreo & Hechos \\
+Firmantes en listas & Remuestreo & 334 hechos, 2\,000 \\
+Spearman del seguimiento & Remuestreo & Hechos, 1\,000 \\
+Fuerzas de Bradley y Terry & Remuestreo & Hechos con dos medios o más con hora, 500 \\
+Diferencias de coseno entre notas & Remuestreo; permutación & Hechos dentro de año y rol, 999 \\
+Vecinos del mapa de las notas & Permutación de etiquetas & Notas, 999; rol entre grupos de hechos, 999 \\
+Palabras distintivas & Mayor entre el error del método y el remuestreo & Hechos, 200; Bonferroni sobre el vocabulario \\
+Contrastes de red & Nulo de márgenes fijos & 1\,000 redes (500 en homofilias; 300 en modularidad; 5\,000 en cercanía) \\
+Cercanía, modelo condicional & Verosimilitud condicional; remuestreo & Víctimas, 200 \\
+Bondad de ajuste de modelos & Monte Carlo sin reajuste & 500 redes simuladas por modelo \\
+Área bajo la curva fuera de muestra & Remuestreo de las predicciones & Hechos, 200 \\
+Estabilidad de bloques & Remuestreo y reajuste & Hechos, 200 \\
+Captura y recaptura & Propio de cada estimador & \\
+Misma fotografía & Permutación & Imágenes dentro de cada medio, 1\,000 \\
+Modelo bayesiano & Posterior & Dos cadenas \\
+\bottomrule
+\end{tabularx}
+\end{table}

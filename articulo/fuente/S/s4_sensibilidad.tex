@@ -1,0 +1,57 @@
+\section{Sensibilidad de cada decisión}\label{s:sensibilidad}
+
+Cada análisis tiene decisiones de ajuste: un umbral, un número de grupos, una semilla. Esta sección da, para cada una, el valor usado, los valores probados y qué cambia. La regla de lectura es simple: lo que no se mueve se sostiene; lo que se mueve se dice como resultado.
+
+\subsection{Red y modelos}
+
+\begin{table}[ht]
+\centering
+\caption{Sensibilidad de la red y de los modelos.}\label{s:tab:sensred}
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{2.6cm}L}
+\toprule
+Decisión & Valor usado & Valores probados & Qué cambia \\
+\midrule
+Celdas sin observar & Faltantes & Como cero y como nota & De 28 a 64 víctimas sin nota; con la cota inferior, los modelos con sociabilidad quedan al borde en víctimas sin nota ($p$ de 0,028 a 0,056) \\
+Pliegues de validación & 10, por hechos & 5 y 10; tres semillas & AUC entre 0,796 y 0,801 en todos \\
+Corte de la validación & Hechos completos & Celdas sueltas & El corte por celdas infla el AUC de 0,06 a 0,08 (fuga de información) \\
+Dimensión del espacio latente & 1 y 2 & 1, 2 y 3 & Ninguna reproduce la red; las tres predicen igual (0,796) \\
+Número de bloques & $2\times4$ (ICL) & De $1\times1$ a $8\times6$ & Con tres bloques de víctimas, el modelo de bloques reproduce los seis estadísticos; la coincidencia en el hecho falla con cualquier número \\
+Decaimiento del grado en el ERGM & 0,5 & 0,25, 0,5, 1 y 2 & Con 2 (mejor AIC entre los ERGM, 3\,391 frente a 3\,527) reproduce víctimas sin nota, muy cubiertas, NODF y la asociación entre pares frente a independencia; con 0,25 no convergió \\
+Umbral de víctima muy cubierta & 6 medios (43) & De 4 a 8 & $S$ sin ellas: $p=0{,}57$ con 4, 0,16 con 5 y 6, 0,03 a 0,05 con 7, 0,008 con 8 \\
+Umbral de la proyección víctima a víctima & 3 medios & 2, 3 y 4 & Los bloques son clases de cobertura en los tres (NMI de 0,44 a 0,60 con los medios con nota, nulo 0,03 a 0,04) \\
+Región en la cercanía & Cinco regiones & Departamento de sede & Núcleo: 18,9 con 12 celdas, inestable; red de 26: 9,5 (5,6 a 16,2) \\
+Corrida y máscara del nulo & 20\,000 redes, cuatro cadenas, máscara que no mira el resultado & 1\,000 redes con la máscara original; otras semillas & NODF de todos los pares: $p$ de 0,016 a 0,046; homofilias por hecho y región lejos del nulo en todas \\
+Estabilidad de los bloques & Una semilla & 200 remuestreos de hechos & $2\times4$ en 178 de 200; Rand ajustado 0,83 en víctimas y 0,71 en medios \\
+Profundidad de lectura & Leer todo & Tope, dirigida, todo & 77, 65 y 64 sin nota \\
+Marco de medios & Once & Seis marcos anidados & De 64 a 63, 47, 43, 40 y 38 sin nota \\
+Homofilia por región & Con los dos diarios regionales & Sin ellos; sin ellos y solo hechos de una víctima & Sigue sobre el nulo ($p$ de 0,0021 y 0,014) \\
+Celdas en cero por corte & Cero & Sin observar & Extremo inferior del conteo: de 28 a 24 \\
+Días festivos & Observados & Sin observar & Extremo inferior del conteo: de 28 a 26 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Texto e imágenes}
+
+\begin{table}[ht]
+\centering
+\caption{Sensibilidad del texto y de las imágenes.}\label{s:tab:senstexto}
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{2.6cm}L}
+\toprule
+Decisión & Valor usado & Valores probados & Qué cambia \\
+\midrule
+Grupos del coagrupamiento ($K$) & 6 & De 3 a 10, tres semillas & Los criterios prefieren 3 o 4; el bloque de firmantes aparece con 5 a 7 (y 9); el medio no separa con ningún $K$ (NMI 0,03 a 0,05); Rand ajustado frente a $K=6$ de 0,35 a 0,65 \\
+Vocabulario & 250 términos (coagrupamiento); todos (coseno) & De 150 a 400; cuatro bandas de frecuencia & El orden hecho, rol de firmante y medio se mantiene en las 20 variantes; «0,12 sobre 0,04» solo con el vocabulario completo \\
+Vecinos en el mapa & 10 & 5, 10, 20 y 30 & Del mismo hecho: 56\,\%, 41\,\%, 27\,\% y 20\,\% (azar, 0,8\,\%); isla de firmantes enmascarada de 54\,\% a 40\,\% \\
+Parámetros de UMAP & 15 vecinos, distancia mínima 0,25 & 5 y 50 vecinos; 0,1 y 0,5 & Cambia la disposición del dibujo, no la lectura (ninguna cifra se mide en él) \\
+Resolución de las comunidades de palabras & 1 & 0,5, 1 y 1,5 & 3, 6 y 10 comunidades; siempre por encima de las redes recableadas \\
+Umbral de arista de la red de palabras & Bonferroni al 1\,\% & Al 0,1\,\% y al 5\,\% & 9, 6 y 6 comunidades; modularidad de 0,46 a 0,50 frente a 0,22 a 0,28 \\
+Umbral de texto compartido & Contención 0,2 & De 0,1 a 0,5 & De 8,2\,\% a 0,4\,\% de las parejas del mismo hecho; casi cero entre hechos distintos \\
+Umbral de misma foto & Desde 0,75; de 0,60 a 0,75 a la vista & De 0,60 a 0,90 sin revisión & De 26 a 65 víctimas sin revisión; 53 con revisión para 0,60 a 0,80; con texto además, de 3 a 9 pares \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Lo que se sostiene con cualquier valor: que dos notas del mismo hecho se parecen más que dos del mismo rol o del mismo medio; que los vecinos de una nota son del mismo hecho mucho más que al azar; que la red de palabras tiene más estructura que las redes recableadas; y que la misma foto circula entre medios. Lo que depende del ajuste es el número de grupos. Por eso no se defiende el número: se defiende que el medio no separa las notas con ningún $K$.

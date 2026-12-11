@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\input{preambulo}
+\externaldocument[A-]{articulo_A}
+\newcommand{\verS}[1]{Sección~\ref{#1}}
+\newcommand{\refS}[1]{\ref{#1}}
+\newcommand{\verA}[1]{Sección~\ref{A-#1} del artículo}
+\newcommand{\refA}[1]{\ref{A-#1}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{2.6em}}
+\renewcommand*\l@subsection{\@dottedtocline{2}{2.6em}{3.6em}}
+\makeatother
+
+\title{Material suplementario\\[0.4em]
+\large Cobertura localizada de una lista de víctimas en la prensa digital: una red víctima por medio con estados de celda explícitos, Colombia 2024 y 2025}
+\author{Joan Gabriel Bofill Barrera, MSc\\
+\small Maestría en Ciencias - Estadística, Universidad Nacional de Colombia}
+\date{Diciembre de 2026}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\clearpage
+\input{S/cuerpo_suplemento}
+\bibliography{referencias_verificadas}
+\end{document}

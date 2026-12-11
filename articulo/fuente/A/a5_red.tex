@@ -1,0 +1,69 @@
+\section{La red frente a sus grados}\label{sec:red}
+
+\subsection{El nulo de márgenes fijos}\label{sec:nulo}
+
+La matriz $\Y$ de \nVic{} víctimas por 11 medios es una red bipartita: una arista une a una víctima con un medio cuando la celda tiene nota localizada. Sus grados son cuántos medios tienen nota de cada víctima y cuántas víctimas tiene cada medio. Los grados ya producen buena parte de cualquier estadístico de red: un medio que cubre a muchas víctimas comparte víctimas con todos. La pregunta de esta sección es qué parte de la forma de la red no la producen solos los grados.
+
+El nulo es el conjunto de matrices binarias con los mismos grados de víctima y de medio dentro de cada año y con las mismas celdas sin observar. Bajo el modelo de Rasch con efectos de medio por año, $\operatorname{logit}\pr(y_{ij}=1)=\alpha_i+\gamma_{j,t(i)}$, todas esas matrices son igual de probables, de modo que comparar un estadístico observado con su distribución en ese conjunto es una prueba condicional de ese modelo \citep{ponocny2001,chen2005rasch}. Las redes del nulo se generan con el algoritmo de bola curva \citep{strona2014,carstens2015} aplicado a la matriz medio por víctima de cada año: en cada paso se toman dos medios, se juntan las víctimas que uno cubre y el otro no, entre las celdas observadas para los dos, y se reparten de nuevo al azar conservando cuántas tiene cada medio. Con celdas prohibidas, este algoritmo no es irreducible en general: un ciclo de tres medios y tres víctimas sin otras celdas observadas entre ellos lo bloquea \citep{rao1996}, y la máscara de estos datos tiene ciclos así. Una cadena que voltea esos ciclos y sí conecta todo el conjunto da las mismas medias nulas dentro del error de Monte Carlo, salvo una diferencia de 0,36 aristas en la cercanía regional (20,5 frente a 20,9), que no cambia ninguna conclusión (\verS{s:contrastes}).
+
+\paragraph{La máscara.} En El Heraldo de 2024 una nota hallada en la copia del archivo de Internet cuenta como nota, y no hallarla deja la celda sin observar. Por esa regla, de las celdas de El Heraldo de víctimas con hecho anterior al 6 de septiembre de 2024 quedan observadas \cifHeraldoAntesNota, todas con nota, y \cifHeraldoAntesSinObservar{} sin observar: esas celdas están observadas porque valen uno, y su ausencia no es ignorable \citep{little2019}. El análisis principal usa una máscara que no mira el resultado, con las \cifHeraldoAntesVictimas{} celdas de ese tramo sin observar; la red queda con \cifSimetricaCeldasNota{} aristas y \cifSimetricaSinObservar{} celdas sin observar, y las víctimas sin nota siguen siendo \nSinNota. La máscara original queda como sensibilidad.
+
+\paragraph{Cómputo.} Cuatro cadenas independientes de 5\,000 redes cada una (20\,000 en total), con 3\,000 pasos de calentamiento y una red guardada cada 30 pasos; todas las estadísticas se calculan sobre las mismas redes. Al final de cada cadena se comprobó que los márgenes de cada año y las celdas sin observar quedaron intactos; el factor de reducción de escala entre cadenas va de 0,9999 a 1,0004. Los valores $p$ son de Monte Carlo, de dos colas, $\min\{1,\ 2\min[(1+c_{\ge})/(B+1),\,(1+c_{\le})/(B+1)]\}$, con $c_{\ge}$ y $c_{\le}$ las redes con un valor mayor o igual (o menor o igual) que el observado \citep{phipson2010}; con $B=20\,000$ el menor valor posible es 0,0001.
+
+\subsection{Lo que reproducen los grados y lo que no}\label{sec:resred}
+
+La familia de contrastes declarada tiene 24 estadísticos: ocho con la víctima como nodo, cinco con el hecho como nodo, cuatro de co-cobertura entre pares de medios por año, cuatro de homofilia (si la co-cobertura entre víctimas cae en pares con el mismo hecho, región, rol o sector), dos de homofilia por región sin los diarios regionales y la modularidad. Antes de recalcularla se fijó una familia de 25, que le suma la cercanía regional (Sección~\ref{sec:cercania}). Las correcciones son la de Bonferroni, la de \citet{holm1979} y la de \citet{westfall1993} por mínimo $p$ con pasos descendentes, que usa la distribución conjunta de los estadísticos en las mismas redes y por eso respeta su dependencia. La Tabla~\ref{tab:contrastes} da un estadístico por pregunta; la familia completa está en \verS{s:contrastes}.
+
+\begin{table}[t]
+\centering
+\caption{La red frente al nulo de márgenes fijos (grados por año y celdas sin observar fijos; máscara que no mira el resultado; 20\,000 redes en cuatro cadenas). $z$: diferencia entre lo observado y la media del nulo, en desviaciones del nulo. Valor $p$ de Monte Carlo de dos colas. Corrección: Holm en la familia de 25 contrastes.}\label{tab:contrastes}
+\small
+\begin{tabularx}{\textwidth}{Lrrrrc}
+\toprule
+Estadístico & Observado & Nulo & $z$ & $p$ & Pasa la corrección \\
+\midrule
+\multicolumn{6}{l}{\emph{Forma global}} \\
+NODF, todos los pares & 56,21 & 56,97 & $-2{,}6$ & 0,017 & no \\
+NODF entre medios & 68,33 & 61,99 & 1,7 & 0,0044 & no \\
+Asortatividad de grado & $-0{,}267$ & $-0{,}290$ & 1,9 & 0,064 & no \\
+Modularidad bipartita & 0,251 & 0,244 & 2,0 & 0,034 & no \\
+\multicolumn{6}{l}{\emph{Dependencias}} \\
+Homofilia por hecho & 0,0022 & 0,0018 & 6,8 & 0,0001 & sí \\
+Homofilia por región & 0,233 & 0,223 & 7,3 & 0,0001 & sí \\
+Cercanía regional (aristas en su región) & 44 & 20,9 & 7,7 & 0,0001 & sí \\
+Homofilia por región, sin los dos diarios regionales & 0,2346 & 0,2304 & 3,3 & 0,0021 & sí \\
+Homofilia por rol & 0,720 & 0,724 & $-1{,}0$ & 0,30 & no \\
+Homofilia por sector & 0,212 & 0,209 & 1,3 & 0,20 & no \\
+Víctimas con nota solo en medios alternativos & 7 & 2,6 & 2,9 & 0,025 & no \\
+Co-cobertura entre pares de medios, $S$ & 108,8 & 55,0 & 3,8 & 0,0041 & no \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{La forma global la reproducen los grados.} El NODF \citep{almeidaneto2008} mide si las víctimas de los medios pequeños son un subconjunto de las de los grandes. Ordenada por grados, la red dibuja el triángulo del anidamiento, pero una red barajada dibuja casi el mismo: el NODF observado es 56,21 y el del nulo 56,97. El NODF de todos los pares es, en la práctica, el de los pares de víctimas, que son unos 62\,000 frente a 55 pares de medios; leído por separado, las víctimas están algo menos anidadas de lo que dictan los grados y los medios algo más (68,33 frente a 61,99). La modularidad bipartita de \citet{barber2007}, evaluada en la mejor de cinco particiones del algoritmo de Louvain \citep{blondel2008} con el mismo esfuerzo en la red observada y en las barajadas, queda a dos desviaciones del nulo, y la disasortatividad (los medios que más cubren llegan sobre todo a víctimas con pocos medios) es la de los grados. Ninguna de estas diferencias pasa la corrección, y todas son pequeñas en magnitud.
+
+\paragraph{Por encima de los grados quedan el hecho y la región.} La homofilia por hecho y la homofilia por región están a 6,8 y 7,3 desviaciones del nulo, y ninguna de 20\,000 redes barajadas llega a ellas; pasan las tres correcciones. Con Holm y con Westfall y Young pasa también la homofilia por región calculada sin los dos diarios regionales: la cercanía regional no es solo de ellos. El rol y el sector no agrupan la co-cobertura por encima de los grados. La dependencia por hecho tiene una lectura directa: una misma nota suele nombrar a todas las víctimas de un ataque. Como prueba global, 16 de los 24 contrastes tienen un valor $p$ menor que 0,05; en las 20\,000 redes nulas ese número tiene media 1,1 y máximo 10, de modo que ninguna llega a 16.
+
+\paragraph{Co-cobertura entre pares de medios, al borde.} Para cada par de medios $(j,l)$ sea $c_{jl}$ el número de víctimas con nota en los dos y $z_{jl}$ su diferencia con la media del nulo en desviaciones del nulo; $S=\sum_{j<l}z_{jl}^2$. $S$ vale 108,8 frente a 55,0 en el nulo ($p=0{,}0041$) y no pasa la corrección. Su cola nula la producen pares casi vacíos: en 19 de los 55 pares la media nula es menor que 5, y estandarizar conteos casi nulos da valores de $z^2$ muy grandes en las redes raras. Con la desviación de Poisson por par, $G^2$, fijada como alternativa antes de recalcular, el valor $p$ es 0,0019; con $S$ restringido a los 36 pares de media nula de 5 o más, 83,6 frente a 36,0 ($p=0{,}0003$). El exceso de co-cobertura entre pares de medios es claro con un estadístico que no depende de los pares casi vacíos, pero no con el estadístico de la familia declarada. El par más separado del nulo es El Espectador con Colombia Informa: Colombia Informa tiene nota de víctimas que los medios comerciales no cubren.
+
+\paragraph{Con la máscara original.} Con las 33 celdas de El Heraldo seleccionadas por el resultado dentro de la red, con 20\,000 redes, el NODF es 56,74 frente a 57,41 y la homofilia por hecho y por región quedan a 6,9 y 8,6 desviaciones del nulo, sin que ninguna red llegue a ellas; $S$ pasa Holm ($p=0{,}002$). La lectura no cambia.
+
+\subsection{La cercanía regional}\label{sec:cercania}
+
+Los dos diarios regionales del marco tienen sede en el Caribe (El Heraldo) y en el Nororiente (Vanguardia). La cercanía es el número de sus aristas que llegan a víctimas de su propia región; como el grado de cada medio está fijo en el nulo, equivale a la proporción. Con la máscara principal, de sus 156 aristas (55 de El Heraldo y 101 de Vanguardia; una víctima con nota en los dos cuenta dos veces), 44 llegan a víctimas de su región: el 28,2\,\%, frente al 13,4\,\% en el nulo ($z=7{,}7$; ninguna de 20\,000 redes llega). Las 156 aristas son de 136 víctimas distintas, 20 de ellas con nota en los dos diarios. Con la máscara original son \cerAristas{} de \cerTotal{} aristas (149 víctimas), el \cerObs\,\% de las aristas frente al \cerNulo\,\%. Por separado, con la máscara original, El Heraldo tiene 32 de 88 aristas en el Caribe (36,4\,\% frente a 20,3\,\%) y Vanguardia 25 de 101 en el Nororiente (24,8\,\% frente a 12,6\,\%). La cercanía es la descomposición, para los dos diarios con sede, de la homofilia por región de la familia.
+
+La misma señal sale de un modelo logístico condicional. Con $r_{ij}=1$ si el medio $j$ tiene sede en la región de la víctima $i$,
+\begin{equation}\label{eq:clogit}
+\operatorname{logit}\pr(y_{ij}=1)=\alpha_i+\gamma_j+\beta\,r_{ij},
+\end{equation}
+donde $\alpha_i$ es la propensión de la víctima a tener nota localizada y $\gamma_j$ la apertura del medio. Condicionando en el número de medios con nota de cada víctima, los $\alpha_i$ salen de la verosimilitud \citep{gail1981} y $\beta$ se estima comparando medios dentro de cada víctima. Con las \nConNota{} víctimas informativas y la máscara principal, $e^{\hat\beta}=9{,}1$, con un intervalo del 95\,\% de 5,0 a 17,6 remuestreando hechos completos (1\,000 réplicas); con la máscara original, 9,0 (5,1 a 16,8). La razón de odds se mantiene entre 7,1 y 16,3 al retirar cualquiera de los once medios, y es 9,5 con efectos de medio por año, que es lo que fija el nulo. La razón de odds y la razón de proporciones de aristas (28,2\,\% frente a 13,4\,\%, unas 2,1 veces) son cantidades distintas: la primera compara, para una misma víctima y descontada la apertura de cada medio, las odds de tener nota en un diario de su región con las de tenerla en otro medio; la segunda compara proporciones de aristas agregadas sobre víctimas distintas.
+
+El efecto tiene su contraparte mecánica en los medios nacionales: con los grados de cada víctima fijos, cada arista de un diario regional hacia una víctima lejana de Bogotá deja una arista nacional menos hacia ella. La distancia media a Bogotá de las víctimas que cubren los medios nacionales es 353,2 km, frente a 357,8 km en el nulo ($z=-3{,}47$). Es la misma dependencia vista desde el otro lado, no un efecto propio de los nacionales.
+
+La señal tiene un alcance limitado. Son dos diarios, y que un diario regional cubra su región es lo que se espera de su mandato; el resultado se lee también como una comprobación de que el instrumento recupera un valor noticioso conocido, la proximidad \citep{galtung1965}. En una red exploratoria de 26 medios, con los diez diarios regionales que deja ver el catálogo externo, el patrón se repite (42,0\,\% de sus aristas en su región frente a 19,3\,\% en el nulo), pero allí el catálogo ve solo una parte de cada medio. Y se repite en el tiempo: en cada uno de los dieciséis semestres de 2022 a 2026 con observación estable, la parte de las aristas de Vanguardia que llega al Nororiente está por encima del nulo (\verS{s:serie}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth,trim=0 23 0 45,clip]{F28_cercania.pdf}
+\caption{De las aristas de cada diario regional, proporción que llega a víctimas de su propia región, con la máscara original. Punto: observado; barra gris: 95\,\% central de 5\,000 redes barajadas con los mismos grados; raya: su media. Gris oscuro: los dos diarios del marco de once medios; verde: diarios que deja ver el catálogo externo, cuyos grados son parciales (exploratorio). A la derecha, porcentaje observado de aristas en la propia región, número de aristas del diario y media del nulo. Eje horizontal: proporción de las aristas del diario que llegan a víctimas de su región.}\label{fig:cercania}
+\end{figure}

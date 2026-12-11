@@ -1,0 +1,61 @@
+\section{La cifra central y su sensibilidad}\label{sec:cifra}
+
+\subsection{Sesenta y cuatro víctimas, entre 28 y 64 por lo no observado}\label{sec:conteo}
+
+De las \nVic{} víctimas, $n_0=\nSinNota$ (\pSinNota\,\%) no tienen nota localizada bajo el protocolo en ninguno de los once medios. \nCotaInf{} de ellas tienen sus once celdas observadas; a las otras 36 les falta al menos un medio, y en ese medio puede haber una nota. El intervalo de completaciones \eqref{eq:cotas} va de \nCotaInf{} a \nSinNota{} (de \pCotaInf\,\% a \pSinNota\,\%). Las celdas que deciden la distancia entre los dos extremos son 40, todas de archivos que no existen para esas fechas: 30 de El Heraldo y 10 de Blu Radio, Cambio y Caracol Radio. Dos reglas de conteo mueven el extremo inferior: si los días festivos no se cuentan como observados, baja a 26; si las \nCeroCorte{} celdas en cero por corte de lectura se tratan como sin observar, a 24. Los dos años dan casi lo mismo: 29 víctimas sin nota en 2024 (14,8\,\%) y 35 en 2025 (15,8\,\%).
+
+La Figura~\ref{fig:grados} muestra la red desde las víctimas. La distribución del número de medios con nota es muy asimétrica: 64 víctimas sin nota, 91 con nota en un solo medio, 220 en dos a cinco y 43 en seis o más. Los medios difieren tanto como las víctimas: Caracol Radio tiene nota localizada de 239 víctimas, el 61,3\,\% de sus celdas observadas, y los tres alternativos más pequeños, juntos, del 4,2\,\% de las suyas. Los cinco medios con más notas reúnen 344 de las \nConNota{} víctimas con nota, y aun así 91 víctimas dependen de un solo medio.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\textwidth]{F10_grados.pdf}
+\caption{Izquierda: víctimas del núcleo según el número de medios con nota localizada (en naranja, las \nSinNota{} sin ninguna). Derecha: víctimas con nota localizada en cada medio; los tres alternativos más pequeños van juntos. Núcleo de 2024 y 2025, \nVic{} víctimas.}\label{fig:grados}
+\end{figure}
+
+\subsection{Profundidad de lectura}\label{sec:profundidad}
+
+La lectura se puede detener antes. Si cada celda se cierra con la primera nota hallada y se dejan sin leer las candidatas de la búsqueda ampliada, quedan 77 víctimas sin nota (18,4\,\%); si se leen además todas las candidatas de las víctimas que siguen sin nota, 65 (15,6\,\%); si se leen todas las candidatas, se usa el archivo de Internet para lo que El Heraldo no conserva y los festivos cuentan como observados, 64. El primer paso movió la cifra en doce víctimas y el segundo en una. Esta escalera solo recorre las candidatas que el instrumento propuso: no toca los \nCeroSinCand{} ceros sin candidatas ni las prioridades más débiles de la búsqueda ampliada, que se leyeron en una muestra. Dice que leer más a fondo las mismas candidatas ya casi no mueve la cifra; no dice que proponer candidatas nuevas tampoco la movería.
+
+\subsection{Los ceros y los errores de lectura}\label{sec:ceros}
+
+Los \nCeros{} ceros no son iguales: \nCeroSinCand{} no tuvieron ninguna candidata, 2\,166 tuvieron candidatas leídas todas en 0, 27 tienen detrás un M, un X o un 1 fuera de la ventana y \nCeroCorte{} son ceros por corte. Los ceros sin candidatas se concentran en los medios pequeños (el 97\,\% de los de Verdad Abierta) y casi no existen en los grandes. Dos revisiones automáticas, hechas con el mismo protocolo de lectura y sin cambiar la base, miden una parte de los falsos negativos (\verS{s:ceros}).
+
+La primera es una muestra aleatoria estratificada de 264 celdas en cero (33 estratos de medio por grado de la víctima, cargada hacia las víctimas sin nota), en la que se buscó en el mismo catálogo con una ventana más ancha y anclas más débiles. Las reglas que miran el catálogo no hallaron ninguna nota (0 de 264; límite superior del 95\,\% de 1,7\,\%, y 0 de 88 en celdas de víctimas sin nota). Los únicos ceros falsos de la muestra fueron notas ya descargadas para otra víctima que nombran a esta en el cuerpo. La segunda revisión aplica esa búsqueda en el cuerpo a todas las celdas en cero: \cerosFalsosCenso{} de las \nCeros{} (0,7\,\%) tienen nota dentro de la ventana. Son notas de balance, de contexto o sobre otra muerte que también nombran a esta víctima, y que el instrumento no propone porque su titular no la nombra. Tres de esas víctimas están entre las \nSinNota: si se contaran, la cifra bajaría a \escFtres. La revisión no ve las notas que el catálogo no tiene ni las que nunca se descargaron y no nombran a la víctima en el titular.
+
+El error de lectura también puede subir la cifra. Si se retiraran los unos que decidió el adjudicador, que son los únicos sin acuerdo de los dos lectores, la cifra subiría a \escArriba; si todo X, todo M y todo par de solo titular con el nombre detectado se contaran como nota, bajaría a \escAbajo. Sin tocar las celdas sin observar, los escenarios de error de lectura van de \escAbajo{} a \escArriba.
+\subsection{El marco de medios}\label{sec:marcos}
+
+La cifra cambia al cambiar de marco, y cada marco define otro estimando: 64 es «sin nota localizada en once medios»; la cifra de un marco ampliado es «sin nota localizada en once medios más los medios añadidos», no la misma cantidad medida mejor. La Tabla~\ref{tab:marcos} define seis marcos anidados, en el orden en que se sumaron las fuentes. Los medios añadidos se leyeron con el mismo protocolo (lector de reglas, segundo lector y adjudicador), pero se observan de forma distinta. La capa regional de la base son ocho medios regionales recorridos por mapas del sitio como los once. Los catálogos externos, GDELT y Media Cloud, solo dejan ver una parte de cada medio (del 3\,\% al 89\,\% de sus notas, según el medio), y una parte de las notas son de pago y se leyeron solo por titular y entradilla. Por eso en los marcos con catálogos externos el extremo inferior del intervalo de completaciones es cero: ningún medio añadido está observado completo.
+
+\begin{table}[t]
+\centering
+\caption{Víctimas de la lista sin nota localizada bajo el protocolo según el marco de medios (núcleo, \nVic{} víctimas). Cada marco contiene al anterior.}\label{tab:marcos}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.6cm}L>{\raggedright\arraybackslash}p{3.3cm}r}
+\toprule
+ & Marco & Cómo se observan los medios añadidos & Sin nota (\%) \\
+\midrule
+M1 & Once medios & Mapas del sitio; El Heraldo de 2024 en parte por el archivo de Internet & \nSinNota{} (\pSinNota) \\
+M2 & M1, con las celdas de El Heraldo sin archivo leídas desde el catálogo externo & Catálogo GDELT & \mRelee{} (15,1) \\
+M3 & M2 más los medios nacionales y regionales del catálogo GDELT & Catálogo GDELT, parcial & \mGdelt{} (11,2) \\
+M4 & M3 más medios locales del corpus temático de Media Cloud & Catálogo Media Cloud, parcial & \mMC{} (10,3) \\
+M5 & M4 más la capa regional de la base (ocho medios) & Mapas del sitio & \mRegional{} (9,6) \\
+M6 & M5 más notas recuperadas del archivo de Internet, mapas del sitio de seis medios locales y el corpus de violencia de Media Cloud & Archivo de Internet; mapas del sitio; catálogo parcial & \mTodo{} (9,1) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+En M6 quedan \mTodo{} víctimas sin nota localizada (9,1\,\%); serían 35 si las tres celdas dudosas (código X, notas de pago leídas solo por titular) fueran nota, y 24 si lo fueran además los ceros leídos solo por titular y las candidatas que no se pudieron descargar. De las 26 víctimas que ganan nota entre M1 y M6, 11 la ganan en diarios regionales, 8 en medios nacionales que no estaban en el marco, 6 solo en medios locales pequeños y el resto dentro del marco; cinco de las 26 dependen de una nota de pago leída por titular. El orden de la tabla es el orden en que se hicieron los cruces y no tiene otro sentido: la capa regional de la base, sola, ya contiene nota para 11 de las 64 (\verS{s:marcos}).
+
+Dos rasgos se mantienen al ampliar el marco. La cobertura se concentra: en una red de 26 medios (los once y quince del catálogo), 85 víctimas dependen de un solo medio. Y el grado en los once medios predice la cobertura en los demás: la proporción de víctimas nombradas en el titular de alguno de los quince medios nuevos va de 14,1\,\% entre las que no tienen nota en los once a 54,9\,\% entre las que la tienen en cinco o más (Spearman 0,34). Las \mTodo{} que quedan sin nota en M6 se concentran en municipios PDET (13,2\,\% de las víctimas PDET frente a 4,5\,\% de las demás) y fuera de las capitales de departamento (10,0\,\% frente a 3,5\,\%), y ninguna murió en un hecho con varias víctimas. Ampliar el marco no cambia la composición en una sola dirección: en los once medios quedan sin nota el 12,9\,\% de los firmantes y el 15,8\,\% de los líderes; en M6, el 10,0\,\% y el 8,9\,\%, porque casi todas las víctimas que ganan nota son líderes.
+\subsection{Territorio}\label{sec:pdet}
+
+En municipios PDET queda sin nota localizada el \pdetP\,\% de las víctimas (\pdetSin{} de \pdetN), frente al \nopdetP\,\% en los demás (\nopdetSin{} de \nopdetN). La diferencia, \pdetDif{} puntos, tiene un intervalo del 95\,\% de \pdetDifICmun{} remuestreando municipios, que es la unidad a la que se asigna la marca PDET (\pdetDifIC{} remuestreando hechos), y $p=0{,}024$ al permutar la marca entre los 207 municipios. Con controles por ruralidad, distancia a la capital del departamento, rol, año, hecho colectivo y sexo inferido, la razón de odds es \pdetOR{} (\pdetORIC; $p=0{,}054$). La brecha no se cierra con el marco ampliado: en M6 quedan sin nota el 13,2\,\% de las víctimas PDET y el 4,5\,\% de las demás. La Figura~\ref{fig:territorio} la muestra junto con la ruralidad.
+
+Esta es una asociación y está expuesta a un error de medición diferencial. La celda en cero depende de que el titular o la dirección den una pista y de que el nombre de la prensa coincida con el de la lista, y las dos cosas pueden fallar más en municipios rurales y PDET (veredas en lugar de municipios, nombres con grafías variables, víctimas conocidas por apodo). Los indicadores de error posibles casi no difieren entre los dos grupos: los ceros sin candidatas son el 21,9\,\% de las celdas PDET y el 20,4\,\% de las demás, los ceros por corte el 2,3\,\% y el 2,0\,\%, y las celdas sin observar el 6,4\,\% y el 4,6\,\%. Para borrar la brecha, el instrumento tendría que haber dejado sin nota a unas 20 víctimas PDET cubiertas y a ninguna de las demás. Las cotas solas no fijan el signo: si lo no observado se resolviera distinto en los dos grupos, la diferencia posible iría de $-1{,}4$ a 15,6 puntos. Entre firmantes y líderes no hay brecha que defender (12,9\,\% y 15,8\,\% sin nota).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.88\textwidth]{F24_territorio.pdf}
+\caption{Proporción de víctimas sin nota localizada bajo el protocolo en los once medios, según el municipio del hecho. Naranja: celdas sin observar como cero (extremo superior); gris: como nota (extremo inferior). Intervalos del 95\,\% por remuestreo de hechos. Entre paréntesis, víctimas de cada categoría.}\label{fig:territorio}
+\end{figure}

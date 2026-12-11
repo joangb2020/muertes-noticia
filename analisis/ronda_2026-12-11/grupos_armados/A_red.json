@@ -1,0 +1,116 @@
+{
+ "descripcion": "Piloto A: departamento por grupo armado nombrado en las notas del nucleo (a quien nombra la prensa, no presencia).",
+ "notas": 1142,
+ "notas_con_algun_grupo": 504,
+ "notas_con_grupo_especifico": 399,
+ "victimas_nucleo": 418,
+ "victimas_con_nota_con_cuerpo": 354,
+ "victimas_con_grupo_especifico": 213,
+ "victimas_con_grupo_especifico_y_senal": 98,
+ "victimas_con_algun_grupo_incl_genericos": 240,
+ "grupos_especificos_por_victima": {
+  "0": 141,
+  "1": 80,
+  "2": 85,
+  "3": 37,
+  "4": 11
+ },
+ "red": {
+  "departamentos": 29,
+  "departamentos_con_grupo": 25,
+  "grupos": 11,
+  "aristas": 87,
+  "aristas_5_o_mas": 22,
+  "densidad": 0.273,
+  "grado_grupos": {
+   "ACSN": 4,
+   "Clan del Golfo": 21,
+   "ELN": 21,
+   "EMBF": 6,
+   "EMC": 15,
+   "EPL o Pelusos": 3,
+   "Los Caparros": 1,
+   "Pepes y Costeños": 1,
+   "Segunda Marquetalia y CNEB": 12,
+   "Shottas y Espartanos": 1,
+   "Tren de Aragua": 2
+  },
+  "grupos_por_departamento_media": 3.0,
+  "grupos_por_departamento_max": 6,
+  "modularidad_louvain": 0.236,
+  "modularidad_nulo_media": 0.226,
+  "modularidad_nulo_ic95": [
+   0.207,
+   0.252
+  ],
+  "p_modularidad": 0.186,
+  "comunidades": [
+   {
+    "grupos": [
+     "ELN",
+     "Pepes y Costeños",
+     "Segunda Marquetalia y CNEB"
+    ],
+    "departamentos": [
+     "Atlántico",
+     "Caquetá",
+     "Cauca",
+     "Huila",
+     "Meta",
+     "Nariño",
+     "Sucre",
+     "Vichada"
+    ]
+   },
+   {
+    "grupos": [
+     "ACSN",
+     "Clan del Golfo"
+    ],
+    "departamentos": [
+     "Cesar",
+     "Chocó",
+     "Córdoba",
+     "La Guajira",
+     "Magdalena",
+     "Risaralda"
+    ]
+   },
+   {
+    "grupos": [
+     "EMC",
+     "Shottas y Espartanos"
+    ],
+    "departamentos": [
+     "Arauca",
+     "Casanare",
+     "Santander",
+     "Tolima",
+     "Valle del Cauca"
+    ]
+   },
+   {
+    "grupos": [
+     "EMBF",
+     "Los Caparros"
+    ],
+    "departamentos": [
+     "Antioquia",
+     "Bolívar",
+     "Guaviare",
+     "Putumayo"
+    ]
+   },
+   {
+    "grupos": [
+     "EPL o Pelusos",
+     "Tren de Aragua"
+    ],
+    "departamentos": [
+     "Bogotá D.C.",
+     "Norte de Santander"
+    ]
+   }
+  ]
+ }
+}

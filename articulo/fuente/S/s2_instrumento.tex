@@ -1,0 +1,77 @@
+\section{El instrumento, con detalle}\label{s:instrumento}
+
+\subsection{Reglas de candidatas}
+
+La primera pasada aplica tres reglas sobre el último segmento de la dirección (que en la prensa digital suele repetir el titular) y sobre el titular, cuando el mapa lo trae. No usa las carpetas de la dirección, para que una sección llamada, por ejemplo, «judicial» no cuente como palabra de violencia. Las tres exigen una palabra de muerte o violencia de un léxico fijo (asesinan, matan, homicidio, masacre, hallan muerto, sepelio, entre otras).
+
+\begin{itemize}
+\item \textbf{N (nombre):} el nombre de la víctima como secuencia contigua, o un apellido que no sea palabra común ni lugar junto con un segundo ancla (rol o municipio).
+\item \textbf{P (lugar):} el municipio de la víctima, con control de departamento.
+\item \textbf{R (rol):} un rol núcleo (líder social, firmante, comunal, indígena, campesino, defensor, presidente de junta).
+\end{itemize}
+
+Una coincidencia es \emph{ambigua} cuando el rol es solo genérico (presidente, docente, concejal), cuando la nota nombra otro departamento, cuando el municipio tiene homónimos y la nota no dice el departamento, cuando nombra a otra víctima de la lista o cuando dice «dos líderes» y hay más víctimas posibles que las que el número cubre. Las ambiguas no se descartan: se leen. Hay además candidatas \emph{extra} (un apellido raro con rol y violencia; violencia y municipio sin rol, salvo en ciudades grandes; las de fecha por confirmar) y una \emph{búsqueda ampliada} en cinco prioridades (un apellido; el municipio; un rol núcleo sin lugar; otro oficio sin lugar; solo el departamento). En el núcleo se leen todas las de prioridad 1 a 3; las de prioridad 4 y 5, solo en una muestra estratificada de 300 direcciones por año.
+
+\begin{table}[ht]
+\centering
+\caption{Pares candidatos y leídos por tipo de candidata en el núcleo.}\label{s:tab:candidatas}
+\small
+\begin{tabular}{lrr}
+\toprule
+Tipo de candidata & Pares & Leídos \\
+\midrule
+Primera pasada (reglas N, P y R) & 4\,027 & 3\,269 \\
+Extra & 1\,111 & 703 \\
+Búsqueda ampliada, prioridades 1 a 3 & 13\,447 & 12\,885 \\
+Archivo de Internet (El Heraldo, 2024) & 2\,892 & 682 \\
+\midrule
+Total & 21\,477 & 17\,539 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Descarga y texto}
+
+Cada candidata se baja una sola vez y se guarda en una caché local; el identificador de nota es una huella de la dirección canónica, que no depende del contenido. El texto principal se extrae con una librería de extracción de texto, y cada párrafo recibe un papel (cuerpo, pie de foto, relacionado, avisos, plantilla del sitio; las plantillas son párrafos con la misma huella en cinco notas o más del medio). La fecha de publicación sale de los datos estructurados de la página y se pasa a la hora de Bogotá antes de cortar al día. Una nota que se declara de pago no se usa por su cuerpo: se conserva solo lo que el sitio muestra sin pagar. Los conteos de pares por tipo de texto están en el párrafo de acuerdos.
+
+\subsection{Los lectores}
+
+\paragraph{Lector A.} Busca las posiciones del nombre en titular y párrafos con coincidencia por palabra (clave fonética o razón de Levenshtein de 85 o más, en palabras de cinco letras o más), un término de muerte de un léxico ampliado y otras víctimas de la lista nombradas. Da 1 si en un mismo bloque hay dos o más posiciones del nombre con una palabra que no es nombre de pila común y un término de muerte; M sin término de muerte; X si hay una sola palabra fuerte y el municipio; 0 en lo demás.
+
+\paragraph{Lector B.} Un modelo de lenguaje de pesos abiertos de 8 mil millones de parámetros, en una versión fijada y servido en el computador local, sin modo de razonamiento, con temperatura 0, semilla fija, contexto de 16\,384 fichas y salida obligada a un esquema fijo. La instrucción copia las secciones de decisión del libro de códigos. Es ciego: recibe solo el texto limpio con los párrafos numerados y la ficha de la víctima (con las otras víctimas de la lista del mismo departamento a 30 días o menos), nunca el código de A ni la regla que propuso el par. Si devuelve 1 sin el nombre, el código pasa a X. Sus instrucciones se ajustaron en una partición de desarrollo y se evaluaron en una reservada de 476 pares, contra códigos de referencia que también son automáticos: kappa binario de 0,93. Esa evaluación mide acuerdo con otro instrumento, no exactitud.
+
+\paragraph{Adjudicador.} Un modelo de lenguaje comercial de mayor tamaño, usado por su interfaz de programación; 51 pares de todo el conjunto, 8 del núcleo, se adjudicaron con otro modelo de la misma familia, sin cambiar ninguna celda del núcleo. Ve el texto, la ficha y los dos códigos rotulados P y Q en orden aleatorio; la clave de qué código es de qué lector se guarda aparte. Puede elegir P, Q u otro código, y debe citar el párrafo que decide. Decide primero la identidad y después si la nota trata de la muerte; si los datos no alcanzan, deja X. Como ve los dos códigos, es un desempate entre ellos más que una tercera lectura independiente: en \nAdjud{} pares eligió uno de los dos en \nAdjA{} más \nAdjB{} casos.
+
+\paragraph{Acuerdos.} En los 4\,286 pares del núcleo con los dos lectores, A y B coinciden en el código de cuatro categorías en el 82,1\,\% (769 desacuerdos), con kappa de 0,67; en la decisión binaria, en el 93,3\,\%, con kappa de 0,85. Remuestreando hechos (2\,000 réplicas), el intervalo del 95\,\% del kappa binario va de 0,80 a 0,89 y el de cuatro códigos de 0,58 a 0,76. De los 769 desacuerdos, 287 lo son en la decisión binaria. El adjudicador dio el código final de \nAdjud{} desacuerdos (eligió el de A en 232, el de B en 113 y otro en 45); \nSinCodigo{} quedaron sin código final (356 sin adjudicar y 19 cuyo código dependía de la copia del archivo de Internet) y 4 tomaron el código de la lectura del archivo. Los desacuerdos sin código final están en 193 celdas que ya tienen nota por otra candidata y en 22 celdas sin observar; ninguno cambia el estado de una celda. Códigos finales en el núcleo: 1\,373 pares en 1 (1\,196 notas distintas), 31 en M, 15\,646 en 0, 114 en X y \nSinCodigo{} sin código final. De los 17\,546 pares con texto descargado (14\,736 con cuerpo, 662 con el cuerpo de la copia del archivo de Internet y 2\,148 con solo el titular), 7 no se leyeron.
+
+\paragraph{Prevalencia y kappa.} En los \nLeidosB{} pares con los dos lectores, el lector de reglas marca 1 en el 33,9\,\% y el segundo lector en el 34,3\,\%; por eso $p_e=0{,}339\cdot0{,}343+0{,}661\cdot0{,}657=\pEsperado$. En los \nSoloA{} pares leídos solo por el lector de reglas, de la búsqueda ampliada y sin el nombre de la víctima en el cuerpo, ningún código puede ser 1 por la regla del nombre: su exactitud depende de que el lector de reglas reconozca el nombre, también cuando la prensa lo escribe distinto (alias, nombre civil o de guerra, segundo apellido omitido).
+
+\paragraph{Reproducibilidad de la lectura.} El lector A es determinista. El lector B da el mismo resultado solo con el mismo modelo y versión del servidor, y en serie (con varias colas concurrentes la decodificación puede variar en casos raros). La adjudicación no se puede repetir byte a byte, aunque todas sus respuestas quedaron guardadas.
+
+\subsection{Celdas sin observar por medio}
+
+\begin{table}[ht]
+\centering
+\caption{Celdas sin observar del núcleo por medio. Los cuatro medios con menos de cinco celdas sin observar van juntos.}\label{s:tab:sinobs}
+\small
+\begin{tabular}{lrr}
+\toprule
+Medio & Sin archivo & Sin decidir \\
+\midrule
+El Heraldo & 151 & 6 \\
+Caracol Radio & 23 & 5 \\
+Cambio & 21 & 5 \\
+Blu Radio & 11 & 5 \\
+El Espectador & 0 & 8 \\
+La Silla Vacía & 0 & 7 \\
+Vanguardia & 0 & 7 \\
+Infobae, Colombia Informa, Las2orillas y Verdad Abierta & \multicolumn{2}{c}{6 en total} \\
+\midrule
+Total & 209 & 46 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Cómo se recorrió la red de sitios}
+
+Las descargas de páginas pasaron por una librería que baja y guarda el \texttt{robots.txt} de cada sitio y evalúa cada dirección contra él como agente genérico; si el sitio lo veta, no la pide. Quedaron fuera de ella los mapas del sitio del núcleo, bajados antes con guiones propios (los de 2024 con 3,5 segundos de pausa y el \texttt{robots.txt} evaluado por dirección; los de 2025 con 1,2 segundos entre peticiones y el \texttt{robots.txt} comprobado con una ruta de prueba por sitio), y las consultas a los catálogos externos, que van por los servicios de cada catálogo. La librería aplica además reglas propias: 3,5 segundos de pausa mínima entre peticiones a un mismo sitio, coordinada entre procesos (la que pida el sitio si es mayor); reintentos con espera creciente ante errores de servidor; un tope de peticiones por tarea; ninguna petición a buscadores generales, redes sociales, buscadores internos ni rutas de sesión o suscripción; ningún muro de pago saltado. Las peticiones se identifican con una cadena genérica de navegador, sin datos personales. De 23\,203 peticiones registradas, 22\,687 respondieron con éxito; siete direcciones quedaron vetadas y no se pidieron (ninguna era una nota ni un mapa del núcleo).

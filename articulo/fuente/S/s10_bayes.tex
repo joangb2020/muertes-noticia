@@ -1,0 +1,40 @@
+\section{Un modelo bayesiano por hecho con detección imperfecta}\label{s:bayes}
+
+Esta sección se puede leer aparte y retirar sin que cambie ningún resultado del artículo. Es un ejercicio de sensibilidad: pregunta cuántas víctimas quedarían sin cobertura en los once medios si el instrumento perdiera una fracción de las notas, bajo un modelo que lo representa. No corrige el instrumento ni lo valida.
+
+\subsection{El modelo}
+
+La unidad es el hecho por medio: una matriz de \nHechos{} hechos por 11 medios, en la que un hecho tiene nota en un medio si alguna de sus víctimas la tiene, y las víctimas heredan la fila de su hecho. Sea $z_{hj}$ la cobertura (el medio $j$ publicó una nota sobre el hecho $h$) y $y_{hj}$ lo que registra el instrumento:
+\begin{align}
+z_{hj}\mid\eta_{hj}&\ind\Ber\big(\Phi(\eta_{hj})\big),\qquad \eta_{hj}=a_j+\x_h^\top\bbeta+\theta_h,\qquad \theta_h\ind\Nor(0,\sigma^2),\label{s:eq:bayes1}\\
+\pr(y_{hj}=1\mid z_{hj}=1)&=Se,\qquad \pr(y_{hj}=1\mid z_{hj}=0)=0 .\label{s:eq:bayes2}
+\end{align}
+$a_j$ es la apertura del medio, $\x_h$ las covariables del hecho (PDET, ruralidad, firmante, año, hecho colectivo y sexo inferido), $\theta_h$ la propensión del hecho y $Se$ la sensibilidad del instrumento, común a todas las celdas. El modelo supone especificidad perfecta: el instrumento no registra notas que no existen. Las celdas sin observar se imputan desde el modelo y no cuentan como fallos de detección. El enlace es probit porque, con variables normales latentes \citep{albert1993}, todas las condicionales son cerradas.
+
+\paragraph{Previas.} $a_j\sim\Nor(0,3^2)$; $\bbeta\sim\Nor(\mathbf{0},\mathbf{I})$ en la escala probit; $\sigma^2\sim\IG(2,1)$, con media 1; y para $Se$ cuatro previas: $\Bet(1,1)$, sin información; $\Bet(18,2)$, con media 0,90; $\Bet(16,4)$, con media 0,80; y $\Bet(87,1)$, concentrada cerca de uno. Ninguna es una previa informada por datos sobre la sensibilidad del instrumento completo. La comprobación con el catálogo externo (\verA{sec:validez}) cubre la etapa de candidatas en notas con el nombre de la víctima en el título: de 86 celdas, 82 ya tenían nota y 4 tenían la nota como candidata leída en cero. Si esos 4 ceros son correctos, la evidencia es de 82 en 82; si son notas mal leídas, de 82 en 86. En los dos casos describe notas fáciles de hallar, no las que no traen pista en el titular.
+
+\paragraph{Cómputo.} Gibbs con aumento de datos. En cada iteración: la cobertura de las celdas con cero se sortea con probabilidad $\Phi(\eta)(1-Se)/[\Phi(\eta)(1-Se)+1-\Phi(\eta)]$, la de las celdas sin observar con $\Phi(\eta)$, y las celdas con nota tienen $z=1$; la variable latente normal se sortea truncada según $z$; los coeficientes, las propensiones y $\sigma^2$, de sus condicionales normales y gamma inversa; y $Se$, de una beta que suma a la previa las celdas con $z=1$ halladas y no halladas. Los resultados principales usan dos cadenas de 60\,000 iteraciones, con 10\,000 de calentamiento y una de cada 25 guardada (factor de reducción de escala máximo de 1,004 \citep{gelman1992}; tamaño efectivo mínimo de 543); la comparación entre previas usa dos cadenas de 24\,000 iteraciones por previa.
+
+\subsection{Resultados}
+
+\begin{table}[t]
+\centering
+\caption{Sensibilidad a la previa de $Se$ (modelo por hecho; dos cadenas de 24\,000 iteraciones por previa).}\label{s:tab:previase}
+\small
+\resizebox{\textwidth}{!}{\begin{tabular}{lrrr}
+\toprule
+Previa de $Se$ & $Se$ posterior (95\,\%) & Víctimas sin cobertura (95\,\%) & Porcentaje \\
+\midrule
+$\Bet(1,1)$, sin información & 0,979 (0,931 a 0,9993) & 58,0 (52 a 62) & 13,9 \\
+$\Bet(18,2)$, media 0,90 & 0,971 (0,923 a 0,996) & 57,5 (51 a 62) & 13,7 \\
+$\Bet(16,4)$, media 0,80 & 0,945 (0,890 a 0,983) & 55,8 (49 a 61) & 13,3 \\
+$\Bet(87,1)$, concentrada cerca de 1 & 0,992 (0,972 a 0,9998) & 58,9 (54 a 63) & 14,1 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+La Tabla~\ref{s:tab:previase} da el resultado. Las víctimas sin cobertura predichas van de 55,8 a 58,9. Que queden por debajo de 64 es automático: con especificidad perfecta el modelo solo puede convertir ceros en coberturas, nunca al revés. Por la misma razón, la afirmación de que una sensibilidad menor bajaría la cifra es una consecuencia del supuesto, no un resultado: si el instrumento registrara notas que no existen, el error iría en la otra dirección. La desviación de la propensión del hecho es 0,86 (de 0,76 a 0,97); de las covariables, solo el hecho colectivo se separa de cero ($+0{,}70$, de 0,13 a 1,25, en escala probit). El WAIC \citep{watanabe2010} no distingue entre previas (de 3\,028 a 3\,041, con error estándar cercano a 68).
+
+\subsection{Lo que el modelo no identifica}
+
+Con la red sola, la sensibilidad se identifica solo por la forma funcional. Con una previa de media 0,80 la posterior sube a 0,945: ese movimiento no viene de datos sobre notas perdidas, sino del enlace probit con un efecto normal del hecho, que hace improbables ciertos patrones de ceros. En una recuperación con datos simulados con el mismo diseño, sin información externa el modelo por hecho estimó la sensibilidad cerca de 0,85 cuando la verdadera era 0,98; la recuperación de la versión por víctima usó tres réplicas. Ninguna de las dos es una calibración. Para identificar la sensibilidad con datos haría falta medir la misma celda con dos instrumentos, como en la estimación de errores de dos pruebas sin patrón de oro \citep{hui1980} o en los modelos de ocupación con detección repetida \citep{mackenzie2002}; la red sola no lo permite.

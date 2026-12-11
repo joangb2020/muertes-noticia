@@ -1,0 +1,38 @@
+# Índice de la documentación: qué leer según la pregunta
+
+Este documento responde a «¿dónde está la respuesta a mi duda?». Cada fila lleva una pregunta típica y el documento que
+la contesta. Todos los documentos están en esta carpeta salvo que se diga otra cosa, y cada uno empieza diciendo qué
+responde.
+
+## Por dónde empezar
+
+1. [`../README.md`](../README.md): qué es el estudio, cómo correr los cálculos y en qué estado está cada etapa.
+2. [`PREGUNTAS_Y_RESPUESTAS.md`](PREGUNTAS_Y_RESPUESTAS.md): más de cien preguntas con respuesta corta, cifra y enlace a
+   la comprobación. Las incómodas van primero.
+3. [`COMO_SE_HIZO_LA_BASE.md`](COMO_SE_HIZO_LA_BASE.md): el recorrido completo de la lista pública a la matriz víctima por
+   medio, con un diagrama de conteos de punta a punta.
+
+## Según la pregunta
+
+| Si la pregunta es... | Leer |
+|---|---|
+| ¿De dónde sale este número? | [`PREGUNTAS_Y_RESPUESTAS.md`](PREGUNTAS_Y_RESPUESTAS.md) (cada cifra con su guion), [`../resultados/COMPROBACION.md`](../resultados/COMPROBACION.md) |
+| ¿Cómo se pasó de la lista de Indepaz a la base? | [`COMO_SE_HIZO_LA_BASE.md`](COMO_SE_HIZO_LA_BASE.md) |
+| ¿Qué páginas se pidieron, a qué sitios, con qué parámetros y cuántas veces? | [`CONSULTAS.md`](CONSULTAS.md) |
+| ¿Cómo se buscó la nota de cada víctima (reglas, ventana, prioridades)? | [`CONSULTAS.md`](CONSULTAS.md), sección de candidatura, y [`COMO_SE_HIZO_LA_BASE.md`](COMO_SE_HIZO_LA_BASE.md), etapa 5 |
+| ¿Quién leyó las notas y con qué instrucciones? ¿Qué mide el kappa? | [`INSTRUMENTO_DE_LECTURA.md`](INSTRUMENTO_DE_LECTURA.md) |
+| ¿Qué es cada columna de cada tabla? | [`DICCIONARIO_DE_DATOS.md`](DICCIONARIO_DE_DATOS.md) |
+| ¿Cuándo una celda es 1, 0 o sin observar? | [`DICCIONARIO_DE_DATOS.md`](DICCIONARIO_DE_DATOS.md), sección de estados de celda |
+| ¿Por qué esta ventana, estos medios, esta unidad? ¿Qué pasa si se cambia? | [`DECISIONES.md`](DECISIONES.md) |
+| ¿Qué no puede decir la base? ¿Hubo lectura humana? | [`LIMITES_Y_VALIDEZ.md`](LIMITES_Y_VALIDEZ.md) |
+| ¿Qué quiere decir esta palabra? | [`GLOSARIO.md`](GLOSARIO.md) |
+| ¿Fuentes, permisos, `robots.txt`, conteos por sitio y anexo de rutas? | [`INSUMOS_Y_PROCEDIMIENTO.md`](INSUMOS_Y_PROCEDIMIENTO.md) |
+| ¿Cómo se define cada código de lectura y los campos de encuadre? | [`libro_de_codigos_v10.md`](libro_de_codigos_v10.md) (versión anterior del libro; ver las diferencias en [`INSTRUMENTO_DE_LECTURA.md`](INSTRUMENTO_DE_LECTURA.md)) |
+| ¿Qué hacen los cálculos de red, nulo y modelos? | [`../METODO.md`](../METODO.md), sección de cálculos, y los guiones de `../analisis/` |
+| ¿Qué estudios complementarios se hicieron? | [`ronda_2026-12-11/`](ronda_2026-12-11/): [masacres](ronda_2026-12-11/MASACRES.md), [grupos armados](ronda_2026-12-11/GRUPOS_ARMADOS.md), [revisión de los ceros](ronda_2026-12-11/REVISION_DE_CEROS.md), [serie de tiempo](ronda_2026-12-11/SERIE_DE_TIEMPO.md), [reanálisis de la red](ronda_2026-12-11/REANALISIS.md), [bibliografía](ronda_2026-12-11/BIBLIOGRAFIA.md), [marco ampliado](ronda_2026-12-11/MARCO_AMPLIADO.md), [diseño de la lectura humana](ronda_2026-12-11/LECTURA_HUMANA.md); guiones y agregados en [`../analisis/ronda_2026-12-11/`](../analisis/ronda_2026-12-11/) |
+| ¿Qué se puede repetir desde este repositorio y qué no? | [`../README.md`](../README.md), tabla de estado, y [`COMO_SE_HIZO_LA_BASE.md`](COMO_SE_HIZO_LA_BASE.md), sección de reproducción |
+
+## Orden de autoridad
+
+Si dos documentos dicen cosas distintas, vale el código. Las diferencias conocidas entre el código y los documentos
+están anotadas en [`COMO_SE_HIZO_LA_BASE.md`](COMO_SE_HIZO_LA_BASE.md), sección «Diferencias entre documentos y código».

@@ -1,5 +1,9 @@
 # Libro de códigos v10: cobertura y encuadre por par nota y víctima
 
+> **Nota de versión.** Versión del 27 de noviembre de 2026. Las diferencias con lo que el código hizo después (qué pares
+> lee B, adjudicación solo automática, lista de nombres de A, ciclo de lectura) están en
+> [INSTRUMENTO_DE_LECTURA.md](INSTRUMENTO_DE_LECTURA.md), sección 12.
+
 Proyecto "¿Qué muertes son noticia?", fase 1. Versión v10, 27 de noviembre de 2026. Lo aplican tres codificadores automáticos (A por reglas, B modelo de lenguaje local, adjudicador) y, sobre una muestra, la lectura humana de Joan. Hasta que exista esa lectura, **todo código es automático** y se nombra así ("confirmada por la codificación automática", nunca "leída").
 
 Archivos que lo implementan: `02_datos\scripts\codificacion_v10\prompts\b_v*_sistema.md` (instrucción de B, que copia las secciones 3 a 5 de este libro), `prompts\b_v*_esquema.json` (escalas), `c03_codificador_A.py` (sección 6) y `c06_adjudicar.py` (sección 7).

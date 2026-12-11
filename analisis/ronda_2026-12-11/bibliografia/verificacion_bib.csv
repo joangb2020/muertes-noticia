@@ -1,0 +1,138 @@
+clave,archivo_origen,estado,que_se_corrigio_o_completo,fuente_de_la_verificacion,doi
+cardenas2022,referencias.bib,correcta,Crossref registra el 64 como número (la revista no usa volumen); se deja en volume para que la plantilla lo imprima sin aviso,Crossref (api.crossref.org/works/DOI),10.17533/udea.espo.n64a07
+osorio2018,referencias.bib,correcta,Crossref registra el 43 como número (la revista no usa volumen); se deja en volume,Crossref (api.crossref.org/works/DOI),10.7764/cdi.43.1367
+correa2024,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1002/ijop.13113
+cruz2023,referencias.bib,corregida,dos coautoras mal escritas: Martínez-Calderón (no Calderón-Martínez) y Acosta-Angulo (no Rojas-Angulo),Crossref (api.crossref.org/works/DOI),10.17163/uni.n39.2023.10
+dearteaga2019,referencias.bib,correcta,,"arXiv (export.arxiv.org, metadatos)",
+valencia2021,referencias.bib,corregida,el título registrado es «El asesinato de excombatientes en Colombia» (sin «Editorial.»); nombre completo del autor,Crossref (api.crossref.org/works/DOI),10.17533/udea.espo.n60a01
+sorenson1998,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.2105/ajph.88.10.1510
+gruenewald2013,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1080/07418825.2011.628945
+pritchard1997,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1111/j.1460-2466.1997.tb02716.x
+schildkraut2012,referencias.bib,corregida,faltaba el subtítulo,Crossref (api.crossref.org/works/DOI),10.1177/1088767912438712
+paulsen2003,referencias.bib,corregida,faltaba el subtítulo,Crossref (api.crossref.org/works/DOI),10.1177/1088767903253707
+honey2020,referencias.bib,corregida,tipo de trabajo según la ficha del repositorio (tesis de maestría en Ciencia Política); dirección de la ficha HTML en lugar del PDF,"Repositorio institucional del CIDE, ficha 1011/925",
+molina2018,referencias.bib,corregida,"Crossref registra el año de publicación 2019 (volumen 26, número 2) y el título en inglés «Homicide: multipurpose criterion in the media coverage»; se conserva el título en español del bib",Crossref (api.crossref.org/works/DOI),10.14482/indes.26.2.179.7
+earl2004,referencias.bib,correcta,se añade número 1,Crossref (api.crossref.org/works/DOI),10.1146/annurev.soc.30.012703.110603
+mccarthy1996,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.2307/2096360
+ortiz2005,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.17813/maiq.10.3.8360r760k3277t42
+parkinson2024,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1017/S0003055423001181
+eck2012,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1177/0010836711434463
+baum2015,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1177/0022343314554791
+restrepo2004,referencias.bib,correcta,"sin DOI; confirmada en RePEc/IDEAS (Homo Oeconomicus 21, 2004, 396-429)","IDEAS/RePEc, ficha hom/homoec/v21y2004p396-429",
+restrepo2006,referencias.bib,correcta,se añade número y DOI,"Crossref, búsqueda bibliográfica",10.1177/0022343306059924
+anderson2025,referencias.bib,correcta,,"arXiv (export.arxiv.org, metadatos)",
+hendrix2015,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1080/03050629.2015.982117
+feldman2017,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1371/journal.pmed.1002399
+siegler2008,referencias.bib,correcta,tiene 22 autores; «and others» es aceptable,Crossref (api.crossref.org/works/DOI),10.1017/S1049023X00006026
+dahab2019,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1186/s13031-019-0199-8
+cook2017,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1017/pan.2016.13
+weidmann2016,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1111/ajps.12196
+davenport2002,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1177/0022002702046003005
+ball2018lideres,referencias.bib,correcta,nombre completo del segundo autor (César Rodríguez),"hrdag.org, página de la publicación",
+rozo2024lideres,referencias.bib,correcta,confirmada en hrdag.org/colombia (versión inglesa del 18 de diciembre de 2024) y en la portada del informe según el buscador; la dirección apunta a un PDF que no se abrió,hrdag.org/colombia; búsqueda web,
+jep2022,referencias.bib,correcta,confirmada en hrdag.org/colombia (18 de agosto de 2022; hay versión revisada del 6 de marzo de 2025); la dirección apunta a un PDF que no se abrió,hrdag.org/colombia,
+gargiulo2024verdata,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.21105/joss.05844
+gargiulo2025,referencias.bib,correcta,preimpresión correcta; hrdag.org/colombia la lista como artículo de Demography 2026: ver gargiulo2026 si se confirma,Crossref (api.crossref.org/works/DOI),10.31235/osf.io/avc97_v1
+manrique2016,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1111/biom.12502
+sadinle2018,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1214/18-AOAS1178
+lum2013,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1080/00031305.2013.821093
+manrique2022,referencias.bib,correcta,se añaden páginas 15-31,Crossref (api.crossref.org/works/DOI),10.1007/978-3-030-75460-0_2
+aleshin2024,referencias.bib,correcta,se añade número de artículo ujad028,Crossref (api.crossref.org/works/DOI),10.1093/biomtc/ujad028
+binette2022,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1111/rssa.12803
+silverman2020,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1111/rssa.12505
+rendon2019,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1177/2053168018820375
+manrique2019rap,referencias.bib,correcta,se añaden volumen 6 y número 1,Crossref (api.crossref.org/works/DOI),10.1177/2053168019835628
+hoovergreen2013,referencias.bib,correcta,,"hrdag.org, página de la nota (26 de marzo de 2013)",
+zens2026,referencias.bib,correcta,,"arXiv (export.arxiv.org, metadatos)",
+ponocny2001,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1007/BF02294444
+rao1996,referencias.bib,correcta,"sin DOI; confirmada en el repositorio del Indian Statistical Institute (Sankhya 58(2), 225-242, 1996); la serie A no aparece en la ficha","dspace.isical.ac.in, ficha del artículo",
+aoki2005,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1080/00949650410001690079
+carstens2015,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1103/PhysRevE.91.042812
+strona2014,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1038/ncomms5114
+verhelst2008,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1007/s11336-008-9062-3
+snijders1991,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1007/BF02294482
+chen2005rasch,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1007/s11336-003-1069-1
+darroch1993,referencias.bib,correcta,"el DOI del bib (10.2307/2290811, de JSTOR) resuelve en Crossref al registro canónico 10.1080/01621459.1993.10476387, que se deja",Crossref (api.crossref.org/works/DOI),10.2307/2290811
+agresti1994,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.2307/2533391
+fienberg1999,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1111/1467-985X.00143
+kossinets2006,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1016/j.socnet.2005.07.002
+handcock2010,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1214/08-AOAS221
+koskinen2013,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1016/j.socnet.2013.07.003
+sun2022,referencias.bib,corregida,"publicado en línea en 2022, pero el volumen 11(5) es de 2023",Crossref (api.crossref.org/works/DOI),10.1093/jssam/smac031
+manski2003,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1007/b97478
+leskovec2009,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1145/1557019.1557077
+boumans2018,referencias.bib,correcta,sin DOI; confirmada en OpenAlex con enlace a ijoc.org (artículo 7109),OpenAlex,
+vliegenthart2008,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1177/107769900808500409
+bouchard2007,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1007/s10940-007-9027-1
+datta2019,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1080/2330443X.2018.1546634
+tsay2001,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1080/02664760120011572
+kimhahm2023,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1007/s42001-023-00204-z
+sosa2026rce,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.15446/rce.v49n2.118473
+sosa2023ce,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.15332/23393076.9979
+albert1993,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1080/01621459.1993.10476321
+chao1987,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.2307/2531532
+chao1992,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1080/01621459.1992.10475194
+lee1994,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.2307/2533199
+zelterman1988,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1016/0378-3758(88)90007-9
+burnham1978,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1093/biomet/65.3.625
+sanathanan1972,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1214/aoms/1177692709
+huggins1989,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1093/biomet/76.1.133
+coull1999,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1111/j.0006-341x.1999.00294.x
+royle2007,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1198/106186007x181425
+baillargeon2007,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.18637/jss.v019.i05
+manrique2023lcmcr,referencias.bib,correcta,versión 0.4.14 publicada el 2023-12-13 según CRAN,"CRAN, página del paquete; Crossref",10.32614/CRAN.package.LCMCR
+sundberg2013,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1177/0022343313484347
+hogbladh2026ged,referencias.bib,corregida,la página de descargas de UCDP confirma el libro de códigos de GED 26.1 (ged261.pdf) pero no nombra autor personal; se pasa a autor institucional,ucdp.uu.se/downloads,
+hegre2020,referencias.bib,correcta,,Crossref (api.crossref.org/works/DOI),10.1177/2053168020935257
+hogbladh2026candidate,referencias.bib,corregida,la página de descargas confirma el libro de códigos 1.5 del Candidate Events Dataset pero no nombra autor personal; se pasa a autor institucional,ucdp.uu.se/downloads,
+indepaz2026,referencias.bib,no reabierta,página institucional fuera del permiso de esta revisión; la abrió la revisión de literatura del 2026-12-05,revisión de literatura (LITERATURA.md),
+indepaz2025,referencias.bib,no reabierta,informe institucional (PDF) fuera del permiso de esta revisión; lo registró la revisión de literatura del 2026-12-05,revisión de literatura (LITERATURA.md),
+dane2025proyecciones,referencias.bib,no reabierta,página oficial fuera del permiso de esta revisión; la abrió la revisión de literatura del 2026-12-05,revisión de literatura (LITERATURA.md),
+dane2020ipm,referencias.bib,no reabierta,boletín oficial (PDF) fuera del permiso de esta revisión; lo registró la revisión de literatura del 2026-12-05,revisión de literatura (LITERATURA.md),
+colombia2017pdet,referencias.bib,no reabierta,norma oficial fuera del permiso de esta revisión; la abrió la revisión de literatura del 2026-12-05,revisión de literatura (LITERATURA.md),
+sosa2023asmbi,referencias.bib,corregida,título exacto «A Bayesian record linkage model incorporating relational data»; nombre del coautor (Abel Rodríguez); DOI,"Crossref, búsqueda bibliográfica",10.1002/asmb.2792
+sosa2024jas,referencias.bib,correcta,se completa el nombre del coautor y el DOI (en línea desde 2022),"Crossref, búsqueda bibliográfica",10.1080/02664763.2022.2118678
+betancourt2022,referencias.bib,corregida,"título exacto «A prior for record linkage based on allelic partitions»; volumen 172 (no 177), artículo 107474; nombres de pila; DOI","Crossref, búsqueda bibliográfica",10.1016/j.csda.2022.107474
+sosa2026jcgs,referencias.bib,correcta,se completa el nombre del coautor y el DOI,"Crossref, búsqueda bibliográfica",10.1080/10618600.2026.2627454
+sosa2022csda,referencias.bib,correcta,se completa el nombre de la coautora y el DOI,"Crossref, búsqueda bibliográfica",10.1016/j.csda.2022.107432
+sosa2021socnet,referencias.bib,correcta,se completa el nombre del coautor y el DOI,"Crossref, búsqueda bibliográfica",10.1016/j.socnet.2020.12.002
+sosa2021rce,referencias.bib,correcta,se completa el nombre de la coautora y el DOI,"Crossref, búsqueda bibliográfica",10.15446/rce.v44n1.89369
+sosa2025metal,referencias.bib,correcta,se completan los nombres de las coautoras,"arXiv (export.arxiv.org, metadatos)",
+perdomo2026,referencias.bib,corregida,el subtítulo dice «A stochastic block model analysis» (no «A SBM analysis»); nombres de pila; DOI,"Crossref, búsqueda bibliográfica",10.1177/15741699261456611
+sosa2025hybrid,referencias.bib,correcta,se completan los nombres de las coautoras,"arXiv (export.arxiv.org, metadatos)",
+sosa2026jep,referencias.bib,corregida,"título completo («... del Caso 03 de la Jurisdicción Especial para la Paz (JEP)»); autor registrado como Sosa Martinez, Juan Camilo; nombres de pila; DOI","Crossref, búsqueda bibliográfica",10.15446/rce.v49n1.119765
+sosa2026ai,referencias.bib,correcta,se completa el nombre de la coautora,"arXiv (export.arxiv.org, metadatos)",
+sosa2025bayesway,referencias.bib,corregida,arXiv registra a la tercera autora como «Danna Cruz» (no Cruz-Reyes); nombres de pila,"arXiv (export.arxiv.org, metadatos)",
+bradley1952,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.2307/2334029
+hunter2004,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1214/aos/1079120141
+almeidaneto2008,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1111/j.0030-1299.2008.16644.x
+dhillon2001,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1145/502512.502550
+traag2019,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1038/s41598-019-41695-z
+blondel2008,referencias_nuevas.bib,correcta,"se añaden volumen 2008, número 10 y DOI","Crossref, búsqueda bibliográfica",10.1088/1742-5468/2008/10/P10008
+mcinnes2018,referencias_nuevas.bib,correcta,,"arXiv (export.arxiv.org, metadatos)",
+deerwester1990,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1002/(SICI)1097-4571(199009)41:6<391::AID-ASI1>3.0.CO;2-9
+salton1988,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1016/0306-4573(88)90021-0
+monroe2008,referencias_nuevas.bib,correcta,se añade DOI,Crossref (api.crossref.org/works/DOI),10.1093/pan/mpn018
+guimera2005,referencias_nuevas.bib,correcta,se añaden número 7028 y DOI,"Crossref, búsqueda bibliográfica",10.1038/nature03288
+latapy2008,referencias_nuevas.bib,correcta,se añade DOI,Crossref (api.crossref.org/works/DOI),10.1016/j.socnet.2007.04.006
+barber2007,referencias_nuevas.bib,correcta,se añaden número 6 y DOI,"Crossref, búsqueda bibliográfica",10.1103/PhysRevE.76.066102
+newman2006,referencias_nuevas.bib,correcta,se añade DOI,Crossref (api.crossref.org/works/DOI),10.1073/pnas.0601602103
+newman2002,referencias_nuevas.bib,correcta,se añaden número 20 y DOI,"Crossref, búsqueda bibliográfica",10.1103/PhysRevLett.89.208701
+cohen1960,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1177/001316446002000104
+efron1993,referencias_nuevas.bib,corregida,el registro de Crossref del libro (Chapman and Hall/CRC) da 1994; se deja el año del registro y la editorial completa,Crossref (api.crossref.org/works/DOI),10.1201/9780429246593
+davison1997,referencias_nuevas.bib,correcta,se añade DOI,Crossref (api.crossref.org/works/DOI),10.1017/CBO9780511802843
+wilson1927,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1080/01621459.1927.10502953
+holm1979,referencias_nuevas.bib,correcta,"sin DOI; confirmada en OpenAlex (volumen 6, 65-70); el número 2 no aparece en la ficha",OpenAlex,
+hubert1985,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1007/BF01908075
+hoff2002,referencias_nuevas.bib,correcta,se añade DOI,Crossref (api.crossref.org/works/DOI),10.1198/016214502388618906
+nowicki2001,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1198/016214501753208735
+biernacki2000,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1109/34.865189
+hunter2008ergm,referencias_nuevas.bib,correcta,se añade DOI,Crossref (api.crossref.org/works/DOI),10.18637/jss.v024.i03
+phipson2010,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.2202/1544-6115.1585
+broder1997,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1109/SEQUEN.1997.666900
+galtung1965,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1177/002234336500200104
+borgatti1997,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1016/S0378-8733(96)00301-2
+gelman1992,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1214/ss/1177011136
+watanabe2010,referencias_nuevas.bib,correcta,se añade número 116; sin DOI,"jmlr.org, página del artículo",
+gail1981,referencias_nuevas.bib,correcta,se añade DOI,"Crossref, búsqueda bibliográfica",10.1093/biomet/68.3.703
+wasserman1994,referencias_nuevas.bib,correcta,se añade DOI,Crossref (api.crossref.org/works/DOI),10.1017/CBO9780511815478

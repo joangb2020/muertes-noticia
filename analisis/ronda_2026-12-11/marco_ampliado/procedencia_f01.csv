@@ -1,0 +1,35 @@
+escalon,victimas_escalon,dimension,valor,victimas_publicable
+64 a 63,1,tipo de medio (el más cercano al marco),dentro del marco,<5
+64 a 63,1,catálogo,GDELT,<5
+64 a 63,1,regla,R,<5
+64 a 63,1,lectura,acuerdo A y B,<5
+64 a 63,1,cuerpo leído,1,<5
+64 a 63,1,rol,Líder,<5
+64 a 63,1,año,2025,<5
+63 a 47,16,tipo de medio (el más cercano al marco),regional,9
+63 a 47,16,tipo de medio (el más cercano al marco),nacional fuera del marco,7
+63 a 47,16,catálogo,GDELT,11
+63 a 47,16,catálogo,GDELT | Media Cloud,5
+63 a 47,16,regla,N,6
+63 a 47,16,regla,P,6
+63 a 47,16,regla,R,<5
+63 a 47,16,regla,N | P,<5
+63 a 47,16,regla,N | R,<5
+63 a 47,16,lectura,acuerdo A y B,15
+63 a 47,16,lectura,adjudicación ciega,<5
+63 a 47,16,cuerpo leído,1,11
+63 a 47,16,cuerpo leído,0,5
+63 a 47,16,rol,Líder,15
+63 a 47,16,rol,Firmante,<5
+63 a 47,16,año,2025,11
+63 a 47,16,año,2024,5
+47 a 43,4,tipo de medio (el más cercano al marco),local pequeño,<5
+47 a 43,4,tipo de medio (el más cercano al marco),regional,<5
+47 a 43,4,catálogo,Media Cloud,<5
+47 a 43,4,regla,P,<5
+47 a 43,4,regla,N,<5
+47 a 43,4,lectura,acuerdo A y B,<5
+47 a 43,4,cuerpo leído,1,<5
+47 a 43,4,rol,Líder,<5
+47 a 43,4,año,2024,<5
+47 a 43,4,año,2025,<5

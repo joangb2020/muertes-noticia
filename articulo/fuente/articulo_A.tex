@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\input{preambulo}
+\externaldocument[S-]{suplemento}
+% Referencias al suplemento (en el informe completo estas macros apuntan al mismo documento)
+\newcommand{\verS}[1]{Sección~\ref{S-#1} del material suplementario}
+\newcommand{\refS}[1]{\ref{S-#1}}
+\newcommand{\enInforme}[2]{#2}
+
+\title{¿Qué muertes son noticia?\\[0.4em]
+\large Cobertura localizada de una lista de víctimas en la prensa digital: una red víctima por medio con estados de celda explícitos, Colombia 2024 y 2025\\[0.5em]
+\normalsize Which deaths make the news? Located coverage of a victim list in the digital press, Colombia 2024 and 2025}
+\author{Joan Gabriel Bofill Barrera, MSc\\
+\small Maestría en Ciencias - Estadística, Universidad Nacional de Colombia}
+\date{Diciembre de 2026}
+
+\begin{document}
+\maketitle
+\input{A/a0_resumen}
+\input{A/a1_introduccion}
+\input{A/a2_datos}
+\input{A/a3_estimando}
+\input{A/a4_cifra}
+\input{A/a5_red}
+\input{A/a6_modelos}
+\input{A/a7_discusion}
+\input{A/a8_conclusiones}
+\input{A/a9_declaraciones}
+\bibliography{referencias_verificadas}
+\end{document}

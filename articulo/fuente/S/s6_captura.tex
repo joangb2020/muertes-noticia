@@ -1,0 +1,85 @@
+\section{Captura y recaptura con la prensa como listas}\label{s:captura}
+
+\subsection{El ejercicio}
+
+Cada medio se trata como una lista que encuentra o no a cada víctima. Un analista que solo tuviera la prensa, en el caso ideal en que las notas ya están enlazadas a víctimas, vería a las 354 víctimas con al menos una nota y sus perfiles de captura $\mathbf{y}_i\in\{0,1\}^{11}\setminus\{\mathbf{0}\}$, y estimaría cuántas víctimas no aparecen en ninguna lista. Ese analista está construido desde la lista, porque las notas se buscaron a partir de ella; un analista real tendría además que enlazar las notas entre sí.
+
+\paragraph{Con qué se compara.} La comparación es con 64, el número de víctimas de la lista sin nota localizada cuando las celdas sin observar se cuentan como cero, que es como el analista las trataría: para una víctima que ninguna nota registró, no sabría la fecha y no sabría qué medios tenían archivo. Ese 64 no es una verdad sin error: lo produce el mismo instrumento que se describe en la \verA{sec:datos}, y su rango por las celdas sin observar va de 28 a 64. Lo que el ejercicio mide es cuánto se aleja cada estimador del conteo del protocolo.
+
+\subsection{Estimadores}
+
+\begin{table}[ht]
+\centering
+\caption{Víctimas sin nota estimadas desde las 354 víctimas con nota, con las celdas sin observar como cero (conteo del protocolo: 64; rango por lo no observado: 28 a 64), con intervalo del 95\,\%.}\label{s:tab:estimadores}
+\small
+\begin{tabular}{lrr}
+\toprule
+Método & Estimación (intervalo del 95\,\%) & Diferencia con 64 \\
+\midrule
+Sin heterogeneidad ($M_0$) & 12,0 (4,9 a 19,7) & $-$52,0 \\
+Efecto por medio ($M_t$) & 6,1 (1,2 a 11,4) & $-$57,9 \\
+Clases latentes, dos clases & 17 (8 a 29) & $-$47 \\
+Cota inferior de Chao & 52,3 (30,7 a 89,2) & $-$11,7 \\
+Cobertura de muestra & 68,5 (44,6 a 94,8) & $+$4,5 \\
+$M_{th}$ de Darroch & 66,5 (41,2 a 96,9) & $+$2,5 \\
+$M_{th}$ de Darroch con pares (BIC) & 70,3 (43,6 a 102,6) & $+$6,3 \\
+Rasch con efecto normal & 96,3 (58,2 a 159,6) & $+$32,3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La cota de \citet{chao1987} es $\hat f_0=\frac{t-1}{t}\frac{f_1^2}{2f_2}$, con $f_1$ y $f_2$ las víctimas capturadas por exactamente uno y dos medios y $t=11$. El modelo de \citet{darroch1993} es un log-lineal de cuasi simetría sobre la tabla de $2^{11}$ historias de captura, con un término cuadrático en el número de capturas que aproxima una heterogeneidad normal. El Rasch con efecto normal se ajusta por verosimilitud truncada en cero con cuadratura de Gauss y Hermite de 40 nodos; su desviación estimada de la propensión es 1,57. Las clases latentes con dos clases dan 17 o 18 según la implementación, y con tres clases, 66,3: la cifra depende del número de clases.
+
+Sin heterogeneidad se recupera menos de la cuarta parte. Las formas que más peso dan a la cola baja de la propensión sobrestiman. Entre los dos extremos quedan la cota de Chao, la cobertura de muestra y Darroch. Admitir heterogeneidad no basta: importa su forma.
+
+\paragraph{Dependencia aparente.} La razón de odds de cada par de medios, en los pares cuyas casillas tienen al menos cinco víctimas, tiene en bruto una mediana de 3,5: los medios parecen depender unos de otros. Dado el modelo de Rasch (ajustado como log-lineal de cuasi simetría) la mediana es 0,99, es decir, se acerca a uno, el valor sin asociación. Es compatible con que la dependencia aparente sea heterogeneidad de las víctimas y no copia.
+
+\subsection{Cuántas listas hacen falta}
+
+Los estimadores se repitieron en subconjuntos de $k$ medios. Con pocas listas todos subestiman. El mejor log-lineal por AIC se acerca al conteo hacia las ocho a diez listas (mediana del cociente entre lo estimado y el conteo de 0,94 con ocho y 1,02 con diez); cerca de once, los subconjuntos comparten casi todos sus medios y no son réplicas independientes, así que esa convergencia dice poco por sí sola. La cota de Chao sigue por debajo (0,77 con diez) y las clases latentes no mejoran con más listas.
+
+\subsection{Réplica con ocho medios de 2022 a 2025}
+
+El ejercicio se repitió en un marco de ocho medios con archivo en los cuatro años: 877 víctimas de 2022 a 2025, de las que 332 no tienen nota en esos ocho medios. La réplica comparte 2024 y 2025 con el núcleo, así que no es una muestra independiente. El catálogo de La Silla Vacía de 2022 y de buena parte de 2023 está casi vacío (\verS{s:serie}), y sus 410 celdas anteriores a octubre de 2023 (231 de 2022 y 179 de 2023, dos de ellas con nota) se tratan como sin observar; el núcleo de 2024 y 2025 no tiene ninguna celda afectada. Sin tres de los medios más abiertos, entre el 29\,\% y el 48\,\% de las víctimas de cada año no tiene nota.
+
+\begin{table}[ht]
+\centering
+\caption{Marco de ocho medios: víctimas, víctimas sin nota (celdas sin observar como cero) y cota inferior (víctimas sin nota con los ocho medios observados), por año.}\label{s:tab:replica}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Año & Víctimas & Sin nota & Cota inferior \\
+\midrule
+2022 & 231 & 81 & 0 \\
+2023 & 228 & 111 & 10 \\
+2024 & 196 & 75 & 67 \\
+2025 & 222 & 65 & 60 \\
+Cuatro años & 877 & 332 & 137 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Lo que se repite es lo cualitativo: sin heterogeneidad y con clases latentes se subestima siempre y mucho; el Rasch con efecto normal sobrestima; la familia de Darroch es la más cercana. Lo que no se repite es la precisión: para los cuatro años, Darroch estima 310 frente a 332 y la cota de Chao 222. En 2022 ninguna víctima tiene los ocho medios observados, de modo que allí no hay extremo inferior útil.
+
+\subsection{Cuando la lista se arma en parte con prensa}
+
+Para ver qué cambia porque la lista use la revisión de prensa, se simuló un universo de 500 víctimas con la heterogeneidad del Rasch ajustado al núcleo y la apertura observada de cada medio. Cada víctima entra a la lista por una vía independiente de la prensa, con probabilidad $q$, o por la revisión de prensa, con probabilidad $r$ si algún medio la cubrió. Es un análisis de sensibilidad con escenarios declarados, no una medición. Como el universo se genera con el Rasch normal, ese estimador es consistente por construcción, y la comparación entre estimadores que da la tabla depende de ese supuesto.
+
+\begin{table}[ht]
+\centering
+\caption{Universo simulado: medianas sobre las réplicas de la proporción sin nota en el universo y en la lista, y cociente entre lo estimado y el conteo de la lista o del universo.}\label{s:tab:mundo2}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{Sin nota (\%)} & \multicolumn{2}{c}{Darroch} & \multicolumn{2}{c}{Rasch normal} \\
+Escenario & Universo & Lista & Lista & Universo & Lista & Universo \\
+\midrule
+A ($q=0{,}9$; $r=0$) & 15,8 & 16,1 & 0,75 & 0,76 & 1,03 & 1,04 \\
+B ($q=0{,}6$; $r=0{,}6$) & 16,2 & 11,9 & 0,99 & 0,72 & 1,32 & 0,97 \\
+C ($q=0{,}3$; $r=0{,}9$) & 15,9 & 5,8 & 2,41 & 0,74 & 3,45 & 1,03 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Cuando la lista depende de la prensa, la proporción de listadas sin nota cae por debajo de la del universo (de 15,9\,\% a 5,8\,\% en el escenario C). Los estimadores siguen apuntando al universo, y por eso sobrestiman las víctimas sin nota de la lista. El patrón de los datos reales, con el Rasch normal por encima del conteo de la lista y Darroch cerca de él, se parece al del escenario B, si el Rasch normal fuera el modelo verdadero. Eso no mide cuánto pesa la prensa en la lista; muestra que una lista armada en parte con prensa basta para producir ese patrón, y que es de esperar que la proporción sin nota entre las víctimas listadas subestime la del universo de asesinatos.

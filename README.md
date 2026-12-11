@@ -4,8 +4,14 @@ Repositorio de trabajo de un estudio sobre la cobertura en prensa digital colomb
 sociales y firmantes de paz registrados por Indepaz. Cada víctima se une a cada medio que publicó al menos una nota
 sobre su muerte; la red bipartita víctima por medio, con las celdas que el archivo del medio no cubre marcadas como
 sin observar, es el objeto del análisis. El núcleo son 2024 y 2025 con once medios nacionales: 418 víctimas, 398
-hechos, 4 598 celdas; 64 víctimas (15,3 %) sin nota localizada, 28 (6,7 %) si solo se cuentan las que tienen los
-once medios observados.
+hechos, 4 598 celdas; 64 víctimas (15,3 %) sin nota localizada, 28 (6,7 % de las 418) si solo se cuentan
+las que, además, tienen sus once celdas observadas (cota inferior; hay 217 víctimas con las once observadas). Con un
+marco ampliado (los ocho regionales de la base, dos catálogos externos de prensa y mapas de medios locales) quedan 38
+(9,1 %), con otro estimando. En la red, frente a un nulo que conserva los grados de víctimas y medios y las celdas sin
+observar (20 000 redes, familia de 25 contrastes corregida), por encima de los grados solo quedan el hecho y la región:
+las víctimas de un mismo hecho y de una misma región comparten medios más de lo esperado, y los dos diarios regionales
+del marco cubren su región: 44 de sus 156 aristas (28,2 %) van a víctimas de su región frente a 13,4 % en el nulo
+(máscara simétrica de El Heraldo). Anidamiento, asortatividad y modularidad son los que dictan los grados.
 
 El repositorio tiene tres partes separadas:
 
@@ -13,10 +19,30 @@ El repositorio tiene tres partes separadas:
   candidatas, cuerpos y lectura, adjudicación y cierre, base), con un `LEEME.md` por etapa.
 - `datos/`: la base ampliada completa (`datos/base/`, con `MANIFIESTO.json` de huellas SHA-256) y las covariables
   de municipio (`datos/territorio/`).
-- `analisis/`: el código de los cálculos, que lee solo `datos/` y escribe en `resultados/`.
+- `analisis/`: el código de los cálculos, que lee solo `datos/` y escribe en `resultados/`; en
+  `analisis/ronda_2026-12-11/`, los guiones, tablas de agregados y figuras de los estudios complementarios del 11 de
+  diciembre de 2026 (con un `LEEME.md` por estudio; la mayoría requiere la base de trabajo y no se repite desde aquí).
+- `articulo/` y `video/`: el texto del estudio y el video, con sus fuentes.
 
 `METODO.md` describe el procedimiento y el instrumento de lectura; `DATOS.md`, qué datos van y cuáles no;
 `docs/INSUMOS_Y_PROCEDIMIENTO.md`, el detalle de fuentes, permisos y conteos.
+
+## Documentación detallada
+
+Para responder cualquier «¿y esto cómo se hizo?» sin haber visto el proceso, empezar por
+[`docs/INDICE.md`](docs/INDICE.md), que dice qué leer según la pregunta:
+
+| Documento | Responde |
+|---|---|
+| [`docs/PREGUNTAS_Y_RESPUESTAS.md`](docs/PREGUNTAS_Y_RESPUESTAS.md) | Más de cien preguntas con respuesta corta, cifra y enlace a la comprobación |
+| [`docs/COMO_SE_HIZO_LA_BASE.md`](docs/COMO_SE_HIZO_LA_BASE.md) | El recorrido etapa por etapa de la lista a la matriz, con diagrama de conteos |
+| [`docs/CONSULTAS.md`](docs/CONSULTAS.md) | Cada consulta de red tal como se lanzó: catálogos por medio, reglas de candidatura, catálogos externos, cortesía de red |
+| [`docs/INSTRUMENTO_DE_LECTURA.md`](docs/INSTRUMENTO_DE_LECTURA.md) | Los lectores automáticos, sus instrucciones, los códigos, la adjudicación y el kappa |
+| [`docs/DICCIONARIO_DE_DATOS.md`](docs/DICCIONARIO_DE_DATOS.md) | Cada archivo y columna de `datos/`, y los estados de celda |
+| [`docs/DECISIONES.md`](docs/DECISIONES.md) | Cada decisión de diseño con sus alternativas y su sensibilidad |
+| [`docs/LIMITES_Y_VALIDEZ.md`](docs/LIMITES_Y_VALIDEZ.md) | Lo que la base no puede decir y la validación que hubo |
+| [`docs/GLOSARIO.md`](docs/GLOSARIO.md) | Los términos del estudio |
+| [`docs/ronda_2026-12-11/`](docs/ronda_2026-12-11/) | Estudios complementarios del 11 de diciembre de 2026: masacres, grupos armados, revisión de los ceros, serie de tiempo, reanálisis de la red, marco ampliado, diseño de la lectura humana y bibliografía |
 
 ## Cómo correrlo
 
@@ -30,6 +56,20 @@ python correr_calculos.py ancla red      # solo esas etapas
 python correr_calculos.py --listar       # etapas y guiones
 python auditar.py --nombres <lista>      # revisión del contenido antes de compartir (la lista no está aquí)
 ```
+
+**Antes de repetir.** (1) Trabaje en una copia: `correr_calculos.py` sobrescribe `resultados/`, que es la única
+referencia distribuida de las cifras que no son ancla. (2) Para una réplica real borre antes las cachés: varios guiones
+leen el ajuste guardado si existe y no reestiman (`resultados/cache/`, `resultados/modelos/cache/`,
+`resultados/bloques/cache/`, `resultados/sensibilidad/*.rds`; en particular `02_sbm.R`, `04_ergm.R`, `05_bayes.R`,
+`05b_bayes_hecho.R` y `funciones.R` con `datos.rds`). Las etapas dependen unas de otras: `modelos` lee el nulo que
+guarda `red`, y `bloques` y `sensibilidad` leen los ajustes de `modelos`; córralas en el orden `ancla red modelos
+sensibilidad bloques`. El mando no tiene opción para limpiar cachés, y la corrida de `resultados/COMPROBACION.md` partió
+de cachés previas en algunas etapas. Una réplica independiente desde cachés vacías dio salidas
+idénticas en las etapas `ancla` y `red` y en nueve tareas rápidas de modelos, sensibilidad y bloques; las tareas
+largas (M0 a M4, ERGM, bayesianos) solo se comprobaron en la corrida de `resultados/COMPROBACION.md`. (3) Además de
+los paquetes de `entorno/paquetes_R.txt`, la etapa de bloques usa `mclust` y `blockmodels`. (4) Los fragmentos de
+código de `docs/` se corren desde la raíz del repositorio. (5) `datos/territorio/covariables_municipio.csv` no está en
+el manifiesto ni la verifica `comprobar.py`.
 
 `correr_calculos.py` corre a lo sumo seis procesos a la vez, escribe la salida de cada guion en
 `resultados/<etapa>_<guion>.txt` y el tiempo en `resultados/tiempos.csv`. Si `Rscript` no está en la ruta por
@@ -68,9 +108,11 @@ herramientas/           prensa_web.py (librería de descarga con sus reglas), ma
 insumos/                01 a 06, el código que construye la base, y robots.txt guardados
 datos/base/             base ampliada v12 con MANIFIESTO.json
 datos/territorio/       covariables de municipio
-analisis/               rutas.py y rutas.R, cifras_ancla.py, red/, modelos/, sensibilidad/, bloques/, texto/
+analisis/               rutas.py y rutas.R, cifras_ancla.py, red/, modelos/, sensibilidad/, bloques/, texto/,
+                        ronda_2026-12-11/ (estudios complementarios)
+articulo/, video/       texto del estudio y video, con sus fuentes
 resultados/             lo que escriben los cálculos y COMPROBACION.md
-docs/                   procedimiento de insumos y libro de códigos
+docs/                   procedimiento de insumos, libro de códigos y documentación detallada (empezar por INDICE.md)
 ```
 
 ## Licencia

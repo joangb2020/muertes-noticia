@@ -1,0 +1,37 @@
+grupo_a,grupo_b,departamentos_compartidos,jaccard
+Clan del Golfo,ELN,18,0.75
+ELN,EMC,13,0.565
+Clan del Golfo,EMC,11,0.44
+ELN,Segunda Marquetalia y CNEB,10,0.435
+Clan del Golfo,Segunda Marquetalia y CNEB,9,0.375
+EMC,Segunda Marquetalia y CNEB,8,0.421
+EMBF,EMC,5,0.312
+ELN,EMBF,5,0.227
+ACSN,Clan del Golfo,4,0.19
+Clan del Golfo,EMBF,3,0.125
+Clan del Golfo,EPL o Pelusos,3,0.143
+ELN,EPL o Pelusos,3,0.143
+EMBF,EPL o Pelusos,2,0.286
+ACSN,ELN,2,0.087
+ELN,Tren de Aragua,2,0.095
+Clan del Golfo,Tren de Aragua,2,0.095
+EPL o Pelusos,Tren de Aragua,2,0.667
+EMBF,Segunda Marquetalia y CNEB,2,0.125
+EMC,EPL o Pelusos,2,0.125
+ACSN,Segunda Marquetalia y CNEB,1,0.067
+ELN,Shottas y Espartanos,1,0.048
+ELN,Pepes y Costeños,1,0.048
+ELN,Los Caparros,1,0.048
+Clan del Golfo,Shottas y Espartanos,1,0.048
+Clan del Golfo,Pepes y Costeños,1,0.048
+Clan del Golfo,Los Caparros,1,0.048
+EMBF,Tren de Aragua,1,0.143
+EMBF,Los Caparros,1,0.167
+EMC,Los Caparros,1,0.067
+EMC,Shottas y Espartanos,1,0.067
+EPL o Pelusos,Los Caparros,1,0.333
+EMC,Tren de Aragua,1,0.062
+EPL o Pelusos,Segunda Marquetalia y CNEB,1,0.071
+Pepes y Costeños,Segunda Marquetalia y CNEB,1,0.083
+Segunda Marquetalia y CNEB,Shottas y Espartanos,1,0.083
+Segunda Marquetalia y CNEB,Tren de Aragua,1,0.077

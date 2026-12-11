@@ -1,0 +1,52 @@
+\documentclass[11pt]{article}
+\input{preambulo}
+\usepackage{tocloft}
+\setlength{\cftsecnumwidth}{2em}
+\setlength{\cftsubsecindent}{2em}
+\setlength{\cftsubsecnumwidth}{2.8em}
+% Un solo documento: las referencias cruzadas entre artículo y suplemento son internas.
+\newcommand{\verS}[1]{Sección~\ref{#1}}
+\newcommand{\refS}[1]{\ref{#1}}
+\newcommand{\verA}[1]{Sección~\ref{#1}}
+\newcommand{\refA}[1]{\ref{#1}}
+
+\begin{document}
+\begin{titlepage}
+\centering
+\vspace*{3cm}
+{\Huge ¿Qué muertes son noticia?\par}
+\vspace{1em}
+{\Large Cobertura localizada de una lista de víctimas en la prensa digital: una red víctima por medio con estados de celda explícitos, Colombia 2024 y 2025\par}
+\vspace{1.2em}
+{\large Informe completo: artículo y material suplementario\par}
+\vspace{2.5em}
+{\large Profesor: Juan Camilo Sosa, PhD\par}
+\vfill
+{\large Joan Gabriel Bofill Barrera, MSc\par}
+\vspace{0.4em}
+{Maestría en Ciencias - Estadística, Universidad Nacional de Colombia\par}
+\vspace{0.4em}
+{Diciembre de 2026\par}
+\vspace{1.5cm}
+\end{titlepage}
+\input{A/a0_resumen}
+\clearpage
+\tableofcontents
+\clearpage
+
+\part{Artículo}
+\input{A/a1_introduccion}
+\input{A/a2_datos}
+\input{A/a3_estimando}
+\input{A/a4_cifra}
+\input{A/a5_red}
+\input{A/a6_modelos}
+\input{A/a7_discusion}
+\input{A/a8_conclusiones}
+\input{A/a9_declaraciones}
+
+\part{Material suplementario}
+\input{S/cuerpo_suplemento}
+
+\bibliography{referencias_verificadas}
+\end{document}

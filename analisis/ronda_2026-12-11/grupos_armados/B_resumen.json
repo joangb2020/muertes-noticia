@@ -1,0 +1,93 @@
+{
+ "descripcion": "Piloto B: presencia registrada por UCDP GED 26.1 (eventos con actor) y cruce con la red de victimas por medios.",
+ "ventana_principal": "365 dias previos al hecho, sin los 7 previos ni el dia del hecho, en el municipio de la victima",
+ "eventos_ged_colombia_2022_2025": 1649,
+ "eventos_con_actor_no_estatal": 1601,
+ "victimas": 418,
+ "grupos_presentes_principal": {
+  "0": 171,
+  "1": 142,
+  "2": 79,
+  "3": 19,
+  "4": 7
+ },
+ "victimas_con_algun_grupo_principal": 247,
+ "victimas_con_algun_grupo_simetrica": 296,
+ "victimas_con_algun_grupo_departamento": 398,
+ "spearman_grupos_medios": {
+  "rho": 0.008,
+  "p": 0.878
+ },
+ "acuerdo": {
+  "grupos_prensa frente a g_principal": {
+   "victimas": 149,
+   "coincide_al_menos_uno": 0.919,
+   "grupos_de_prensa_presentes_segun_ucdp": 0.641,
+   "nulo_permutando_dentro_del_departamento_media": 0.905,
+   "nulo_ic95": [
+    0.879,
+    0.933
+   ],
+   "p_perm": 0.2284
+  },
+  "grupos_prensa frente a g_simetrica": {
+   "victimas": 173,
+   "coincide_al_menos_uno": 0.931,
+   "grupos_de_prensa_presentes_segun_ucdp": 0.684,
+   "nulo_permutando_dentro_del_departamento_media": 0.911,
+   "nulo_ic95": [
+    0.89,
+    0.936
+   ],
+   "p_perm": 0.1
+  },
+  "grupos_prensa_senal frente a g_principal": {
+   "victimas": 70,
+   "coincide_al_menos_uno": 0.871,
+   "grupos_de_prensa_presentes_segun_ucdp": 0.691,
+   "nulo_permutando_dentro_del_departamento_media": 0.818,
+   "nulo_ic95": [
+    0.771,
+    0.857
+   ],
+   "p_perm": 0.02
+  },
+  "grupos_prensa_senal frente a g_simetrica": {
+   "victimas": 82,
+   "coincide_al_menos_uno": 0.866,
+   "grupos_de_prensa_presentes_segun_ucdp": 0.764,
+   "nulo_permutando_dentro_del_departamento_media": 0.845,
+   "nulo_ic95": [
+    0.817,
+    0.878
+   ],
+   "p_perm": 0.2134
+  },
+  "grupos_prensa frente a g_departamento (nulo dentro de la region)": {
+   "victimas": 207,
+   "coincide_al_menos_uno": 0.971,
+   "grupos_de_prensa_presentes_segun_ucdp": 0.821,
+   "nulo_permutando_dentro_del_departamento_media": 0.948,
+   "nulo_ic95": [
+    0.937,
+    0.961
+   ],
+   "p_perm": 0.004
+  }
+ },
+ "red": {
+  "aristas_prensa": 87,
+  "aristas_ucdp": 64,
+  "comunes": 55,
+  "jaccard": 0.573,
+  "jaccard_nulo_media": 0.347,
+  "jaccard_nulo_ic95": [
+   0.296,
+   0.406
+  ],
+  "p_jaccard": 0.0005,
+  "spearman_grado_grupos": 0.958,
+  "spearman_grado_departamentos": 0.47,
+  "p_spearman_departamentos": 0.01
+ }
+}

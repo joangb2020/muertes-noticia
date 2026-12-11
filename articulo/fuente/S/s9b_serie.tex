@@ -1,0 +1,23 @@
+\section{La red como serie de tiempo, 2022 a 2026}\label{s:serie}
+
+\subsection{Qué periodo se puede comparar}
+
+La red no se puede leer como serie con los once medios del núcleo, porque cuáles se observan cambia con el tiempo. Caracol Radio no tiene mapa del sitio útil antes del tercer trimestre de 2022, Infobae antes de 2023 y El Heraldo antes de septiembre de 2024. El catálogo de La Silla Vacía de 2022 tiene una sola dirección, y en septiembre de 2023 el sitio reescribió casi todo su archivo: sus celdas anteriores a octubre de 2023 son celdas sin observar, no ceros sin candidatas. En El Espectador y Cambio la fracción de candidatas leídas solo por titular, por notas de pago, cambia de un año a otro, y con ella su tasa de nota. Con todos los medios, la proporción de víctimas sin nota localizada parece caer de 30,7\,\% en 2022 a 14,8\,\% en 2024, pero esa caída es la entrada de medios al marco: la fracción de celdas observadas sube de 0,63 a 0,91 en esos años.
+
+Por eso se definen dos paneles con observación estable. El panel largo son cinco medios (Blu Radio, Colombia Informa, Las2orillas, Vanguardia y Verdad Abierta) con el 75\,\% o más de celdas observadas en cada trimestre y el cuerpo de las notas legible en todos los años, de enero de 2022 a septiembre de 2026 (1\,008 víctimas). El panel ancho añade Caracol Radio, Infobae y La Silla Vacía, de octubre de 2023 a septiembre de 2026 (598 víctimas). El panel largo capta poco: tres de sus cinco medios tienen nota en menos del 7\,\% de sus celdas.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{F8_2_serie_principal.pdf}
+\caption{Arriba: víctimas de la lista sin nota localizada bajo el protocolo por trimestre del hecho, en el panel largo (cinco medios), el panel ancho (ocho medios) y el marco completo, que no es comparable entre trimestres. Abajo: densidad sobre celdas observadas. Bandas del 95\,\%: Wilson para la proporción; remuestreo de víctimas para la densidad. La lista llega al 2 de octubre de 2026.}\label{s:fig:serie}
+\end{figure}
+
+\subsection{Lo que muestra la serie}
+
+Un modelo binomial por celda, con efectos fijos de medio, rol, región y hecho con varias víctimas y errores agrupados por hecho, da en el panel largo una razón de odds anual de nota de 0,99 (0,91 a 1,08): de 2022 a 2026 la cobertura de esos cinco medios no sube ni baja, y cerca de la mitad de las víctimas de cada año (entre 45\,\% y 54\,\%) no tiene nota localizada en ellos. Hay un episodio: un valle en el primer semestre de 2023 y un pico entre el último trimestre de 2023 y mediados de 2024, que mueve sobre todo Vanguardia; después la serie vuelve a sus niveles de 2022. En el panel ancho la cobertura baja (razón de odds anual 0,82, de 0,71 a 0,94), pero tres años que empiezan en el pico no separan esa baja del episodio. La primera nota llega, en la mediana de las víctimas con nota, al día siguiente del hecho en todos los años, y ese retraso no cambió entre 2022 y 2026.
+
+La forma de la red se repite en cada semestre: frente al nulo de márgenes fijos por ventana, el anidamiento es el que dictan los grados en las dieciséis ventanas, la red es disasortativa en todas y la parte de las notas de Vanguardia que llega a víctimas del Nororiente está por encima del nulo en las dieciséis (en diez de diez ventanas del panel largo; prueba de signos, $p=0{,}002$).
+
+\subsection{Límites}
+
+La serie es la cobertura en cinco u ocho medios, no la del país. El final depende del calendario de la lista: si Indepaz registra más tarde los casos de los que la prensa no habla, los últimos meses tienen de menos a esas víctimas. 2026 está incompleto y trae solo 12 firmantes. Los valores $p$ de esta sección no se corrigen por multiplicidad; lo que se repite entre paneles y sensibilidades es la ausencia de tendencia en el panel largo, el episodio de 2023 y 2024, el retraso estable y la cercanía regional.

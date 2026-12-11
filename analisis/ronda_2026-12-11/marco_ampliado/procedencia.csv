@@ -1,0 +1,36 @@
+grupo,total_grupo,dimension,valor,victimas
+ganan nota (de las 64),26,tipo_principal,regional,11
+ganan nota (de las 64),26,tipo_principal,nacional fuera del marco,8
+ganan nota (de las 64),26,tipo_principal,local pequeño,6
+ganan nota (de las 64),26,tipo_principal,dentro del marco,<5
+ganan nota (de las 64),26,solo_local,0.0,20
+ganan nota (de las 64),26,solo_local,1.0,6
+ganan nota (de las 64),26,catalogos,GDELT,9
+ganan nota (de las 64),26,catalogos,GDELT | mapa del sitio (base),<5
+ganan nota (de las 64),26,catalogos,mediacloud,<5
+ganan nota (de las 64),26,catalogos,mapa del sitio (base),<5
+ganan nota (de las 64),26,catalogos,GDELT | mediacloud,<5
+ganan nota (de las 64),26,catalogos,mapa del sitio (base) | mediacloud,<5
+ganan nota (de las 64),26,catalogos,GDELT | mapa del sitio (base) | mediacloud,<5
+ganan nota (de las 64),26,catalogos,mapa del sitio local,<5
+ganan nota (de las 64),26,algun_1_con_cuerpo,1.0,21
+ganan nota (de las 64),26,algun_1_con_cuerpo,0.0,5
+ganan nota (de las 64),26,rol,Líder,24
+ganan nota (de las 64),26,rol,Firmante,<5
+ganan nota (de las 64),26,anio,2025,16
+ganan nota (de las 64),26,anio,2024,10
+ganan nota (de las 64),26,tipo_principal x fuentes,dentro del marco x lectura GDELT (10 dic),<5
+ganan nota (de las 64),26,tipo_principal x fuentes,local pequeño x capa regional de la base,<5
+ganan nota (de las 64),26,tipo_principal x fuentes,local pequeño x capa regional de la base | lectura Media Cloud (11 dic),<5
+ganan nota (de las 64),26,tipo_principal x fuentes,local pequeño x este estudio,<5
+ganan nota (de las 64),26,tipo_principal x fuentes,local pequeño x lectura Media Cloud (11 dic),<5
+ganan nota (de las 64),26,tipo_principal x fuentes,nacional fuera del marco x capa regional de la base | lectura GDELT (10 dic),<5
+ganan nota (de las 64),26,tipo_principal x fuentes,nacional fuera del marco x capa regional de la base | lectura GDELT (10 dic) | lectura Media Cloud (11 dic),<5
+ganan nota (de las 64),26,tipo_principal x fuentes,nacional fuera del marco x lectura GDELT (10 dic),5
+ganan nota (de las 64),26,tipo_principal x fuentes,regional x capa regional de la base,<5
+ganan nota (de las 64),26,tipo_principal x fuentes,regional x capa regional de la base | este estudio | lectura GDELT (10 dic),<5
+ganan nota (de las 64),26,tipo_principal x fuentes,regional x capa regional de la base | lectura GDELT (10 dic),<5
+ganan nota (de las 64),26,tipo_principal x fuentes,regional x este estudio,<5
+ganan nota (de las 64),26,tipo_principal x fuentes,regional x lectura GDELT (10 dic),<5
+ganan nota (de las 64),26,tipo_principal x fuentes,regional x lectura GDELT (10 dic) | lectura Media Cloud (11 dic),<5
+ganan nota (de las 64),26,tipo_principal x fuentes,regional x lectura Media Cloud (11 dic),<5

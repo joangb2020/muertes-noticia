@@ -1,0 +1,15 @@
+tipo,detalle,motivo,pares
+candidata y leída,1,cuerpo,28
+candidata saturada o no leída,P2,,5
+no candidata,sin_municipio;violencia;sin_colectivo;sin_departamento,,21
+candidata y leída,0,muerte_sin_marca_colectiva_lejos,3
+no candidata,sin_municipio;violencia;sin_colectivo;departamento,,9
+no candidata,sin_url_en_corpus,,1
+candidata y leída,M,recuento,5
+candidata y leída,X,dos_masacres_mismo_municipio,2
+no candidata,sin_municipio;sin_violencia;colectivo;departamento,,1
+no candidata,municipio;violencia;colectivo;departamento,,1
+no candidata,sin_municipio;violencia;colectivo;departamento,,2
+candidata y leída,X,muerte_sin_marca_colectiva,1
+candidata y leída,X,colectivo_sin_municipio,1
+no candidata,sin_municipio;violencia;colectivo;sin_departamento,,1
