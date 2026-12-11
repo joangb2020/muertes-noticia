@@ -1,0 +1,87 @@
+Starting maximum pseudolikelihood estimation (MPLE):
+Obtaining the responsible dyads.
+Evaluating the predictor and response matrix.
+Maximizing the pseudolikelihood.
+Finished MPLE.
+Starting Monte Carlo maximum likelihood estimation (MCMLE):
+Iteration 1 of at most 40:
+Sampling ■■■■■■■■■■■■■■                    43% |  ETA:  2s
+1 2 3 4 5 6 7 8 9 10 11 Optimizing with step length 0.6483.
+The log-likelihood improved by 1.2593.
+Estimating equations are not within tolerance region.
+Iteration 2 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.4918.
+Estimating equations are not within tolerance region.
+Iteration 3 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.1741.
+Estimating equations are not within tolerance region.
+Iteration 4 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.2688.
+Estimating equations are not within tolerance region.
+Iteration 5 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 12 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.2307.
+Estimating equations are not within tolerance region.
+Estimating equations did not move closer to tolerance region more than 1 time(s) in 4 steps; increasing sample size.
+Iteration 6 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.2434.
+Estimating equations are not within tolerance region.
+Iteration 7 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.1050.
+Estimating equations are not within tolerance region.
+Iteration 8 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 12 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.0705.
+Convergence test p-value: 0.9999. Not converged with 99% confidence; increasing sample size.
+Iteration 9 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.1268.
+Estimating equations are not within tolerance region.
+Iteration 10 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.1499.
+Estimating equations are not within tolerance region.
+Estimating equations did not move closer to tolerance region more than 1 time(s) in 4 steps; increasing sample size.
+Iteration 11 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.1494.
+Estimating equations are not within tolerance region.
+Iteration 12 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.1095.
+Estimating equations are not within tolerance region.
+Iteration 13 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.0604.
+Convergence test p-value: 0.9959. Not converged with 99% confidence; increasing sample size.
+Iteration 14 of at most 40:
+1 2 3 4 5 6 7 8 9 10 11 12 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.0831.
+Convergence test p-value: 0.9999. Not converged with 99% confidence; increasing sample size.
+Iteration 15 of at most 40:
+Sampling ■■■■■■■■■■■■■■                    43% |  ETA:  2s
+1 2 3 4 5 6 7 8 9 10 11 Optimizing with step length 1.0000.
+The log-likelihood improved by 0.0346.
+Convergence test p-value: 0.0005. Converged with 99% confidence.
+Finished MCMLE.
+Evaluating log-likelihood at the estimate. Fitting the dyad-independent submodel...
+Bridging between the dyad-independent submodel and the full model...
+Setting up bridge sampling...
+Using 16 bridges: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 .
+Bridging finished.
+
+This model was fit using MCMC.  To examine model diagnostics and check
+for degeneracy, use the mcmc.diagnostics() function.
+     decaimiento segundos_ajuste      AIC      BIC coef_gwb1degree
+2.5%           2             210 3390.855 3512.005       -5.845431
+     ee_gwb1degree coef_colectivo ee_colectivo  coef_rural   ee_rural
+2.5%     0.2749643      0.4592341   0.09626399 -0.09741113 0.05311014
+       coef_pdet    ee_pdet sin_nota_sim sin_nota_q025 sin_nota_q975 sin_nota_p
+2.5% -0.01176716 0.05021266        77.33         62.95            92  0.1393035
+     seis_sim    seis_p nodf_proy_sim nodf_proy_p suma_z2_sim suma_z2_p
+2.5%    39.03 0.5771144      58.17157    0.358209    744.6958 0.1691542

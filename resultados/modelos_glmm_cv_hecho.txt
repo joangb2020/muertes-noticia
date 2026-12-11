@@ -1,0 +1,36 @@
+Aviso:
+the 'findbars' function has moved to the reformulas package. Please update your imports, or ask an upstream package maintainer to do so. 
+            M0      M1      M2      M3      M4
+AIC     4862.7  3793.6  3396.8  3381.2  3362.1
+BIC     4869.1  3863.7  3473.3  3502.4  3489.7
+logLik -2430.3 -1885.8 -1686.4 -1671.6 -1661.1
+k          1.0    11.0    12.0    19.0    20.0
+          sin_nota         seis_o_mas        sd_victimas          sd_medios 
+        64.0000000         43.0000000          2.0546181         83.3163740 
+              nodf            suma_z2     pares_extremos coincidencia_hecho 
+        40.6861129        898.0758444         34.0000000          0.9767442 
+         nodf_proy       suma_z2_proy      pares_z2_proy 
+        56.7377915        106.7685965          8.0000000 
+M0 listo
+M1 listo
+M2 listo
+M3 listo
+M4 listo
+Aviso:
+the 'nobars' function has moved to the reformulas package. Please update your imports, or ask an upstream package maintainer to do so. 
+pliegue 1 
+pliegue 2 
+pliegue 3 
+pliegue 4 
+pliegue 5 
+pliegue 6 
+pliegue 7 
+pliegue 8 
+pliegue 9 
+pliegue 10 
+    Brier Log-loss AUC-ROC AUC-PR
+M0 0.1866   0.5605  0.4417 0.2360
+M1 0.1464   0.4394  0.7961 0.4865
+M2 0.1483   0.4495  0.7963 0.4869
+M3 0.1495   0.4540  0.8049 0.5127
+M4 0.1490   0.4524  0.8055 0.5124

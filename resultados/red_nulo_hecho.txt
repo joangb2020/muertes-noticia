@@ -1,0 +1,7 @@
+nodo hecho  dim 11 398  unos 1000  NA 218 
+tiempo 1.491271 mins 
+NODF total                       obs 56.3816  nulo 56.9905 (eeMC 0.0065, de 0.2927)  p bilateral 0.058  p menor 0.029  p mayor 0.972
+NODF entre medios (filas)        obs 72.4131  nulo 66.2209 (eeMC 0.0885, de 3.9559)  p bilateral 0.010  p menor 0.996  p mayor 0.005
+NODF entre victimas (columnas)   obs 56.3658  nulo 56.9814 (eeMC 0.0065, de 0.2925)  p bilateral 0.055  p menor 0.027  p mayor 0.973
+asortatividad                    obs -0.2847  nulo -0.3009 (eeMC 0.0003, de 0.0124)  p bilateral 0.194  p menor 0.904  p mayor 0.097
+solo alternativos                obs 7.0000  nulo 2.5320 (eeMC 0.0337, de 1.5057)  p bilateral 0.018  p menor 0.998  p mayor 0.009

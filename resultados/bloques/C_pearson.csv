@@ -1,0 +1,5 @@
+"modelo","chi2_pearson","n_celdas","gl_fijos","razon_gl_fijos","gl_todos","razon_gl_todos","reduccion_pct_frente_a_M1"
+"M1 efecto de medio",4343,4343,4332,1.003,4332,1.003,0
+"M2 sociabilidad (plug-in de los efectos predichos)",2669.6,4343,4331,0.616,3914,0.682,38.5
+"M6 latente d = 1",2143.9,4343,4320,0.496,3484,0.615,50.6
+"M6 latente d = 2",1363.2,4343,4309,0.316,3055,0.446,68.6

@@ -1,0 +1,16 @@
+victimas: 418
+lideres: 348
+firmantes: 70
+hechos: 398
+medios: 11
+celdas: 4598
+celdas_con_nota: 1075
+celdas_en_cero: 3268
+celdas_sin_observar: 255
+sin_nota: 64
+pct_sin_nota: 15.3
+cota_inferior: 28
+pct_cota_inferior: 6.7
+un_solo_medio: 91
+seis_o_mas: 43
+celdas_fuera_de_victimas: 0

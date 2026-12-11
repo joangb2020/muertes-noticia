@@ -1,0 +1,36 @@
+             Estimate Std. Error    z value   Pr(>|z|)
+pdet      -0.19054016  0.1872573 -1.0175314 0.30890070
+rural     -0.33210730  0.1896372 -1.7512769 0.07989822
+firmante   0.06395391  0.2490955  0.2567446 0.79737598
+a2025     -0.06494013  0.1807380 -0.3593054 0.71936662
+colectivo  1.30725099  0.5191206  2.5182029 0.01179553
+mujer      0.17781688  0.3208451  0.5542141 0.57943236
+sexo_nd    0.14463250  0.2040626  0.7087655 0.47847002
+ Groups Name        Std.Dev.
+ hecho  (Intercept) 1.4721  
+     AIC      BIC 
+3231.305 3351.642 
+Aviso:
+the 'nobars' function has moved to the reformulas package. Please update your imports, or ask an upstream package maintainer to do so. 
+M4h 
+      sin_nota seis_o_mas sd_victimas sd_medios   nodf suma_z2 pares_extremos
+media   71.660     39.380       2.020    83.420 39.630 771.670         29.580
+p        0.375      0.567       0.571     0.926  0.671   0.319          0.307
+      coincidencia_hecho nodf_proy suma_z2_proy pares_z2_proy
+media              1.000    57.700      352.320         22.77
+p                  0.004     0.591        0.012          0.02
+M4h condicional 
+      sin_nota seis_o_mas sd_victimas sd_medios   nodf suma_z2 pares_extremos
+media   55.300     33.220       1.890    85.480 41.780 541.260         23.810
+p        0.132      0.084       0.004     0.327  0.451   0.008          0.016
+      coincidencia_hecho nodf_proy suma_z2_proy pares_z2_proy
+media              1.000    55.500      392.030        24.850
+p                  0.004     0.403        0.004         0.004
+Avisos:
+1: In checkConv(attr(opt, "derivs"), opt$par, ctrl = control$checkConv,  :
+  unable to evaluate scaled gradient
+2: In checkConv(attr(opt, "derivs"), opt$par, ctrl = control$checkConv,  :
+  Model failed to converge: degenerate  Hessian with 1 negative eigenvalues
+  See ?lme4::convergence and ?lme4::troubleshooting.
+   Brier Log-loss  AUC-ROC   AUC-PR 
+  0.1172   0.3645   0.8769   0.7199 

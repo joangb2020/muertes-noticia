@@ -1,0 +1,102 @@
+B0 26.38047 secs 
+B1 27.45003 secs 
+B2 30.83782 secs 
+B3 28.63694 secs 
+This is posterior version 1.7.0
+
+Adjuntando el paquete: 'posterior'
+
+The following objects are masked from 'package:stats':
+
+    mad, sd, var
+
+The following objects are masked from 'package:base':
+
+    %in%, match
+
+                        rhat  ess_bulk  ess_tail variante                par
+medioverdadabierta3 1.088691  31.22424  72.41310       B3 medioverdadabierta
+medioverdadabierta  1.065853  56.18287 103.35461       B0 medioverdadabierta
+sh3                 1.039180  98.69974 133.01072       B3                 sh
+su1                 1.038038  66.82866 164.00124       B1                 su
+medioverdadabierta2 1.036608  47.68235  53.70738       B2 medioverdadabierta
+medioverdadabierta1 1.035000  40.27997 107.65986       B1 medioverdadabierta
+su3                 1.034904  96.55036 197.59128       B3                 su
+mediolas2orillas1   1.034098 156.48447 315.82263       B1   mediolas2orillas
+firmante1           1.022777 245.45011 663.71171       B2           firmante
+su2                 1.019335  62.26000 155.18892       B2                 su
+colectivo1          1.017565 228.89434 506.04520       B2          colectivo
+mediolas2orillas2   1.015141 100.19254 227.27112       B2   mediolas2orillas
+mediolas2orillas    1.014237 134.82426 260.35468       B0   mediolas2orillas
+Se3                 1.010886 271.38531 476.27680       B3                 Se
+mediolas2orillas3   1.009361 124.85555 313.48084       B3   mediolas2orillas
+             variante         par   media   q025     q975  p_pos
+su                 B0          su  0.8729  0.774  0.97413 1.0000
+sh                 B0          sh  0.0000  0.000  0.00000 0.0000
+Se                 B0          Se  1.0000  1.000  1.00000 1.0000
+sin_cob            B0     sin_cob 59.2250 55.000 63.00000 1.0000
+sin_cob_obs        B0 sin_cob_obs 59.2250 55.000 63.00000 1.0000
+pdet               B1        pdet -0.1205 -0.320  0.08435 0.1260
+rural              B1       rural -0.1777 -0.404  0.04914 0.0630
+firmante           B1    firmante  0.0248 -0.263  0.31054 0.5610
+a2025              B1       a2025 -0.0536 -0.248  0.15185 0.2985
+colectivo          B1   colectivo  0.7109  0.173  1.23533 0.9950
+mujer              B1       mujer  0.0827 -0.258  0.41538 0.6860
+sexo_nd            B1     sexo_nd  0.0849 -0.141  0.29690 0.7810
+su1                B1          su  0.4358  0.307  0.62299 1.0000
+sh1                B1          sh  0.7473  0.583  0.87451 1.0000
+Se1                B1          Se  1.0000  1.000  1.00000 1.0000
+sin_cob1           B1     sin_cob 59.4905 55.975 63.00000 1.0000
+sin_cob_obs1       B1 sin_cob_obs 59.4905 55.975 63.00000 1.0000
+pdet1              B2        pdet -0.1096 -0.339  0.10234 0.1625
+rural1             B2       rural -0.1978 -0.408  0.01703 0.0355
+firmante1          B2    firmante  0.0388 -0.242  0.31381 0.6125
+a20251             B2       a2025 -0.0500 -0.245  0.15641 0.3140
+colectivo1         B2   colectivo  0.7550  0.282  1.24080 1.0000
+mujer1             B2       mujer  0.0791 -0.267  0.41332 0.6895
+sexo_nd1           B2     sexo_nd  0.0716 -0.144  0.29707 0.7300
+su2                B2          su  0.4648  0.319  0.64165 1.0000
+sh2                B2          sh  0.7222  0.538  0.87400 1.0000
+Se2                B2          Se  0.9932  0.975  0.99983 1.0000
+sin_cob2           B2     sin_cob 58.9695 54.000 63.00000 1.0000
+sin_cob_obs2       B2 sin_cob_obs 59.3820 55.000 63.00000 1.0000
+pdet2              B3        pdet -0.1154 -0.325  0.10515 0.1365
+rural2             B3       rural -0.1992 -0.411  0.00356 0.0275
+firmante2          B3    firmante  0.0394 -0.232  0.32837 0.6105
+a20252             B3       a2025 -0.0485 -0.242  0.14063 0.3270
+colectivo2         B3   colectivo  0.7315  0.201  1.26201 0.9970
+mujer2             B3       mujer  0.0862 -0.263  0.45016 0.6765
+sexo_nd2           B3     sexo_nd  0.0821 -0.151  0.28396 0.7870
+su3                B3          su  0.4554  0.321  0.64940 1.0000
+sh3                B3          sh  0.7442  0.553  0.88845 1.0000
+Se3                B3          Se  0.9860  0.953  0.99967 1.0000
+sin_cob3           B3     sin_cob 58.4575 53.000 62.00000 1.0000
+sin_cob_obs3       B3 sin_cob_obs 59.3395 55.000 63.00000 1.0000
+[1] "B0"
+          sin_nota         seis_o_mas        sd_victimas          sd_medios 
+             0.615              0.962              0.938              0.739 
+              nodf            suma_z2     pares_extremos coincidencia_hecho 
+             0.998              0.487              0.699              0.004 
+         nodf_proy       suma_z2_proy      pares_z2_proy 
+             0.379              0.012              0.008 
+[1] "B1"
+          sin_nota         seis_o_mas        sd_victimas          sd_medios 
+             0.363              0.914              0.966              0.870 
+              nodf            suma_z2     pares_extremos coincidencia_hecho 
+             0.802              0.810              0.986              0.004 
+         nodf_proy       suma_z2_proy      pares_z2_proy 
+             0.319              0.012              0.004 
+[1] "B2"
+          sin_nota         seis_o_mas        sd_victimas          sd_medios 
+             0.391              0.866              0.902              0.926 
+              nodf            suma_z2     pares_extremos coincidencia_hecho 
+             0.735              0.711              0.850              0.004 
+         nodf_proy       suma_z2_proy      pares_z2_proy 
+             0.399              0.016              0.012 
+[1] "B3"
+          sin_nota         seis_o_mas        sd_victimas          sd_medios 
+             0.327              0.898              0.938              0.942 
+              nodf            suma_z2     pares_extremos coincidencia_hecho 
+             0.699              0.727              0.930              0.004 
+         nodf_proy       suma_z2_proy      pares_z2_proy 
+             0.411              0.008              0.012 

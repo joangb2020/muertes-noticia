@@ -1,0 +1,17 @@
+[1] "E1"
+          sin_nota         seis_o_mas        sd_victimas          sd_medios 
+             0.004              0.004              0.004              0.946 
+              nodf            suma_z2     pares_extremos coincidencia_hecho 
+             0.299              0.004              0.004              0.004 
+         nodf_proy       suma_z2_proy      pares_z2_proy 
+             0.004              0.004              0.004 
+[1] "E2"
+          sin_nota         seis_o_mas        sd_victimas          sd_medios 
+             0.040              0.004              0.004              0.926 
+              nodf            suma_z2     pares_extremos coincidencia_hecho 
+             0.004              0.004              0.004              0.004 
+         nodf_proy       suma_z2_proy      pares_z2_proy 
+             0.008              0.004              0.004 
+          E1       E2
+AIC 3743.694 3527.065
+BIC 3858.467 3648.215

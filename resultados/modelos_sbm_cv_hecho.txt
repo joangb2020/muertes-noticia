@@ -1,0 +1,44 @@
+bloques (víctimas, medios): 2 4 
+      [,1]  [,2]  [,3]  [,4]
+[1,] 0.902 0.701 0.268 0.041
+[2,] 0.360 0.184 0.038 0.007
+
+  1   2 
+102 316 
+$`1`
+[1] "blu"     "caracol" "infobae"
+
+$`2`
+[1] "espectador" "heraldo"    "vanguardia"
+
+$`3`
+[1] "cambio"          "lasilla"         "colombiainforma"
+
+$`4`
+[1] "las2orillas"   "verdadabierta"
+
+  indexModel nbParams rowBlocks colBlocks nbBlocks       ICL    loglik
+6          6       12         2         4        6 -1920.045 -1879.925
+7          7       15         2         5        7 -1927.348 -1877.653
+5          5        9         2         3        5 -1931.844 -1901.299
+8          8       18         2         6        8 -1939.684 -1880.414
+9          9       21         2         7        9 -1954.561 -1885.715
+4          4        6         2         2        4 -1959.419 -1938.449
+          sin_nota         seis_o_mas        sd_victimas          sd_medios 
+             0.016              0.894              0.020              0.012 
+              nodf            suma_z2     pares_extremos coincidencia_hecho 
+             0.691              0.004              0.020              0.004 
+         nodf_proy       suma_z2_proy      pares_z2_proy 
+             0.004              0.004              0.004 
+pliegue 1 2 4 
+pliegue 2 2 4 
+pliegue 3 2 4 
+pliegue 4 2 4 
+pliegue 5 2 4 
+pliegue 6 2 4 
+pliegue 7 2 4 
+pliegue 8 2 4 
+pliegue 9 2 4 
+pliegue 10 2 4 
+   Brier Log-loss  AUC-ROC   AUC-PR 
+  0.1606   0.4812   0.7787   0.4487 

@@ -1,0 +1,18 @@
+segundos por ajuste: 3.1 
+bloques: 2 4  ICL: -1920.045 
+ARI victimas frente a analisis/modelos: 1  ARI medios frente a analisis/modelos: 1 
+$`1`
+[1] "blu"     "caracol" "infobae"
+
+$`2`
+[1] "espectador" "heraldo"    "vanguardia"
+
+$`3`
+[1] "cambio"          "lasilla"         "colombiainforma"
+
+$`4`
+[1] "las2orillas"   "verdadabierta"
+
+
+  1   2 
+102 316 

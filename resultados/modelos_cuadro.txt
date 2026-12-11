@@ -1,0 +1,246 @@
+                                                                                    etiqueta
+1                                                M0 Erdős-Rényi bipartito (una probabilidad)
+2                                                                         M1 Efecto de medio
+3                                           M2 Medio y sociabilidad de víctima (condicional)
+4                                                         M2 Medio y sociabilidad de víctima
+5                                             M3 M2 con covariables de víctima (condicional)
+6                                                           M3 M2 con covariables de víctima
+7                                                    M4 M3 con efecto de hecho (condicional)
+8                                                                  M4 M3 con efecto de hecho
+9                                                           M4h Cobertura decidida por hecho
+10                                            M4h Cobertura decidida por hecho (condicional)
+11                                                             M5 Bloques estocásticos (ICL)
+12            M6 Espacio latente con sociabilidad, d = 1 (máximo a posteriori) (condicional)
+13                          M6 Espacio latente con sociabilidad, d = 1 (máximo a posteriori)
+14            M6 Espacio latente con sociabilidad, d = 2 (máximo a posteriori) (condicional)
+15                          M6 Espacio latente con sociabilidad, d = 2 (máximo a posteriori)
+16                                                              M7 ERGM: medio y covariables
+17                                                                   M7 ERGM: más gwb1degree
+18                                                           B0 Bayesiano, sociabilidad sola
+19                                             B0 Bayesiano, sociabilidad sola (condicional)
+20                                                B1 Bayesiano, covariables y hecho (Se = 1)
+21                                  B1 Bayesiano, covariables y hecho (Se = 1) (condicional)
+22                          B2 Bayesiano con detección, Se informada por el catálogo externo
+23            B2 Bayesiano con detección, Se informada por el catálogo externo (condicional)
+24                                            B3 Bayesiano con detección, Se sin información
+25                              B3 Bayesiano con detección, Se sin información (condicional)
+26                                                          B1h Bayesiano por hecho (Se = 1)
+27                                            B1h Bayesiano por hecho (Se = 1) (condicional)
+28               B2h Bayesiano por hecho con detección, Se informada por el catálogo externo
+29 B2h Bayesiano por hecho con detección, Se informada por el catálogo externo (condicional)
+30                                 B3h Bayesiano por hecho con detección, Se sin información
+31                   B3h Bayesiano por hecho con detección, Se sin información (condicional)
+   pasa evaluables
+1     0          8
+2     0          7
+3     1          4
+4     4          6
+5     1          4
+6     4          6
+7     1          4
+8     3          6
+9     3          5
+10    1          3
+11    1          7
+12    0          4
+13    1          6
+14    0          4
+15    0          6
+16    0          7
+17    0          6
+18    3          6
+19    1          4
+20    3          6
+21    1          4
+22    3          6
+23    1          4
+24    3          6
+25    1          4
+26    3          5
+27    1          3
+28    3          5
+29    1          3
+30    3          5
+31    1          3
+                      modelo        estadistico media_sim    q025    q975
+sin_nota                  M0           sin_nota   22.6020 14.0000 33.0000
+seis_o_mas                M0         seis_o_mas   10.3120  5.0000 17.0000
+sd_victimas               M0        sd_victimas    1.4033  1.3037  1.5007
+coincidencia_hecho        M0 coincidencia_hecho    0.0223  0.0000  0.0698
+sin_nota1                 M1           sin_nota   15.6240  8.0000 23.0000
+seis_o_mas1               M1         seis_o_mas    4.8480  1.0000  9.0000
+sd_victimas1              M1        sd_victimas    1.2544  1.1759  1.3348
+coincidencia_hecho1       M1 coincidencia_hecho    0.0681  0.0000  0.1395
+sin_nota3                 M2           sin_nota   70.8600 58.0000 85.5250
+seis_o_mas3               M2         seis_o_mas   41.8280 30.4750 54.0000
+sd_victimas3              M2        sd_victimas    2.0430  1.9244  2.1641
+coincidencia_hecho3       M2 coincidencia_hecho    0.0984  0.0233  0.2093
+sin_nota5                 M3           sin_nota   70.2200 55.4750 85.0000
+seis_o_mas5               M3         seis_o_mas   40.3620 29.4750 53.0000
+sd_victimas5              M3        sd_victimas    2.0256  1.8974  2.1531
+coincidencia_hecho5       M3 coincidencia_hecho    0.0564  0.0000  0.1395
+sin_nota7                 M4           sin_nota   70.6860 57.0000 86.0000
+seis_o_mas7               M4         seis_o_mas   37.7560 27.0000 50.0000
+sd_victimas7              M4        sd_victimas    1.9949  1.8641  2.1272
+coincidencia_hecho7       M4 coincidencia_hecho    0.1138  0.0233  0.2791
+sin_nota8                M4h           sin_nota   71.6580 57.0000 87.5250
+seis_o_mas8              M4h         seis_o_mas   39.3820 28.0000 54.0000
+sd_victimas8             M4h        sd_victimas    2.0169  1.8756  2.1663
+coincidencia_hecho8      M4h coincidencia_hecho    1.0000  1.0000  1.0000
+sin_nota10                M5           sin_nota   45.7580 34.0000 58.0000
+seis_o_mas10              M5         seis_o_mas   44.2880 35.0000 53.0000
+sd_victimas10             M5        sd_victimas    1.9354  1.8414  2.0312
+coincidencia_hecho10      M5 coincidencia_hecho    0.0756  0.0000  0.1860
+sin_nota12            M6p d1           sin_nota   49.9780 38.0000 63.0000
+seis_o_mas12          M6p d1         seis_o_mas   26.6340 17.0000 36.5250
+sd_victimas12         M6p d1        sd_victimas    1.7713  1.6639  1.8769
+coincidencia_hecho12  M6p d1 coincidencia_hecho    0.0789  0.0233  0.1860
+sin_nota14            M6p d2           sin_nota   42.0180 31.0000 54.0000
+seis_o_mas14          M6p d2         seis_o_mas   26.0340 16.0000 36.0000
+sd_victimas14         M6p d2        sd_victimas    1.7279  1.6185  1.8443
+coincidencia_hecho14  M6p d2 coincidencia_hecho    0.0746  0.0233  0.1750
+sin_nota15           ERGM E1           sin_nota   17.5360 10.0000 26.0000
+seis_o_mas15         ERGM E1         seis_o_mas    7.3740  3.0000 13.0000
+sd_victimas15        ERGM E1        sd_victimas    1.3153  1.2304  1.3941
+coincidencia_hecho15 ERGM E1 coincidencia_hecho    0.0524  0.0000  0.1163
+sin_nota16           ERGM E2           sin_nota   79.2420 65.0000 94.0000
+seis_o_mas16         ERGM E2         seis_o_mas   18.0780 10.0000 26.0000
+sd_victimas16        ERGM E2        sd_victimas    1.7845  1.6982  1.8804
+coincidencia_hecho16 ERGM E2 coincidencia_hecho    0.0585  0.0000  0.1395
+sin_nota17                B0           sin_nota   69.6560 52.0000 90.5250
+seis_o_mas17              B0         seis_o_mas   42.0620 28.0000 58.0000
+sd_victimas17             B0        sd_victimas    2.0430  1.8638  2.2128
+coincidencia_hecho17      B0 coincidencia_hecho    0.0938  0.0233  0.2093
+sin_nota19                B1           sin_nota   73.2880 54.4750 91.5250
+seis_o_mas19              B1         seis_o_mas   41.9300 29.0000 59.0000
+sd_victimas19             B1        sd_victimas    2.0552  1.8789  2.2548
+coincidencia_hecho19      B1 coincidencia_hecho    0.1003  0.0233  0.2558
+sin_nota21                B2           sin_nota   73.4560 53.4750 92.0000
+seis_o_mas21              B2         seis_o_mas   41.4440 27.0000 57.0000
+sd_victimas21             B2        sd_victimas    2.0475  1.8748  2.2402
+coincidencia_hecho21      B2 coincidencia_hecho    0.0938  0.0000  0.2448
+sin_nota23                B3           sin_nota   73.6880 55.0000 94.0000
+seis_o_mas23              B3         seis_o_mas   41.7220 28.0000 58.0000
+sd_victimas23             B3        sd_victimas    2.0505  1.8814  2.2366
+coincidencia_hecho23      B3 coincidencia_hecho    0.0973  0.0233  0.2791
+sin_nota25               B1h           sin_nota   72.3000 52.4750 95.5250
+seis_o_mas25             B1h         seis_o_mas   40.9200 25.0000 59.0000
+sd_victimas25            B1h        sd_victimas    2.0402  1.8489  2.2795
+coincidencia_hecho25     B1h coincidencia_hecho    1.0000  1.0000  1.0000
+sin_nota27               B2h           sin_nota   72.9500 54.0000 95.0000
+seis_o_mas27             B2h         seis_o_mas   40.8940 27.0000 58.0000
+sd_victimas27            B2h        sd_victimas    2.0406  1.8507  2.2463
+coincidencia_hecho27     B2h coincidencia_hecho    1.0000  1.0000  1.0000
+sin_nota29               B3h           sin_nota   72.6980 53.4750 95.0000
+seis_o_mas29             B3h         seis_o_mas   40.4860 26.0000 60.0000
+sd_victimas29            B3h        sd_victimas    2.0322  1.8454  2.2412
+coincidencia_hecho29     B3h coincidencia_hecho    1.0000  1.0000  1.0000
+                     p_dos_colas p_lote_min p_lote_max     c
+sin_nota                 0.00399     0.0198     0.0198 FALSE
+seis_o_mas               0.00399     0.0198     0.0198 FALSE
+sd_victimas              0.00399     0.0198     0.0198 FALSE
+coincidencia_hecho       0.00399     0.0198     0.0198 FALSE
+sin_nota1                0.00399     0.0198     0.0198 FALSE
+seis_o_mas1              0.00399     0.0198     0.0198 FALSE
+sd_victimas1             0.00399     0.0198     0.0198 FALSE
+coincidencia_hecho1      0.00399     0.0198     0.0198 FALSE
+sin_nota3                0.40319     0.2376     0.5743 FALSE
+seis_o_mas3              0.91417     0.7921     1.0000 FALSE
+sd_victimas3             0.83832     0.7921     0.9505  TRUE
+coincidencia_hecho3      0.00399     0.0198     0.0198 FALSE
+sin_nota5                0.43912     0.3366     0.6535 FALSE
+seis_o_mas5              0.71856     0.6139     0.8317 FALSE
+sd_victimas5             0.66267     0.5941     0.8515  TRUE
+coincidencia_hecho5      0.00399     0.0198     0.0198 FALSE
+sin_nota7                0.41517     0.3564     0.4950 FALSE
+seis_o_mas7              0.42715     0.3564     0.4950 FALSE
+sd_victimas7             0.40319     0.3564     0.4950  TRUE
+coincidencia_hecho7      0.00399     0.0198     0.0198 FALSE
+sin_nota8                0.37525     0.2772     0.4950 FALSE
+seis_o_mas8              0.56687     0.4554     0.6931 FALSE
+sd_victimas8             0.57086     0.4158     0.6931  TRUE
+coincidencia_hecho8      0.00399     0.0198     0.0198  TRUE
+sin_nota10               0.01597     0.0198     0.0594 FALSE
+seis_o_mas10             0.89421     0.8317     0.9703 FALSE
+sd_victimas10            0.01996     0.0198     0.0990 FALSE
+coincidencia_hecho10     0.00399     0.0198     0.0198 FALSE
+sin_nota12               0.05190     0.0198     0.1188 FALSE
+seis_o_mas12             0.01198     0.0198     0.0396 FALSE
+sd_victimas12            0.00399     0.0198     0.0198  TRUE
+coincidencia_hecho12     0.00399     0.0198     0.0198 FALSE
+sin_nota14               0.00399     0.0198     0.0198 FALSE
+seis_o_mas14             0.00399     0.0198     0.0198 FALSE
+sd_victimas14            0.00399     0.0198     0.0198  TRUE
+coincidencia_hecho14     0.00399     0.0198     0.0198 FALSE
+sin_nota15               0.00399     0.0198     0.0198 FALSE
+seis_o_mas15             0.00399     0.0198     0.0198 FALSE
+sd_victimas15            0.00399     0.0198     0.0198 FALSE
+coincidencia_hecho15     0.00399     0.0198     0.0198 FALSE
+sin_nota16               0.03992     0.0396     0.0792 FALSE
+seis_o_mas16             0.00399     0.0198     0.0198 FALSE
+sd_victimas16            0.00399     0.0198     0.0198  TRUE
+coincidencia_hecho16     0.00399     0.0198     0.0198 FALSE
+sin_nota17               0.61477     0.5149     0.6931 FALSE
+seis_o_mas17             0.96208     0.9505     1.0000 FALSE
+sd_victimas17            0.93812     0.8713     0.9901  TRUE
+coincidencia_hecho17     0.00399     0.0198     0.0198 FALSE
+sin_nota19               0.36327     0.2376     0.4554 FALSE
+seis_o_mas19             0.91417     0.8713     0.9703 FALSE
+sd_victimas19            0.96607     0.8713     0.9901  TRUE
+coincidencia_hecho19     0.00399     0.0198     0.0198 FALSE
+sin_nota21               0.39122     0.2772     0.5347 FALSE
+seis_o_mas21             0.86627     0.7723     1.0000 FALSE
+sd_victimas21            0.90220     0.8119     0.9901  TRUE
+coincidencia_hecho21     0.00399     0.0198     0.0198 FALSE
+sin_nota23               0.32735     0.2970     0.3960 FALSE
+seis_o_mas23             0.89820     0.8317     0.9307 FALSE
+sd_victimas23            0.93812     0.8713     0.9901  TRUE
+coincidencia_hecho23     0.00399     0.0198     0.0198 FALSE
+sin_nota25               0.47904     0.3762     0.6733 FALSE
+seis_o_mas25             0.83433     0.7129     0.9505 FALSE
+sd_victimas25            0.87824     0.7129     0.9703  TRUE
+coincidencia_hecho25     0.00399     0.0198     0.0198  TRUE
+sin_nota27               0.40719     0.2772     0.5347 FALSE
+seis_o_mas27             0.79840     0.6931     0.9109 FALSE
+sd_victimas27            0.87425     0.7129     0.9703  TRUE
+coincidencia_hecho27     0.00399     0.0198     0.0198  TRUE
+sin_nota29               0.43114     0.3564     0.4950 FALSE
+seis_o_mas29             0.77844     0.6733     0.9505 FALSE
+sd_victimas29            0.71457     0.5545     0.9307  TRUE
+coincidencia_hecho29     0.00399     0.0198     0.0198  TRUE
+                   corte modelo AUC-ROC auc_lo auc_hi AUC-PR Log-loss Brier
+2.5%      celdas al azar     M0   0.475  0.454  0.497  0.261    0.560 0.186
+2.5%1     celdas al azar     M1   0.799  0.785  0.815  0.497    0.438 0.146
+2.5%2     celdas al azar     M2   0.873  0.860  0.885  0.711    0.370 0.119
+2.5%3     celdas al azar     M3   0.874  0.861  0.886  0.713    0.369 0.119
+2.5%4     celdas al azar     M4   0.876  0.862  0.888  0.719    0.366 0.118
+2.5%5     celdas al azar    M4h   0.877  0.864  0.888  0.720    0.364 0.117
+2.5%6     celdas al azar     M5   0.838  0.824  0.853  0.618    0.407 0.134
+2.5%7     celdas al azar M6p d1   0.861  0.848  0.875  0.688    0.384 0.124
+2.5%8     celdas al azar M6p d2   0.852  0.836  0.866  0.652    0.399 0.129
+2.5%9     celdas al azar    B1h   0.877  0.863  0.889  0.719    0.362 0.117
+2.5%10    celdas al azar    B2h   0.876  0.863  0.888  0.719    0.363 0.117
+2.5%11  hechos completos     M0   0.442  0.409  0.470  0.236    0.561 0.187
+2.5%12  hechos completos     M1   0.796  0.783  0.812  0.487    0.439 0.146
+2.5%21  hechos completos     M2   0.796  0.784  0.812  0.487    0.449 0.148
+2.5%31  hechos completos     M3   0.805  0.789  0.823  0.513    0.454 0.149
+2.5%41  hechos completos     M4   0.805  0.790  0.824  0.512    0.452 0.149
+2.5%51  hechos completos    M4h   0.807  0.792  0.825  0.517    0.451 0.149
+2.5%61  hechos completos     M5   0.779  0.762  0.794  0.449    0.481 0.161
+2.5%71  hechos completos M6p d1   0.796  0.782  0.810  0.500    0.462 0.157
+2.5%81  hechos completos M6p d2   0.795  0.782  0.811  0.490    0.458 0.156
+2.5%91  hechos completos    B1h   0.806  0.790  0.823  0.515    0.438 0.146
+2.5%101 hechos completos    B2h   0.806  0.791  0.825  0.516    0.438 0.146
+prevalencia en las celdas observadas: 0.2475 
+   modelo auc_celdas auc_hechos inflado
+1     B1h      0.877      0.806 0.07103
+2     B2h      0.876      0.806 0.07014
+3      M0      0.475      0.442 0.03336
+4      M1      0.799      0.796 0.00305
+5      M2      0.873      0.796 0.07658
+6      M3      0.874      0.805 0.06898
+7      M4      0.876      0.805 0.07055
+8     M4h      0.877      0.807 0.07029
+9      M5      0.838      0.779 0.05967
+10 M6p d1      0.861      0.796 0.06493
+11 M6p d2      0.852      0.795 0.05664

@@ -1,0 +1,5 @@
+B1h cv listo
+B2h cv listo
+     Brier Log-loss AUC-ROC AUC-PR
+B1h 0.1174   0.3624  0.8765 0.7191
+B2h 0.1175   0.3632  0.8765 0.7187

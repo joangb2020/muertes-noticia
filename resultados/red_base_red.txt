@@ -1,0 +1,144 @@
+Registros de la lista (todos los anios): 1010 
+Victimas nucleo: 418 
+
+Firmante    Líder 
+      70      348 
+Celdas: 4598  con nota: 1075  ceros: 3268  sin observar: 255 5.5 % 
+
+== Cifra central ==
+Sin nota (cota alta): 64 15.3 % 
+Sin nota con once medios observados (cota baja): 28 6.7 % 
+Sin nota con al menos un NA: 36 
+Celdas NA que deciden la cota: 40 
+    blu  cambio caracol heraldo 
+      1       2       7      30 
+                
+                 blu cambio caracol heraldo
+  NA_sin_archivo   1      2       7      30
+Cota baja si las NA de El Heraldo 2024 se ignoran: 47 11.2 % 
+
+== Distribucion de grados ==
+0: 64  1: 91  2-5: 220  >=6: 43  >=5: 71 
+Media de grado (todas): 2.572 
+k
+ 0  1  2  3  4  5  6  7  8  9 10 
+64 91 72 72 48 28 24  8  8  2  1 
+
+== Por medio ==
+blu              nota  183  obs  402   45.5 %  NA  16
+cambio           nota   25  obs  392    6.4 %  NA  26
+caracol          nota  239  obs  390   61.3 %  NA  28
+colombiainforma  nota   49  obs  417   11.8 %  NA   1
+espectador       nota  157  obs  410   38.3 %  NA   8
+heraldo          nota   88  obs  261   33.7 %  NA 157
+infobae          nota  192  obs  415   46.3 %  NA   3
+las2orillas      nota    3  obs  417    0.7 %  NA   1
+lasilla          nota   37  obs  411    9.0 %  NA   7
+vanguardia       nota  101  obs  411   24.6 %  NA   7
+verdadabierta    nota    1  obs  417    0.2 %  NA   1
+Tres alternativos juntos: nota 53  obs 1251 4.2 % 
+Densidad sobre lo observado: 24.8 % 
+NA de heraldo: 157 61.6 % 
+
+== Hechos ==
+Hechos: 398  con 1 victima: 386  con 2+: 12  victimas en 2+: 32 
+
+== Sexo inferido ==
+
+   F    M   ND <NA> 
+  36  258  124    0 
+M  n 258  media medios 2.492  sin nota 41 15.9 % 
+ND  n 124  media medios 2.718  sin nota 19 15.3 % 
+F  n 36  media medios 2.639  sin nota 4 11.1 % 
+   
+    FALSE TRUE
+  F    32    4
+  M   217   41
+Fisher M vs F sin nota p = 0.622 
+chi2 (sin correccion) p = 0.456 
+Wilcoxon grados M vs F p = 0.574 
+chi2 tres grupos sin nota p = 0.757 
+Kruskal grados tres grupos p = 0.385 
+
+== Mapa ==
+
+             Cauca          Antioquia    Valle del Cauca Norte de Santander 
+                79                 61                 41                 28 
+            Arauca 
+                25 
+Media nacional de medios con nota: 2.57 
+                    n media
+Casanare            7  0.71
+Meta               12  0.92
+Cundinamarca        3  1.00
+Vichada             1  1.00
+Arauca             25  1.16
+Putumayo           15  1.40
+Chocó              12  1.42
+Tolima              7  1.43
+Bogotá D.C          2  1.50
+Caldas              2  1.50
+Risaralda           4  1.75
+Caquetá            12  2.00
+Huila              15  2.00
+Cesar               6  2.17
+Cauca              79  2.34
+La Guajira          7  2.43
+Magdalena           9  2.44
+Boyacá              2  2.50
+Córdoba             4  2.75
+Nariño             10  2.80
+Bolívar            17  3.00
+Santander           7  3.00
+Atlántico           6  3.17
+Valle del Cauca    41  3.17
+Norte de Santander 28  3.18
+Bogotá D.C.         6  3.50
+Sucre               6  3.50
+Antioquia          61  3.59
+cauca               1  4.00
+Guaviare           10  4.70
+Quindío             1  8.00
+Por region, cota alta sin nota:
+    Antioquia y Chocó                Caribe Centro, sur y oriente 
+                 13.7                   9.1                  19.2 
+           Nororiente          Suroccidente 
+                 21.7                  13.0 
+
+    Antioquia y Chocó                Caribe Centro, sur y oriente 
+                   73                    55                    99 
+           Nororiente          Suroccidente 
+                   60                   131 
+
+== Componentes y articulacion ==
+Componentes: 1  tamanos: 365  victimas en el mayor: 354 
+Puntos de articulacion: 9  medios: 8  victimas: 1 
+Victimas con un solo medio por medio:
+        caracol         infobae      espectador      vanguardia             blu 
+             39              19              11               7               5 
+colombiainforma         heraldo         lasilla          cambio     las2orillas 
+              4               3               3               0               0 
+  verdadabierta 
+              0 
+
+== Sumar medios ==
+Subconjuntos: 2047 
+       [,1]  [,2]
+ [1,] 23.38 28.93
+ [2,] 39.26 47.34
+ [3,] 50.59 59.83
+ [4,] 58.99 68.75
+ [5,] 65.41 75.36
+ [6,] 70.43 80.38
+ [7,] 74.44 84.27
+ [8,] 77.71 87.32
+ [9,] 80.42 89.76
+[10,] 82.71 91.71
+[11,] 84.69 93.30
+Ganancia del ultimo medio (puntos): 1.98 1.59 
+Top5: caracol infobae blu espectador vanguardia  victimas con nota en top5: 344  resto suma: 10 82.3 % 
+
+== Tres lecturas ==
+z_corte_cerrada  sin nota: 77  cota baja: 25  celdas con nota: 966  ceros por corte: 1319  celdas que deciden: 75  un solo medio: 97 
+z_corte_dirigida  sin nota: 65  cota baja: 26  celdas con nota: 981  ceros por corte: 971  celdas que deciden: 53  un solo medio: 106 
+z_corte  sin nota: 64  cota baja: 28  celdas con nota: 1075  ceros por corte: 100  celdas que deciden: 40  un solo medio: 91 

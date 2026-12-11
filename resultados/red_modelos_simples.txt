@@ -1,0 +1,20 @@
+== Erdos-Renyi bipartito (p unica sobre 4 598 celdas) ==
+p = 0.2337973  notas por medio esperadas 97.72727 
+sin nota 22.4 (14 a 31)  seis o mas 10.4 (5 a 17)  max notas medio 111.5 (103 a 123)  min 84.1 (74 a 93) 
+(variante p sobre observadas 0.2475 : sin nota esperada 18.3 )
+== Una probabilidad por medio ==
+sin nota 15.1 (8 a 23)  seis o mas 4.8 (1 a 10) 
+Observado: sin nota 64  seis o mas 43  notas por medio 1 a 239 
+== Razon de momios entre pares de medios ==
+mediana OR (418, +0,5): 3.87 
+mediana OR (354 con nota, +0,5): 2.79 
+== Captura y recaptura con las 354 ==
+frecuencias f1..f11: 91 72 72 48 28 24 8 8 2 1 0 
+Chao (Mh, cota inferior) f1^2/(2 f2): 57.5   con (t-1)/t: 52.3   sesgo corregido: 51 
+Mt (independencia) faltantes: 6.1 
+Mth Darroch faltantes: 66.5  (tau = 0.549 )
+Mh Darroch faltantes: 50.8 
+M0 faltantes: 12 
+== Modularidad ==
+Louvain (modularidad unipartita, max de 20): 0.2206 
+bipartite::computeModules (Beckett): 0.2532 

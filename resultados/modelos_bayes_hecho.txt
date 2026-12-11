@@ -1,0 +1,235 @@
+celdas de hecho: unos 1000 ceros 3161 NA 217 
+B1h 1.846362 mins 
+B2h 1.828288 mins 
+B3h 1.762879 mins 
+This is posterior version 1.7.0
+
+Adjuntando el paquete: 'posterior'
+
+The following objects are masked from 'package:stats':
+
+    mad, sd, var
+
+The following objects are masked from 'package:base':
+
+    %in%, match
+
+                      rhat ess_bulk ess_tail variante                  par
+medioblu              1.00     2298     3315      B1h             medioblu
+mediocaracol          1.00     2098     3124      B1h         mediocaracol
+medioespectador       1.00     2228     3121      B1h      medioespectador
+medioheraldo          1.00     2377     3350      B1h         medioheraldo
+mediovanguardia       1.00     2477     3404      B1h      mediovanguardia
+mediocambio           1.00     1775     2604      B1h          mediocambio
+medioinfobae          1.00     2350     3429      B1h         medioinfobae
+mediolasilla          1.00     2061     2985      B1h         mediolasilla
+mediolas2orillas      1.00      641     1224      B1h     mediolas2orillas
+mediocolombiainforma  1.00     2346     3211      B1h mediocolombiainforma
+medioverdadabierta    1.02      203      377      B1h   medioverdadabierta
+pdet                  1.00     2027     2821      B1h                 pdet
+rural                 1.00     1799     2730      B1h                rural
+firmante              1.00     1974     2821      B1h             firmante
+a2025                 1.00     1793     2640      B1h                a2025
+colectivo             1.00     2126     2928      B1h            colectivo
+mujer                 1.00     2127     3166      B1h                mujer
+sexo_nd               1.00     1836     2766      B1h              sexo_nd
+su                    1.00     1594     2529      B1h                   su
+Se                      NA       NA       NA      B1h                   Se
+sin_cob               1.00     3872     3658      B1h              sin_cob
+medioblu1             1.00     2242     3428      B2h             medioblu
+mediocaracol1         1.00     2214     2942      B2h         mediocaracol
+medioespectador1      1.00     2213     2744      B2h      medioespectador
+medioheraldo1         1.00     2169     2988      B2h         medioheraldo
+mediovanguardia1      1.00     2096     3117      B2h      mediovanguardia
+mediocambio1          1.00     1972     2879      B2h          mediocambio
+medioinfobae1         1.00     2239     3116      B2h         medioinfobae
+mediolasilla1         1.00     2510     3374      B2h         mediolasilla
+mediolas2orillas1     1.00      619     1130      B2h     mediolas2orillas
+mediocolombiainforma1 1.00     2235     3179      B2h mediocolombiainforma
+medioverdadabierta1   1.00      245      322      B2h   medioverdadabierta
+pdet1                 1.00     2020     2886      B2h                 pdet
+rural1                1.00     1960     2727      B2h                rural
+firmante1             1.00     2034     2579      B2h             firmante
+a20251                1.00     1823     2609      B2h                a2025
+colectivo1            1.00     2101     2975      B2h            colectivo
+mujer1                1.00     1924     2574      B2h                mujer
+sexo_nd1              1.00     1991     2701      B2h              sexo_nd
+su1                   1.00     1411     2651      B2h                   su
+Se1                   1.00     2394     2707      B2h                   Se
+sin_cob1              1.00     3511     3583      B2h              sin_cob
+medioblu2             1.00     1976     2614      B3h             medioblu
+mediocaracol2         1.00     1489     2520      B3h         mediocaracol
+medioespectador2      1.00     2101     3078      B3h      medioespectador
+medioheraldo2         1.00     2129     2892      B3h         medioheraldo
+mediovanguardia2      1.00     2220     2935      B3h      mediovanguardia
+mediocambio2          1.00     1953     3101      B3h          mediocambio
+medioinfobae2         1.00     1796     2997      B3h         medioinfobae
+mediolasilla2         1.00     2412     3214      B3h         mediolasilla
+mediolas2orillas2     1.00      638     1070      B3h     mediolas2orillas
+mediocolombiainforma2 1.00     2416     3283      B3h mediocolombiainforma
+medioverdadabierta2   1.04      104      288      B3h   medioverdadabierta
+pdet2                 1.00     1713     2694      B3h                 pdet
+rural2                1.00     1971     2566      B3h                rural
+firmante2             1.00     1983     2956      B3h             firmante
+a20252                1.00     1780     2824      B3h                a2025
+colectivo2            1.00     2092     2748      B3h            colectivo
+mujer2                1.00     1944     2896      B3h                mujer
+sexo_nd2              1.00     1920     2434      B3h              sexo_nd
+su2                   1.00     1333     2610      B3h                   su
+Se2                   1.00      821     1212      B3h                   Se
+sin_cob2              1.00     2261     2683      B3h              sin_cob
+                      variante                  par   media   q025      q975
+medioblu                   B1h             medioblu -0.0729 -0.311  0.167409
+mediocaracol               B1h         mediocaracol  0.4632  0.223  0.708002
+medioespectador            B1h      medioespectador -0.2924 -0.529 -0.053237
+medioheraldo               B1h         medioheraldo -0.5022 -0.784 -0.225606
+mediovanguardia            B1h      mediovanguardia -0.8230 -1.072 -0.577846
+mediocambio                B1h          mediocambio -2.1118 -2.460 -1.773575
+medioinfobae               B1h         medioinfobae -0.0242 -0.269  0.211358
+mediolasilla               B1h         mediolasilla -1.6196 -1.911 -1.328644
+mediolas2orillas           B1h     mediolas2orillas -3.2003 -3.834 -2.650523
+mediocolombiainforma       B1h mediocolombiainforma -1.4262 -1.693 -1.159366
+medioverdadabierta         B1h   medioverdadabierta -3.7541 -4.741 -2.991512
+pdet                       B1h                 pdet -0.1128 -0.321  0.099069
+rural                      B1h                rural -0.1906 -0.406  0.021437
+firmante                   B1h             firmante  0.0252 -0.244  0.295189
+a2025                      B1h                a2025 -0.0452 -0.252  0.164089
+colectivo                  B1h            colectivo  0.7138  0.162  1.264188
+mujer                      B1h                mujer  0.0939 -0.257  0.453812
+sexo_nd                    B1h              sexo_nd  0.0644 -0.167  0.292498
+su                         B1h                   su  0.8527  0.753  0.963530
+Se                         B1h                   Se  1.0000  1.000  1.000000
+sin_cob                    B1h              sin_cob 59.4185 55.000 63.000000
+sin_cob_obs                B1h          sin_cob_obs 59.4185 55.000 63.000000
+medioblu1                  B2h             medioblu -0.0625 -0.299  0.190411
+mediocaracol1              B2h         mediocaracol  0.4780  0.238  0.733153
+medioespectador1           B2h      medioespectador -0.2846 -0.535 -0.034946
+medioheraldo1              B2h         medioheraldo -0.4986 -0.777 -0.210437
+mediovanguardia1           B2h      mediovanguardia -0.8200 -1.075 -0.570486
+mediocambio1               B2h          mediocambio -2.1105 -2.466 -1.770133
+medioinfobae1              B2h         medioinfobae -0.0179 -0.266  0.235803
+mediolasilla1              B2h         mediolasilla -1.6246 -1.918 -1.333846
+mediolas2orillas1          B2h     mediolas2orillas -3.2053 -3.819 -2.662796
+mediocolombiainforma1      B2h mediocolombiainforma -1.4236 -1.712 -1.144818
+medioverdadabierta1        B2h   medioverdadabierta -3.8521 -5.010 -3.037367
+pdet1                      B2h                 pdet -0.1160 -0.322  0.089647
+rural1                     B2h                rural -0.1924 -0.411  0.021261
+firmante1                  B2h             firmante  0.0289 -0.250  0.313101
+a20251                     B2h                a2025 -0.0450 -0.246  0.157980
+colectivo1                 B2h            colectivo  0.7020  0.131  1.251437
+mujer1                     B2h                mujer  0.0960 -0.278  0.454881
+sexo_nd1                   B2h              sexo_nd  0.0662 -0.159  0.295454
+su1                        B2h                   su  0.8600  0.758  0.970931
+Se1                        B2h                   Se  0.9924  0.972  0.999788
+sin_cob1                   B2h              sin_cob 58.9108 54.000 63.000000
+sin_cob_obs1               B2h          sin_cob_obs 59.3800 55.000 63.000000
+medioblu2                  B3h             medioblu -0.0422 -0.300  0.215636
+mediocaracol2              B3h         mediocaracol  0.5153  0.258  0.789923
+medioespectador2           B3h      medioespectador -0.2608 -0.524  0.000132
+medioheraldo2              B3h         medioheraldo -0.4806 -0.774 -0.198072
+mediovanguardia2           B3h      mediovanguardia -0.8070 -1.068 -0.548826
+mediocambio2               B3h          mediocambio -2.1161 -2.472 -1.776220
+medioinfobae2              B3h         medioinfobae  0.0106 -0.238  0.267264
+mediolasilla2              B3h         mediolasilla -1.6189 -1.916 -1.329541
+mediolas2orillas2          B3h     mediolas2orillas -3.2399 -3.902 -2.678274
+mediocolombiainforma2      B3h mediocolombiainforma -1.4149 -1.701 -1.131118
+medioverdadabierta2        B3h   medioverdadabierta -3.8244 -4.922 -3.029783
+pdet2                      B3h                 pdet -0.1249 -0.346  0.092683
+rural2                     B3h                rural -0.2018 -0.425  0.016347
+firmante2                  B3h             firmante  0.0306 -0.263  0.314050
+a20252                     B3h                a2025 -0.0437 -0.255  0.164255
+colectivo2                 B3h            colectivo  0.7163  0.129  1.285520
+mujer2                     B3h                mujer  0.1051 -0.264  0.466943
+sexo_nd2                   B3h              sexo_nd  0.0705 -0.156  0.303735
+su2                        B3h                   su  0.8720  0.767  0.993276
+Se2                        B3h                   Se  0.9792  0.931  0.999337
+sin_cob2                   B3h              sin_cob 58.0198 52.000 62.000000
+sin_cob_obs2               B3h          sin_cob_obs 59.2873 55.000 63.000000
+                        p_pos
+medioblu              0.27575
+mediocaracol          0.99975
+medioespectador       0.00875
+medioheraldo          0.00000
+mediovanguardia       0.00000
+mediocambio           0.00000
+medioinfobae          0.42050
+mediolasilla          0.00000
+mediolas2orillas      0.00000
+mediocolombiainforma  0.00000
+medioverdadabierta    0.00000
+pdet                  0.13975
+rural                 0.03775
+firmante              0.57750
+a2025                 0.32750
+colectivo             0.99300
+mujer                 0.69325
+sexo_nd               0.72300
+su                    1.00000
+Se                    1.00000
+sin_cob               1.00000
+sin_cob_obs           1.00000
+medioblu1             0.30750
+mediocaracol1         1.00000
+medioespectador1      0.01100
+medioheraldo1         0.00050
+mediovanguardia1      0.00000
+mediocambio1          0.00000
+medioinfobae1         0.44500
+mediolasilla1         0.00000
+mediolas2orillas1     0.00000
+mediocolombiainforma1 0.00000
+medioverdadabierta1   0.00000
+pdet1                 0.13575
+rural1                0.03850
+firmante1             0.57500
+a20251                0.33050
+colectivo1            0.99250
+mujer1                0.70625
+sexo_nd1              0.71875
+su1                   1.00000
+Se1                   1.00000
+sin_cob1              1.00000
+sin_cob_obs1          1.00000
+medioblu2             0.36700
+mediocaracol2         1.00000
+medioespectador2      0.02525
+medioheraldo2         0.00050
+mediovanguardia2      0.00000
+mediocambio2          0.00000
+medioinfobae2         0.53175
+mediolasilla2         0.00000
+mediolas2orillas2     0.00000
+mediocolombiainforma2 0.00000
+medioverdadabierta2   0.00000
+pdet2                 0.13425
+rural2                0.03625
+firmante2             0.59275
+a20252                0.34475
+colectivo2            0.99300
+mujer2                0.71775
+sexo_nd2              0.72975
+su2                   1.00000
+Se2                   1.00000
+sin_cob2              1.00000
+sin_cob_obs2          1.00000
+B1h 
+      sin_nota seis_o_mas sd_victimas sd_medios  nodf suma_z2 pares_extremos
+media   72.300     40.920       2.040    83.310 39.81 837.510         31.700
+p        0.479      0.834       0.878     0.998  0.77   0.647          0.743
+      coincidencia_hecho nodf_proy suma_z2_proy pares_z2_proy
+media              1.000    58.150      645.160        27.280
+p                  0.004     0.515        0.004         0.004
+B2h 
+      sin_nota seis_o_mas sd_victimas sd_medios   nodf suma_z2 pares_extremos
+media   72.950     40.890       2.040    83.030 39.630 835.980         31.770
+p        0.407      0.798       0.874     0.934  0.695   0.651          0.731
+      coincidencia_hecho nodf_proy suma_z2_proy pares_z2_proy
+media              1.000    58.110      571.410        26.870
+p                  0.004     0.475        0.004         0.004
+B3h 
+      sin_nota seis_o_mas sd_victimas sd_medios   nodf suma_z2 pares_extremos
+media   72.700     40.490       2.030    83.030 39.630 822.230         31.480
+p        0.431      0.778       0.715     0.974  0.711   0.575          0.663
+      coincidencia_hecho nodf_proy suma_z2_proy pares_z2_proy
+media              1.000    58.020      623.110        27.540
+p                  0.004     0.559        0.004         0.008

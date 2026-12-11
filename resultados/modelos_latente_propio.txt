@@ -1,0 +1,68 @@
+d = 1 valor 1368.78 otro arranque 1376.32 conv 0 0 
+logverosimilitud -1186.8 parámetros 859 
+M6p d1 
+      sin_nota seis_o_mas sd_victimas sd_medios   nodf suma_z2 pares_extremos
+media   49.978     26.634       1.771    83.429 39.548 346.774         14.112
+p        0.052      0.012       0.004     0.970  0.547   0.004          0.004
+      coincidencia_hecho nodf_proy suma_z2_proy pares_z2_proy
+media              0.079    51.010      476.314        27.742
+p                  0.004     0.004        0.004         0.004
+M6p d1 condicional 
+      sin_nota seis_o_mas sd_victimas sd_medios   nodf suma_z2 pares_extremos
+media   49.652     26.670       1.778    83.308 39.616 347.729         14.248
+p        0.016      0.004       0.004     0.970  0.467   0.004          0.004
+      coincidencia_hecho nodf_proy suma_z2_proy pares_z2_proy
+media              0.096    51.021      445.294        26.780
+p                  0.004     0.004        0.004         0.004
+d = 2 valor 1209.95 otro arranque 1201.23 conv 0 0 
+logverosimilitud -942.6 parámetros 1288 
+M6p d2 
+      sin_nota seis_o_mas sd_victimas sd_medios   nodf suma_z2 pares_extremos
+media   42.018     26.034       1.728    83.395 40.675 300.792         11.888
+p        0.004      0.004       0.004     0.994  0.954   0.004          0.004
+      coincidencia_hecho nodf_proy suma_z2_proy pares_z2_proy
+media              0.075    50.269      475.695        28.326
+p                  0.004     0.004        0.004         0.004
+M6p d2 condicional 
+      sin_nota seis_o_mas sd_victimas sd_medios   nodf suma_z2 pares_extremos
+media   42.432     26.396       1.738    83.243 40.652 308.429         12.266
+p        0.004      0.004       0.004     0.970  0.962   0.004          0.004
+      coincidencia_hecho nodf_proy suma_z2_proy pares_z2_proy
+media              0.082    50.361      447.940        27.648
+p                  0.004     0.004        0.004         0.004
+                          medio           tipo      w1   w1_lo   w1_hi     w2
+colombiainforma colombiainforma    alternativo  2.2839  1.2567  3.0062  2.579
+caracol                 caracol          radio -1.4538 -2.6504 -0.8636  2.023
+espectador           espectador         diario -1.8256 -2.2453 -0.5297 -0.469
+lasilla                 lasilla    alternativo -0.4761 -2.4787  0.7164 -1.500
+heraldo                 heraldo         diario  1.8749  0.0256  2.5941 -0.181
+vanguardia           vanguardia         diario  0.7551 -0.0243  2.0304 -0.777
+infobae                 infobae nativo digital  1.1340  0.3885  2.4945  0.611
+las2orillas         las2orillas    alternativo -0.4769 -1.0996 -0.0353 -0.405
+blu                         blu          radio -0.1903 -0.7920  0.4881  0.713
+cambio                   cambio nativo digital -0.2053 -0.7360  0.6829  0.202
+verdadabierta     verdadabierta    alternativo  0.0662 -1.5310  1.9945  0.107
+                  w2_lo   w2_hi dist_resto dist_lo dist_hi efecto_medio  ef_lo
+colombiainforma  1.6953  3.1998      3.474   2.516    3.83        1.028  0.206
+caracol          1.5995  2.7675      2.608   2.290    3.81        3.404  3.177
+espectador      -1.1167  0.1728      2.302   0.788    2.94        1.775  0.708
+lasilla         -2.6158 -0.4796      2.053   0.956    3.48       -0.721 -1.487
+heraldo         -1.0292  1.2564      1.975   0.345    2.80        1.501  0.388
+vanguardia      -1.9916  0.2517      1.332   0.424    2.84        0.407 -0.036
+infobae         -0.6112  1.5418      1.163   0.608    2.61        1.780  1.255
+las2orillas     -1.1205  0.0554      0.998   0.668    1.98       -3.935 -4.981
+blu              0.0706  1.8170      0.610   0.239    1.74        1.471  1.210
+cambio          -1.1071  0.7669      0.381   0.107    1.82       -1.809 -2.493
+verdadabierta   -1.5285  1.4284      0.189   0.115    2.44       -4.914 -5.507
+                 ef_hi
+colombiainforma  1.293
+caracol          4.425
+espectador       2.308
+lasilla          0.396
+heraldo          2.258
+vanguardia       1.397
+infobae          2.621
+las2orillas     -3.215
+blu              2.128
+cambio          -1.278
+verdadabierta   -4.113

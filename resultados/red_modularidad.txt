@@ -1,0 +1,7 @@
+Barber Q observada, 20 semillas:  0.2346 0.2401  max 0.2401  semilla 1: 0.2378  comunidades 8 
+Q nulo, max de 5 semillas (60 nulas): 0.2349 
+Q nulo media 0.2335 (eeMC 0.0002; 95 %: 0.2267 a 0.2404); p bilateral 0.339; p mayor 0.169
+Por medio (p sobre observadas, NA en cero): sin nota 15.7175 9 23  seis o mas 4.9085 1 10 
+Por medio, esperanza exacta con p = notas/418: 15.24 
+OR mediana sin correccion ( 418 victimas): 3.5  con infinitos: 4.07 
+OR mediana sin correccion ( 354 victimas): 2.33  con infinitos: 2.86 

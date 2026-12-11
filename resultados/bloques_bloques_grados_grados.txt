@@ -1,0 +1,34 @@
+covariable grados : rango -7.67 0.8  victimas grado cero: 64 
+segundos: 5.2  bloques (victimas, medios): 1 1  beta: 2.059367 
+     indexModel nbParams rowBlocks colBlocks nbBlocks       ICL    loglik
+2             2        2         1         1        2 -1387.774 -1379.398
+3             3        4         1         2        3 -1391.540 -1377.776
+4             4        6         1         3        4 -1399.564 -1380.413
+NA           NA       NA        NA        NA       NA        NA        NA
+NA.1         NA       NA        NA        NA       NA        NA        NA
+NA.2         NA       NA        NA        NA       NA        NA        NA
+$`1`
+ [1] "blu"             "caracol"         "espectador"      "heraldo"        
+ [5] "vanguardia"      "cambio"          "infobae"         "lasilla"        
+ [9] "las2orillas"     "colombiainforma" "verdadabierta"  
+
+  bloque_victimas bloque_medios celdas_obs notas esperado_sin_bloques
+1               1             1       4343  1075                 1075
+  razon_obs_esp
+1             1
+clv
+  1 
+418 
+   variable                 valor bloque_1
+1       rol              Firmante       70
+2       rol                 Líder      348
+3      anio                  2024      196
+4      anio                  2025      222
+5    region     Antioquia y Chocó       73
+6    region                Caribe       55
+7    region Centro, sur y oriente       99
+8    region            Nororiente       60
+9    region          Suroccidente      131
+10     pdet               no PDET      199
+11     pdet                  PDET      219
+FIN
