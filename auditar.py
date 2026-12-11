@@ -51,7 +51,7 @@ PALABRAS = [
     r"frentes?(?= de trabajo)", r"el curso", r"del curso", r"curso de redes",
 ]
 PAL_RE = re.compile(r"(?<![A-Za-z0-9_áéíóúñ])(" + "|".join(PALABRAS) + r")(?![A-Za-z0-9_áéíóúñ])", re.I)
-TANDA_RE = re.compile(r"(?<![A-Za-z0-9])(S\d{1,2}[AB]?|R[12]|S\d{1,2}_)(?![A-Za-z0-9])")
+TANDA_RE = re.compile(r"(?<![A-Za-z0-9])(S\d{1,2}[AB]?(?![A-Za-z0-9_])|R[12](?![A-Za-z0-9])|S\d{1,2}_(?![0-9]))")
 MODELO_ID_RE = re.compile(r"claude-(opus|fable|sonnet|haiku)-[0-9-]+", re.I)
 CORREO_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 CLAVE_RE = re.compile(
