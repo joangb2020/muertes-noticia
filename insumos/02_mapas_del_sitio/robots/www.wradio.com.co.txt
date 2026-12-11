@@ -1,0 +1,34 @@
+# bajado 2026-12-10 http=200
+# 1. Bloqueo total para PetalBot (Huawei)
+User-agent: PetalBot
+Disallow: /
+ 
+# 2. Reglas para todos los demás buscadores
+User-Agent: *
+ 
+# Recursos permitidos (SEO)
+Allow: /pf/resources/caracol-colombia/img/logow.svg
+Allow: /pf/resources/wradio-colombia/img/logow.svg
+Allow: /pf/resources/wradio-colombia/favicon
+ 
+# Carpetas y recursos restringidos
+Disallow: /embed/
+Disallow: /images/
+Disallow: /amp/nota.aspx
+Disallow: /feed.aspx
+Disallow: /dmz/
+Disallow: /i/
+Disallow: /pf/api/
+Disallow: /pf/
+Disallow: /audio/
+ 
+# Buscador
+Disallow: /buscar/
+Disallow: /search-audios/
+Disallow: /*rel=buscador/
+ 
+# URLs específicas protegidas (PRWARC-2050)
+Disallow: /noticias/actualidad/extincion-de-dominio-al-eln-por-15000-millones-de-pesos/20070216/nota/391906.aspx
+Disallow: /noticias/judicial/inicia-juicio-contra-presidente-de-multinacional-por-supuesto-abuso/20160526/nota/3143975.aspx
+Disallow: /noticias/judicial/imputan-cargos-a-directivo-de-corredora-de-seguros-por-acceso-carnal/20140321/nota/2139699.aspx
+Disallow: /noticias/judicial/imputan-cargos-contra-directivo-de-corredora-de-seguros-por-acceso-carnal/20140228/nota/2105455.aspx

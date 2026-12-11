@@ -1,0 +1,138 @@
+# bajado 2026-12-10 http=200
+User-agent: *
+Allow: /
+
+User-agent: * 
+Disallow: /*?*utm_*
+
+# Permitir a Facebook's crawler acceder a las URLs con UTM
+User-agent: facebookexternalhit/1.1
+Allow: /*?*utm_*
+
+User-agent: *
+Disallow: /watermark/
+Disallow: /preview/
+Disallow: /nacion/analisis-blog-espectador-notas-publicadas-sobre-gustavo-petro-PP3664902
+Disallow: /stage/
+Disallow: /datafactory/
+Disallow: /aliados/
+Disallow: /cms/
+Disallow: /admin/
+Disallow: /apuestas/*
+
+User-agent: UbiCrawler
+Disallow: /
+
+User-agent: DOC
+Disallow: /
+
+User-agent: Zao
+Disallow: /
+
+User-agent: sitecheck.internetseer.com
+Disallow: /
+
+User-agent: Zealbot
+Disallow: /
+
+User-agent: MSIECrawler
+Disallow: /
+
+User-agent: SiteSnagger
+Disallow: /
+
+User-agent: WebStripper
+Disallow: /
+
+User-agent: WebCopier
+Disallow: /
+
+User-agent: Fetch
+Disallow: /
+
+User-agent: Offline Explorer
+Disallow: /
+
+User-agent: Teleport
+Disallow: /
+
+User-agent: TeleportPro
+Disallow: /
+
+User-agent: WebZIP
+Disallow: /
+
+User-agent: linko
+Disallow: /
+
+User-agent: HTTrack
+Disallow: /
+
+User-agent: Microsoft.URL.Control
+Disallow: /
+
+User-agent: Xenu
+Disallow: /
+
+User-agent: larbin
+Disallow: /
+
+User-agent: libwww
+Disallow: /
+
+User-agent: ZyBORG
+Disallow: /
+
+User-agent: Download Ninja
+Disallow: /
+User-agent: wget
+Disallow: /
+
+User-agent: grub-client
+Disallow: /
+
+User-agent: k2spider
+Disallow: /
+
+User-agent: NPBot
+Disallow: /
+
+User-agent: WebReaper
+Disallow: /
+
+Sitemap: https://www.pulzo.com/rss/new/index
+Sitemap: https://www.pulzo.com/rss/new/nacion
+Sitemap: https://www.pulzo.com/rss/new/tecnologia
+Sitemap: https://www.pulzo.com/rss/new/vivir-bien
+Sitemap: https://www.pulzo.com/rss/new/virales
+Sitemap: https://www.pulzo.com/rss/new/carros
+Sitemap: https://www.pulzo.com/rss/new/mundo
+Sitemap: https://www.pulzo.com/rss/new/entretenimiento
+Sitemap: https://www.pulzo.com/rss/new/deportes
+Sitemap: https://www.pulzo.com/rss/new/economia
+Sitemap: https://www.pulzo.com/rss/new/news/nacion.xml
+Sitemap: https://www.pulzo.com/rss/new/news/tecnologia.xml
+Sitemap: https://www.pulzo.com/rss/new/news/vivir-bien.xml
+Sitemap: https://www.pulzo.com/rss/new/news/virales.xml
+Sitemap: https://www.pulzo.com/rss/new/news/carros.xml
+Sitemap: https://www.pulzo.com/rss/new/news/mundo.xml
+Sitemap: https://www.pulzo.com/rss/new/news/entretenimiento.xml
+Sitemap: https://www.pulzo.com/rss/new/news/economia.xml
+Sitemap: https://www.pulzo.com/sitemap.xml
+Sitemap: https://www.pulzo.com/sitemap/images.xml
+Sitemap: https://www.pulzo.com/sitemapnews.xml
+Sitemap: https://www.pulzo.com/sitemaptags.xml
+Sitemap: https://www.pulzo.com/rss/google
+Sitemap: https://www.pulzo.com/rss/google/entretenimiento
+Sitemap: https://www.pulzo.com/rss/google/deportes
+Sitemap: https://www.pulzo.com/rss/google/nacion
+Sitemap: https://www.pulzo.com/rss/google/mundo
+Sitemap: https://www.pulzo.com/rss/google/vivir-bien
+Sitemap: https://www.pulzo.com/rss/google/economia
+Sitemap: https://www.pulzo.com/rss/google/tecnologia
+Sitemap: https://www.pulzo.com/rss/new/gallery
+Sitemap: https://www.pulzo.com/rss/new/web/gallery.xml
+Sitemap: https://www.pulzo.com/rss/new/news/gallery.xml
+Sitemap: https://www.pulzo.com/rss/new/elecciones-colombia-2023
+Sitemap: https://www.pulzo.com/rss/new/web/elecciones-colombia-2023.xml
+Sitemap: https://www.pulzo.com/rss/new/news/elecciones-colombia-2023.xml

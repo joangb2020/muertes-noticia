@@ -1,0 +1,5 @@
+# bajado 2026-11-27 http=200
+# this disallow is for crawlers. of course you are welcome to download our data via https.
+
+User-Agent: *
+Disallow: /

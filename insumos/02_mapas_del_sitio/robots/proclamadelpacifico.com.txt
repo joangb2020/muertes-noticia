@@ -1,0 +1,9 @@
+# bajado 2026-11-27 http=200
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: https://proclamadelpacifico.com/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK

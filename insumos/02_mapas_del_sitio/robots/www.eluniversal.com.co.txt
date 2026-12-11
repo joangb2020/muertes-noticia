@@ -1,0 +1,87 @@
+# bajado 2026-12-10 http=200
+User-agent: *
+
+Disallow: /pf/api/v3/*
+Disallow: /*?fb_comment_id=
+Disallow: /user-portlet/refreshuserentitlements
+
+Allow: /
+
+Sitemap: https://www.eluniversal.com.co/arc/outboundfeeds/sitemap-index/
+Sitemap: https://www.eluniversal.com.co/arc/outboundfeeds/sitemap-news-index/
+Sitemap: https://www.eluniversal.com.co/arc/outboundfeeds/sitemap-section-index/
+
+# IA
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCbot
+Disallow: /
+User-agent: anthropic-ai
+Disallow: /
+User-agent: Claude-Web
+Disallow: /
+User-agent: ChatGPT-user 
+Disallow: /
+
+# ROBOTS
+User-agent: Clickagy Intelligence Bot v2
+Disallow: /
+User-agent: CNCDialer
+Disallow: /
+User-agent: DOC
+Disallow: /
+User-agent: Download Ninja
+Disallow: /
+User-agent: Fetch
+Disallow: /
+User-agent: grapeshot
+Disallow: /
+User-agent: HTTrack
+Disallow: /
+User-agent: ia_archiver
+Disallow: /
+User-agent: larbin
+Disallow: /
+User-agent: libwww
+Disallow: /
+User-agent: linko
+Disallow: /
+User-agent: Maxthon
+Disallow: /
+User-agent: Microsoft.URL.Control
+Disallow: /
+User-agent: MSIECrawler
+Disallow: /
+User-agent: netseer
+Disallow: /
+User-agent: newsproxy.app
+Disallow: /
+User-agent: Offline Explorer
+Disallow: /
+User-agent: sitecheck.internetseer.com
+Disallow: /
+User-agent: SiteSnagger
+Disallow: /
+User-agent: Slurp
+Disallow: /
+User-agent: Teleport
+Disallow: /
+User-agent: TeleportPro
+Disallow: /
+User-agent: UbiCrawler
+Disallow: /
+User-agent: WebCopier
+Disallow: /
+User-agent: WebStripper
+Disallow: /
+User-agent: WebZIP
+Disallow: /
+User-agent: Xenu
+Disallow: /
+User-agent: Zao
+Disallow: /
+User-agent: Zealbot
+Disallow: /
+User-agent: ZyBORG
+Disallow: /

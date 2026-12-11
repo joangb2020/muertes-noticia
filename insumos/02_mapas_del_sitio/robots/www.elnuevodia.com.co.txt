@@ -1,0 +1,62 @@
+# bajado 2026-12-10 http=200
+# robots.txt de www.elnuevodia.com.co
+
+User-agent: *
+# Hojas de estilo, scripts e imÃ¡genes del nÃºcleo (con y sin versiÃ³n en la direcciÃ³n)
+Allow: /core/*.css$
+Allow: /core/*.css?
+Allow: /core/*.js$
+Allow: /core/*.js?
+Allow: /core/*.gif
+Allow: /core/*.jpg
+Allow: /core/*.jpeg
+Allow: /core/*.png
+Allow: /core/*.svg
+Allow: /core/*.webp
+
+# Directorios internos
+Disallow: /core/
+Disallow: /profiles/
+Disallow: /vendor/
+
+# PÃ¡ginas sin valor para buscadores
+Disallow: /admin/
+Disallow: /search/
+Disallow: /comment/reply/
+Disallow: /filter/tips
+Disallow: /node/add/
+Disallow: /user/register
+Disallow: /user/password
+Disallow: /user/login
+Disallow: /user/logout
+Disallow: /media/oembed
+Disallow: /*/media/oembed
+
+# Las mismas rutas con index.php
+Disallow: /index.php/admin/
+Disallow: /index.php/search/
+Disallow: /index.php/comment/reply/
+Disallow: /index.php/filter/tips
+Disallow: /index.php/node/add/
+Disallow: /index.php/user/password
+Disallow: /index.php/user/register
+Disallow: /index.php/user/login
+Disallow: /index.php/user/logout
+Disallow: /index.php/media/oembed
+Disallow: /index.php/*/media/oembed
+
+# OPCIONAL - Robots que recogen contenido para entrenar modelos de IA.
+# Quitar el signo # de estas lÃ­neas si la decisiÃ³n es no ceder el contenido para entrenamiento.
+# Los robots de bÃºsqueda y respuesta con IA (OAI-SearchBot, ChatGPT-User, PerplexityBot,
+# Claude-SearchBot, Claude-User) no se nombran: quedan permitidos por la regla general.
+#User-agent: GPTBot
+#User-agent: ClaudeBot
+#User-agent: CCBot
+#User-agent: Google-Extended
+#User-agent: Applebot-Extended
+#User-agent: Bytespider
+#User-agent: meta-externalagent
+#Disallow: /
+
+Sitemap: https://www.elnuevodia.com.co/sitemap.xml
+Sitemap: https://www.elnuevodia.com.co/googlenews.xml

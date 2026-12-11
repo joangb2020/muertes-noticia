@@ -1,0 +1,13 @@
+# bajado 2026-12-10 http=200
+
+Sitemap: https://archive.org/sitemap/sitemap.xml
+
+##############################################
+#
+# Welcome to the Internet Archive!
+#
+##############################################
+
+User-agent: *
+Disallow: /control/
+Disallow: /report/

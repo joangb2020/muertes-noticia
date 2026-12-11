@@ -1,0 +1,7 @@
+# bajado 2026-11-27 http=200
+User-agent: *
+Allow: /
+
+Disallow: /assets/
+
+Sitemap: https://www.teleantioquia.co/sitemap/sitemap.xml

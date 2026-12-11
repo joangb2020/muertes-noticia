@@ -1,0 +1,16 @@
+# bajado 2026-12-11 http=200
+# robots.txt for indepaz.org.co
+# This file overrides WordPress / Rank Math's dynamic robots.txt.
+# If you remove or rename this file, the dynamic one will take over again.
+
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+# Block Spotlight Instagram REST endpoint from crawlers.
+# Googlebot was crawling /wp-json/sl-insta/media/feed ~1×/30s, uncached, expensive.
+# That API is for the wp-admin Spotlight feed builder — public visitors get the
+# rendered HTML from the homepage, not the REST endpoint.
+Disallow: /wp-json/sl-insta/
+
+Sitemap: https://indepaz.org.co/sitemap_index.xml

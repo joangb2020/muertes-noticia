@@ -1,0 +1,6 @@
+# bajado 2026-12-10 http=200
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://www.colombiainforma.info/wp-sitemap.xml

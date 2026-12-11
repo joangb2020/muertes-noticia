@@ -1,0 +1,10 @@
+# bajado 2026-11-27 http=200
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://www.violetastereo.com/sitemap.xml
+Sitemap: https://www.violetastereo.com/sitemap.rss
+
+Sitemap: https://www.violetastereo.com/sitemap.xml
+Sitemap: https://www.violetastereo.com/sitemap.html

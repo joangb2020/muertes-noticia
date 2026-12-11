@@ -1,0 +1,54 @@
+# bajado 2026-12-10 http=200
+# Bloqueo específico para PetalBot
+User-agent: PetalBot
+Disallow: /
+
+User-Agent: *
+# Update 14-06-2023
+# Update: 16052023
+# Recursos Bloqueados desde PEP
+
+Disallow: /pxlctl.gif
+Disallow: /pxlctl2.gif
+Disallow: /*.swf$
+Disallow: /pruebas/
+Disallow: /includes/
+Disallow: /images/
+Disallow: /amp/nota.aspx
+Disallow: /feed.aspx
+Disallow: /dmz/
+Disallow: /i/
+Disallow: /pf/
+Disallow: /mnt/
+Disallow: /embed/
+Disallow: /ThreadeskupSimple
+Disallow: /tag//*
+Disallow: /m/
+Disallow: /datosdeportes/
+# Buscador
+Disallow: /buscar/
+Disallow: /buscador/ 
+# Estaticos
+Disallow: /estaticos/
+# Concretas
+Disallow: /URL_DE_DESTINO/
+Disallow: /error/404/
+Disallow: /mnt/
+# Allow
+Allow: /pf/dist/components/combinations/
+Allow: /pf/dist/engine/
+Allow: /pf/resources/caracol-colombia/img/
+Allow: /pf/resources/caracol-colombia/favicon
+Allow: /pf/resources/dist/css/caracol-colombia/
+Disallow: /search-audios/
+Disallow: /embed/
+Disallow: /audio/
+#PRWARC-2814
+Disallow: /radio/2012/04/03/judicial/1333430400_664293.html
+#Update 14-06-2023
+Sitemap: https://caracol.com.co/arc/outboundfeeds/googlenewssitemap/latest/?outputType=xml
+Sitemap: https://caracol.com.co/arc/outboundfeeds/google-news-feed/?outputType=xml
+Sitemap: https://caracol.com.co/arc/outboundfeeds/news-sitemap/2022-09-27/?outputType=xml
+Sitemap: https://caracol.com.co/arc/outboundfeeds/news-sitemap/latest/?outputType=xml
+Sitemap: https://caracol.com.co/arc/outboundfeeds/news-sitemap-index/?outputType=xml
+Sitemap: https://caracol.com.co/arc/outboundfeeds/sitemap.xml?outputType=xml

@@ -1,0 +1,195 @@
+{
+ "type": "object",
+ "properties": {
+  "persona_en_nota": {
+   "type": "string"
+  },
+  "es_otra_victima": {
+   "type": "boolean"
+  },
+  "apellido_coincide": {
+   "type": "boolean"
+  },
+  "nombra": {
+   "type": "string",
+   "enum": [
+    "completo",
+    "parcial",
+    "variante",
+    "no"
+   ]
+  },
+  "forma_nombre": {
+   "type": "string"
+  },
+  "parrafo": {
+   "type": "integer"
+  },
+  "trata_muerte": {
+   "type": "boolean"
+  },
+  "otras_victimas": {
+   "type": "integer"
+  },
+  "motivo": {
+   "type": "string"
+  },
+  "codigo": {
+   "type": "string",
+   "enum": [
+    "1",
+    "M",
+    "0",
+    "X"
+   ]
+  },
+  "rol_nombrado": {
+   "type": "string",
+   "enum": [
+    "lider_social",
+    "lider_comunal",
+    "autoridad_etnica",
+    "defensor_ddhh",
+    "firmante_paz",
+    "lider_campesino",
+    "ambientalista",
+    "sindicalista",
+    "politico",
+    "docente",
+    "periodista_comunicador",
+    "otro_rol",
+    "sin_rol",
+    "no_aplica"
+   ]
+  },
+  "responsable": {
+   "type": "string",
+   "enum": [
+    "eln",
+    "disidencias_farc",
+    "clan_del_golfo",
+    "otro_grupo_armado",
+    "fuerza_publica",
+    "delincuencia_comun",
+    "persona_identificada",
+    "desconocidos",
+    "ninguno",
+    "no_aplica"
+   ]
+  },
+  "atribuye": {
+   "type": "string",
+   "enum": [
+    "la_nota",
+    "fuerza_publica",
+    "fiscalia",
+    "autoridad_local",
+    "indepaz",
+    "defensoria",
+    "onu_mision",
+    "comunes_jep",
+    "organizacion_social",
+    "familia_comunidad",
+    "otra_fuente",
+    "no_aplica"
+   ]
+  },
+  "voces": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "fuente": {
+      "type": "string",
+      "enum": [
+       "indepaz",
+       "defensoria",
+       "fiscalia",
+       "fuerza_publica",
+       "autoridad_local",
+       "onu_mision",
+       "comunes_jep",
+       "organizacion_social",
+       "familia_comunidad",
+       "otra"
+      ]
+     },
+     "tipo": {
+      "type": "string",
+      "enum": [
+       "directa",
+       "indirecta"
+      ]
+     }
+    },
+    "required": [
+     "fuente",
+     "tipo"
+    ]
+   }
+  },
+  "estigma": {
+   "type": "boolean"
+  },
+  "cita_estigma": {
+   "type": "string"
+  },
+  "quien_estigma": {
+   "type": "string"
+  },
+  "agencia": {
+   "type": "string",
+   "enum": [
+    "activa_con_agente",
+    "pasiva_sin_agente",
+    "impersonal",
+    "no_aplica"
+   ]
+  },
+  "organizacion_social": {
+   "type": "string"
+  },
+  "hecho_colectivo": {
+   "type": "boolean"
+  },
+  "replica_agencia": {
+   "type": "boolean"
+  },
+  "formato": {
+   "type": "string",
+   "enum": [
+    "noticia",
+    "breve",
+    "en_vivo",
+    "opinion",
+    "boletin",
+    "entrevista",
+    "otro"
+   ]
+  }
+ },
+ "required": [
+  "persona_en_nota",
+  "es_otra_victima",
+  "apellido_coincide",
+  "nombra",
+  "forma_nombre",
+  "parrafo",
+  "trata_muerte",
+  "otras_victimas",
+  "motivo",
+  "codigo",
+  "rol_nombrado",
+  "responsable",
+  "atribuye",
+  "voces",
+  "estigma",
+  "cita_estigma",
+  "quien_estigma",
+  "agencia",
+  "organizacion_social",
+  "hecho_colectivo",
+  "replica_agencia",
+  "formato"
+ ]
+}

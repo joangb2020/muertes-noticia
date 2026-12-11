@@ -1,0 +1,10 @@
+# bajado 2026-12-10 http=200
+User-agent: *
+Allow: /
+Disallow: /buscar
+
+# Sitemaps and Autodiscovers
+Sitemap: https://www.lafm.com.co/sitemapindex
+Sitemap: https://www.lafm.com.co/sitemapnews
+Sitemap: https://www.lafm.com.co/sitemapindex-videos
+Sitemap: https://www.lafm.com.co/sitemapindex-tags

@@ -1,0 +1,11 @@
+# bajado 2026-11-27 http=200
+User-agent: *
+Disallow: /
+
+Allow: /$
+Allow: /index.html$
+Allow: /web-graphs-index.html$
+Allow: /collinfo.json$
+Allow: /graphinfo.json$
+Allow: /ccbot.json$
+Allow: /.well-known/*.txt$

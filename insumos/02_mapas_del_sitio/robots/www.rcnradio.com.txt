@@ -1,0 +1,21 @@
+# bajado 2026-12-10 http=200
+
+User-agent: *
+Allow: /
+
+Disallow: /account/*
+Disallow: /activation/*
+Disallow: /checkout/*
+Disallow: /customer/*
+Disallow: /operators/*
+Disallow: /purchase/*
+Disallow: /recover-password/*
+Disallow: /retrieve-password/*
+Disallow: /invoice/*
+Disallow: /search?*
+Disallow: /search/
+Disallow: /login
+Disallow: /signup
+
+Sitemap: https://www.rcnradio.com/sitemap.xml
+  

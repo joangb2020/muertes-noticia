@@ -1,0 +1,8 @@
+# bajado 2026-12-10 http=200
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://www.las2orillas.co/news-sitemap.xml
+Sitemap: https://www.las2orillas.co/sitemap.xml
+Sitemap: https://www.las2orillas.co/sitemap.rss

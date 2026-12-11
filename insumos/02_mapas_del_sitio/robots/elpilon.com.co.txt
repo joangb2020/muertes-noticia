@@ -1,0 +1,25 @@
+# bajado 2026-12-10 http=200
+User-Agent: *
+Allow: /
+Disallow: /iniciar-sesion
+Disallow: /registro
+Disallow: /api/
+
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: PerplexityBot
+User-Agent: Claude-SearchBot
+Allow: /
+Disallow: /iniciar-sesion
+Disallow: /registro
+Disallow: /api/
+
+User-Agent: GPTBot
+User-Agent: ClaudeBot
+User-Agent: Bytespider
+User-Agent: CCBot
+User-Agent: meta-externalagent
+Disallow: /
+
+Sitemap: https://elpilon.com.co/sitemap-index.xml
+Sitemap: https://elpilon.com.co/news-sitemap.xml

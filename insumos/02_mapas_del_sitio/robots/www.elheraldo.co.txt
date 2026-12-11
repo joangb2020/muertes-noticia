@@ -1,0 +1,151 @@
+# bajado 2026-12-10 http=200
+# Specific robot directives / Directivas específicas para robots:
+# EL HERALDO content is made available under our terms and conditions; for personal, non-commercial use / El contenido de EL HERALDO está disponible bajo nuestros términos y condiciones; para uso personal, no comercial;
+# To our Terms of Service here: https://www.elheraldo.co/legales/ / Consultar nuestros Términos y Condiciones de Servicio aquí: https://www.elheraldo.co/legales/
+# Use of any device, tool, or process designed to data mine or scrape the content, using automated means, it is prohibited without prior written permission from EL HERALDO / El uso de cualquier dispositivo, herramienta o proceso diseñado para extraer datos o raspar el contenido, utilizando medios automatizados, está prohibido sin el permiso previo por escrito de EL HERALDO.
+# Prohibited uses include but are not limited to: / Los usos prohibidos del contenido incluyen, entre otros:
+# (1) text and data mining activities; / (1) actividades de minería de textos y datos;
+# (2) the development of any software, machine learning, artificial intelligence (AI), and/or large language models (LLMs); / (2) el desarrollo de cualquier software, aprendizaje automático, inteligencia artificial (IA) y/o grandes modelos de lenguaje (LLM);
+# (3) creating or providing archived or cached data sets containing our content to others; and/or / (3) crear o proporcionar conjuntos de datos archivados o en caché que contengan nuestro contenido a otros; y/o
+# (4) any commercial purposes / (4) cualquier propósito comercial.
+# Contact for assistance: juridico@elheraldo.co  / Contacto para asistencia: juridico@elheraldo.co 
+
+User-agent: *
+Disallow: /pf/api/v3/
+Disallow: /pf/dist/
+Disallow: /pf/resources/
+Disallow: /*?fb_comment_id=
+Disallow: /*?openSidebar=
+Disallow: /*?utm_rs=
+Disallow: /*?utm_source=
+Disallow: /*?cbt=
+Disallow: /*?quicktabs_1=
+Disallow: /*?PageSpeed=
+Disallow: /search/
+Disallow: /buscador/
+Disallow: /nacional/2015/03/05/detenidos-fundador-y-dos-altos-cargos-de-la-universidad-san-martin/
+Disallow: /nacional/2014/11/05/fiscalia-anuncia-que-imputaran-cargos-a-representante-legal-de-la-universidad-san-martin/
+Disallow: /esp-service-worker.js
+
+# Googlebot
+User-agent: Googlebot
+Allow: /
+User-agent: Googlebot-News
+Allow: /
+User-agent: Googlebot-Image
+Allow: /
+User-agent: Googlebot-Video
+Allow: /
+User-agent: Googlebot-Mobile
+Allow: /
+User-agent: AdsBot-Google
+Allow: /
+User-agent: AdsBot-Google-Mobile
+Allow: /
+User-agent: Mediapartners-Google
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+# IA
+User-agent: CCbot
+Disallow: /
+User-agent: ClaudeBot
+Disallow: /
+User-agent: Claude-Web
+Disallow: /
+User-agent: GPTBot
+Disallow: /
+User-agent: PerplexityBot
+Disallow: /
+User-agent: DeepSeekBot
+Disallow: /
+
+# ROBOTS
+User-agent: archive.org_bot
+Disallow: /
+User-agent: archive-it.org
+Disallow: /
+User-agent: AwarioRssBot
+Disallow: /
+User-agent: AwarioSmartBot
+Disallow: /
+User-agent: Bytespider
+Disallow: /
+User-agent: Clickagy Intelligence Bot v2
+Disallow: /
+User-agent: CNCDialer
+Disallow: /
+User-agent: DataForSeoBot
+Disallow: /
+User-agent: Diffbot
+Disallow: /
+User-agent: DOC
+Disallow: /
+User-agent: Download Ninja
+Disallow: /
+User-agent: Fetch
+Disallow: /
+User-agent: grapeshot
+Disallow: /
+User-agent: HTTrack
+Disallow: /
+User-agent: ia_archiver
+Disallow: /
+User-agent: larbin
+Disallow: /
+User-agent: libwww
+Disallow: /
+User-agent: linko
+Disallow: /
+User-agent: magpie-crawler
+Disallow: /
+User-agent: Maxthon
+Disallow: /
+User-agent: Microsoft.URL.Control
+Disallow: /
+User-agent: MSIECrawler
+Disallow: /
+User-agent: netseer
+Disallow: /
+User-agent: newsproxy.app
+Disallow: /
+User-agent: news-please
+Disallow: /
+User-agent: omgili
+Disallow: /
+User-agent: omgilibot
+Disallow: /
+User-agent: Offline Explorer
+Disallow: /
+User-agent: sitecheck.internetseer.com
+Disallow: /
+User-agent: SiteSnagger
+Disallow: /
+User-agent: Teleport
+Disallow: /
+User-agent: TeleportPro
+Disallow: /
+User-agent: TurnitinBot
+Disallow: /
+User-agent: UbiCrawler
+Disallow: /
+User-agent: WebCopier
+Disallow: /
+User-agent: WebStripper
+Disallow: /
+User-agent: WebZIP
+Disallow: /
+User-agent: Xenu
+Disallow: /
+User-agent: Zao
+Disallow: /
+User-agent: Zealbot
+Disallow: /
+User-agent: ZyBORG
+Disallow: /
+
+# SITEMAPS
+Sitemap: https://www.elheraldo.co/arc/outboundfeeds/sitemap-index/
+Sitemap: https://www.elheraldo.co/arc/outboundfeeds/sitemap-news-index/
+Sitemap: https://www.elheraldo.co/arc/outboundfeeds/sitemap-section-index/
