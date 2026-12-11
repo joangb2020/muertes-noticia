@@ -1,0 +1,12 @@
+igraph 2.3.4 
+bipartite 2.24 
+lme4 2.1.0 
+sbm 1.0.0 
+ergm 4.12.0 
+network 1.20.0 
+posterior 1.7.0 
+pROC 1.19.1 
+coda 0.19.4.1 
+latentnet 2.12.0 
+vegan 2.7.6 
+R version 4.6.2 (2026-10-29 ucrt) 

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.csv text eol=lf
+*.rds binary
+*.png binary
+*.pdf binary
+*.ps1 text eol=crlf
+
+# los datos se guardan byte a byte: sus huellas están en datos/base/MANIFIESTO.json
+datos/** -text
+insumos/02_mapas_del_sitio/robots/** -text

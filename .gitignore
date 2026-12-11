@@ -1,0 +1,33 @@
+# Resultados intermedios que se regeneran al correr los cálculos
+/resultados/cache/
+/resultados/modelos/cache/
+/resultados/modelos/cache_*/
+/resultados/sensibilidad/*.rds
+/resultados/_mando*.log
+*.rds
+
+# Python y R
+__pycache__/
+*.pyc
+.pytest_cache/
+.Rhistory
+.RData
+
+# Lo que nunca entra: archivos de trabajo locales, cachés de páginas, crudos e intermedios
+*LOCAL*
+**/cache_web/
+**/crudos/
+**/intermedios/
+**/bitacoras/
+**/corpus*/
+**/adjudicacion*/
+**/b_crudo*/
+*.html
+*.warc
+*.warc.gz
+*.zip
+
+# Credenciales
+.env
+*.key
+*token*
