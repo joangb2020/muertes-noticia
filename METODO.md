@@ -87,6 +87,8 @@ comparación con las cifras de referencia en `resultados/COMPROBACION.md`.
   bondad de ajuste con 500 redes simuladas con la máscara de celdas sin observar, y por predicción fuera de muestra.
 - **Sensibilidad** (`analisis/sensibilidad/`): número de bloques del SBM, dimensión del espacio latente, decaimiento
   del término de grado del ERGM y partición de la validación cruzada.
+- **Bloques** (`analisis/bloques/`): estabilidad de la partición de M5 al remuestrear hechos completos (200
+  réplicas), bloques condicionados a los grados de víctima y medio, y razón de Pearson sobre grados de libertad.
 - **Texto** (`analisis/texto/`): los cálculos sobre el texto de las notas requieren el corpus local, que no se
   distribuye.
 

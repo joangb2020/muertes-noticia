@@ -50,9 +50,10 @@ de referencia.
 | Red y nulo de márgenes fijos | `analisis/red/` | se repite desde este repositorio |
 | Familia de modelos y bondad de ajuste | `analisis/modelos/` | se repite desde este repositorio |
 | Sensibilidad | `analisis/sensibilidad/` | se repite desde este repositorio |
+| Bloques estocásticos: estabilidad, bloques condicionados a los grados, razón de Pearson | `analisis/bloques/` | se repite desde este repositorio (las réplicas condicionadas a los grados, de unos 90 s cada una, se corren a mano) |
 | Texto de las notas | `analisis/texto/` | requiere el corpus local, que no se distribuye |
 
-Los bloques condicionados, la red por año y los efectos por medio no están en este repositorio.
+La red por año y los efectos por medio no están en este repositorio.
 
 ## Estructura
 
@@ -67,7 +68,7 @@ herramientas/           prensa_web.py (librería de descarga con sus reglas), ma
 insumos/                01 a 06, el código que construye la base, y robots.txt guardados
 datos/base/             base ampliada v12 con MANIFIESTO.json
 datos/territorio/       covariables de municipio
-analisis/               rutas.py y rutas.R, cifras_ancla.py, red/, modelos/, sensibilidad/, texto/
+analisis/               rutas.py y rutas.R, cifras_ancla.py, red/, modelos/, sensibilidad/, bloques/, texto/
 resultados/             lo que escriben los cálculos y COMPROBACION.md
 docs/                   procedimiento de insumos y libro de códigos
 ```

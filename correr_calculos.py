@@ -5,7 +5,7 @@ Uso (desde cualquier carpeta):
     python correr_calculos.py ancla red       solo las etapas nombradas
     python correr_calculos.py --listar        muestra las etapas y sus guiones
 
-Etapas: ancla, red, modelos, sensibilidad. Con etapa:guion1,guion2 se corren solo esos guiones. Cada guion escribe su salida de texto en
+Etapas: ancla, red, modelos, sensibilidad, bloques. Con etapa:guion1,guion2 se corren solo esos guiones. Cada guion escribe su salida de texto en
 resultados/<etapa>_<guion>.txt y su tiempo en resultados/tiempos.csv. Los guiones de un mismo grupo corren en
 paralelo (a lo sumo PROCESOS a la vez); los grupos de una etapa corren uno tras otro.
 
@@ -81,7 +81,25 @@ ETAPAS = {
             ("cv_pliegues", R("sensibilidad/06_cv_pliegues.R"), {}),
         ],
     ],
+    "bloques": [
+        [
+            ("m5_original", R("bloques/01_m5_original.R"), {}),
+            ("bloques_grados_m2", R("bloques/04_bloques_grados.R", "m2"), {}),
+            ("bloques_grados_grados", R("bloques/04_bloques_grados.R", "grados"), {}),
+            ("pearson", R("bloques/06_pearson.R"), {}),
+        ],
+        [
+            ("boot_m5_1", R("bloques/02_boot_m5.R", "1", "100"), {}),
+            ("boot_m5_2", R("bloques/02_boot_m5.R", "101", "200"), {}),
+            ("na_por_medio", R("bloques/09_na_por_medio.R"), {}),
+            ("na_m5", R("bloques/10_na_m5.R"), {}),
+        ],
+        [("resumen_boot_m5", R("bloques/05_resumen_boot.R", "m5"), {})],
+    ],
 }
+# Guiones de bloques que no corre el mando por su duración (unos 90 s por réplica): 07_boot_grados.R (estabilidad de la
+# partición condicionada a los grados), 08_exploracion_amplia.R, 11_indicador_na.R y 12_figura.R. Se corren a mano con
+# el uso que indica su cabecera.
 
 
 def correr(etapa, nombre, orden, extra):
