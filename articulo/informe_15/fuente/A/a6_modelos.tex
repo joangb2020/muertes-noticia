@@ -1,0 +1,57 @@
+\section{Heterogeneidad entre víctimas y captura y recaptura}\label{sec:modelos}
+
+\subsection{Cuatro modelos}\label{sec:familia}
+
+El nulo de la Sección~\ref{sec:red} condiciona en los grados; no dice de dónde salen. Sea $p_{ij}=\pr(y_{ij}=1)$ en las \nObs{} celdas observadas; las \nNA{} sin observar quedan fuera del ajuste y de los estadísticos. Cuatro modelos responden cada uno una pregunta:
+\begin{description}[style=nextline,leftmargin=1.2em]
+\item[$M_0$, una probabilidad.] $\operatorname{logit}p_{ij}=\mu$. ¿Basta el azar?
+\item[$M_1$, efecto de medio.] $\operatorname{logit}p_{ij}=\gamma_j$. ¿Basta la apertura de cada medio, con todas las víctimas iguales?
+\item[$M_2$, medio y propensión de la víctima.] $\operatorname{logit}p_{ij}=\gamma_j+\theta_i$, con $\theta_i\ind\Nor(0,\sigma^2)$. Es el modelo de Rasch con efecto aleatorio. $\theta_i$ es la propensión de la víctima a tener nota localizada: mezcla lo que hace noticia a una muerte con lo que la hace fácil de hallar (un nombre único, el nombre en el titular, un archivo completo).
+\item[$M_{4h}$, cobertura por hecho.] La forma de $M_2$, con covariables (PDET, ruralidad, firmante, año, hecho colectivo y sexo inferido), sobre la red de \nHechos{} hechos por 11 medios; las víctimas de un hecho heredan su fila.
+\end{description}
+Los modelos se ajustan por máxima verosimilitud; los mixtos, con cuadratura de Gauss y Hermite de diez puntos. Bloques estocásticos, espacio latente y modelos exponenciales de grafos se ajustaron también y van en \verS{s:modelos}.
+
+\subsection{Qué reproduce cada modelo}\label{sec:gof}
+
+De cada modelo se simularon 500 redes con la misma máscara de celdas sin observar, sacando víctimas o hechos nuevos del efecto aleatorio con los parámetros estimados. Esa simulación no reajusta el modelo en cada red, así que sus valores $p$ son aproximados en las dos direcciones: omitir la incertidumbre de los parámetros estrecha la distribución simulada, y usar los mismos datos para estimar y para comparar acerca lo simulado a lo observado en los estadísticos ligados a los parámetros. La Tabla~\ref{tab:gof} separa los estadísticos en dos bloques. El primero depende en buena parte de la distribución de los grados, que $\sigma^2$ ajusta, aunque los márgenes no lo fijan (el NODF varía bajo el nulo): un modelo que reproduce esa distribución tiende a reproducir el bloque. El segundo depende poco de ellos, y es el que informa sobre el modelo \citep{hunter2008gof}.
+
+\begin{table}[t]
+\centering
+\caption{Lo observado frente a la media de 500 redes simuladas por modelo. Un asterisco marca lo que el modelo no reproduce ($p\le0{,}05$, Monte Carlo de dos colas, sin reajuste); «(c)», lo que el modelo ajusta por construcción. Máscara original (255 celdas sin observar).}\label{tab:gof}
+\small
+\setlength{\tabcolsep}{5pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{lrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Muy ligado a los grados} & \multicolumn{2}{c}{Poco ligado a los grados} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Modelo & Sin nota & Seis medios o más & NODF & Coincidencia en el hecho & Asociación entre pares \\
+\midrule
+Observado & 64 & 43 & 56,7 & 0,98 & 898 \\
+\midrule
+$M_0$ una probabilidad & 23* & 10* & 26,6* & 0,02* & 55* \\
+$M_1$ efecto de medio & 16* & 5* & 41,7* & 0,07* & 51* \\
+$M_2$ medio y propensión & 71 & 42 & 58,4 & 0,10* & 779 \\
+$M_2$ con covariables & 70 & 40 & 58,0 & 0,06* & 787 \\
+$M_{4h}$ cobertura por hecho & 72 & 39 & 57,7 & 1,00 (c) & 772 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\parbox{0.95\textwidth}{\footnotesize Coincidencia en el hecho: proporción de los 43 pares de víctimas de un mismo hecho cuyas celdas observadas por las dos tienen el mismo patrón completo. Asociación entre pares: $\sum_{j<l}z_{jl}^2$, con $z_{jl}$ la asociación del par de medios frente a la independencia dentro de las víctimas con las dos celdas observadas; no es el $S$ de la Sección~\ref{sec:red}, que se mide frente al nulo de márgenes fijos.}
+\end{table}
+
+\paragraph{Los modelos sin heterogeneidad entre víctimas no reproducen las colas del grado.} Con una sola probabilidad (0,2475) habría unas 23 víctimas sin nota y unas 10 con seis medios o más; con un efecto por medio, aún menos sin nota y menos muy cubiertas. Se observan 64 y 43: la red tiene a la vez más víctimas sin nota y más víctimas muy cubiertas de las que produce cualquier modelo que trate igual a todas las víctimas. Añadir la propensión de la víctima ($M_2$) baja el AIC de 3\,794 a 3\,397 con un parámetro más y reproduce las dos colas y el anidamiento. Eso dice que la heterogeneidad entre víctimas es grande; no dice qué la produce, porque $\theta_i$ resume cobertura y detectabilidad a la vez.
+
+\paragraph{La heterogeneidad explica la asociación bruta entre medios.} Frente a la independencia, los pares de medios parecen asociados (suma de 898, que $M_0$ y $M_1$ no reproducen); con la propensión de la víctima, la asociación simulada (779) la cubre. No es lo mismo que el exceso de co-cobertura frente al nulo de márgenes fijos de la Sección~\ref{sec:red}, que condiciona ya en los grados.
+
+\paragraph{Ningún modelo por víctima reproduce la coincidencia dentro del hecho.} En 42 de los 43 pares de víctimas de un mismo hecho el patrón de celdas observadas es idéntico; los modelos que tratan a cada víctima por separado simulan entre 0,06 y 0,10. $M_{4h}$ impone la coincidencia completa (1,00), cerca de lo observado (42 de 43), y por eso no cuenta como acierto. La coincidencia es la que produce una nota que nombra a todas las víctimas de un ataque. Los 43 pares vienen de 12 hechos colectivos, de modo que la evidencia sobre cómo se reparte la varianza entre víctima y hecho descansa en esos 12.
+
+\paragraph{Predicción.} Ocultando hechos completos en diez pliegues y reajustando, $M_1$ y $M_2$ tienen el mismo área bajo la curva ROC promediada por pliegue (0,807; diferencia pareada del área agrupada, 0,0002). Para una víctima nueva la propensión es desconocida, y la predicción marginal de cada celda de $M_2$ ordena las celdas igual que $M_1$. La heterogeneidad se ve en la fila completa: la log-verosimilitud predictiva de la fila de cada víctima retenida, integrando su propensión, es 199 unidades mayor con $M_2$ que con $M_1$ (de 141 a 262 remuestreando hechos), y la ganancia está en las víctimas sin nota y en las de seis medios o más. Un efecto de hecho no mejora la predicción puntuando víctimas sueltas (\gHechoFila), pero sí puntuando el bloque completo de cada hecho (+\gHechoBloque, de \gHechoBloqueLo{} a \gHechoBloqueHi); ni así se reproduce la coincidencia dentro del hecho (\gCoincMdosch{} simulado frente a \gCoincObs), y los modelos con efecto de hecho quedan en la frontera del espacio de parámetros, de modo que no separan víctima de hecho. Con la máscara de la red (288 celdas sin observar) ninguna conclusión cambia: la ganancia de $M_2$ sobre $M_1$ pasa a \gGanFilaSim{} (\gGanFilaSimLo{} a \gGanFilaSimHi) y las \nSinNota{} víctimas sin nota son las mismas. Añadir la cercanía regional a $M_2$ da una razón de odds de \gCercOR{} (\gCercORLo{} a \gCercORHi), el único término con el que el modelo reproduce las notas de los dos diarios regionales sobre víctimas de su región (\gCercMdosc{} simuladas frente a \gCercObs; sin él, \gCercMdos), y mejora la predicción en \gCercFila{} unidades (\gCercFilaLo{} a \gCercFilaHi; \verS{s:mascaras}).
+
+\subsection{Si solo se tuviera la prensa}\label{sec:captura}
+
+La misma matriz es un problema de captura y recaptura: cada medio es una lista que encuentra o no a cada víctima, y el patrón de quién aparece en cuáles listas permite estimar cuántas no aparecen en ninguna \citep{lum2013,manrique2016}. Aquí ese número se conoce dentro del protocolo, y eso permite medir el error de los estimadores. Un analista que solo viera a las \nConNota{} víctimas con alguna nota localizada, con las celdas sin observar como cero (como las trataría: para una víctima que ninguna nota registró no sabría la fecha ni qué archivos la cubrían), estimaría las víctimas sin nota frente a un conteo de \nSinNota.
+
+Sin heterogeneidad entre víctimas ($M_0$ de captura), la estimación es \capMcero; con un efecto por medio, \capMt; con clases latentes de dos clases, \capLC. La cota inferior de \citet{chao1987} da \capChao; el modelo log-lineal de cuasi simetría con heterogeneidad cuadrática de \citet{darroch1993}, \capDarroch; y el de Rasch con efecto normal, \capRasch. Todos son estimadores de la misma cantidad con los mismos datos: lo que los separa es la forma que dan a la heterogeneidad entre víctimas, y en particular el peso de su cola baja. La razón de odds mediana entre pares de medios es 3,5 en bruto y 0,99 dado el modelo de Rasch, de nuevo compatible con que buena parte de la dependencia aparente entre medios sea heterogeneidad de las víctimas, sin descartar dependencia adicional entre ellos.
+
+El ejercicio tiene tres límites. El conteo de referencia lo produce el mismo instrumento, y su intervalo de completaciones va de \nCotaInf{} a \nSinNota: el ejercicio mide la distancia de cada estimador al conteo del protocolo, no al número verdadero. Y el analista está construido desde la lista, porque las notas se buscaron a partir de ella. Tercero, la distancia depende de la forma de la heterogeneidad con que se generan los datos, que aquí no se conoce; con el mismo cálculo sin El Heraldo (diez medios), la cota de Chao da \cifChaoDiezSinHeraldo{} frente a un conteo de \cifSinNotaDiezSinHeraldo, de modo que su subestimación no la producen las celdas sin observar de ese diario.
+

@@ -34,7 +34,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent
 EXCLUIR_DIRS = {".git", "__pycache__"}
 EXCLUIR_RUTAS = {("resultados", "cache")}
 BINARIOS = {".rds", ".png", ".pdf", ".jpg", ".jpeg", ".gif", ".zip", ".gz", ".pyc", ".xlsx", ".docx", ".parquet",
-            ".mp4"}
+            ".mp4", ".mp3"}
 
 DOMINIOS_MEDIOS = [
     "bluradio.com", "caracol.com.co", "elespectador.com", "elheraldo.co", "vanguardia.com", "cambiocolombia.com",

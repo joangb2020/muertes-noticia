@@ -1,0 +1,24 @@
+{
+ "type": "object",
+ "properties": {
+  "municipio_en_nota": {"type": "string"},
+  "mismo_municipio": {"type": "boolean"},
+  "fecha_coincide": {"type": "boolean"},
+  "muertos_en_nota": {"type": "integer"},
+  "es_otra_masacre": {"type": "boolean"},
+  "recuento": {"type": "boolean"},
+  "codigo": {"type": "string", "enum": ["1", "M", "0", "X"]},
+  "fosa": {"type": "boolean"},
+  "hecho_encadenado": {"type": "boolean"},
+  "responsable": {"type": "string", "enum": ["eln", "disidencias_farc", "clan_del_golfo", "otro_grupo_armado", "fuerza_publica",
+                                              "delincuencia_comun", "persona_identificada", "desconocidos", "ninguno", "no_aplica"]},
+  "ambito": {"type": "string", "enum": ["urbano", "rural", "no_dice"]},
+  "voces": {"type": "array", "items": {"type": "string", "enum": ["indepaz", "defensoria", "fiscalia", "fuerza_publica",
+            "autoridad_local", "onu_mision", "organizacion_social", "familia_comunidad", "otra"]}},
+  "nombra_victimas": {"type": "boolean"},
+  "parrafo": {"type": "integer"},
+  "motivo": {"type": "string"}
+ },
+ "required": ["municipio_en_nota", "mismo_municipio", "fecha_coincide", "muertos_en_nota", "es_otra_masacre", "recuento", "codigo",
+              "fosa", "hecho_encadenado", "responsable", "ambito", "voces", "nombra_victimas", "parrafo", "motivo"]
+}

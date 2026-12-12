@@ -5,13 +5,13 @@ import os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-VID = os.path.abspath(os.path.join(AQUI, ".."))
+RAIZ = os.path.abspath(os.path.join(AQUI, ".."))
 args = sys.argv[1:]
 clave = []
 if "--clave" in args:
     i = args.index("--clave"); clave = [float(x) for x in args[i + 1:]]; args = args[:i]
-v = args[0] if args else os.path.join(VID, "Muertes_Noticia_video.mp4")
-OUT = os.path.join(VID, "fotogramas", "final"); os.makedirs(OUT, exist_ok=True)
+v = args[0] if args else os.path.join(RAIZ, "Muertes_Noticia_video_v4.mp4")
+OUT = os.path.join(RAIZ, "fotogramas", "final" + os.path.splitext(os.path.basename(v))[0].replace("Muertes_Noticia_video_v4", "").replace("Muertes_Noticia_video", "")); os.makedirs(OUT, exist_ok=True)
 d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", v], capture_output=True, text=True).stdout)
 ts = [t for t in range(0, int(d) + 1, 3) if t < d - 0.1]
 fs = []

@@ -1,15 +1,13 @@
-﻿"""Renderiza escenas del video una por una (un solo proceso a la vez) y saca fotogramas de revisión.
+﻿"""Renderiza escenas del video v4 una por una (un solo proceso a la vez) y saca fotogramas de revisión.
 
 Uso:
-  python -I -X utf8 render.py [previa] [e01 e02 ...]      (sin claves: todas)
-  python -I -X utf8 render.py [previa] cuadros e03 2.0 6.5  (fotogramas de una escena ya renderizada, en segundos)
+  python -I -X utf8 render_v4.py [previa] [e01 e02 ...]      (sin claves: todas)
+  python -I -X utf8 render_v4.py [previa] cuadros e03 2.0 6.5  (fotogramas de una escena ya renderizada, en segundos)
 Manim se llama sin -I porque una de sus dependencias está en el sitio de usuario.
 Salidas: <MN_VIDEO_TMP>/media{_previa}/videos/escenas/<res>/<Clase>.mp4
 Fotogramas: ..\\fotogramas\\previas\\<clave>_<t>.png
 """
 import json, os, subprocess, sys, time
-import tempfile as _tf
-TMPV = os.environ.get("MN_VIDEO_TMP", os.path.join(_tf.gettempdir(), "muertes_noticia_video")).replace("\\", "/")
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PY = sys.executable
@@ -18,13 +16,13 @@ ESC = {e["clave"]: e for e in G["escenas"]}
 args = sys.argv[1:]
 previa = "previa" in args
 args = [a for a in args if a != "previa"]
-MEDIA = TMPV + "/media" + ("_previa" if previa else "")
+MEDIA = "<MN_VIDEO_TMP>/media" + ("_previa" if previa else "")
 FOT = os.path.join(AQUI, "..", "fotogramas", "previas")
 os.makedirs(FOT, exist_ok=True)
 
 
 def video(clave, previa_=previa):
-    m = TMPV + "/media" + ("_previa" if previa_ else "")
+    m = "<MN_VIDEO_TMP>/media" + ("_previa" if previa_ else "")
     return f"{m}/videos/escenas/{'540p15' if previa_ else '1080p30'}/{ESC[clave]['clase']}.mp4"
 
 
@@ -45,7 +43,7 @@ if args and args[0] == "cuadros":
 claves = args or [e["clave"] for e in G["escenas"]]
 env = dict(os.environ)
 if previa:
-    env["VIDEO_PREVIA"] = "1"
+    env["MN_PREVIA"] = "1"
 for k in claves:
     t0 = time.time()
     r = subprocess.run([PY, "-X", "utf8", "-m", "manim", "render", "--media_dir", MEDIA, "--disable_caching", "-v", "WARNING",

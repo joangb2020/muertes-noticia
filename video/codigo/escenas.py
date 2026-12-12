@@ -1,4 +1,4 @@
-"""Escenas del video. Una clase por escena; los tiempos salen de guion.json (ver estilo.py).
+"""Escenas del video v5.1 (a partir de la v4.2 y la v5). Una clase por escena; los tiempos salen de guion.json (ver estilo.py).
 Datos: ..\\datos\\agregados.json y ..\\datos\\red_anonima_LOCAL.json (los escribe datos_video.py).
 Todos los puntos son anónimos: el orden de las víctimas está barajado y no hay ningún identificador.
 """
@@ -95,7 +95,7 @@ class E01Pregunta(Escena):
         sub = T("una red de víctimas y medios", 30, TEAL)
         cab = VGroup(tit, sub).arrange(DOWN, buff=0.35).move_to([0, 0.35, 0])
         self.play(FadeIn(tit, shift=UP * 0.25, run_time=1.4), FadeIn(sub, shift=UP * 0.15, run_time=1.4, rate_func=lambda t: smooth(max(0, t * 1.6 - 0.6))))
-        self.hasta(4.3)
+        self.hasta(self.f(1) - 0.6)
         self.play(FadeOut(cab, shift=UP * 0.35, run_time=0.8))
         # 418 puntos que se encienden, con contador
         dots = puntos(POS_REJ, INK2, 0.045)
@@ -219,7 +219,7 @@ class E03Cifra(Escena):
         dots, nodos, etqs, aris, celdas, n1075, bandas = estado_red(self)
         s = np.where(SIN)[0]
         halos = VGroup(*[Dot(p3(POS_V[i]), radius=0.11, color=AMBER, fill_opacity=0.16) for i in s])
-        p64 = panel_cifra("64", "víctimas sin nota localizada", "15,3 % de las 418", AMBER, y=0.35, px=150)
+        p64 = panel_cifra("64", "sin nota localizada", "en los once medios: 15,3 %", AMBER, y=0.35, px=150)
         self.play(aris.animate.set_stroke(opacity=0.06),
                   *[dots[i].animate.set_color(AMBER).scale(1.35) for i in s],
                   *[dots[i].animate.set_opacity(0.35) for i in range(NV) if not SIN[i]],
@@ -256,7 +256,7 @@ class E03Cifra(Escena):
         tramo = Line([esc(6.7), y, 0], [esc(15.3), y, 0], color=AMBER, stroke_width=12)
         ca = VGroup(Dot([esc(6.7), y, 0], radius=0.09, color=AMBER), N("6,7 %", 40, AMBER).move_to([esc(6.7), y + 0.5, 0]))
         cb = VGroup(Dot([esc(15.3), y, 0], radius=0.09, color=AMBER), N("15,3 %", 40, AMBER).move_to([esc(15.3), y + 0.5, 0]))
-        lab = MK(f'entre <span foreground="{AMBER}">28</span> y <span foreground="{AMBER}">64</span> de las 418 víctimas', 26, INK2).move_to([0, y - 0.78, 0])
+        lab = MK(f'en los once medios: entre <span foreground="{AMBER}">28</span> y <span foreground="{AMBER}">64</span> de las 418 víctimas', 26, INK2).move_to([0, y - 0.78, 0])
         self.play(Create(eje), FadeIn(marcas), run_time=0.6)
         self.play(Create(tramo), FadeIn(ca), FadeIn(cb), run_time=1.0)
         self.play(FadeIn(lab, shift=UP * 0.08), run_time=0.5)
@@ -270,49 +270,108 @@ class E04Escalera(Escena):
     clave = "e04"
 
     def construir(self):
-        esc = A["v41"]["escalera"]                        # 64, 63, 47, 43, 40, 38 (marco ampliado)
-        vals = [77, 65, 64] + esc[1:]
-        rot = ["lectura\ncon tope", "lectura\ndirigida", "lectura\ncompleta",
-               "archivo de\nEl Heraldo", "catálogo\nexterno", "corpus\ntemático", "capa regional\nde la base", "archivo web y\nmedios locales"]
-        xs = [-5.55, -4.35, -3.15, -1.05, 0.35, 1.75, 3.15, 4.55]
+        # cifras: 77, 65 y 64 (diapositiva 10); 53 y cota 17 (V3_conciliacion); 38 escenario acumulado (manifiesto)
+        vals = [77, 65, 64, 53, 38]
+        rot = ["lectura\ncon tope", "lectura\ndirigida", "lectura\ncompleta", "+ capa\nregional", "+ catálogos,\nweb y locales"]
+        xs = [-5.6, -4.4, -3.2, -1.0, 0.4]
         y0, k = -1.75, 3.9 / 80
-        col = [MUTED, MUTED, TEAL] + [AMBER] * 5
-        base = Line([-6.2, y0, 0], [5.4, y0, 0], color=LINE, stroke_width=2.5)
-        g1 = VGroup(T("LEER MÁS A FONDO", 19, MUTED, weight=BOLD), T("los mismos once medios", 19, MUTED)).arrange(DOWN, buff=0.06).move_to([-4.35, 2.95, 0])
-        g2 = VGroup(T("SUMAR MEDIOS", 19, AMBER, weight=BOLD), T("marcos cada vez más amplios, mismo protocolo", 19, MUTED)).arrange(DOWN, buff=0.06).move_to([1.75, 2.95, 0])
+        col = [MUTED, MUTED, TEAL, AMBER, AMBER]
+        base = Line([-6.25, y0, 0], [1.05, y0, 0], color=LINE, stroke_width=2.5)
+        g1 = VGroup(T("LEER MÁS A FONDO", 19, MUTED, weight=BOLD), T("los mismos once medios", 19, MUTED)).arrange(DOWN, buff=0.06).move_to([-4.4, 2.95, 0])
+        g2 = VGroup(T("SUMAR FUENTES Y BÚSQUEDA", 19, AMBER, weight=BOLD), T("escenarios acumulados", 19, MUTED)).arrange(DOWN, buff=0.06).move_to([-0.3, 2.95, 0])
         sep = DashedLine([-2.1, y0 - 0.1, 0], [-2.1, 2.0, 0], color=LINE, stroke_width=2, dash_length=0.08)
         barras, nums, rots = [], [], []
-        for x, v, r, c in zip(xs, vals, rot, col):
-            b = Rectangle(width=0.95, height=v * k, stroke_width=0).set_fill(c, 0.9 if c != MUTED else 0.55)
+        for i, (x, v, r, c) in enumerate(zip(xs, vals, rot, col)):
+            if i == 4:                                     # el 38 es un escenario: contorno punteado y relleno tenue
+                caja = Rectangle(width=0.95, height=v * k, stroke_width=0).set_fill(AMBER, 0.22)
+                borde = DashedVMobject(Rectangle(width=0.95, height=v * k, color=AMBER, stroke_width=2.5), num_dashes=26)
+                b = VGroup(caja, borde)
+            else:
+                b = Rectangle(width=0.95, height=v * k, stroke_width=0).set_fill(c, 0.9 if c != MUTED else 0.55)
             b.move_to([x, y0 + v * k / 2, 0])
             barras.append(b)
             nums.append(N(str(v), 52, INK if c != MUTED else INK2).next_to(b, UP, buff=0.12))
             rots.append(T(r, 18, INK2 if c != MUTED else MUTED, line_spacing=0.8).move_to([x, y0 - 0.42, 0]))
+
+        def cota(i, v, texto):
+            y = y0 + v * k
+            ln = Line([xs[i] - 0.475, y, 0], [xs[i] + 0.475, y, 0], color=BG, stroke_width=3)
+            lb = T(texto, 16, BG, weight=BOLD).move_to([xs[i], y - 0.2, 0])
+            return VGroup(ln, lb)
+        c64, c53 = cota(2, 28, "cota 28"), cota(3, 17, "cota 17")
+        c38 = T("sin cota\npropia", 16, AMBER, line_spacing=0.8).move_to([xs[4], y0 + 0.45, 0])
+
+        def fila(y, num, color, etiqueta, l1, l2):
+            n = N(num, 76, color).move_to([2.15, y, 0])
+            g = VGroup(T(etiqueta, 18, color, weight=BOLD), T(l1, 27, INK), T(l2, 22, MUTED)).arrange(DOWN, buff=0.08, aligned_edge=LEFT)
+            g.move_to([2.95, y, 0], aligned_edge=LEFT)
+            return VGroup(n, g)
+        f64 = fila(2.05, "64", TEAL, "CIFRA DEL PROTOCOLO", "15,3 % de las 418 víctimas", "cotas de 6,7 % a 15,3 % (de 28 a 64)")
+        f53 = fila(0.45, "53", AMBER, "CON LA CAPA REGIONAL", "12,7 %", "cota por lo no observado: 17 (4,1 %)")
+        f38 = fila(-1.15, "38", AMBER, "ESCENARIO ACUMULADO", "9,1 %, de fuentes y búsqueda", "sin cota propia; no sustituye a 64")
         self.play(Create(base), FadeIn(g1), run_time=0.6)
         for i in range(3):
             self.play(GrowFromEdge(barras[i], DOWN), FadeIn(nums[i], shift=UP * 0.1), FadeIn(rots[i]), run_time=0.75)
-        # el primer paso de lectura sí mueve la cifra (77 a 65: 12 menos); el último casi no (65 a 64)
         flecha0 = CurvedArrow(nums[0].get_right() + RIGHT * 0.05, nums[1].get_top() + UP * 0.06, angle=-0.7, color=INK2, stroke_width=2, tip_length=0.14)
         doce = T("12 menos", 20, INK2).next_to(flecha0, UP, buff=0.04)
         flecha1 = CurvedArrow(nums[1].get_right() + RIGHT * 0.05, nums[2].get_top() + UP * 0.06, angle=-0.7, color=MUTED, stroke_width=2, tip_length=0.14)
         casi1 = T("casi no se mueve", 20, MUTED).next_to(flecha1, UP, buff=0.04)
-        casi = VGroup(flecha0, doce, casi1)
         self.play(Create(flecha0), FadeIn(doce), run_time=0.4)
         self.play(Create(flecha1), FadeIn(casi1), run_time=0.4)
+        self.play(FadeIn(c64), FadeIn(f64, shift=LEFT * 0.1), run_time=0.6)
         self.hasta(self.f(1))
         self.play(Create(sep), FadeIn(g2), run_time=0.5)
-        for i in range(3, 8):
-            self.play(GrowFromEdge(barras[i], DOWN), FadeIn(nums[i], shift=UP * 0.1), FadeIn(rots[i]), run_time=0.55)
-        pct = N("9,1 %", 34, AMBER).next_to(nums[7], RIGHT, buff=0.14).align_to(nums[7], DOWN)
-        self.play(FadeIn(pct, shift=LEFT * 0.1), Indicate(barras[7], color=AMBER, scale_factor=1.04), run_time=0.6)
-        self.hasta(self.f(2) - 0.1)
-        expl = VGroup(T("ampliar el marco cambia lo que se mide", 22, AMBER, weight=BOLD),
-                      T("de las 26 que ganan nota: 11 por regionales, 8 por nacionales fuera del marco, 6 por locales pequeños", 17, INK2)
-                      ).arrange(DOWN, buff=0.08)
-        expl.move_to([1.75, 2.38, 0])
-        self.play(FadeIn(expl, shift=DOWN * 0.08), run_time=0.8)
+        self.play(GrowFromEdge(barras[3], DOWN), FadeIn(nums[3], shift=UP * 0.1), FadeIn(rots[3]), run_time=0.6)
+        flecha2 = CurvedArrow(nums[2].get_right() + RIGHT * 0.05, nums[3].get_top() + UP * 0.06, angle=-0.5, color=AMBER, stroke_width=2, tip_length=0.14)
+        once = T("11 menos", 20, AMBER).next_to(flecha2, UP, buff=0.04)
+        self.play(Create(flecha2), FadeIn(once), FadeIn(c53), run_time=0.5)
+        self.play(FadeIn(f53, shift=LEFT * 0.1), run_time=0.5)
+        self.hasta(self.f(2))
+        self.play(FadeIn(barras[4][0]), Create(barras[4][1]), FadeIn(nums[4], shift=UP * 0.1), FadeIn(rots[4]), run_time=0.7)
+        flecha3 = CurvedArrow(nums[3].get_right() + RIGHT * 0.05, nums[4].get_top() + UP * 0.06, angle=-0.7, color=AMBER, stroke_width=2, tip_length=0.14)
+        quince = T("15 menos", 20, AMBER).next_to(flecha3, UP, buff=0.04)
+        self.play(Create(flecha3), FadeIn(quince), FadeIn(c38), run_time=0.5)
+        self.play(FadeIn(f38, shift=LEFT * 0.1), run_time=0.5)
+        self.hasta(self.f(2) + 3.2)
+        marco = SurroundingRectangle(f64, color=TEAL, buff=0.14, stroke_width=2.5, corner_radius=0.08)
+        self.play(Create(marco), Indicate(barras[2], color=TEAL, scale_factor=1.04), run_time=0.7)
         self.hasta(self.e["dur"] - 0.45)
-        self.play(*[FadeOut(m) for m in [base, g1, g2, sep, flecha1, casi, pct, expl, *barras, *nums, *rots]], run_time=0.4)
+        todo = VGroup(base, g1, g2, sep, flecha0, doce, flecha1, casi1, flecha2, once, flecha3, quince, c64, c53, c38,
+                      *barras, *nums, *rots, f64, f53, f38, marco)
+        self.play(FadeOut(todo), run_time=0.4)
+
+
+# ====================================================================== 04b quiénes son las 38
+class E04bQuienes(Escena):
+    clave = "e04b"
+
+    def construir(self):
+        v5 = A["v41"]["v5"]
+        f = lambda s: float(s.replace(",", "."))
+        x0, w = -1.0, 5.2 / 15
+        def par(y, titulo, a, b, ta, tb):
+            g = VGroup(T(titulo, 24, INK).move_to([x0, y + 0.95, 0], aligned_edge=LEFT))
+            for k, (v, tt, c) in enumerate([(a, ta, AMBER), (b, tb, "#4a525c")]):
+                yy = y + 0.25 - k * 0.72
+                bar = Rectangle(width=max(f(v) * w, 0.04), height=0.5, stroke_width=0).set_fill(c, 1).move_to([x0 + f(v) * w / 2, yy, 0])
+                lab = T(tt, 21, INK2).move_to([x0 - 0.25, yy, 0], aligned_edge=RIGHT)
+                num = N(f"{v} %", 40, AMBER if c == AMBER else INK2).next_to(bar, RIGHT, buff=0.18)
+                g.add(VGroup(lab, bar, num))
+            return g
+        cab = VGroup(N("38", 110, AMBER), T("sin nota localizada en el escenario acumulado", 21, MUTED)).arrange(DOWN, buff=0.1).move_to([-4.6, 1.1, 0])
+        p1 = par(1.35, "Municipio del hecho: PDET o no", v5["pdet"], v5["no_pdet"], "PDET", "los demás")
+        p2 = par(-1.0, "Capital de departamento o no", v5["capital"], v5["no_capital"], "capitales", "fuera de ellas")
+        pie = T("porcentaje sin nota localizada dentro de cada grupo", 19, MUTED).move_to([2.0, -2.45, 0])
+        self.play(FadeIn(cab, shift=UP * 0.1), run_time=0.6)
+        self.play(FadeIn(p1[0]), *[GrowFromEdge(g[1], LEFT) for g in p1[1:]], *[FadeIn(g[0]) for g in p1[1:]], FadeIn(pie), run_time=0.9)
+        self.play(*[FadeIn(g[2], shift=LEFT * 0.1) for g in p1[1:]], run_time=0.4)
+        self.hasta(self.f(1) - 0.1)
+        self.play(FadeIn(p2[0]), *[GrowFromEdge(g[1], LEFT) for g in p2[1:]], *[FadeIn(g[0]) for g in p2[1:]], run_time=0.9)
+        self.play(*[FadeIn(g[2], shift=LEFT * 0.1) for g in p2[1:]], run_time=0.4)
+        ning = MK(f'en hechos con varias víctimas: <span foreground="{INK}">ninguna</span> (0 de 32)', 23, INK2).move_to([-4.6, -0.25, 0])
+        self.play(FadeIn(ning, shift=UP * 0.08), run_time=0.6)
+        self.hasta(self.e["dur"] - 0.45)
+        self.play(FadeOut(VGroup(cab, p1, p2, pie, ning)), run_time=0.4)
 
 
 # ====================================================================== 05 límites
@@ -325,7 +384,7 @@ class E05Limites(Escena):
         fondo_aro = Circle(radius=1.75, color=LINE, stroke_width=28).move_to(c)
         aro = Arc(radius=1.75, start_angle=PI / 2, angle=-0.348 * TAU, arc_center=c, color=AMBER, stroke_width=28)
         num = N("34,8 %", 84, AMBER).move_to(c + UP * 0.15)
-        lab = T("de las notas\nnombra a Indepaz", 25, INK2, line_spacing=0.85).move_to(c + DOWN * 0.68)
+        lab = T("de las notas\nmenciona a Indepaz", 25, INK2, line_spacing=0.85).move_to(c + DOWN * 0.68)
         tit1 = T("Prensa y lista no son independientes", 28, INK).move_to([-3.45, 2.6, 0])
         self.play(FadeIn(tit1), Create(fondo_aro), run_time=0.7)
         self.play(Create(aro), FadeIn(num), FadeIn(lab), run_time=1.3)
@@ -351,7 +410,7 @@ class E05Limites(Escena):
         self.play(FadeIn(lente), run_time=0.3)
         ruta = VMobject().set_points_smoothly([[1.8, 1.2, 0], [3.6, 0.7, 0], [5.0, 1.3, 0], [4.5, -0.2, 0], [2.5, -0.1, 0]])
         chip1 = MK(f'<span foreground="{INK}">3 268</span> ceros: se revisan', 26, INK2).move_to([3.3, -1.3, 0])
-        chip3 = MK(f'una revisión halló <span foreground="{INK}">22</span> que eran nota (0,67 %): 64 bajaría a 61', 19, MUTED).move_to([3.3, -1.72, 0])
+        chip3 = MK(f'en los once medios, una revisión halló <span foreground="{INK}">22</span> que eran nota (0,67 %): 64 bajaría a 61', 19, MUTED).move_to([3.3, -1.72, 0])
         nueva = VGroup(*[Square(side_length=0.23, stroke_width=0).set_fill(AMBER, 0.9).move_to([x0_ + colus * pa + 0.12, y0_ - r_ * pa, 0]) for r_ in range(filas)])
         chip2 = T("y se suman medios", 26, AMBER).move_to([3.3, -2.2, 0])
         self.play(MoveAlongPath(lente, ruta), FadeIn(chip1, rate_func=lambda t: smooth(np.clip(t * 2 - 0.4, 0, 1))), run_time=2.3, rate_func=smooth)
@@ -384,7 +443,7 @@ class E06Azar(Escena):
                   for x, v in zip(xs, er)]
         ley2 = VGroup(DashedVMobject(Square(0.22, color=INK, stroke_width=2), num_dashes=8), T("al azar, una sola probabilidad", 22, INK2)).arrange(RIGHT, buff=0.15)
         ley2.next_to(ley1, DOWN, buff=0.2, aligned_edge=LEFT)
-        ley3 = T("media de 2 000 redes simuladas", 18, MUTED).next_to(ley2, DOWN, buff=0.1, aligned_edge=LEFT).shift(RIGHT * 0.37)
+        ley3 = T("media de 2 000 redes simuladas; red de los once medios", 18, MUTED).next_to(ley2, DOWN, buff=0.1, aligned_edge=LEFT).shift(RIGHT * 0.37)
         self.play(LaggedStart(*[Create(f) for f in fantas], lag_ratio=0.1), FadeIn(ley2), FadeIn(ley3), run_time=1.6)
         e0 = N("22", 44, INK).next_to(fantas[0], UP, buff=0.12)
         e6 = N("10", 44, INK).next_to(fantas[6], UP, buff=0.12)
@@ -428,12 +487,12 @@ class E07Cercania(Escena):
         on = np.zeros(na, bool); on[rng.choice(na, ns, replace=False)] = True
         pos = [[-6.0 + 0.36 * (k % 13), 1.65 - 0.33 * (k // 13)] for k in range(na)]
         dots = VGroup(*[Dot([*p, 0], radius=0.085, color=INK2, fill_opacity=0.55) for p in pos])
-        cab = VGroup(T("El Heraldo y Vanguardia", 26, INK), T("cada punto es una arista: una víctima con nota en uno de los dos", 20, MUTED)).arrange(DOWN, buff=0.1)
+        cab = VGroup(T("El Heraldo y Vanguardia", 26, INK), T("cada punto es un enlace víctima y medio: una víctima con nota en uno de los dos", 20, MUTED)).arrange(DOWN, buff=0.1)
         cab.move_to([-3.84, 2.55, 0])
         self.play(FadeIn(cab), LaggedStart(*[FadeIn(d, scale=0.5) for d in dots], lag_ratio=0.006), run_time=1.6)
         self.hasta(self.f(1))
         self.play(*[dots[k].animate.set_color(TEAL).set_opacity(1) for k in range(na) if on[k]], run_time=0.9)
-        lab = MK(f'<span foreground="{TEAL}">{ns}</span> de {na} aristas van a víctimas de su región', 24, INK2).move_to([-3.84, -2.4, 0])
+        lab = MK(f'<span foreground="{TEAL}">{ns}</span> de {na} enlaces víctima y medio van a víctimas de su región', 22, INK2).move_to([-3.84, -2.4, 0])
         self.play(FadeIn(lab, shift=UP * 0.08), run_time=0.5)
         # barras: observado frente a redes barajadas con los mismos grados
         x0, w = 0.9, 4.3 / 35
@@ -447,6 +506,7 @@ class E07Cercania(Escena):
         b2, n2, t2 = barra(-0.55, C["cercPctAristasNulo"], "#4a525c", "esperado con los mismos grados (20 000 redes)", 1.0)
         self.play(GrowFromEdge(b1, LEFT), FadeIn(t1), run_time=0.8)
         self.play(FadeIn(n1, shift=LEFT * 0.1), run_time=0.4)
+        self.hasta(self.f(2) - 0.1)
         self.play(GrowFromEdge(b2, LEFT), FadeIn(t2), run_time=0.8)
         self.play(FadeIn(n2, shift=LEFT * 0.1), run_time=0.4)
         nota = VGroup(T("ninguna de las 20 000 llega al valor observado", 21, INK2),
@@ -574,7 +634,7 @@ class E08Palabras(Escena):
         for r_ in rot2:
             r_.add_background_rectangle(color=BG, opacity=0.6, buff=0.03)
         uf = Tn["comunidades"][cc][2] * 100; ul = Tn["comunidades"][cc][3] * 100
-        tit = VGroup(T("vocabulario del conflicto armado", 23, ORANGE), T("uso medio por nota", 19, MUTED)).arrange(DOWN, buff=0.08, aligned_edge=LEFT)
+        tit = VGroup(T("vocabulario del conflicto armado", 23, ORANGE), T("uso medio por nota, con la comunidad de la figura", 19, MUTED)).arrange(DOWN, buff=0.08, aligned_edge=LEFT)
         tit.move_to([2.35, 1.9, 0], aligned_edge=LEFT)
         w = 3.6 / 40
         bf = Rectangle(width=uf * w, height=0.55, stroke_width=0).set_fill(ORANGE, 1).move_to([2.35 + uf * w / 2, 0.75, 0])
@@ -586,8 +646,12 @@ class E08Palabras(Escena):
         self.play(FadeIn(rot2), FadeIn(tit), run_time=0.5)
         self.play(GrowFromEdge(bf, LEFT), FadeIn(tf), GrowFromEdge(bl, LEFT), FadeIn(tl), run_time=0.9)
         self.play(FadeIn(nf, shift=LEFT * 0.1), FadeIn(nl, shift=LEFT * 0.1), run_time=0.4)
+        rango = VGroup(MK(f'diferencia: de <span foreground="{ORANGE}">9</span> a <span foreground="{ORANGE}">18</span> puntos', 24, INK),
+                       T("según cómo se defina el vocabulario", 19, MUTED)).arrange(DOWN, buff=0.08, aligned_edge=LEFT)
+        rango.move_to([2.35, -1.65, 0], aligned_edge=LEFT)
+        self.play(FadeIn(rango, shift=UP * 0.08), run_time=0.5)
         self.hasta(self.e["dur"] - 0.45)
-        self.play(*[FadeOut(m) for m in [nds, aris, rot2, tit, bf, bl, tf, tl, nf, nl]], run_time=0.4)
+        self.play(*[FadeOut(m) for m in [nds, aris, rot2, tit, bf, bl, tf, tl, nf, nl, rango]], run_time=0.4)
 
 
 # ====================================================================== 09 el hecho manda
@@ -647,6 +711,59 @@ class E09Notas(Escena):
         self.play(*[FadeOut(m) for m in [dots, cab, tt, b1, b2, t1, t2, n1, n2, ley, lt]], run_time=0.4)
 
 
+# ====================================================================== 09b masacres
+class E09bMasacres(Escena):
+    clave = "e09b"
+
+    def construir(self):
+        # cifras de F14_masacres_canon (RESULTADOS.md, secciones 4 y 6; parte3, 3.4): núcleo 2024 y 2025, máscara simétrica
+        n_mas, n_sin = 154, 14
+        rng = np.random.default_rng(154)
+        sin = np.zeros(n_mas, bool); sin[rng.choice(n_mas, n_sin, replace=False)] = True
+        pos = [[-6.15 + 0.3 * (i % 14), 1.75 - 0.3 * (i // 14)] for i in range(n_mas)]       # 14 x 11 = 154
+        dots = VGroup(*[Dot([*p, 0], radius=0.09, color=INK2, fill_opacity=0.6) for p in pos])
+        cab = VGroup(T("154 masacres de 2024 y 2025", 28, INK), T("lista de Indepaz; los mismos once medios", 21, MUTED)).arrange(DOWN, buff=0.08)
+        cab.move_to([-4.2, 2.6, 0])
+        self.play(FadeIn(cab), LaggedStart(*[FadeIn(d, scale=0.5) for d in dots], lag_ratio=0.006), run_time=1.4)
+        self.play(*[dots[i].animate.set_color(AMBER).set_opacity(1).scale(1.25) for i in range(n_mas) if sin[i]], run_time=0.8)
+        lab = VGroup(MK(f'<span foreground="{AMBER}">14</span> sin nota localizada (9,1 %)', 27, INK2),
+                     T("cota inferior: menos de cinco", 21, MUTED)).arrange(DOWN, buff=0.08)
+        lab.move_to([-4.2, -1.75, 0])
+        self.play(FadeIn(lab, shift=UP * 0.08), run_time=0.5)
+        self.hasta(self.f(1) - 0.1)
+        # razón de odds de tener nota: masacre frente a asesinato de un líder o firmante
+        x0, w = 2.55, 0.95
+        tit = VGroup(T("razón de odds de tener nota", 28, INK),
+                     T("masacre frente a líder o firmante, a igual año, departamento y medio", 20, MUTED)).arrange(DOWN, buff=0.08, aligned_edge=LEFT)
+        tit.move_to([0.45, 2.6, 0], aligned_edge=LEFT)
+        ref = DashedLine([x0 + w, 1.95, 0], [x0 + w, -1.1, 0], color=MUTED, stroke_width=2, dash_length=0.07)
+        reft = T("1: sin diferencia", 20, MUTED).move_to([x0 + w, -1.3, 0])
+
+        def barra(y, v, texto, color, op=0.9):
+            b = Rectangle(width=v * w, height=0.42, stroke_width=0).set_fill(color, op).move_to([x0 + v * w / 2, y, 0])
+            et = T(texto, 24, INK2).move_to([x0 - 0.18, y, 0], aligned_edge=RIGHT)
+            nu = N(f"{v:.2f}".replace(".", ","), 40, INK if color != MUTED else INK2).next_to(b, RIGHT, buff=0.15)
+            return VGroup(b, et, nu)
+        todos = barra(1.55, 2.69, "todos los medios", INK2, 0.55)
+        com = barra(0.75, 3.50, "comerciales", AMBER)
+        reg = barra(0.0, 3.46, "regionales", AMBER)
+        alt = barra(-0.75, 0.76, "alternativos", BLUE)
+        ic = Line([x0 + 0.44 * w, -0.75, 0], [x0 + 1.31 * w, -0.75, 0], color=INK, stroke_width=3)
+        ic.add(Line([x0 + 0.44 * w, -0.86, 0], [x0 + 0.44 * w, -0.64, 0], color=INK, stroke_width=3),
+               Line([x0 + 1.31 * w, -0.86, 0], [x0 + 1.31 * w, -0.64, 0], color=INK, stroke_width=3))
+        alt[2].next_to(VGroup(alt[0], ic), RIGHT, buff=0.15)
+        self.play(FadeIn(tit), Create(ref), FadeIn(reft), run_time=0.6)
+        self.play(GrowFromEdge(todos[0], LEFT), FadeIn(todos[1]), run_time=0.6)
+        self.play(FadeIn(todos[2], shift=LEFT * 0.1), run_time=0.3)
+        self.hasta(self.f(2) - 0.1)
+        self.play(*[GrowFromEdge(g[0], LEFT) for g in (com, reg, alt)], *[FadeIn(g[1]) for g in (com, reg, alt)], run_time=0.8)
+        self.play(*[FadeIn(g[2], shift=LEFT * 0.1) for g in (com, reg, alt)], Create(ic), run_time=0.5)
+        pie = T("una parte de la diferencia es del instrumento (cerca de 1,5)", 21, MUTED).move_to([3.3, -1.8, 0])
+        self.play(FadeIn(pie), run_time=0.5)
+        self.hasta(self.e["dur"] - 0.45)
+        self.play(FadeOut(VGroup(cab, dots, lab, tit, ref, reft, todos, com, reg, alt, ic, pie)), run_time=0.4)
+
+
 # ====================================================================== 10 lo que sigue
 class E10Sigue(Escena):
     clave = "e10"
@@ -656,7 +773,7 @@ class E10Sigue(Escena):
             return VGroup(*[T(l, px, color) for l in s.split("\n")]).arrange(DOWN, buff=0.1)
 
         def tarjeta(x, icono, titulo, cuerpo, dato=None, pie=None):
-            caja = RoundedRectangle(width=4.15, height=4.85, corner_radius=0.16, stroke_color=LINE, stroke_width=1.5).set_fill(SURF, 1)
+            caja = RoundedRectangle(width=4.6, height=4.85, corner_radius=0.16, stroke_color=LINE, stroke_width=1.5).set_fill(SURF, 1)
             caja.move_to([x, 0.05, 0])
             icono.move_to([x, 1.75, 0])
             ti = N(titulo, 46, INK).move_to([x, 0.92, 0])
@@ -667,26 +784,20 @@ class E10Sigue(Escena):
             if pie:
                 p = cen(pie, 19, MUTED).move_to([x, -1.85, 0]); g.add(p)
             return g
-        # iconos dibujados aquí
-        ic1 = VGroup(*[Dot([0.22 * np.cos(a), 0.22 * np.sin(a), 0], radius=0.09, color=AMBER) for a in np.linspace(0, TAU, 6)[:-1]], Dot(radius=0.09, color=AMBER))
         ic2 = VGroup(Square(0.26, color=TEAL, stroke_width=3), Circle(radius=0.13, color=INK2, stroke_width=3).shift(RIGHT * 0.7),
                      Triangle(color=ORANGE, stroke_width=3).scale(0.17).shift(RIGHT * 1.4))
         ic2.add(Line(ic2[0].get_right(), ic2[1].get_left(), color=MUTED, stroke_width=2), Line(ic2[1].get_right(), ic2[2].get_left() + RIGHT * 0.03, color=MUTED, stroke_width=2))
         ic3 = VGroup(RoundedRectangle(width=0.5, height=0.66, corner_radius=0.05, color=INK2, stroke_width=3),
                      *[Line([-0.14, 0.14 - 0.13 * k, 0], [0.14, 0.14 - 0.13 * k, 0], color=INK2, stroke_width=2) for k in range(3)])
-        d1 = VGroup(N("4,8  frente a  2,5", 44, AMBER), T("medios por víctima", 21, MUTED)).arrange(DOWN, buff=0.08)
-        t1 = tarjeta(-4.45, ic1, "Masacres", "22 de las 418 víctimas\nmurieron en una masacre", d1, "cruce por municipio y fecha;\ndescriptivo")
-        t2 = tarjeta(0, ic2, "Grupos armados", "tercer modo de la red:\nmedios, víctimas y grupos", cen("¿se cubre menos donde\nhay más control armado?", 24, TEAL),
+        t2 = tarjeta(-2.6, ic2, "Grupos armados", "tercer modo de la red:\nmedios, víctimas y grupos", cen("¿se cubre menos donde\nhay más control armado?", 24, TEAL),
                      "presencia en el municipio\nno es autoría")
-        t3 = tarjeta(4.45, ic3, "Registro oficial", "una lista que nace del\ncertificado de defunción,\nno de una noticia", None, "contraste para la dependencia\nentre prensa y lista")
+        t3 = tarjeta(2.6, ic3, "Registro oficial", "una lista que nace del\ncertificado de defunción,\nno de una noticia", None, "contraste para la dependencia\nentre prensa y lista")
         cab = T("Lo que sigue: la misma red con otras listas", 28, INK).move_to([0, 2.95, 0])
-        self.play(FadeIn(cab), FadeIn(t1, shift=UP * 0.15), run_time=0.8)
+        self.play(FadeIn(cab), FadeIn(t2, shift=UP * 0.15), run_time=0.8)
         self.hasta(self.f(1))
-        self.play(FadeIn(t2, shift=UP * 0.15), run_time=0.7)
-        self.hasta(self.f(2))
         self.play(FadeIn(t3, shift=UP * 0.15), run_time=0.7)
         self.hasta(self.e["dur"] - 0.45)
-        self.play(FadeOut(VGroup(cab, t1, t2, t3)), run_time=0.4)
+        self.play(FadeOut(VGroup(cab, t2, t3)), run_time=0.4)
 
 
 # ====================================================================== 11 cierre
@@ -695,9 +806,9 @@ class E11Cierre(Escena):
 
     def construir(self):
         tit = N("Tres cosas se sostienen", 66, INK).move_to([0, 2.65, 0])
-        filas = [("1", "Selección", "Entre 6,7 % y 15,3 % de las víctimas no tiene nota localizada en once medios.\nCon marcos de medios más amplios baja a 38 (9,1 %)."),
-                 ("2", "Red", "Los grados explican el anidamiento y la asortatividad. Por encima, dos dependencias firmes:\nel mismo hecho se cubre junto y los regionales cubren su región (28,2 % frente a 13,4 %)."),
-                 ("3", "Texto", "La prensa repite a Indepaz y comparte poco texto.\nLo que más acerca a dos notas es el hecho que cuentan, no el medio.")]
+        filas = [("1", "Selección", "Bajo el protocolo, 64 de 418 víctimas (15,3 %) quedan sin nota localizada; cotas de 6,7 % a 15,3 %.\nCon la capa regional, 53 (cota 17); ampliando fuentes y búsqueda, un escenario de 38 (9,1 %)."),
+                 ("2", "Red", "Los grados explican el anidamiento y la asortatividad. Por encima persisten dos señales:\nel mismo hecho se cubre junto y los regionales cubren su región (28,2 % frente a 13,4 %)."),
+                 ("3", "Texto", "Aproximadamente un tercio de las notas menciona a Indepaz.\nCompartir hecho se asocia más con parecerse que compartir medio.")]
         gs = []
         for k, (n, cab, txt) in enumerate(filas):
             y = 1.25 - k * 1.45
@@ -712,13 +823,13 @@ class E11Cierre(Escena):
             gs.append(VGroup(caja, barra, num, et, cu))
         pie = T("Las cotas cubren lo que no se pudo observar; no corrigen las notas que el instrumento no halla.", 22, MUTED).move_to([0, -2.52, 0])
         self.play(FadeIn(tit, shift=DOWN * 0.1), run_time=0.8)
-        self.hasta(1.0)
+        self.hasta(self.f(1) - 0.2)
         self.play(FadeIn(gs[0], shift=RIGHT * 0.2), run_time=0.7)
-        self.hasta(4.2)
+        self.hasta(self.f(2) - 0.2)
         self.play(FadeIn(gs[1], shift=RIGHT * 0.2), run_time=0.7)
-        self.hasta(7.8)
+        self.hasta(self.f(3) - 0.2)
         self.play(FadeIn(gs[2], shift=RIGHT * 0.2), run_time=0.7)
-        self.hasta(10.2)
+        self.hasta(self.e['frases'][3]['fin'] + 0.2)
         self.play(FadeIn(pie), run_time=0.6)
         self.hasta(self.e["dur"] - 0.5)
         self.play(FadeOut(VGroup(tit, *gs, pie)), run_time=0.45)
@@ -737,7 +848,7 @@ class E12Final(Escena):
         ln = Line([-1.2, 0, 0], [1.2, 0, 0], color=TEAL, stroke_width=2.5).next_to(tit, DOWN, buff=0.2)
         tit.set_x(0); ln.set_x(0)
         au.shift(DOWN * 0.12); inst.shift(DOWN * 0.12); fe.shift(DOWN * 0.12)
-        datos = T("Datos: lista pública de Indepaz y once medios digitales, 2024 y 2025. Solo agregados; ninguna víctima identificable.", 20, MUTED).move_to([0, -2.55, 0])
+        datos = T("Datos: lista pública de Indepaz, 2024 y 2025; once medios digitales y un marco ampliado de prensa regional, nacional y local. Solo agregados.", 20, MUTED).move_to([0, -2.55, 0])
         self.play(FadeIn(tit, shift=UP * 0.1), Create(ln), run_time=0.9)
         self.play(FadeIn(VGroup(au, inst, fe), shift=UP * 0.08), FadeIn(datos), run_time=0.8)
         self.hasta(self.e["dur"] - 0.9)

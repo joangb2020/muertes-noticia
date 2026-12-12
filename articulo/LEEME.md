@@ -2,6 +2,27 @@
 
 Esta carpeta responde a «¿dónde está el texto del estudio y cómo se compila?».
 
+## Documento de entrega
+
+`informe_15/informe_15.pdf` (66 páginas) es el documento de entrega: un cuerpo de unas 22 páginas (medición, red
+frente a sus grados, modelos y captura, masacres, texto, todos los años, discusión y conclusiones) y un suplemento.
+`informe_15/fuente/` es su fuente LaTeX autocontenida: el documento, el preámbulo, las secciones `A/` (cuerpo) y `S/` (suplemento), las
+macros de cifras (las mismas de la versión extensa más `cifras_anios.tex`, `cifras_g1.tex` y `cifras_masacres_p3.tex`),
+las filas de tablas generadas (`tablas_externos/`), la bibliografía y su estilo. No usa figuras. Las tres macros nuevas
+y sus tablas las escriben los guiones de `informe_15/guiones_de_cifras/` desde
+`analisis/ronda_2026-12-12/` (`cifras_anios.py`: todos los años; `cifras_g1.py`: modelos con dos máscaras;
+`cifras_masacres_p3.py`: masacres por año).
+
+**Compilar**: en `informe_15/fuente/`, `powershell -File compilar_15.ps1`. Desde una carpeta sin archivos auxiliares da
+66 páginas, sin errores ni referencias indefinidas, y el texto de cada página coincide con el de `informe_15.pdf`.
+
+## Versión extensa
+
+Los tres PDF de esta carpeta son la versión extensa, que se conserva como material complementario. Incluye lo que el
+informe de entrega resume (grupos armados, imágenes, serie de tiempo, el apartado bayesiano). Se compiló antes de la
+tercera vuelta de descargas de masacres: sus cifras de masacres de 2022 y 2023 son las anteriores (las del núcleo, 2024
+y 2025, no cambiaron); las vigentes están en el informe de entrega.
+
 | Archivo | Qué es |
 |---|---|
 | `articulo_A.pdf` | El artículo (26 páginas) |

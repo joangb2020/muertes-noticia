@@ -30,7 +30,19 @@ m12_fuera_de_lista.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o col
 m14_cifras.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
 m16_calibracion.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
 m16_escenarios.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
-archivos de texto revisados fuera de LOCAL: 68
+p01_logit_sin_nota.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+p01_sin_nota_por_atributo.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+p01_un_solo_medio.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+p02_regional.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+p02_regional_por_medio.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+p03_instrumento_cobertura.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+p12_por_anio.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m01_por_anio.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m01_por_region.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m07_flujo.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m07_kappa.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m07_kappa_extra.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+archivos de texto revisados fuera de LOCAL: 101
 ids públicos 2022: Spearman entre número del id y fecha = 0.009 (orden de fecha = 1)
 ids públicos 2023: Spearman entre número del id y fecha = -0.054 (orden de fecha = 1)
 ids públicos 2024: Spearman entre número del id y fecha = 0.056 (orden de fecha = 1)

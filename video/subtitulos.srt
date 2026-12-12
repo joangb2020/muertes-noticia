@@ -1,119 +1,151 @@
 1
-00:00:00,600 --> 00:00:04,800
+00:00:00,400 --> 00:00:04,290
 Indepaz lista a los líderes sociales y firmantes de paz asesinados en Colombia.
 
 2
-00:00:05,000 --> 00:00:09,700
-En 2024 y 2025 son 418. ¿Cuáles de esas muertes llegaron a la prensa digital?
+00:00:04,570 --> 00:00:10,610
+Entre 2024 y 2025 son 418. ¿Cuáles llegaron a la prensa?
 
 3
-00:00:10,300 --> 00:00:14,100
-Buscamos cada una en el archivo de once medios digitales.
+00:00:11,200 --> 00:00:13,970
+Las buscamos en el archivo de once medios digitales.
 
 4
-00:00:14,300 --> 00:00:18,600
-Cada víctima frente a cada medio es una celda: 4 598 en total.
+00:00:14,050 --> 00:00:18,190
+Cada víctima frente a cada medio es una celda: 4 598.
 
 5
-00:00:18,800 --> 00:00:23,300
-Si se localiza al menos una nota, hay arista: son 1 075.
+00:00:18,650 --> 00:00:22,690
+Si hay al menos una nota localizada, hay arista: 1 075.
 
 6
-00:00:23,800 --> 00:00:28,100
-64 víctimas, el 15,3 %, quedan sin nota localizada en los once medios.
+00:00:23,870 --> 00:00:29,280
+En los once medios, 64 quedan sin nota localizada: el 15,3 %.
 
 7
-00:00:28,300 --> 00:00:32,100
-En 36 de ellas falta algún archivo que no se pudo observar.
+00:00:29,450 --> 00:00:32,640
+A 36 de ellas les falta algún archivo sin observar.
 
 8
-00:00:32,300 --> 00:00:36,300
-Por eso la cifra va con dos cotas: entre 6,7 % y 15,3 %.
+00:00:32,860 --> 00:00:37,860
+Por eso, en los once medios, la cifra va de 6,7 % a 15,3 %.
 
 9
-00:00:36,800 --> 00:00:40,900
-Leer más a fondo bajó la cifra de 77 a 65; el último paso, de 65 a 64.
+00:00:38,700 --> 00:00:43,890
+Leer más a fondo la bajó de 77 a 65; el último paso, a 64.
 
 10
-00:00:41,100 --> 00:00:45,400
-Sumar medios la baja más: con marcos cada vez más amplios, 38, el 9,1 %.
+00:00:44,290 --> 00:00:49,650
+Al sumar la capa regional de la base quedan 53, con una cota de 17 por lo no observado.
 
 11
-00:00:45,600 --> 00:00:48,800
-Ampliar el marco cambia lo que se mide.
+00:00:49,930 --> 00:00:58,170
+Con catálogos externos, archivo web y medios locales, el escenario acumulado llega a 38: el 9,1 %, sin cota propia.
 
 12
-00:00:49,300 --> 00:00:54,000
-Prensa y lista no son independientes: un tercio de las notas nombra a Indepaz.
+00:00:59,930 --> 00:01:08,610
+En ese escenario, en los municipios PDET sigue sin nota localizada el 13,2 %; en los demás, el 4,5 %.
 
 13
-00:00:54,300 --> 00:00:59,800
-Puede haber notas que el instrumento no halló: se revisan los ceros y se suman medios.
+00:01:08,660 --> 00:01:14,420
+En las capitales, el 3,5 %; fuera de ellas, el 10,0 %. Ninguna murió en un hecho con varias víctimas.
 
 14
-00:01:00,300 --> 00:01:02,800
-¿Y si la cobertura fuera al azar?
+00:01:15,410 --> 00:01:20,580
+Prensa y lista no son independientes: aproximadamente un tercio de las notas menciona a Indepaz.
 
 15
-00:01:03,000 --> 00:01:07,200
-Con una sola probabilidad habría 22 víctimas sin nota y 10 muy cubiertas.
+00:01:20,680 --> 00:01:25,380
+Puede haber notas que el instrumento no halló: se revisan los ceros y se suman medios.
 
 16
-00:01:07,400 --> 00:01:10,400
-Hay 64 y 43: unas muertes son mucho más noticia que otras.
+00:01:26,390 --> 00:01:29,800
+En la red de los once medios, ¿y si la cobertura fuera al azar?
 
 17
-00:01:10,600 --> 00:01:14,800
-Sobre los grados quedan dos señales firmes: el mismo hecho y la región.
+00:01:29,860 --> 00:01:33,080
+Habría 22 víctimas sin nota y 10 muy cubiertas.
 
 18
-00:01:15,300 --> 00:01:18,800
-Una de esas señales es la cercanía regional.
+00:01:33,180 --> 00:01:37,480
+Hay 64 y 43: unas muertes son mucho más noticia que otras.
 
 19
-00:01:19,000 --> 00:01:26,800
-De las notas de El Heraldo y Vanguardia, el 28,2 % va a víctimas de su región; con los mismos grados, el 13,4 %.
+00:01:37,940 --> 00:01:41,720
+Sobre los grados persisten dos señales: el mismo hecho y la región.
 
 20
-00:01:27,300 --> 00:01:31,000
-Ahora el texto, también como red: cada palabra es un nodo.
+00:01:42,650 --> 00:01:44,280
+Una es la cercanía regional.
 
 21
-00:01:31,200 --> 00:01:36,000
-Dos palabras se unen si aparecen juntas en más notas de lo que daría el azar.
+00:01:44,640 --> 00:01:51,650
+De 156 enlaces víctima y medio de los dos diarios, 44 van a víctimas de su región: el 28,2 %.
 
 22
-00:01:36,200 --> 00:01:41,000
-Una comunidad: palabras muy unidas entre sí y poco con el resto. Salen seis.
+00:01:51,700 --> 00:01:54,960
+Con los mismos grados se esperaría el 13,4 %.
 
 23
-00:01:41,200 --> 00:01:46,800
-Las notas de firmantes usan más el vocabulario del conflicto armado: 34 % frente a 16 %.
+00:01:56,470 --> 00:01:59,120
+Ahora el texto como red: cada palabra es un nodo.
 
 24
-00:01:47,300 --> 00:01:51,400
-¿Qué acerca a dos notas? Sobre todo, el hecho que cuentan.
+00:01:59,460 --> 00:02:02,860
+Dos palabras se unen si aparecen juntas más de lo que daría el azar.
 
 25
-00:01:51,600 --> 00:01:56,000
-Cerca del 40 % de sus vecinos cuenta el mismo hecho; al azar, menos del 1 %.
+00:02:03,200 --> 00:02:07,520
+Una comunidad es un grupo de palabras muy unidas entre sí. Salen seis.
 
 26
-00:01:56,200 --> 00:01:58,800
-El medio que las publica casi no las separa.
+00:02:08,040 --> 00:02:14,080
+Las notas de firmantes usan más el vocabulario del conflicto armado: de 9 a 18 puntos más, según cómo se defina.
 
 27
-00:01:59,300 --> 00:02:03,600
-Masacres: quien muere en una tiene casi el doble de medios, 4,8 frente a 2,5.
+00:02:15,200 --> 00:02:19,250
+¿Qué acerca a dos notas? Sobre todo, el hecho que cuentan.
 
 28
-00:02:03,800 --> 00:02:07,600
-Grupos armados como tercer modo: ¿se cubre menos donde hay más control?
+00:02:19,470 --> 00:02:24,410
+Cerca del 40 % de sus vecinos cuenta el mismo hecho; al azar, menos del 1 %.
 
 29
-00:02:07,800 --> 00:02:11,700
-Y un registro oficial de muertes, que no nace de la prensa.
+00:02:24,930 --> 00:02:27,870
+Compartir hecho se asocia más con parecerse que compartir medio.
 
 30
-00:02:12,300 --> 00:02:14,600
+00:02:28,980 --> 00:02:36,230
+En la lista hay 154 masacres de 2024 y 2025; con la misma red, 14 quedan sin nota localizada.
+
+31
+00:02:36,470 --> 00:02:40,910
+Frente al asesinato de un líder o firmante, la razón de odds es 2,69.
+
+32
+00:02:41,590 --> 00:02:46,190
+Unas tres veces y media en comerciales y regionales; sin brecha en los alternativos.
+
+33
+00:02:47,750 --> 00:02:50,930
+Lo que sigue: los grupos armados, como tercer modo de la red.
+
+34
+00:02:50,980 --> 00:02:54,960
+Y un registro oficial de muertes, que no nace de la prensa.
+
+35
+00:02:55,940 --> 00:02:57,410
 Tres cosas se sostienen.
+
+36
+00:02:57,670 --> 00:03:05,450
+Bajo el protocolo, 64 víctimas, el 15,3 %, quedan sin nota localizada; 38 es un escenario ampliado.
+
+37
+00:03:05,810 --> 00:03:10,290
+Los grados explican el anidamiento; el hecho y la región son señales que persisten.
+
+38
+00:03:10,910 --> 00:03:16,490
+Aproximadamente un tercio de las notas menciona a Indepaz; compartir hecho se asocia más con parecerse que compartir medio.

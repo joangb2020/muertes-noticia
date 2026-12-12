@@ -1,0 +1,87 @@
+\section{La familia completa de modelos}\label{s:modelos}
+
+\subsection{Especificación}\label{s:familia}
+
+Sea $p_{ij}=\pr(y_{ij}=1)$ en las \nObs{} celdas observadas; las \nNA{} sin observar quedan fuera del ajuste y de los estadísticos.
+
+\begin{description}[style=nextline,leftmargin=1.2em]
+\item[$M_0$, Erdős-Rényi bipartito.] $\operatorname{logit}p_{ij}=\mu$.
+\item[$M_1$, efecto de medio.] $\operatorname{logit}p_{ij}=\gamma_j$.
+\item[$M_2$, medio y propensión de la víctima.] $\operatorname{logit}p_{ij}=\gamma_j+\theta_i$, $\theta_i\ind\Nor(0,\sigma^2)$: Rasch con efecto aleatorio; en redes, un modelo de sociabilidad de dos modos.
+\item[$M_3$, con covariables.] $\theta_i\ind\Nor(\x_i^\top\bbeta,\sigma^2)$, con $\x_i$: PDET, ruralidad, firmante, año 2025, hecho colectivo y sexo inferido (seis covariables).
+\item[$M_4$, con efecto de hecho.] $M_3$ más un efecto aleatorio $\eta_{h(i)}$ del hecho de la víctima.
+\item[$M_{4h}$, cobertura por hecho.] La forma de $M_3$ sobre la red de \nHechos{} hechos por 11 medios; las víctimas heredan la fila de su hecho.
+\item[$M_5$, bloques estocásticos bipartitos.] $p_{ij}=\pi_{g_ih_j}$, con bloques de víctimas $g_i$ y de medios $h_j$ \citep{nowicki2001}, elegidos por el criterio ICL \citep{biernacki2000}.
+\item[$M_6$, espacio latente de distancia con sociabilidad.] $\operatorname{logit}p_{ij}=\theta_i+\gamma_j-\lVert\mathbf{u}_i-\mathbf{v}_j\rVert$, con posiciones en $d=1$ o 2 dimensiones \citep{hoff2002}. Un intercepto común sería redundante con los $\gamma_j$, y la configuración solo está identificada salvo rotaciones, reflexiones y traslaciones; la verosimilitud depende solo de las distancias. Se estimó por máximo a posteriori con gradiente analítico.
+\item[$M_7$, modelo exponencial de grafos.] $\pr(\Y=\mathbf{y})\propto\exp\{\sum_j\gamma_j\,s_j(\mathbf{y})+\bbeta^\top\mathbf{c}(\mathbf{y})+\lambda\,g(\mathbf{y};\delta)\}$, con $s_j(\mathbf{y})$ el grado del medio $j$, $\mathbf{c}(\mathbf{y})$ la suma, sobre las aristas, de las covariables de la víctima, y en la versión E2 el grado de las víctimas ponderado geométricamente con decaimiento $\delta=0{,}5$ \citep{hunter2008ergm}. La versión E1, sin $g$, es diádicamente independiente: un logit con efectos de medio y covariables, equivalente a $M_1$ con covariables.
+\end{description}
+
+$M_0$ a $M_4$ se ajustan por máxima verosimilitud, los mixtos con cuadratura de Gauss y Hermite de diez puntos; el modelo exponencial, por máxima verosimilitud de Monte Carlo con celdas faltantes. Criterios de información de $M_0$ a $M_4$: AIC de 4\,863, 3\,794, 3\,397, 3\,381 y 3\,362. Los del modelo exponencial (3\,744 y 3\,527) son aproximados por Monte Carlo y no se comparan directamente con los anteriores.
+
+\subsection{Bondad de ajuste de toda la familia}\label{s:gofcompleta}
+
+De cada modelo se simularon 500 redes con la máscara de celdas sin observar, con los parámetros estimados y víctimas o hechos nuevos del efecto aleatorio; en $M_6$, remuestreando las sociabilidades y posiciones ajustadas. La simulación no reajusta el modelo en cada red. La Tabla~\ref{s:tab:gof} da la media simulada frente a lo observado en los estadísticos del artículo. Cada valor $p$ se recalculó en cinco lotes de 100 redes; las casillas que cambian de lado del 0,05 entre lotes son las de $M_5$ en víctimas sin nota y la de $M_6$ con $d=1$ en víctimas sin nota.
+
+\begin{table}[t]
+\centering
+\caption{Bondad de ajuste de la familia: media de 500 redes simuladas por modelo. Asterisco: $p\le0{,}05$; «(c)»: ajustado por construcción.}\label{s:tab:gof}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{lrrrrr}
+\toprule
+Modelo & Sin nota & Seis medios o más & NODF & Coincidencia en el hecho & Asociación entre pares \\
+\midrule
+Observado & 64 & 43 & 56,7 & 0,98 & 898 \\
+\midrule
+$M_0$ una probabilidad & 23* & 10* & 26,6* & 0,02* & 55* \\
+$M_1$ efecto de medio & 16* & 5* & 41,7* & 0,07* & 51* \\
+$M_2$ medio y propensión & 71 & 42 & 58,4 & 0,10* & 779 \\
+$M_3$ más covariables & 70 & 40 & 58,0 & 0,06* & 787 \\
+$M_4$ más efecto de hecho & 71 & 38 & 57,6 & 0,11* & 730 \\
+$M_{4h}$ cobertura por hecho & 72 & 39 & 57,7 & 1,00 (c) & 772 \\
+$M_5$ bloques $2\times4$ & 46* & 44 & 50,6* & 0,08* & 520* \\
+$M_6$ latente, $d=1$ & 50 & 27* & 51,0* & 0,08* & 347* \\
+$M_6$ latente, $d=2$ & 42* & 26* & 50,3* & 0,07* & 301* \\
+$M_7$ E1, medio y covariables & 18* & 7* & 42,7* & 0,05* & 57* \\
+$M_7$ E2, con grado ($\delta=0{,}5$) & 79* & 18* & 52,6* & 0,06* & 355* \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Bloques, espacio latente y el modelo exponencial con término de grado dependen de sus valores de ajuste. Con los valores por omisión quedan cortos en el anidamiento y en las víctimas muy cubiertas. Con tres bloques de víctimas, el modelo de bloques reproduce las víctimas sin nota, las muy cubiertas, el NODF y la asociación entre pares; el modelo exponencial con decaimiento 2 también (\verS{s:sensibilidad}). Ninguna dimensión del espacio latente lo logra. Ningún modelo que trate a las víctimas por separado reproduce la coincidencia dentro del hecho, con ningún valor de ajuste. Ningún modelo de la tabla tiene un término de cercanía regional, de modo que la tabla no dice si la propensión de la víctima y la cercanía juntas reproducen la homofilia por región.
+
+\paragraph{Covariables.} En todos los modelos que las llevan, el hecho colectivo aumenta la cobertura (en el modelo exponencial E1, $+1{,}14$ en escala logit, con error estándar 0,16) y la ruralidad la baja un poco con un intervalo que toca el cero; PDET, una vez se condiciona en medio, propensión, ruralidad y hecho colectivo, cruza el cero. No contradice la brecha marginal del artículo: son preguntas distintas, y PDET y ruralidad van juntos.
+
+\subsection{Predicción fuera de muestra}\label{s:prediccion}
+
+La predicción se midió ocultando celdas y reajustando sin ellas, en diez pliegues. Si se ocultan celdas sueltas, el modelo ya vio otras celdas de la misma víctima o de su hecho, y el área bajo la curva ROC sube a 0,87 en los modelos con propensión de la víctima. Con hechos completos en cada pliegue y el área promediada dentro de cada pliegue, $M_0$ da 0,500, $M_1$ y $M_2$ 0,807, $M_3$ y $M_4$ 0,811 y $M_{4h}$ 0,812; las diferencias pareadas, calculadas sobre el área de las predicciones de los diez pliegues juntas (0,796 en $M_1$ y $M_2$, 0,807 en $M_{4h}$), son $M_2-M_1=0{,}0002$ (de $-0{,}0003$ a 0,0007) y $M_{4h}-M_2=0{,}010$ (de $-0{,}002$ a 0,023). Si las predicciones de los diez pliegues se juntan en una sola curva, el área de $M_0$ baja a 0,442: dentro de cada pliegue $M_0$ predice una constante, la prevalencia de los otros nueve, que se mueve en sentido contrario a la del pliegue retenido (correlación $-0{,}999$), de modo que las celdas de pliegues con más notas reciben predicciones más bajas. Por celda, los modelos no se separan, porque para una víctima nueva la propensión es desconocida. Por víctima completa sí: la log-verosimilitud predictiva de la fila, integrando la propensión con cuadratura de Gauss y Hermite de 30 nodos, suma $-2\,434{,}4$ en $M_0$, $-1\,912{,}2$ en $M_1$, $-1\,713{,}0$ en $M_2$ y $-1\,714{,}6$ en $M_4$ sin covariables; $M_2-M_1=+199$ (de 141 a 262 remuestreando hechos; mejor en 226 de 418 víctimas), con la ganancia en las víctimas sin nota (+102) y en las de seis medios o más (+138), y una pérdida en las de dos a cinco ($-57$).
+
+\subsection{Bloques: escalones de cobertura}\label{s:bloques}
+
+El modelo de bloques elegido por ICL tiene dos bloques de víctimas (102 y 316) y cuatro de medios. Rol, año y PDET se reparten casi igual en los dos bloques de víctimas; los separa el número de medios (5,4 frente a 1,7 en promedio), y las probabilidades de nota de cada bloque de medios van de 0,90 a 0,04 en el bloque muy cubierto y de 0,36 a 0,01 en el otro. Son escalones de cobertura, no comunidades. Al remuestrear hechos completos 200 veces, el modelo vuelve a elegir dos por cuatro en 178 réplicas; el índice de Rand ajustado \citep{hubert1985} mediano frente a la partición original es 0,83 en víctimas y 0,71 en medios, y la partición de los medios se repite completa solo en el 23\,\% de las réplicas. Condicionado a los grados (con la propensión de $M_2$ o el esperado por grados como covariable de celda), el criterio elige un solo bloque de víctimas.
+
+\subsection{La misma familia en redes de un modo}\label{s:otrasredes}
+
+La familia se ajustó también a las proyecciones víctima a víctima y hecho a hecho (dos nodos unidos si comparten tres medios o más). Allí, conservar los grados reproduce tres de cinco estadísticas, y los bloques que encuentra el modelo coinciden con el número de medios de la víctima (información mutua normalizada de 0,57, frente a 0,02 con el rol y 0,01 con PDET). En las redes de once medios los modelos no se distinguen, y en las redes grandes varios no convergieron; esa comparación no se usa.
+
+
+\subsection{Las dos máscaras y el modelo con cercanía}\label{s:mascaras}
+
+La familia se reajustó con la máscara de la red, que deja sin observar las 33 celdas de El Heraldo seleccionadas por el resultado (288 celdas sin observar), junto a la máscara original (255). Se añadieron dos modelos: $M_{2c}$, $\operatorname{logit}p_{ij}=\gamma_j+\beta r_{ij}+\theta_i$, con $r_{ij}=1$ si el medio es El Heraldo y la víctima es del Caribe o el medio es Vanguardia y la víctima es del Nororiente, y $M_{2ch}$, que le suma un efecto de hecho. La Tabla~\ref{s:tab:mascaras} compara las dos máscaras.
+
+Ninguna conclusión cambia. Bajan los niveles que dependen de las notas de El Heraldo (víctimas con seis medios o más, de \gSeisAct{} a \gSeisSim), la ganancia de $M_2$ sobre $M_1$ por víctima completa pasa de \gGanFilaAct{} a \gGanFilaSim, y las \nSinNota{} víctimas sin nota no cambian. La razón de odds de la cercanía en $M_{2c}$ (\gCercOR) es algo menor que la del logit condicional porque aquí el efecto de víctima es aleatorio; es el único término que hace que el modelo reproduzca las aristas de los regionales hacia su región, y la ganancia predictiva está en las víctimas de las dos regiones. Puntuar el bloque completo del hecho cambia la lectura del efecto de hecho: por fila no aporta nada, pero sobre el bloque mejora la predicción, porque predice juntas las filas de las víctimas de un mismo ataque. Aun así ningún modelo por víctima reproduce la coincidencia dentro del hecho, y esa evidencia descansa en \cifHechosVariasVictimas{} hechos colectivos.
+
+\paragraph{Convergencia.} $M_1$ a $M_3$ y $M_{2c}$ convergen sin avisos. $M_4$, $M_{4s}$ y $M_{2ch}$ quedan en la frontera en el ajuste completo y en los diez pliegues: con \cifHechosUnaVictima{} hechos de una sola víctima y \cifHechosVariasVictimas{} colectivos, la varianza se va entera al efecto de hecho y los dos efectos no se separan. Son otra parametrización de la misma heterogeneidad, salvo en los hechos colectivos; un segundo optimizador llega al mismo signo y tamaño de los coeficientes.
+
+\begin{table}[ht]
+\centering
+\caption{La familia de modelos con la máscara original (255 celdas sin observar) y con la de la red (288). Bondad de ajuste: media de 500 redes simuladas; $^{*}$, $p\le0{,}05$. Predicción: log-verosimilitud predictiva por fila o por bloque del hecho, con intervalo por 1\,000 remuestreos de hechos.}\label{s:tab:mascaras}
+\footnotesize
+\begin{tabularx}{\textwidth}{Lll}
+\toprule
+ & Máscara original & Máscara de la red \\
+\midrule
+\filasTabla{tablas_externos/tab_mascaras}
+\bottomrule
+\end{tabularx}
+\end{table}

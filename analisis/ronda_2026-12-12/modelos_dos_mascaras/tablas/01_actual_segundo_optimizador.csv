@@ -1,0 +1,8 @@
+"modelo","logLik_bobyqa","logLik_NM","beta_cerc_NM","var_victima_NM","avisos_NM"
+"M2",-1686.41115874548,-1686.87251256484,NA,2.39439195725363,"Model failed to converge with max|grad| = 0.581731 (tol = 0.002, component 1)
+  See ?lme4::convergence and ?lme4::troubleshooting."
+"M4",-1661.06547899857,-1661.34774565449,NA,0.00676342582576389,""
+"M2c",-1657.31872031366,-1657.55093659227,2.0478245932429,2.47219633350794,"Model failed to converge with max|grad| = 0.63065 (tol = 0.002, component 1)
+  See ?lme4::convergence and ?lme4::troubleshooting."
+"M2ch",-1638.32322213217,-1638.59108161801,2.13336945067829,0.0147641125719503,"Model failed to converge with max|grad| = 0.831867 (tol = 0.002, component 1)
+  See ?lme4::convergence and ?lme4::troubleshooting."

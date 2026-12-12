@@ -1,0 +1,11 @@
+\section{Reproducibilidad y datos}\label{s:repro}
+
+\paragraph{Qué se puede repetir sin red.} Con la caché local presente se pueden repetir la extracción de la lista desde las copias guardadas (con su huella SHA-256), el instrumento de candidatas desde los mapas guardados, la extracción de texto y fechas, el lector de reglas, la función que decide el estado de cada celda y la construcción de la base. Todos los análisis de red, de modelos y de texto se corren desde la base con semillas fijas.
+
+\paragraph{Qué no se puede repetir byte a byte.} Volver a bajar los mapas y las notas (los sitios cambian); el segundo lector, salvo con la misma versión del modelo y del servidor y en serie; y la adjudicación, cuyas respuestas quedaron guardadas pero no son deterministas.
+
+\paragraph{Recálculo independiente.} Los conteos de la base, la cifra central, la red frente al nulo, el territorio y el marco ampliado se recalcularon con código escrito desde cero en otro lenguaje; todos los conteos coinciden. Lo que no coincide entre implementaciones son cifras de Monte Carlo o de algoritmos con semilla, que se dan con la corrida de referencia y su variación. Las cifras de texto e imágenes se recalcularon también con un tokenizador y un TF-IDF propios; las discrepancias se informan en la \verS{s:texto}.
+
+\paragraph{Qué se conserva.} La matriz de estados de celda sin identificadores, el libro de códigos, las instrucciones de los lectores y los guiones que producen cada cifra se conservan con su huella criptográfica. La lista nominal y el texto de las notas no se redistribuyen.
+
+\paragraph{Software.} Python 3.14 (con \texttt{requests}, \texttt{trafilatura}, \texttt{htmldate}, \texttt{scikit-learn}, \texttt{umap-learn}, \texttt{leidenalg} y \texttt{networkx}) y R 4.6 (con \texttt{lme4}, \texttt{sbm}, \texttt{ergm}, \texttt{latentnet}, \texttt{vegan}, \texttt{igraph} y \texttt{survival}).

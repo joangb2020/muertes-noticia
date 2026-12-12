@@ -6,6 +6,13 @@ por medios? Es el análisis que usa la sección de masacres del suplemento (`art
 a la lectura de prueba anterior, que leía solo con reglas y solo 2024 y 2025 (sigue en la historia del repositorio).
 Resultados y cifras: `docs/ronda_2026-12-11/MASACRES.md`.
 
+Las tablas de esta carpeta son las de la base completa de 2022 a 2025, después de una tercera vuelta de descargas que
+leyó lo pendiente de 2022 y 2023. La lectura más profunda (qué distingue a las masacres sin nota, capa regional,
+instrumento frente a cobertura), la tabla por año de 2022 a 2026 y la tubería de 2026 están en
+`analisis/ronda_2026-12-12/masacres_parte3/`. La versión extensa del artículo (`articulo/*.pdf`) se compiló antes de esa
+tercera vuelta y trae las cifras anteriores de 2022 y 2023; las del núcleo (2024 y 2025) no cambiaron. El informe de
+entrega (`articulo/informe_15/`) usa las de aquí.
+
 ## Guiones (`guiones/`)
 
 | Guion | Qué hace | Escribe (lo que está aquí) |

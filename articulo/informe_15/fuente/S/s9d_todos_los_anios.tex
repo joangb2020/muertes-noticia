@@ -1,0 +1,102 @@
+% «Todos los años» del informe del 15: absorbe la serie de tiempo (S/s9b_serie.tex). Tablas generadas por
+% herramientas_g5\cifras_anios.py desde G2_todos_los_anios\tablas y F14_masacres_canon\parte3\tablas.
+\section{Todos los años}\label{s:anios}\label{s:serie}
+
+\paragraph{Qué se puede comparar.} Cuáles medios se observan cambia con el tiempo: Caracol Radio no tiene mapa del sitio útil antes del tercer trimestre de 2022, Infobae antes de 2023 y El Heraldo antes de septiembre de 2024, y La Silla Vacía reescribió su archivo en septiembre de 2023. Con todos los medios la proporción sin nota parece caer de 30,7\,\% en 2022 a 14,8\,\% en 2024, pero esa caída es la entrada de medios al marco. Por eso hay tres paneles, cuyos niveles no se comparan entre sí: cinco medios con el 75\,\% o más de celdas observadas en cada trimestre, de enero de 2022 a septiembre de 2026; ocho medios, de octubre de 2023 en adelante (2023 queda fuera de las tablas porque solo tiene su último trimestre); y los once medios con lo que se observa cada año, para los contrastes de red, en los que el nulo condiciona en lo observado de cada año. El panel de cinco capta poco: tres de sus medios tienen nota en menos del 7\,\% de sus celdas. Con la observabilidad de la base, el cálculo reproduce el núcleo (64 sin nota, cota 28).
+
+\begin{table}[ht]
+\centering
+\caption{Víctimas de la lista sin nota localizada bajo el protocolo por año y panel: porcentaje sin nota (entre paréntesis, la cota inferior si todo lo no observado fuera nota), densidad sobre celdas observadas y porcentaje de las víctimas con nota que la tienen en un solo medio del panel.}\label{s:tab:anios}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{Cinco medios} & \multicolumn{4}{c}{Ocho medios} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Año & Víctimas & Sin nota (cota) & Densidad & Un medio & Víctimas & Sin nota (cota) & Densidad & Un medio \\
+\midrule
+\filasTabla{tablas_externos/tab_anios_lideres}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{La serie.} Un modelo binomial por celda con efectos fijos de medio, rol, región y hecho con varias víctimas da en el panel de cinco medios una razón de odds anual de nota de 0,99 (0,91 a 1,08): la cobertura no sube ni baja, con un valle en el primer semestre de 2023 y un pico entre fines de 2023 y mediados de 2024 que mueve sobre todo Vanguardia. En el de ocho la cobertura baja (0,82, de 0,71 a 0,94), pero tres años que empiezan en el pico no separan esa baja del episodio. Entre las víctimas con nota, la primera nota recuperada llega en la mediana al día siguiente del hecho en todos los años. Es la primera que recuperó el instrumento dentro de la ventana, no necesariamente la primera publicada: en el panel de ocho, de las \exPnVicConNota{} víctimas con nota fechada, el \exPnCero\,\% la tiene el mismo día y el \exPnTres\,\% en los tres primeros días, y como una nota solo cuenta entre tres días antes y veintiún días después, estos datos no justifican esa ventana.
+
+\paragraph{La red frente al nulo, por año.} Cada año tiene su propia cadena de lazos, con la máscara de ese año (2\,000 redes; el $p$ mínimo es 0,001), y el periodo completo une la réplica $b$ de cada año. Al unir los años, los tres contrastes superan al nulo en los tres paneles (Tabla~\ref{s:tab:anios:nulo}); por año, la co-cobertura dentro del hecho solo sale clara cuando hay muchos hechos de varias víctimas (19, menos de cinco, 7, 25 y 16 víctimas en ellos de 2022 a 2026), y la homofilia por región no se separa del nulo en 2022 y 2023, años con un solo regional observado de forma pareja. La parte de las aristas de los regionales que va a su región es de 22,6\,\% frente a 16,2\,\% en el nulo con cinco medios, y de 25,2\,\% frente a 12,6\,\% con los once observados.
+
+\begin{table}[ht]
+\centering
+\caption{Red frente al nulo de márgenes fijos por año y panel: desviaciones del nulo ($z$). Cinco y ocho medios: la cercanía es solo de Vanguardia; once observados: Vanguardia y, desde septiembre de 2024, El Heraldo. «No medible»: sin hechos de varias víctimas suficientes.}\label{s:tab:anios:nulo}
+\footnotesize
+\resizebox{\textwidth}{!}{\begin{tabular}{llrrrrrr}
+\toprule
+Contraste & Panel & 2022 & 2023 & 2024 & 2025 & 2026 & 2022 a 2026 \\
+\midrule
+\filasTabla{tablas_externos/tab_anios_nulo}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Las brechas.} La brecha PDET (Tabla~\ref{s:tab:anios:brechas}) es positiva en casi todos los años y paneles, pero ningún intervalo anual excluye el cero, y estratificada por año solo la de los once observados lo hace, por poco. La brecha de las capitales aparece en 2025 y no en el periodo completo.
+
+\begin{table}[ht]
+\centering
+\caption{Brechas en puntos de sin nota localizada: municipios PDET menos el resto y capitales de departamento menos el resto, con intervalo del 95\,\% remuestreando municipios (2\,000 réplicas). Las filas estratificadas combinan los años.}\label{s:tab:anios:brechas}
+\footnotesize
+\resizebox{\textwidth}{!}{\begin{tabular}{lccc}
+\toprule
+ & PDET, cinco medios & PDET, ocho medios & Capitales, cinco medios \\
+\midrule
+\filasTabla{tablas_externos/tab_anios_brechas}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Medios con sede regional o local.} La capa regional de la base (tres diarios regionales, cuatro periódicos locales y Radio Nacional, cada uno con su propio protocolo y dentro de su alcance) cubre a la mitad o más de las víctimas de su zona todos los años (de \anLocPctMin\,\% a \anLocPctMax\,\% de las víctimas de su alcance con celda observada) y reduce la cifra sin nota de los once medios en \anLocRedMin{} a \anLocRedMax{} víctimas por año, más cuando el marco nacional es más pobre (Tabla~\ref{s:tab:anios:locales}). La tasa es estable en los diarios con sede y baja en Radio Nacional (de 0,31 en 2022 a 0,07 en 2026), sin que se pueda distinguir si es cobertura o archivo.
+
+\begin{table}[ht]
+\centering
+\caption{Medios con sede regional o local por año: víctimas en el alcance de un medio con sede local o regional, porcentaje con nota en ellos entre las de celda observada, y víctimas sin nota en los once medios, al sumar la capa regional y al sumar además las notas del archivo de Internet (entre paréntesis, porcentaje de las víctimas del año).}\label{s:tab:anios:locales}
+\footnotesize
+\resizebox{\textwidth}{!}{\begin{tabular}{lrrrrrr}
+\toprule
+Año & Víctimas & En alcance & Con nota (\%) & Sin nota, once & Con la capa regional & Con el archivo \\
+\midrule
+\filasTabla{tablas_externos/tab_anios_locales}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Masacres por año.} Cada año usa su propio panel: los medios con el 75\,\% o más de sus celdas de masacres observadas ese año. La razón de odds compara la masacre con el asesinato de un líder o un firmante del mismo año y el mismo panel, con efectos fijos de departamento y medio y errores agrupados por hecho (Tabla~\ref{s:tab:anios:masacres}). En todos los años la masacre tiene más odds de nota y ningún intervalo toca el uno, y la proporción de hechos sin nota es menor en las masacres que en la lista del mismo panel. 2026 es provisional: llega al 2 de octubre, el corte de la lista de líderes, y el segundo lector leyó la mitad de sus pares. Las masacres de 2020 y 2021 no se leyeron: para esos años no se armaron los catálogos de los once medios.
+
+\begin{table}[ht]
+\centering
+\caption{Masacres por año, cada una con su panel de medios: densidad, masacres sin nota localizada (porcentaje), cota inferior, porcentaje de hechos de la lista sin nota en el mismo panel y razón de odds de nota de una masacre frente a un hecho de la lista (intervalo del 95\,\%).}\label{s:tab:anios:masacres}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{lrrrrrrr}
+\toprule
+Año & Masacres & Medios & Densidad & Sin nota (\%) & Cota & Lista sin nota (\%) & Razón de odds \\
+\midrule
+\filasTabla{tablas_externos/tab_anios_masacres}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Hacia atrás: 2019 a 2021, en un panel aparte.}\label{s:anios:antes} La lista de Indepaz trae también 2019, 2020 y 2021, y los cinco medios del panel largo tienen archivo en esos años. Se leyeron 2021 y 2020 con los cinco medios y 2019 con cuatro (sin Vanguardia, por el tope de peticiones), con el instrumento de la base en su primera pasada: los mismos mapas, plantillas y reglas de candidatas, sin la búsqueda ampliada, con el lector de reglas en todos los pares, el segundo lector en los pares con el nombre en la nota y los desacuerdos binarios resueltos por el adjudicador, todo de lectura automática. Como la base de 2022 a 2026 tiene además la búsqueda ampliada, el panel se compara con 2022 a 2026 leído también solo con la primera pasada, que sube el sin nota entre 2 y 10 puntos frente a la base completa (Tabla~\ref{s:tab:anios:antes}). Es un panel aparte: no modifica la base ni se suma a sus cifras.
+
+\begin{table}[ht]
+\centering
+\caption{Panel aparte de 2019 a 2021 y su puente: víctimas sin nota localizada leídas solo con la primera pasada del instrumento (intervalo de Wilson del 95\,\%), cota inferior, densidad, porcentaje de las víctimas con nota que la tienen en un solo medio y brecha PDET en puntos. Las dos últimas filas dan el rango de 2022 a 2026 leído del mismo modo.}\label{s:tab:anios:antes}
+\resizebox{\textwidth}{!}{\begin{tabular}{llrrrrrr}
+\toprule
+Año & Panel & Víctimas & Sin nota (\%) & Cota (\%) & Densidad & Un medio (\%) & Brecha PDET \\
+\midrule
+\filasTabla{tablas_externos/tab_anios_anteriores}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Con el mismo instrumento, más de la mitad de las víctimas no tiene nota localizada en estos medios en 2019, 2020 y 2021, como de 2022 a 2026, sin tendencia. Se sostienen la concentración y la co-cobertura dentro del hecho donde hay hechos de varias víctimas que medir ($z$ de \anAntZHechoDosNueve{} en 2019 y \anAntZHechoDosCero{} en 2020 con cinco medios; en 2021 no se puede medir). No se sostienen la brecha PDET (de \anAntPdetMin{} a \anAntPdetMax{} puntos, sin el signo del núcleo) ni la estructura regional: la homofilia por región queda por debajo del nulo (\anAntZRegTodo{} con cinco medios al unir los años) y la cercanía de Vanguardia no se separa de él. No se puede separar si eso es un cambio de la prensa o del instrumento: hay un solo diario regional; la extracción de sus páginas de esos años necesitó una corrección (el texto está en otra parte de la página, y sin ella Vanguardia 2021 tenía 14 celdas con nota en lugar de 26); en Blu Radio la fecha del mapa es la de la última modificación; y la lectura es solo de primera pasada.
+
+\paragraph{Límites.} Cada panel mide la cobertura en cinco, ocho u once medios, no la del país. El final de la serie depende del calendario de la lista: si Indepaz registra más tarde los casos de los que la prensa no habla, los últimos meses tienen de menos a esas víctimas, y 2026 está incompleto. Los valores $p$ por año no se corrigen por multiplicidad; lo que se lee es lo que se repite entre años y paneles.

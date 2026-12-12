@@ -1,17 +1,15 @@
-"""Música original del video, sintetizada aquí mismo (sin material de terceros).
+"""Música original del video v4, sintetizada aquí mismo (sin material de terceros).
 
 Pad lento y sobrio en re menor (Dm9, Bbmaj7, Gm9, A7sus4), una voz por acorde con desafinación leve en L y R,
 bajo en re, campanas suaves en los momentos en que entra una cifra (tiempos tomados de guion.json), y
 reverberación por convolución con una cola de ruido. Entrada de 2 s y salida de 4 s.
 Escribe <MN_VIDEO_TMP>/musica.wav (48 kHz, estéreo) a -18 LUFS.
-Uso: python -I -X utf8 musica.py
+Uso: python -I -X utf8 musica_v4.py
 """
 import json, os, subprocess
 import numpy as np
 from scipy.signal import fftconvolve
 from scipy.io import wavfile
-import tempfile as _tf
-TMPV = os.environ.get("MN_VIDEO_TMP", os.path.join(_tf.gettempdir(), "muertes_noticia_video")).replace("\\", "/")
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 G = json.load(open(os.path.join(AQUI, "guion.json"), encoding="utf-8"))
@@ -50,9 +48,8 @@ bajo = 0.30 * np.sin(2 * np.pi * hz(38) * t + 0.3 * np.sin(2 * np.pi * t / 11)) 
 L += bajo; R += bajo
 
 # campanas en las cifras: (escena, segundo dentro de la escena)
-MARCAS = [("e01", 7.0), ("e02", 7.4), ("e02", 12.2), ("e03", 1.9), ("e03", 11.0), ("e04", 2.6), ("e04", 8.1),
-          ("e05", 2.0), ("e05", 9.8), ("e06", 6.0), ("e06", 8.6), ("e07", 6.6), ("e08", 9.6), ("e08", 16.6),
-          ("e09", 6.2), ("e10", 0.6), ("e10", 5.0), ("e10", 9.0), ("e11", 1.3), ("e11", 5.0), ("e11", 9.1), ("e12", 0.4)]
+# versión 5: una campana suave al entrar la segunda y siguientes frases de cada escena (los tiempos salen del guion)
+MARCAS = [(e["clave"], fr["t"] - 0.15) for e in G["escenas"] for fr in e["frases"][1:]] + [("e12", 0.4)]
 NOTAS = [74, 69, 72, 77, 74, 76, 69, 72, 74, 77, 81, 76]
 cam = np.zeros((2, N))
 for q, (k, s_) in enumerate(MARCAS):
@@ -75,7 +72,7 @@ L = 0.6 * L + 0.4 * fftconvolve(L, irL)[:N]; R = 0.6 * R + 0.4 * fftconvolve(R, 
 fade = np.ones(N); fi, fo = int(2 * SR), int(4 * SR)
 fade[:fi] = np.linspace(0, 1, fi) ** 2; fade[-fo:] = np.linspace(1, 0, fo) ** 2
 X = np.stack([L * fade, R * fade], 1); X /= np.abs(X).max() * 1.05
-TMP = TMPV + ""
+TMP = __import__("os").environ.get("MN_VIDEO_TMP", __import__("os").path.join(__import__("tempfile").gettempdir(), "muertes_noticia_video")).replace(chr(92), "/")
 os.makedirs(TMP, exist_ok=True)
 crudo = TMP + "/musica_crudo.wav"
 wavfile.write(crudo, SR, (X * 32767).astype(np.int16))

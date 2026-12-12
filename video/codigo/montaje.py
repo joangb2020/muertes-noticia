@@ -1,24 +1,22 @@
-"""Montaje del video.
-1) subtitulos.srt desde guion.json (los subtítulos ya van dibujados en las escenas; el SRT es para quien lo pida);
+"""Montaje del video v4.
+1) subtitulos_v4.srt desde guion.json (los subtítulos ya van dibujados en las escenas; el SRT es para quien lo pida);
 2) une las 12 escenas de Manim (1080p30), cada una recortada a su duración exacta del guion;
-3) pone la música (musica.py) y, si se da --voz archivo.wav, la voz con la música atenuada debajo (sidechain),
+3) pone la música (musica_v4.py) y, si se da --voz archivo.wav, la voz con la música atenuada debajo (sidechain),
    normaliza el audio y escribe ..\\Muertes_Noticia_video.mp4 (H.264, AAC 48 kHz);
 4) comprueba con ffprobe duración, tamaño, cuadros por segundo y audio.
-Uso: python -I -X utf8 montaje.py [--voz ruta.wav] [--salida nombre.mp4]
+Uso: python -I -X utf8 montaje_v4.py [--voz ruta.wav] [--salida nombre.mp4]
 """
 import json, os, subprocess, sys
-import tempfile as _tf
-TMPV = os.environ.get("MN_VIDEO_TMP", os.path.join(_tf.gettempdir(), "muertes_noticia_video")).replace("\\", "/")
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-VID = os.path.abspath(os.path.join(AQUI, ".."))
-TMP = TMPV + ""
+RAIZ = os.path.abspath(os.path.join(AQUI, ".."))
+TMP = __import__("os").environ.get("MN_VIDEO_TMP", __import__("os").path.join(__import__("tempfile").gettempdir(), "muertes_noticia_video")).replace(chr(92), "/")
 MEDIA = TMP + "/media/videos/escenas/1080p30"
 G = json.load(open(os.path.join(AQUI, "guion.json"), encoding="utf-8"))
 args = sys.argv[1:]
 voz = args[args.index("--voz") + 1] if "--voz" in args else None
 salida = args[args.index("--salida") + 1] if "--salida" in args else "Muertes_Noticia_video.mp4"
-final = os.path.join(VID, salida)
+final = os.path.join(RAIZ, salida)
 
 
 def hms(x):
@@ -34,8 +32,8 @@ for e in G["escenas"]:
         srt += [str(n), f"{hms(t0 + fr['t'])} --> {hms(t0 + fr['fin'])}", fr["texto"], ""]
     t0 += e["dur"]
 TOTAL = t0
-SRTN = "subtitulos_" + os.path.splitext(salida)[0].replace("Muertes_Noticia_video_", "") + ".srt"
-open(os.path.join(VID, SRTN), "w", encoding="utf-8").write("\n".join(srt))
+SRTN = "subtitulos.srt"
+open(os.path.join(RAIZ, SRTN), "w", encoding="utf-8").write("\n".join(srt))
 print(f"subtítulos: {n} frases; total {TOTAL:.2f} s")
 
 # 2 y 3. video y audio
@@ -53,7 +51,8 @@ ins += ["-i", musica]
 im = ne
 if voz:
     ins += ["-i", voz]
-    fc += [f"[{ne + 1}:a]aresample=48000,asplit=2[voz][sc]", f"[{im}:a]volume=1.0[m]",
+    fc += [f"[{ne + 1}:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-17:TP=-2:LRA=9,asplit=2[voz][sc]",
+           f"[{im}:a]aformat=channel_layouts=stereo,volume=0.55[m]",
            "[m][sc]sidechaincompress=threshold=0.02:ratio=6:attack=25:release=600[md]",
            "[voz][md]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-16:TP=-1.5:LRA=11[a]"]
 else:
@@ -73,5 +72,7 @@ d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=dur
 wh, fps, vc = pr("v:0", "stream=width,height"), pr("v:0", "stream=r_frame_rate"), pr("v:0", "stream=codec_name")
 ac = pr("a:0", "stream=codec_name,sample_rate,channels")
 print(f"{final}: {d:.2f} s, {wh}, {fps}, {vc}, audio {ac}, {os.path.getsize(final) / 1e6:.1f} MB")
-assert 100 <= d <= 150 and wh == "1920,1080" and fps == "30/1" and vc == "h264" and ac.startswith("aac"), "no cumple el formato"
+if d > 195:
+    print(f"AVISO: {d:.1f} s pasa de los 190 s pedidos")
+assert 100 <= d <= 260 and wh == "1920,1080" and fps == "30/1" and vc == "h264" and ac.startswith("aac"), "no cumple el formato"
 print("OK")

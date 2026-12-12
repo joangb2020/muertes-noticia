@@ -1,0 +1,105 @@
+% CAPITULO_MASACRES.tex: segunda base del proyecto (masacres por medios).
+% Todas las cifras son macros de cifras_masacres.tex, generadas por analisis/ronda_2026-12-11/masacres/guiones/m14_cifras.py. Referencias nuevas en
+% referencias_masacres.bib (indepazmasacres2026); strona2014 ya está en la bibliografía del informe.
+% Figuras: figuras/f14_medios_masacres_y_lideres.pdf y figuras/f14_familia_nulo.pdf.
+% Versión del informe del 15, armada por G5_informe_15\herramientas_g5\masacres_s15.py desde el capítulo de F14.
+\section{Las masacres: una segunda red con el mismo instrumento}\label{s:masacres}\label{s:extensiones}
+
+La lista de líderes sociales y firmantes de paz nombra a cada víctima, y por eso el protocolo de lectura pudo exigir el nombre en la nota antes de dar una nota por localizada. Indepaz publica también una lista de masacres, que no trae nombres. Si el mismo instrumento, con una regla de identidad equivalente, arma una segunda red con esa lista, se pueden hacer dos preguntas que la primera red no responde: si los medios cubren de otra manera un hecho colectivo que el asesinato de una persona, y si la estructura territorial que hallamos en la red de líderes aparece también cuando el nodo es una masacre.
+
+\subsection{La lista de masacres}\label{s:mas:lista}
+
+Indepaz entiende por masacre el homicidio intencional y simultáneo de tres o más personas en estado de indefensión, por un mismo autor y en iguales circunstancias de modo, tiempo y lugar \citep{indepazmasacres2026}. Su tabla da fecha, departamento, municipio y número de víctimas, sin nombres. Usamos las \cifMasMasacresTotal{} masacres de 2022 a 2025 (\cifMasMasacresDosdos, \cifMasMasacresDostres, \cifMasMasacresDoscuatro{} y \cifMasMasacresDoscinco). El núcleo comparable con la red de líderes son las \cifMasMasacresNucleo{} de 2024 y 2025, con \cifMasVictimasNucleo{} víctimas. El \cifMasPctTres\,\% de las masacres tiene exactamente tres víctimas, el umbral de la definición. La tabla de 2022 y 2023 trae filas con el departamento y el municipio intercambiados y algunas erratas de municipio, que corregimos por guion; así, todas las masacres quedan reconocidas por la tabla de municipios del instrumento.\footnote{El capítulo de grupos armados une la misma lista a los códigos municipales del DANE por el nombre, y en esa unión quedan fuera menos de cinco masacres; por eso cuenta unas pocas menos.}
+
+De las víctimas de la lista de líderes y firmantes, \cifMasDosListasVictimas{} murieron en una de \cifMasDosListasMasacres{} masacres de esos cuatro años (mismo municipio y fecha a un día o menos), \cifMasDosListasVictimasNucleo{} de ellas en \cifMasDosListasMasacresNucleo{} masacres del núcleo. Son el puente entre las dos redes: de ellas conocemos el nombre y, por la base, qué notas las nombran.
+
+\subsection{El instrumento para un hecho sin nombre}\label{s:mas:instrumento}
+
+\paragraph{Candidatas.} Las candidatas salen del instrumento de la base sin cambios en sus piezas (normalización, formas de prensa del municipio y sus trampas, control de departamento, léxico de muerte, fecha resuelta en hora de Bogotá con los márgenes de fiabilidad de cada medio, cobertura del archivo por medio y día), con cuatro anclas sobre la dirección y el titular: el municipio de la masacre con una marca de hecho colectivo («masacre», «triple homicidio», un número de víctimas de tres o más), el municipio con una palabra de muerte, la marca colectiva con el departamento o la subregión, y la palabra «masacre» sin lugar. La ventana va de tres días antes a veintiún días después del hecho. Se suman dos fuentes: el nombre (una nota es candidata de una masacre si la base la leyó como nota que nombra a una víctima de la lista que murió en ella) y, para El Heraldo de 2024 antes de septiembre, el listado de direcciones del archivo de Internet que armó la base. Para 2022 y 2023 aplicamos, además de la cobertura diaria de la base, la regla de catálogo de la serie de tiempo; El Heraldo no tiene catálogo en esos dos años.
+
+\paragraph{Quién lee qué.} El lector de reglas da un 1 solo si la nota trae a la vez el municipio de la masacre, una marca de hecho colectivo, la fecha en la ventana y el municipio con la muerte en el titular o la entrada; si otra masacre ocurrió en el mismo municipio a treinta días o menos, el número de víctimas tiene que distinguirlas, y un recuento de varios municipios es mención. El segundo lector usa un libro de códigos propio, sin exigir la marca colectiva, y el adjudicador resuelve los desacuerdos en la decisión binaria; los demás quedan sin código final, como en la base. Quién lee qué pares y con qué configuración está en la Sección~\ref{s:masacres:lectura}.
+
+\paragraph{Acuerdo.} B leyó \cifMasParesB{} pares: todos los que tienen cuerpo y que A codificó 1, M o X, los que A codificó 0 con un ancla de lugar, y una muestra del 10\,\% de los que A codificó 0 con la sola palabra «masacre». No son una muestra de las candidatas. Sobre ellos, el kappa binario es \cifMasKappaBin{} (\cifMasKappaBinLo{} a \cifMasKappaBinHi{} por remuestreo de masacres) y \cifMasKappaBinSinMuestra{} sin la muestra de ceros; con cuatro códigos, \cifMasKappaCuatro. Por año es \cifMasKappaAnioDosdos{} en 2022, \cifMasKappaAnioDostres{} en 2023, \cifMasKappaAnioDoscuatro{} en 2024 y \cifMasKappaAnioDoscinco{} en 2025. Es más bajo que el de la base (\cifMasLidKappa), y la causa principal es la X del lector A, que significa «no decido»: sin los pares en que A dio X, el kappa binario es \cifMasKappaSinX{} (\cifMasKappaSinXNucleo{} en el núcleo). Cuando A dio 1 y B leyó el cuerpo, el código final quedó en 1 en el \cifMasConfCuerpo\,\% de los pares (\cifMasConfCuerpoPuno\,\% con municipio y marca colectiva; \cifMasConfCuerpoPdos\,\% con municipio y una palabra de muerte). El adjudicador eligió el código de B en \cifMasAdjB{} de \cifMasAdjTotal{} desacuerdos, el de A en \cifMasAdjA{} y otro en \cifMasAdjOtro. Como B y el adjudicador no exigen la marca colectiva, \cifMasCeldasSoloAdjSinMarcaNucleo{} celdas con nota del núcleo (\cifMasCeldasSoloAdjSinMarcaCuatro{} en los cuatro años) se sostienen solo en unos adjudicados en notas sin esa marca; sin esos unos, la razón de odds del núcleo frente a los hechos de la lista es \cifMasEscTresOR{} y el número de masacres del núcleo sin nota localizada no cambia. Es acuerdo entre lectores automáticos, no validez.
+
+\paragraph{Los unos que solo tienen el titular.} En una primera lectura, \cifMasCeldasSoloTitVueltaUnoNucleo{} de las \cifMasCeldasConUnoVueltaUnoNucleo{} celdas con nota del núcleo se apoyaban solo en el titular que da el mapa del sitio, leído por el lector A. Bajamos el cuerpo de esas notas (al menos una por celda) y de las de 2022 y 2023 y las leyeron A, B y el adjudicador: de los unos de titular que se pudieron leer con cuerpo, el \cifMasCalPct\,\% siguió en 1 (\cifMasCalK{} de \cifMasCalN). Con esa lectura, ninguna celda con nota de los cuatro años queda apoyada solo en un titular: los \cifMasUnosTitular{} pares con 1 solo por el titular que quedan están en celdas que ya tienen otra nota. Un control anterior, en que B leyó el mismo titular en \cifMasTitMuestra{} de esos pares, coincidió con A en el \cifMasTitPct\,\%: es acuerdo de un segundo lector con la misma información, no precisión. La Tabla~\ref{s:tab:mas:escenarios} da las cifras principales en tres escenarios, que ya no se mueven.
+
+\begin{table}[ht]
+\centering
+\caption{Cifras principales según cómo se traten los unos que siguen apoyados solo en un titular (máscara simétrica). Ponderado: cada uno se conserva con la probabilidad con que un 1 de titular se confirmó al leer el cuerpo (50 réplicas; media y percentiles 2,5 y 97,5 de la razón).}\label{s:tab:mas:escenarios}
+\footnotesize
+\begin{tabular}{p{4.3cm}p{2.4cm}p{2.4cm}p{3.2cm}}
+\toprule
+ & Como está & Ponderado & Unos de titular en cero \\
+\midrule
+Densidad, núcleo & \cifMasEscCeroDensidadNucleo & \cifMasEscUnoDensidadNucleo & \cifMasEscDosDensidadNucleo \\
+Densidad, cuatro años & \cifMasEscCeroDensidadCuatro & \cifMasEscUnoDensidadCuatro & \cifMasEscDosDensidadCuatro \\
+Masacres sin nota localizada, núcleo & \cifMasEscCeroSinNotaNucleo & \cifMasEscUnoSinNotaNucleo & \cifMasEscDosSinNotaNucleo \\
+Masacres sin nota localizada, cuatro años & \cifMasEscCeroSinNotaCuatro & \cifMasEscUnoSinNotaCuatro & \cifMasEscDosSinNotaCuatro \\
+Razón de odds frente a los hechos de la lista, núcleo & \cifMasEscCeroOR{} (\cifMasEscCeroORLo{} a \cifMasEscCeroORHi) & \cifMasEscUnoOR{} (\cifMasEscUnoORLo{} a \cifMasEscUnoORHi) & \cifMasEscDosOR{} (\cifMasEscDosORLo{} a \cifMasEscDosORHi) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{La red de masacres}\label{s:mas:red}
+
+\begin{table}[ht]
+\centering
+\caption{Estados de las celdas masacre por medio (once medios; máscara simétrica de El Heraldo). Cero por corte: la celda solo tiene candidatas con la palabra «masacre» sin lugar que no se leyeron.}\label{s:tab:mas:estados}
+\footnotesize
+\begin{tabular}{lrr}
+\toprule
+ & 2024 y 2025 & 2022 a 2025 \\
+\midrule
+Celdas & \cifMasCeldasNucleo & \cifMasCeldasCuatro \\
+Con nota & \cifMasEstadoConNotaNucleo & \cifMasEstadoConNotaCuatro \\
+Cero leído & \cifMasEstadoCeroLeidoNucleo & \cifMasEstadoCeroLeidoCuatro \\
+Cero sin candidatas & \cifMasEstadoCeroSinCandNucleo & \cifMasEstadoCeroSinCandCuatro \\
+Cero por corte & \cifMasEstadoCeroCorteNucleo & \cifMasEstadoCeroCorteCuatro \\
+Sin archivo & \cifMasEstadoSinArchivoNucleo & \cifMasEstadoSinArchivoCuatro \\
+Sin decidir & \cifMasEstadoSinDecidirNucleo & \cifMasEstadoSinDecidirCuatro \\
+Densidad sobre observadas & \cifMasDensidadNucleo & \cifMasDensidadCuatro \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+En el núcleo, una masacre tiene nota localizada en \cifMasGradoNucleo{} medios en promedio (desviación \cifMasGradoDENucleo), y \cifMasSeisMasNucleo{} (\cifMasPctSeisMasNucleo\,\%) la tienen en seis medios o más. Bajo el protocolo, \cifMasSinNotaNucleo{} de las \cifMasMasacresNucleo{} masacres del núcleo no tienen nota localizada en ningún medio; si las celdas sin decidir fueran nota quedarían \cifMasSinNotaSiDecidirNucleo, y la cota inferior (masacres sin nota con las once celdas observadas y resueltas) es de \cifMasCotaInfNucleo. La cifra no cambia si los unos de titular que quedan pasan a cero (Tabla~\ref{s:tab:mas:escenarios}). En la red de líderes, con los mismos once medios, quedan sin nota \cifMasLidSinNota{} de \cifMasLidVictimas{} víctimas (\cifMasLidSinNotaPct\,\%), con un instrumento que exige el nombre; las dos cifras no se comparan sin esa condición. En los cuatro años son \cifMasSinNotaCuatro{} de \cifMasMasacresTotal{} (\cifMasPctSinNotaCuatro\,\%; \cifMasSinNotaActCuatro{} con la máscara de la base). En 2022 y 2023 faltan El Heraldo y partes del catálogo de Caracol, Infobae y La Silla Vacía, de modo que esos años sirven para la dirección de los contrastes dentro de cada año y no para comparar niveles con el núcleo.
+
+
+\paragraph{Frente al nulo de márgenes fijos.} Aplicamos a la red de masacres el nulo de la red principal: intercambios de tipo \emph{curveball} \citep{strona2014} entre filas de medios, restringidos a columnas observadas en las dos filas y del mismo año, que conservan el grado de cada masacre y de cada medio en cada año y la posición de cada celda sin observar; cuatro cadenas de cinco mil redes (\cifMasFamiliaNucleoRedes{} en total), y una familia de diecisiete contrastes fijada antes de calcularla. En el núcleo pasan con margen la corrección de Holm y la de Westfall y Young dos contrastes: la cercanía regional (\cifMasFamNucleoCercObs{} aristas de El Heraldo y Vanguardia hacia masacres de su región, frente a \cifMasFamNucleoCercNulo{} bajo el nulo; $z$ de \cifMasFamNucleoCercZ) y la homofilia de la co-cobertura por departamento (\cifMasFamNucleoHomDepObs{} frente a \cifMasFamNucleoHomDepNulo; $z$ de \cifMasFamNucleoHomDepZ). La homofilia por región (\cifMasFamNucleoHomRegObs{} frente a \cifMasFamNucleoHomRegNulo; $z$ de \cifMasFamNucleoHomRegZ) queda al borde: pasa Holm con las veinte mil redes (valor p ajustado de \cifMasFamNucleoHomRegPHolm), pero solo en \cifMasResolCadenasHomReg{} de las cuatro cadenas de cinco mil y en el \cifMasResolCincomilHomReg\,\% de las submuestras de cinco mil redes, así que no la contamos como firme. Lo que pasa es en el fondo un solo hallazgo: sin los dos diarios regionales, la homofilia por región no se aparta del nulo ($z$ de \cifMasFamNucleoHomRegSinZ), de modo que la firma territorial de la red de masacres es la de El Heraldo y Vanguardia, y los tamaños son pequeños. El resultado necesita muchas redes nulas: con quinientas, el valor p mínimo alcanzable no pasa la corrección y no sale ninguno; con mil, la homofilia por departamento pasa en el \cifMasResolMilHomDep\,\% de las submuestras y la cercanía en el \cifMasResolMilCerc\,\%; con dos mil, en el \cifMasResolDosmilHomDep\,\% y el \cifMasResolDosmilCerc\,\%. El anidamiento (NODF \cifMasFamNucleoNodfObs{} frente a \cifMasFamNucleoNodfNulo), la asortatividad, los ciclos de cuatro, la modularidad, la co-cobertura entre pares de medios y la homofilia por tamaño o por capital quedan dentro del nulo. Con los cuatro años pasan Holm \cifMasFamiliaCuatroHolm{} contrastes, de nuevo la cercanía y la homofilia por departamento.
+
+
+\paragraph{La cercanía regional.} Sumando los dos diarios regionales, tienen nota en el \cifMasCercPctSuNucleo\,\% de las celdas observadas de masacres de su región (\cifMasCercCeldasNucleo{} celdas) y en el \cifMasCercPctFueraNucleo\,\% de las de fuera, mientras los demás medios cubren el \cifMasCercOtrosSuNucleo\,\% de esas mismas masacres regionales y el \cifMasCercOtrosFueraNucleo\,\% de las de fuera. En el logit condicional por masacre con efectos fijos de medio, el de la red principal, el modelo casi separa: la razón de odds es \cifMasCercORNucleo, con un intervalo por verosimilitud perfilada de \cifMasCercORNucleoLo{} a \cifMasCercORNucleoHi{} y una estimación con la penalización de Firth de \cifMasCercFirthNucleo; con los cuatro años, \cifMasCercORCuatro{} (\cifMasCercORCuatroLo{} a \cifMasCercORCuatroHi). La conclusión es la dirección: los dos regionales cubren mucho más las masacres de su región, como en la red de líderes (razón de \cifMasLidCercOR{} allí); las magnitudes no se comparan.
+
+\subsection{Masacre frente a asesinato de un líder o un firmante}\label{s:mas:contraste}
+
+\begin{table}[ht]
+\centering
+\caption{Odds de nota localizada para una masacre frente al asesinato de un líder o firmante (hechos de la lista que no coinciden con una masacre). Logit por celda observada con efectos fijos de año, departamento y medio, sin los departamentos sin variación; errores agrupados por hecho.}\label{s:tab:mas:contraste}
+\footnotesize
+\begin{tabular}{p{4.6cm}rrp{2.2cm}p{2.6cm}}
+\toprule
+Marco & Masacres & Hechos de la lista & Medios con nota, media (masacre; hecho) & Razón de odds (IC 95\,\%) \\
+\midrule
+Núcleo, once medios & \cifMasMasacresNucleo & \cifMasHechosListaNucleo & \cifMasMediosMasNucleo; \cifMasMediosHechoNucleo & \cifMasORNucleo{} (\cifMasORNucleoLo{} a \cifMasORNucleoHi) \\
+\quad medios comerciales & & & & \cifMasORComNucleo{} (\cifMasORComNucleoLo{} a \cifMasORComNucleoHi) \\
+\quad regionales con sede & & & & \cifMasORRegNucleo{} (\cifMasORRegNucleoLo{} a \cifMasORRegNucleoHi) \\
+\quad alternativos & & & & \cifMasORAltNucleo{} (\cifMasORAltNucleoLo{} a \cifMasORAltNucleoHi) \\
+2022 y 2023, once medios & \cifMasMasacresPrevios & \cifMasHechosListaPrevios & \cifMasMediosMasPrevios; \cifMasMediosHechoPrevios & \cifMasORPrevios{} (\cifMasORPreviosLo{} a \cifMasORPreviosHi) \\
+Cuatro años, panel de cinco medios observados todo el periodo & \cifMasMasacresTotal & \cifMasHechosListaPcinco & \cifMasMediosMasPcinco; \cifMasMediosHechoPcinco & \cifMasORPcinco{} (\cifMasORPcincoLo{} a \cifMasORPcincoHi) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A igual año, departamento y medio, las odds de que un medio tenga nota de una masacre son \cifMasORNucleo{} veces las de un asesinato de la lista en el núcleo (Tabla~\ref{s:tab:mas:contraste}); con errores agrupados también por medio, de \cifMasORNucleoDosLo{} a \cifMasORNucleoDosHi. Esa razón promedia comportamientos opuestos: en los medios comerciales es \cifMasORComNucleo{} y en los dos regionales \cifMasORRegNucleo, pero en los alternativos es \cifMasORAltNucleo{} y su intervalo incluye el uno; los alternativos no cubren más las masacres que los asesinatos de la lista (la interacción entre masacre y tipo de medio tiene una razón de verosimilitudes de \cifMasLRTipoNucleo{} con dos grados de libertad; p \cifMasPTipoNucleo). Los medios se ordenan casi igual en las dos redes (Spearman \cifMasSpearmanNucleo{} entre la proporción de hechos con nota de cada medio). En 2022 y 2023 la razón tiene la misma dirección, pero su magnitud depende de cómo se traten los ceros por corte: con ellos como sin observar pasa de \cifMasORPrevios{} a \cifMasORCorteMasPrevios.
+
+\paragraph{Cuánto es del instrumento.} La razón no mide, sin más, cuánto más se cubre una masacre. Los dos instrumentos reconocen la nota de forma distinta. Leídos los cuerpos, el canal del titular ya no mueve la razón del núcleo (Tabla~\ref{s:tab:mas:escenarios}), pero queda la diferencia de fondo: una masacre se reconoce por su municipio y la palabra «masacre», y una víctima por su nombre. Las víctimas que están en las dos listas permiten una estimación directa: en las \cifMasDosListasPareadas{} celdas víctima por medio con las dos celdas observadas, el mismo hecho tiene nota en el \cifMasDosListasParPctVictima\,\% de las celdas de la víctima y en el \cifMasDosListasParPctMasacre\,\% de las de su masacre (\cifMasDosListasParSoloMasacre{} celdas con nota solo de la masacre frente a \cifMasDosListasParSoloVictima{} solo de la víctima). Como el hecho es el mismo, esa diferencia es del instrumento: equivale a una razón de odds marginal de \cifMasDosListasParOR{} (\cifMasDosListasParORSinN{} sin la regla de nombre). Que en los medios alternativos no haya brecha es, a la vez, el mejor indicio de que una parte de la diferencia es de cobertura: si fuera solo el titular con «masacre», inflaría también a esos medios.
+
+\paragraph{Qué masacres se cubren más.} Las de cuatro víctimas o más y las de capitales de departamento tienen más odds de nota; el detalle por tamaño, PDET y capital está en la Sección~\ref{sec:masacres}.
+
+\paragraph{La persona y el hecho.} En el \cifMasDosListasPctCeldas\,\% de las celdas en que una víctima de la lista tiene nota, el mismo medio tiene también nota de su masacre, y hay \cifMasDosListasCeldasSoloMasacre{} celdas con nota de la masacre en medios donde la víctima no la tiene: notas del hecho que no la nombran. Sin la regla de nombre, el instrumento de lugar habría reconocido como notas de la masacre \cifMasDosListasNotasSinN{} de las \cifMasDosListasNotasVictima{} notas con 1 de esas víctimas, algo más de la mitad: la cobertura del hecho colectivo y la de la persona se solapan sin coincidir.
+
+\paragraph{Sesgos de la lista.}\label{s:mas:sesgos} La lista solo registra hechos con tres o más muertos en indefensión: un ataque con dos muertos y varios heridos, o un combate, no entra, y el umbral concentra la lista en hechos de exactamente tres víctimas. No contrastamos la lista con otra serie (los informes anuales de la Oficina de la ONU para los Derechos Humanos o las alertas de la Defensoría del Pueblo), que se publican como documentos.
+
+\subsection{Lo que no se puede concluir}\label{s:mas:limites}
+
+La lectura es toda automática, con un acuerdo entre lectores más bajo que el de la base. El nivel de la razón de odds frente a la red de líderes mezcla cobertura e instrumento: la comparación de las víctimas que están en las dos listas atribuye al instrumento una razón de cerca de \cifMasDosListasParOR; lo que se sostiene es la dirección en los medios comerciales y regionales, la ausencia de brecha en los alternativos y el orden de los medios. La cercanía regional se apoya en pocas celdas: solo su dirección. En 2022 y 2023 faltan medios: solo dirección dentro de cada año. Y la lista de masacres tiene su propio criterio de entrada, que no medimos con otra fuente.

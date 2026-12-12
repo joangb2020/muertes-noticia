@@ -1,7 +1,10 @@
 # Estudio complementario: la red como serie de tiempo, 2022 a 2026 (11 de diciembre de 2026)
 
 Este documento responde: ¿se puede leer la base completa (2022 a 2026) como serie de tiempo, y si se puede, cambió la
-cobertura? Solo agregados. Los guiones viven fuera del repositorio, en `ronda_2026-12-11_tarde/F8_serie_de_tiempo/guiones/`
+cobertura? **La lectura por año vigente** (sin nota, concentración, red frente al nulo y brechas por año y panel, medios
+locales por año, masacres por año y el panel aparte de 2019 a 2021) **está en
+[`../ronda_2026-12-12/TODOS_LOS_ANIOS.md`](../ronda_2026-12-12/TODOS_LOS_ANIOS.md)**, que es la que usa el informe de entrega;
+este documento conserva el modelo de tendencia, la red por semestres y la primera nota recuperada. Solo agregados. Los guiones viven fuera del repositorio, en `ronda_2026-12-11_tarde/F8_serie_de_tiempo/guiones/`
 (`g01_volumen_catalogo.py`, `g02_observabilidad.py`, `g02b_instrumento.py`, `g03_series.py`, `g04_modelos.R`,
 `g05_red_ventanas.R`, `g06_primera_nota.R`, `g07_coyuntura.R`, `g08_figuras.py`). Todo sale de `datos/base/` y de los
 catálogos ya bajados, sin red; la lectura de las notas es la automática de la base.
@@ -61,7 +64,8 @@ nota.
 
 ## Límites
 
-- Cinco u ocho medios, no el país; los niveles no se comparan entre paneles.
+- Cinco u ocho medios, no el país; los niveles no se comparan entre paneles. La tabla de arriba trae, para 2023 en el
+  panel de ocho, solo el último trimestre; las tablas por año vigentes lo dejan fuera.
 - La lista termina el 2 de octubre de 2026 y puede registrar más tarde los casos sin prensa.
 - Muchos contrastes sin corrección por multiplicidad; lo firme es lo que se repite entre paneles.
 - Lectura automática, sin validación humana.

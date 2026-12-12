@@ -1,10 +1,10 @@
 atributo,valor,masacres,sin_nota,medios_con_nota_media
-tamano,3,250,36,2.57
+tamano,3,250,34,2.58
 tamano,4 o más o sin dato,90,5,3.7
-capital_dep,0,271,32,2.85
-capital_dep,1,69,9,2.94
+capital_dep,0,271,30,2.86
+capital_dep,1,69,9,2.91
 region,Antioquia y Chocó,48,<5,3.4
 region,Caribe,74,12,2.59
-region,"Centro, sur y oriente",71,10,2.54
-region,Nororiente,37,<5,3.11
-region,Suroccidente,110,10,2.95
+region,"Centro, sur y oriente",71,10,2.52
+region,Nororiente,37,<5,3.14
+region,Suroccidente,110,8,2.97

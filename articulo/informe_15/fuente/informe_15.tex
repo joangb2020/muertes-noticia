@@ -1,0 +1,77 @@
+\documentclass[11pt]{article}
+\input{preambulo}
+% Un solo documento: las referencias cruzadas entre cuerpo y suplemento son internas.
+\newcommand{\verS}[1]{Sección~\ref{#1}}
+\newcommand{\refS}[1]{\ref{#1}}
+\newcommand{\verA}[1]{Sección~\ref{#1}}
+\newcommand{\refA}[1]{\ref{#1}}
+\newcommand{\enInforme}[2]{#1}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{2.6em}}
+\makeatother
+% Bibliografía en letra menor y más junta.
+\renewcommand{\bibfont}{\small}
+\setlength{\bibsep}{2pt}
+% Recuadro breve (Bradley y Terry en las cuentas del suplemento).
+\newenvironment{recuadro}[1]{\par\medskip\noindent\begin{minipage}{\textwidth}\hrule\smallskip\noindent\textbf{#1}\par\smallskip\small}{\par\smallskip\hrule\end{minipage}\par\medskip}
+
+\begin{document}
+\begin{titlepage}
+\centering
+\vspace*{3cm}
+{\Huge ¿Qué muertes son noticia?\par}
+\vspace{1em}
+{\Large Cobertura localizada de una lista de víctimas en la prensa digital: una red víctima por medio con estados de celda explícitos, Colombia 2024 y 2025\par}
+\vspace{1.2em}
+{\large Informe con material suplementario\par}
+\vspace{2.5em}
+{\large Profesor: Juan Camilo Sosa, PhD\par}
+\vfill
+{\large Joan Gabriel Bofill Barrera, MSc\par}
+\vspace{0.4em}
+{Maestría en Ciencias - Estadística, Universidad Nacional de Colombia\par}
+\vspace{0.4em}
+{Diciembre de 2026\par}
+\vspace{1.5cm}
+\end{titlepage}
+\input{A/a0_resumen}
+\clearpage
+\setcounter{tocdepth}{1}
+\tableofcontents
+\clearpage
+
+\input{A/a1_introduccion}
+\input{A/a2_datos}
+\input{A/a3_estimando}
+\input{A/a4_cifra}
+\input{A/a5_red}
+\input{A/a6_modelos}
+\input{A/a6b_masacres}
+\input{A/a6c_texto}
+\input{A/a6d_todos_los_anios}
+\input{A/a7_discusion}
+\input{A/a8_conclusiones}
+\input{A/a9_declaraciones}
+
+\bibliography{referencias_integradas}
+
+\clearpage
+\setcounter{section}{0}
+\setcounter{table}{0}
+\setcounter{figure}{0}
+\setcounter{equation}{0}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theequation}{S\arabic{equation}}
+% Anclas de hyperref distintas de las del cuerpo.
+\renewcommand{\theHsection}{S\arabic{section}}
+\renewcommand{\theHtable}{S\arabic{table}}
+\renewcommand{\theHfigure}{S\arabic{figure}}
+\renewcommand{\theHequation}{S\arabic{equation}}
+\begin{center}
+{\LARGE Material suplementario\par}
+\end{center}
+\addcontentsline{toc}{part}{Material suplementario}
+\input{S/cuerpo_suplemento}
+\end{document}

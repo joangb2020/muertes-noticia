@@ -7,11 +7,14 @@ Uso: python comprobar.py
 1. Huellas: cada archivo de datos/base debe tener los bytes y la huella SHA-256 de datos/base/MANIFIESTO.json, y no
    debe haber archivos de datos que el manifiesto no liste.
 2. Cifras ancla del núcleo (2024 y 2025, once medios), calculadas desde datos/base con analisis/cifras_ancla.py.
-3. Huellas de las tablas públicas de masacres, grupos armados y verificaciones
-   (analisis/ronda_2026-12-11/MANIFIESTO_TABLAS.json), sin archivos de más ni de menos.
+3. Huellas, sin archivos de más ni de menos, de las tablas públicas de los estudios complementarios
+   (analisis/ronda_2026-12-11/MANIFIESTO_TABLAS.json y analisis/ronda_2026-12-12/MANIFIESTO_TABLAS.json) y de los
+   documentos en PDF (articulo/MANIFIESTO_PDF.json: informe de entrega y versión extensa).
 4. Cifras ancla de masacres, calculadas desde las dos tablas públicas de la base de masacres.
 5. Cifras ancla de grupos armados: las dos categorías de presencia suman las víctimas, las víctimas sin nota, la cota
    inferior y los firmantes del núcleo (la misma partición, calculada aparte, debe dar las cifras del paso 2).
+6. Cifras ancla de todos los años: paneles de cinco y ocho medios, 2022 a 2026, y masacres por año; los años del
+   núcleo deben dar las 418 víctimas del paso 2 y los cuatro años de masacres las 340 del paso 4.
 """
 import csv
 import hashlib
@@ -49,6 +52,28 @@ PATRONES_TABLAS = ["masacres/tablas/*.csv", "masacres/tablas/*.txt", "grupos_arm
                    "grupos_armados/tablas/*.json", "grupos_armados/cifras_grupos.csv",
                    "grupos_armados/FUENTES_INDEPAZ.csv", "verificaciones/**/*.csv", "verificaciones/**/*.json"]
 
+COMPLEMENTO_2 = RAIZ / "analisis" / "ronda_2026-12-12"
+GRUPOS_HUELLAS = [
+    (COMPLEMENTO, PATRONES_TABLAS, MAN_TABLAS,
+     "tablas públicas de analisis/ronda_2026-12-11 (masacres, grupos armados y verificaciones)"),
+    (COMPLEMENTO_2, ["modelos_dos_mascaras/tablas/*.csv", "todos_los_anios/tablas/*.csv", "masacres_parte3/tablas/*.csv",
+                     "masacres_parte3/anio2026/tablas/*.csv"], COMPLEMENTO_2 / "MANIFIESTO_TABLAS.json",
+     "tablas públicas de analisis/ronda_2026-12-12 (modelos con dos máscaras, todos los años, masacres)"),
+    (RAIZ / "articulo", ["*.pdf", "informe_15/informe_15.pdf"], RAIZ / "articulo" / "MANIFIESTO_PDF.json",
+     "documentos en PDF: informe de entrega y versión extensa"),
+]
+# Cifras ancla de todos los años (tablas g01_por_anio.csv y p12_por_anio.csv)
+ESPERADAS_ANIOS = {
+    "victimas_panel_cinco_2022_a_2026": 1008,
+    "sin_nota_panel_cinco": 503,
+    "suma_por_anio_panel_cinco": 1008,
+    "victimas_panel_cinco_2024_y_2025": 418,
+    "victimas_panel_ocho": 598,
+    "sin_nota_panel_ocho": 122,
+    "masacres_por_anio_2022_a_2025": 340,
+    "masacres_2026_provisional": 96,
+}
+
 # Cifras ancla de masacres (sección de masacres del suplemento; macros de articulo/fuente/cifras_masacres.tex)
 ESPERADAS_MASACRES = {
     "masacres_2022_a_2025": 340,
@@ -79,13 +104,30 @@ def leer_csv(p):
         return list(csv.DictReader(f))
 
 
-def tablas_complementarias():
+def archivos_de(base, patrones):
     vistos = set()
-    for pat in PATRONES_TABLAS:
-        for p in COMPLEMENTO.glob(pat):
+    for pat in patrones:
+        for p in base.glob(pat):
             if p.is_file() and "LOCAL" not in p.name:
-                vistos.add(p.relative_to(COMPLEMENTO).as_posix())
+                vistos.add(p.relative_to(base).as_posix())
     return sorted(vistos)
+
+
+def cifras_anios():
+    g = leer_csv(COMPLEMENTO_2 / "todos_los_anios" / "tablas" / "g01_por_anio.csv")
+    d = {(r["marco"], r["periodo"]): r for r in g}
+    p5_anios = [int(d[("P5", a)]["victimas"]) for a in ("2022", "2023", "2024", "2025", "2026")]
+    m = {r["anio"]: r for r in leer_csv(COMPLEMENTO_2 / "masacres_parte3" / "tablas" / "p12_por_anio.csv")}
+    return {
+        "victimas_panel_cinco_2022_a_2026": int(d[("P5", "todo")]["victimas"]),
+        "sin_nota_panel_cinco": int(d[("P5", "todo")]["sin_nota"]),
+        "suma_por_anio_panel_cinco": sum(p5_anios),
+        "victimas_panel_cinco_2024_y_2025": p5_anios[2] + p5_anios[3],
+        "victimas_panel_ocho": int(d[("P8", "todo")]["victimas"]),
+        "sin_nota_panel_ocho": int(d[("P8", "todo")]["sin_nota"]),
+        "masacres_por_anio_2022_a_2025": sum(int(m[a]["masacres"]) for a in ("2022", "2023", "2024", "2025")),
+        "masacres_2026_provisional": int(m["2026"]["masacres"]),
+    }
 
 
 def cifras_masacres():
@@ -161,34 +203,35 @@ def main():
         ok = r.get(k) == v
         print(f"{'ok' if ok else 'NO':3s} {k:26s} esperada {v:>8}  obtenida {r.get(k)!s:>8}")
         fallas += not ok
-    print("== Huellas de las tablas de los estudios complementarios ==")
-    actuales = tablas_complementarias()
-    if "--actualizar-tablas" in sys.argv:
-        MAN_TABLAS.write_text(json.dumps(
-            {"descripcion": "Huellas SHA-256 de las tablas públicas de analisis/ronda_2026-12-11 (masacres, grupos "
-                            "armados y verificaciones); las escribe comprobar.py --actualizar-tablas",
-             "archivos": [{"archivo": a, "bytes": (COMPLEMENTO / a).stat().st_size, "sha256": sha256(COMPLEMENTO / a)}
-                          for a in actuales]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        print(f"manifiesto reescrito: {len(actuales)} archivos")
-    mt = json.loads(MAN_TABLAS.read_text(encoding="utf-8"))
-    listados = {e["archivo"] for e in mt["archivos"]}
-    n_ok = 0
-    for e in mt["archivos"]:
-        p = COMPLEMENTO / e["archivo"]
-        if not p.exists():
-            print(f"FALTA     {e['archivo']}")
+    for base_m, pats_m, man_m, desc_m in GRUPOS_HUELLAS:
+        print(f"== Huellas: {desc_m} ({man_m.relative_to(RAIZ).as_posix()}) ==")
+        actuales = archivos_de(base_m, pats_m)
+        if "--actualizar-tablas" in sys.argv:
+            man_m.write_text(json.dumps(
+                {"descripcion": f"Huellas SHA-256: {desc_m}; las escribe comprobar.py --actualizar-tablas",
+                 "archivos": [{"archivo": a, "bytes": (base_m / a).stat().st_size, "sha256": sha256(base_m / a)}
+                              for a in actuales]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            print(f"manifiesto reescrito: {len(actuales)} archivos")
+        mt = json.loads(man_m.read_text(encoding="utf-8"))
+        listados = {e["archivo"] for e in mt["archivos"]}
+        n_ok = 0
+        for e in mt["archivos"]:
+            p = base_m / e["archivo"]
+            if not p.exists():
+                print(f"FALTA     {e['archivo']}")
+                fallas += 1
+            elif p.stat().st_size != e["bytes"] or sha256(p) != e["sha256"]:
+                print(f"DISTINTO  {e['archivo']}")
+                fallas += 1
+            else:
+                n_ok += 1
+        for a in sorted(set(actuales) - listados):
+            print(f"SOBRA     {a}")
             fallas += 1
-        elif p.stat().st_size != e["bytes"] or sha256(p) != e["sha256"]:
-            print(f"DISTINTO  {e['archivo']}")
-            fallas += 1
-        else:
-            n_ok += 1
-    for a in sorted(set(actuales) - listados):
-        print(f"SOBRA     {a}")
-        fallas += 1
-    print(f"{n_ok} de {len(listados)} huellas ok")
+        print(f"{n_ok} de {len(listados)} huellas ok")
     for titulo, esperadas, obtenidas in (("Cifras ancla de masacres", ESPERADAS_MASACRES, cifras_masacres()),
-                                         ("Cifras ancla de grupos armados", ESPERADAS_GRUPOS, cifras_grupos())):
+                                         ("Cifras ancla de grupos armados", ESPERADAS_GRUPOS, cifras_grupos()),
+                                         ("Cifras ancla de todos los años", ESPERADAS_ANIOS, cifras_anios())):
         print(f"== {titulo} ==")
         for k, v in esperadas.items():
             ok = obtenidas.get(k) == v
@@ -199,6 +242,12 @@ def main():
                      ("firmantes_suma", "firmantes")):
         ok = g[k_g] == r.get(k_n)
         print(f"{'ok' if ok else 'NO':3s} {k_g} igual a {k_n} del núcleo ({r.get(k_n)})")
+        fallas += not ok
+    a = cifras_anios()
+    for k_a, v in (("victimas_panel_cinco_2024_y_2025", r.get("victimas")),
+                   ("masacres_por_anio_2022_a_2025", cifras_masacres()["masacres_2022_a_2025"])):
+        ok = a[k_a] == v
+        print(f"{'ok' if ok else 'NO':3s} {k_a} igual a la cifra de su base ({v})")
         fallas += not ok
     print("resultado:", "todo coincide" if not fallas else f"{fallas} diferencias")
     return 1 if fallas else 0

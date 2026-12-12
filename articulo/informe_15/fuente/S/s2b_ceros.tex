@@ -1,0 +1,62 @@
+\section{Los ceros}\label{s:ceros}
+
+\subsection{Anatomía}
+
+Los \nCeros{} ceros del núcleo no son iguales. \nCeroSinCand{} son ceros sin candidatas: la ventana está observada y el instrumento no propuso ninguna nota. Es el cero más débil, porque depende de que la dirección o el titular de la nota den una pista (el nombre, el municipio o el rol). 2\,166 son ceros leídos en los que todas las candidatas resultaron 0; 26 tienen detrás un código M o X; uno tiene un 1 fuera de la ventana (la nota salió 22 días después del hecho); y \nCeroCorte{} son ceros por corte de lectura. Hay 65 ceros frágiles (con M, X, un 1 fuera de ventana o el nombre de la víctima en el cuerpo de alguna candidata) y 250 cuya única lectura fue de solo titular, por muro de pago.
+
+Los ceros sin candidatas se concentran en los medios pequeños: son el 97\,\% de los ceros de Verdad Abierta, el 61\,\% de los de Las2orillas y el 44\,\% de los de Colombia Informa, y casi ninguno en los medios grandes. En los grandes, casi toda víctima tiene alguna candidata leída; en los pequeños, el instrumento rara vez propone algo, porque publican poco sobre el tema.
+
+\subsection{Contraste con catálogos independientes}
+
+GDELT observa 1\,802 ceros del núcleo; en 4 halla el nombre de la víctima en un titular y en 20 alguna coincidencia por las reglas. Media Cloud observa 488 ceros, sobre todo de dos medios en 2024, y halla un nombre. Las cuatro coincidencias por nombre de GDELT ya eran candidatas leídas en cero. El contraste tiene poca potencia: medida en las celdas del núcleo que la base tiene con nota, la sensibilidad por nombre de GDELT es del 10,6\,\% (de 0,5\,\% a 27,6\,\% según el medio); sobre 1\,319 celdas con nota de 2022 a 2025, del 9,9\,\% por nombre y del 19,6\,\% por cualquier regla. Con esa sensibilidad, que el catálogo no halle nada en un cero dice poco.
+
+\subsection{Una muestra de ceros con búsqueda más generosa}\label{s:muestraceros}
+
+Se tomó una muestra aleatoria estratificada de 264 de las \nCeros{} celdas en cero: 33 estratos (once medios por grado de la víctima: 0, 1 o 2, y 3 o más), con 8 celdas en cada uno y pesos de diseño $N_h/n_h$. La asignación carga la muestra hacia las víctimas sin nota (88 celdas de grado 0). En cada celda se buscó en el mismo catálogo del instrumento con la fecha entre 8 días antes y 75 días después del hecho, sin exigir palabra de violencia, con cuatro reglas: dos palabras del nombre; un apellido raro (cinco notas o menos en la ventana); un apellido con palabra de violencia; y el municipio. Se buscó además el nombre en el cuerpo de todas las notas del medio ya descargadas. Salieron 1\,246 pares nuevos en 169 de las 264 celdas, más 7 de los catálogos externos. Con un tope de peticiones de red, se descargaron primero las candidatas por nombre y después las demás dentro de la ventana del protocolo; quedaron 31 direcciones sin descargar, todas de solo municipio. Los pares se leyeron con el mismo protocolo (lector de reglas, segundo lector y adjudicación ciega de los 67 desacuerdos).
+
+Tres de las 264 celdas resultaron ceros falsos, con una nota en 1 dentro de la ventana del protocolo; las tres vienen de notas ya descargadas para otra víctima que nombran a esta en el cuerpo. Ninguna regla que mira el catálogo produjo un 1. La proporción ponderada de ceros falsos es 0,95\,\% (intervalo del 95\,\% de Korn y Graubard, tal como lo describe \citealt{ward2019kgnchs}, de 0,16\,\% a 3,0\,\%); sin la búsqueda en el cuerpo, 0 de 264 (límite superior de 1,7\,\%, con tamaño efectivo de Kish de \exKish; \citealt{kish1965survey}). En las 88 celdas de víctimas sin nota no hubo ninguno (límite superior de 4,2\,\%).
+
+\subsection{El punto ciego de las notas ya descargadas}
+
+Como la única fuente de ceros falsos fue el nombre en el cuerpo de notas ya descargadas, esa búsqueda se aplicó a las \nCeros{} celdas en cero, sobre los textos de unas 13\,000 notas. Salieron 69 pares nuevos en 60 celdas; tras la lectura y la adjudicación de 42 desacuerdos, 30 pares quedaron en 1. \cerosFalsosCenso{} celdas en cero (0,7\,\%), de 19 víctimas, tienen nota dentro de la ventana del protocolo; 3 de esas víctimas están entre las \nSinNota. Ninguna de esas notas es de una víctima del mismo hecho: en 8 casos la nota es un 1 de otra víctima (recuentos o listas) y en 14 no es un 1 de nadie (notas de balance o de contexto que nombran a la víctima y tratan su muerte). Es un punto ciego del instrumento, que propone candidatas por la dirección y el titular. Con esas celdas, las celdas con nota pasarían de 1\,075 a 1\,097 y las víctimas sin nota localizada de 64 a \escFtres; la base no se modificó. La búsqueda solo alcanza a las notas ya descargadas, y una nota de balance que nunca se descargó puede estar en la misma situación.
+
+\subsection{Escenarios de error de lectura}
+
+La Tabla~\ref{s:tab:escenarios} da escenarios explícitos, sin modelo, de cómo cambiaría la cifra central con errores de lectura en las dos direcciones. Ninguno es una estimación: muestran cuánto puede mover la cifra cada tipo de par dudoso.
+
+\begin{table}[t]
+\centering
+\caption{Víctimas sin nota localizada bajo escenarios de error de lectura (base: 64). Los escenarios hacia abajo son acumulativos.}\label{s:tab:escenarios}
+\small
+\begin{tabularx}{\textwidth}{Lr}
+\toprule
+Escenario & Sin nota \\
+\midrule
+Base & 64 \\
+Hacia arriba: se retiran los unos decididos por el adjudicador & \escArriba \\
+Hacia arriba: se retiran los unos de la copia del archivo de Internet, o los de solo titular & 64 \\
+Hacia abajo: todo par sin código final con un voto de 1 pasa a 1 & 64 \\
+Hacia abajo: además todo X pasa a 1 & \cifEscenarioAbajoX \\
+Hacia abajo: además todo par de solo titular con el nombre detectado pasa a 1 & 55 \\
+Hacia abajo: además todo M pasa a 1 & \escAbajo \\
+Ceros falsos hallados en notas ya descargadas & \escFtres \\
+Hacia abajo, y además toda celda sin observar es nota & \cifEscenarioAbajoConSinObservar \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Estabilidad de las conclusiones.} La Tabla~\ref{s:tab:estabilidad} lleva los escenarios de error de lectura, uno por uno y combinados, a las cuatro conclusiones del cuerpo.
+
+\begin{table}[ht]
+\centering
+\caption{Las cuatro conclusiones bajo escenarios explícitos de error de lectura (núcleo, once medios; X y M nunca cuentan como nota en la base). Cercanía: razón de odds condicional, intervalo de Wald. Nulo: desviaciones del nulo de márgenes fijos de la cercanía, la homofilia por hecho y la homofilia por región, con \exEscRedes{} redes por escenario; en todos, $p$ en el mínimo posible.}\label{s:tab:estabilidad}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{lLrrrrlr}
+\toprule
+ & Escenario & Celdas que cambian & Sin nota & Brecha PDET & Densidad & Cercanía & Nulo ($z$) \\
+\midrule
+\filasTabla{tablas_externos/tab_estabilidad}
+\bottomrule
+\end{tabularx}
+\end{table}

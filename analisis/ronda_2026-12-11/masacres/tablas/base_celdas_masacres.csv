@@ -19,7 +19,7 @@ MS002,heraldo,sin archivo,,sin archivo,
 MS002,infobae,con nota,1.0,con nota,1.0
 MS002,las2orillas,cero leído,0.0,cero leído,0.0
 MS002,lasilla,cero leído,0.0,cero leído,0.0
-MS002,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS002,vanguardia,cero leído,0.0,cero leído,0.0
 MS002,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS003,blu,con nota,1.0,con nota,1.0
 MS003,cambio,cero leído,0.0,cero leído,0.0
@@ -32,13 +32,13 @@ MS003,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS003,lasilla,cero leído,0.0,cero leído,0.0
 MS003,vanguardia,con nota,1.0,con nota,1.0
 MS003,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS004,blu,cero por corte,0.0,cero por corte,0.0
+MS004,blu,cero leído,0.0,cero leído,0.0
 MS004,cambio,cero leído,0.0,cero leído,0.0
 MS004,caracol,con nota,1.0,con nota,1.0
 MS004,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS004,espectador,con nota,1.0,con nota,1.0
 MS004,heraldo,sin archivo,,sin archivo,
-MS004,infobae,cero por corte,0.0,cero por corte,0.0
+MS004,infobae,cero leído,0.0,cero leído,0.0
 MS004,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS004,lasilla,sin archivo,,sin archivo,
 MS004,vanguardia,con nota,1.0,con nota,1.0
@@ -175,16 +175,16 @@ MS016,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS016,lasilla,cero leído,0.0,cero leído,0.0
 MS016,vanguardia,con nota,1.0,con nota,1.0
 MS016,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS017,blu,cero por corte,0.0,cero por corte,0.0
+MS017,blu,cero leído,0.0,cero leído,0.0
 MS017,cambio,sin archivo,,sin archivo,
-MS017,caracol,cero por corte,0.0,cero por corte,0.0
+MS017,caracol,cero leído,0.0,cero leído,0.0
 MS017,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS017,espectador,cero por corte,0.0,cero por corte,0.0
+MS017,espectador,cero leído,0.0,cero leído,0.0
 MS017,heraldo,sin archivo,,sin archivo,
-MS017,infobae,cero por corte,0.0,cero por corte,0.0
+MS017,infobae,cero leído,0.0,cero leído,0.0
 MS017,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS017,lasilla,sin archivo,,con nota,1.0
-MS017,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS017,vanguardia,cero leído,0.0,cero leído,0.0
 MS017,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS018,blu,con nota,1.0,con nota,1.0
 MS018,cambio,cero leído,0.0,cero leído,0.0
@@ -373,7 +373,7 @@ MS034,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS034,lasilla,cero por corte,0.0,cero por corte,0.0
 MS034,vanguardia,con nota,1.0,con nota,1.0
 MS034,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS035,blu,cero por corte,0.0,cero por corte,0.0
+MS035,blu,cero leído,0.0,cero leído,0.0
 MS035,cambio,cero por corte,0.0,cero por corte,0.0
 MS035,caracol,con nota,1.0,con nota,1.0
 MS035,colombiainforma,cero leído,0.0,cero leído,0.0
@@ -384,13 +384,13 @@ MS035,las2orillas,cero leído,0.0,cero leído,0.0
 MS035,lasilla,cero leído,0.0,cero leído,0.0
 MS035,vanguardia,sin decidir,,sin decidir,
 MS035,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS036,blu,cero por corte,0.0,cero por corte,0.0
+MS036,blu,cero leído,0.0,cero leído,0.0
 MS036,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS036,caracol,con nota,1.0,con nota,1.0
 MS036,colombiainforma,cero leído,0.0,cero leído,0.0
 MS036,espectador,cero leído,0.0,cero leído,0.0
 MS036,heraldo,sin archivo,,sin archivo,
-MS036,infobae,cero por corte,0.0,cero por corte,0.0
+MS036,infobae,cero leído,0.0,cero leído,0.0
 MS036,las2orillas,cero leído,0.0,cero leído,0.0
 MS036,lasilla,sin archivo,,sin archivo,
 MS036,vanguardia,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -432,12 +432,12 @@ MS040,blu,con nota,1.0,con nota,1.0
 MS040,cambio,sin decidir,,sin decidir,
 MS040,caracol,cero por corte,0.0,cero por corte,0.0
 MS040,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS040,espectador,cero por corte,0.0,cero por corte,0.0
+MS040,espectador,cero leído,0.0,cero leído,0.0
 MS040,heraldo,sin archivo,,sin archivo,
 MS040,infobae,sin archivo,,sin archivo,
 MS040,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS040,lasilla,sin archivo,,sin archivo,
-MS040,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS040,vanguardia,cero leído,0.0,cero leído,0.0
 MS040,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS041,blu,con nota,1.0,con nota,1.0
 MS041,cambio,cero leído,0.0,cero leído,0.0
@@ -505,7 +505,7 @@ MS046,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS046,lasilla,sin archivo,,sin archivo,
 MS046,vanguardia,sin decidir,,sin decidir,
 MS046,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS047,blu,cero por corte,0.0,cero por corte,0.0
+MS047,blu,cero leído,0.0,cero leído,0.0
 MS047,cambio,sin archivo,,sin archivo,
 MS047,caracol,con nota,1.0,con nota,1.0
 MS047,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -538,13 +538,13 @@ MS049,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS049,lasilla,sin archivo,,sin archivo,
 MS049,vanguardia,cero leído,0.0,cero leído,0.0
 MS049,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS050,blu,cero leído,0.0,cero leído,0.0
+MS050,blu,cero por corte,0.0,cero por corte,0.0
 MS050,cambio,sin archivo,,sin archivo,
 MS050,caracol,con nota,1.0,con nota,1.0
 MS050,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS050,espectador,cero leído,0.0,cero leído,0.0
 MS050,heraldo,sin archivo,,sin archivo,
-MS050,infobae,cero por corte,0.0,cero por corte,0.0
+MS050,infobae,con nota,1.0,con nota,1.0
 MS050,las2orillas,cero leído,0.0,cero leído,0.0
 MS050,lasilla,sin archivo,,sin archivo,
 MS050,vanguardia,cero leído,0.0,cero leído,0.0
@@ -608,7 +608,7 @@ MS056,blu,cero leído,0.0,cero leído,0.0
 MS056,cambio,sin archivo,,sin archivo,
 MS056,caracol,sin archivo,,sin archivo,
 MS056,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS056,espectador,cero por corte,0.0,cero por corte,0.0
+MS056,espectador,cero leído,0.0,cero leído,0.0
 MS056,heraldo,sin archivo,,sin archivo,
 MS056,infobae,sin archivo,,sin archivo,
 MS056,las2orillas,cero leído,0.0,cero leído,0.0
@@ -652,12 +652,12 @@ MS060,blu,con nota,1.0,con nota,1.0
 MS060,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS060,caracol,con nota,1.0,con nota,1.0
 MS060,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS060,espectador,cero por corte,0.0,cero por corte,0.0
+MS060,espectador,cero leído,0.0,cero leído,0.0
 MS060,heraldo,sin archivo,,sin archivo,
 MS060,infobae,sin archivo,,sin archivo,
 MS060,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS060,lasilla,sin archivo,,sin archivo,
-MS060,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS060,vanguardia,cero leído,0.0,cero leído,0.0
 MS060,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS061,blu,con nota,1.0,con nota,1.0
 MS061,cambio,cero leído,0.0,cero leído,0.0
@@ -681,7 +681,7 @@ MS062,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS062,lasilla,sin archivo,,sin archivo,
 MS062,vanguardia,cero leído,0.0,cero leído,0.0
 MS062,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS063,blu,cero por corte,0.0,cero por corte,0.0
+MS063,blu,cero leído,0.0,cero leído,0.0
 MS063,cambio,con nota,1.0,con nota,1.0
 MS063,caracol,con nota,1.0,con nota,1.0
 MS063,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -692,7 +692,7 @@ MS063,las2orillas,cero leído,0.0,cero leído,0.0
 MS063,lasilla,sin archivo,,sin archivo,
 MS063,vanguardia,cero leído,0.0,cero leído,0.0
 MS063,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS064,blu,cero por corte,0.0,cero por corte,0.0
+MS064,blu,cero leído,0.0,cero leído,0.0
 MS064,cambio,sin archivo,,sin archivo,
 MS064,caracol,con nota,1.0,con nota,1.0
 MS064,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -701,7 +701,7 @@ MS064,heraldo,sin archivo,,sin archivo,
 MS064,infobae,sin decidir,,sin decidir,
 MS064,las2orillas,cero leído,0.0,cero leído,0.0
 MS064,lasilla,cero leído,0.0,cero leído,0.0
-MS064,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS064,vanguardia,cero leído,0.0,cero leído,0.0
 MS064,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS065,blu,con nota,1.0,con nota,1.0
 MS065,cambio,sin archivo,,sin archivo,
@@ -725,33 +725,33 @@ MS066,las2orillas,cero leído,0.0,cero leído,0.0
 MS066,lasilla,sin archivo,,sin archivo,
 MS066,vanguardia,con nota,1.0,con nota,1.0
 MS066,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS067,blu,cero por corte,0.0,cero por corte,0.0
+MS067,blu,cero leído,0.0,cero leído,0.0
 MS067,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS067,caracol,sin archivo,,sin archivo,
 MS067,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS067,espectador,cero leído,0.0,cero leído,0.0
 MS067,heraldo,sin archivo,,sin archivo,
-MS067,infobae,cero por corte,0.0,cero por corte,0.0
+MS067,infobae,cero leído,0.0,cero leído,0.0
 MS067,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS067,lasilla,sin archivo,,sin archivo,
 MS067,vanguardia,cero leído,0.0,cero leído,0.0
 MS067,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS068,blu,cero por corte,0.0,cero por corte,0.0
+MS068,blu,cero leído,0.0,cero leído,0.0
 MS068,cambio,cero leído,0.0,cero leído,0.0
 MS068,caracol,con nota,1.0,con nota,1.0
 MS068,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS068,espectador,cero por corte,0.0,cero por corte,0.0
+MS068,espectador,cero leído,0.0,cero leído,0.0
 MS068,heraldo,sin archivo,,sin archivo,
 MS068,infobae,sin archivo,,sin archivo,
 MS068,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS068,lasilla,sin archivo,,sin archivo,
 MS068,vanguardia,cero leído,0.0,cero leído,0.0
 MS068,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS069,blu,cero por corte,0.0,cero por corte,0.0
+MS069,blu,cero leído,0.0,cero leído,0.0
 MS069,cambio,cero leído,0.0,cero leído,0.0
 MS069,caracol,sin archivo,,sin archivo,
 MS069,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS069,espectador,cero por corte,0.0,cero por corte,0.0
+MS069,espectador,cero leído,0.0,cero leído,0.0
 MS069,heraldo,sin archivo,,sin archivo,
 MS069,infobae,sin archivo,,sin archivo,
 MS069,las2orillas,cero por corte,0.0,cero por corte,0.0
@@ -802,18 +802,18 @@ MS073,las2orillas,cero leído,0.0,cero leído,0.0
 MS073,lasilla,con nota,1.0,con nota,1.0
 MS073,vanguardia,sin archivo,,con nota,1.0
 MS073,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS074,blu,cero por corte,0.0,cero por corte,0.0
+MS074,blu,cero leído,0.0,cero leído,0.0
 MS074,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS074,caracol,sin archivo,,con nota,1.0
 MS074,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS074,espectador,cero por corte,0.0,cero por corte,0.0
+MS074,espectador,cero leído,0.0,cero leído,0.0
 MS074,heraldo,sin archivo,,sin archivo,
 MS074,infobae,sin archivo,,sin archivo,
 MS074,las2orillas,cero leído,0.0,cero leído,0.0
 MS074,lasilla,sin archivo,,sin archivo,
-MS074,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS074,vanguardia,cero leído,0.0,cero leído,0.0
 MS074,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS075,blu,cero por corte,0.0,cero por corte,0.0
+MS075,blu,cero leído,0.0,cero leído,0.0
 MS075,cambio,cero leído,0.0,cero leído,0.0
 MS075,caracol,sin archivo,,sin archivo,
 MS075,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1081,7 +1081,7 @@ MS099,blu,con nota,1.0,con nota,1.0
 MS099,cambio,cero leído,0.0,cero leído,0.0
 MS099,caracol,sin archivo,,sin archivo,
 MS099,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS099,espectador,cero por corte,0.0,cero por corte,0.0
+MS099,espectador,cero leído,0.0,cero leído,0.0
 MS099,heraldo,sin archivo,,sin archivo,
 MS099,infobae,sin archivo,,sin archivo,
 MS099,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1130,7 +1130,7 @@ MS103,heraldo,sin archivo,,sin archivo,
 MS103,infobae,cero leído,0.0,cero leído,0.0
 MS103,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS103,lasilla,cero leído,0.0,cero leído,0.0
-MS103,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS103,vanguardia,cero leído,0.0,cero leído,0.0
 MS103,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS104,blu,con nota,1.0,con nota,1.0
 MS104,cambio,cero leído,0.0,cero leído,0.0
@@ -1143,7 +1143,7 @@ MS104,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS104,lasilla,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS104,vanguardia,con nota,1.0,con nota,1.0
 MS104,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS105,blu,cero por corte,0.0,cero por corte,0.0
+MS105,blu,cero leído,0.0,cero leído,0.0
 MS105,cambio,cero leído,0.0,cero leído,0.0
 MS105,caracol,sin archivo,,sin archivo,
 MS105,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1163,7 +1163,7 @@ MS106,heraldo,sin archivo,,sin archivo,
 MS106,infobae,sin archivo,,sin archivo,
 MS106,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS106,lasilla,sin archivo,,sin archivo,
-MS106,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS106,vanguardia,cero leído,0.0,cero leído,0.0
 MS106,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS107,blu,con nota,1.0,con nota,1.0
 MS107,cambio,sin decidir,,sin decidir,
@@ -1253,7 +1253,7 @@ MS114,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS114,lasilla,sin archivo,,sin archivo,
 MS114,vanguardia,sin archivo,,sin archivo,
 MS114,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS115,blu,con nota,1.0,con nota,1.0
+MS115,blu,sin decidir,,sin decidir,
 MS115,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS115,caracol,con nota,1.0,con nota,1.0
 MS115,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1279,7 +1279,7 @@ MS117,blu,con nota,1.0,con nota,1.0
 MS117,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS117,caracol,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS117,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS117,espectador,cero por corte,0.0,cero por corte,0.0
+MS117,espectador,cero leído,0.0,cero leído,0.0
 MS117,heraldo,sin archivo,,sin archivo,
 MS117,infobae,sin archivo,,con nota,1.0
 MS117,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1330,7 +1330,7 @@ MS121,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS121,lasilla,sin decidir,,sin decidir,
 MS121,vanguardia,con nota,1.0,con nota,1.0
 MS121,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS122,blu,cero por corte,0.0,cero por corte,0.0
+MS122,blu,cero leído,0.0,cero leído,0.0
 MS122,cambio,sin archivo,,sin archivo,
 MS122,caracol,con nota,1.0,con nota,1.0
 MS122,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1339,9 +1339,9 @@ MS122,heraldo,sin archivo,,sin archivo,
 MS122,infobae,cero por corte,0.0,cero por corte,0.0
 MS122,las2orillas,cero leído,0.0,cero leído,0.0
 MS122,lasilla,cero leído,0.0,cero leído,0.0
-MS122,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS122,vanguardia,cero leído,0.0,cero leído,0.0
 MS122,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS123,blu,cero por corte,0.0,cero por corte,0.0
+MS123,blu,cero leído,0.0,cero leído,0.0
 MS123,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS123,caracol,sin archivo,,sin archivo,
 MS123,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1429,7 +1429,7 @@ MS130,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS130,lasilla,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS130,vanguardia,con nota,1.0,con nota,1.0
 MS130,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS131,blu,cero por corte,0.0,cero por corte,0.0
+MS131,blu,cero leído,0.0,cero leído,0.0
 MS131,cambio,cero leído,0.0,cero leído,0.0
 MS131,caracol,sin archivo,,sin archivo,
 MS131,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1495,7 +1495,7 @@ MS136,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS136,lasilla,cero leído,0.0,cero leído,0.0
 MS136,vanguardia,cero por corte,0.0,cero por corte,0.0
 MS136,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS137,blu,cero por corte,0.0,cero por corte,0.0
+MS137,blu,con nota,1.0,con nota,1.0
 MS137,cambio,cero leído,0.0,cero leído,0.0
 MS137,caracol,sin archivo,,sin archivo,
 MS137,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1504,7 +1504,7 @@ MS137,heraldo,sin archivo,,sin archivo,
 MS137,infobae,sin archivo,,sin archivo,
 MS137,las2orillas,sin decidir,,sin decidir,
 MS137,lasilla,sin archivo,,con nota,1.0
-MS137,vanguardia,con nota,1.0,con nota,1.0
+MS137,vanguardia,cero leído,0.0,cero leído,0.0
 MS137,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS138,blu,con nota,1.0,con nota,1.0
 MS138,cambio,cero leído,0.0,cero leído,0.0
@@ -1528,7 +1528,7 @@ MS139,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS139,lasilla,sin archivo,,sin archivo,
 MS139,vanguardia,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS139,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS140,blu,cero por corte,0.0,cero por corte,0.0
+MS140,blu,cero leído,0.0,cero leído,0.0
 MS140,cambio,cero por corte,0.0,cero por corte,0.0
 MS140,caracol,con nota,1.0,con nota,1.0
 MS140,colombiainforma,cero leído,0.0,cero leído,0.0
@@ -1537,7 +1537,7 @@ MS140,heraldo,sin archivo,,sin archivo,
 MS140,infobae,con nota,1.0,con nota,1.0
 MS140,las2orillas,cero leído,0.0,cero leído,0.0
 MS140,lasilla,cero leído,0.0,cero leído,0.0
-MS140,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS140,vanguardia,cero leído,0.0,cero leído,0.0
 MS140,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS141,blu,con nota,1.0,con nota,1.0
 MS141,cambio,cero leído,0.0,cero leído,0.0
@@ -1565,7 +1565,7 @@ MS143,blu,sin decidir,,sin decidir,
 MS143,cambio,cero leído,0.0,cero leído,0.0
 MS143,caracol,con nota,1.0,con nota,1.0
 MS143,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS143,espectador,cero por corte,0.0,cero por corte,0.0
+MS143,espectador,cero leído,0.0,cero leído,0.0
 MS143,heraldo,sin archivo,,sin archivo,
 MS143,infobae,sin archivo,,sin archivo,
 MS143,las2orillas,cero leído,0.0,cero leído,0.0
@@ -1576,7 +1576,7 @@ MS144,blu,con nota,1.0,con nota,1.0
 MS144,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS144,caracol,sin archivo,,sin archivo,
 MS144,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS144,espectador,cero por corte,0.0,cero por corte,0.0
+MS144,espectador,cero leído,0.0,cero leído,0.0
 MS144,heraldo,sin archivo,,sin archivo,
 MS144,infobae,sin archivo,,sin archivo,
 MS144,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1585,7 +1585,7 @@ MS144,vanguardia,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS144,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS145,blu,con nota,1.0,con nota,1.0
 MS145,cambio,cero por corte,0.0,cero por corte,0.0
-MS145,caracol,cero por corte,0.0,cero por corte,0.0
+MS145,caracol,cero leído,0.0,cero leído,0.0
 MS145,colombiainforma,con nota,1.0,con nota,1.0
 MS145,espectador,sin decidir,,sin decidir,
 MS145,heraldo,sin archivo,,sin archivo,
@@ -1598,12 +1598,12 @@ MS146,blu,con nota,1.0,con nota,1.0
 MS146,cambio,sin archivo,,sin archivo,
 MS146,caracol,sin archivo,,sin archivo,
 MS146,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS146,espectador,cero por corte,0.0,cero por corte,0.0
+MS146,espectador,cero leído,0.0,cero leído,0.0
 MS146,heraldo,sin archivo,,sin archivo,
 MS146,infobae,sin archivo,,sin archivo,
 MS146,las2orillas,cero leído,0.0,cero leído,0.0
 MS146,lasilla,sin archivo,,sin archivo,
-MS146,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS146,vanguardia,cero leído,0.0,cero leído,0.0
 MS146,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS147,blu,sin decidir,,sin decidir,
 MS147,cambio,sin archivo,,sin archivo,
@@ -1616,7 +1616,7 @@ MS147,las2orillas,cero leído,0.0,cero leído,0.0
 MS147,lasilla,cero leído,0.0,cero leído,0.0
 MS147,vanguardia,cero leído,0.0,cero leído,0.0
 MS147,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS148,blu,cero por corte,0.0,cero por corte,0.0
+MS148,blu,cero leído,0.0,cero leído,0.0
 MS148,cambio,cero leído,0.0,cero leído,0.0
 MS148,caracol,sin archivo,,sin archivo,
 MS148,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1625,7 +1625,7 @@ MS148,heraldo,sin archivo,,sin archivo,
 MS148,infobae,sin archivo,,sin archivo,
 MS148,las2orillas,cero leído,0.0,cero leído,0.0
 MS148,lasilla,sin archivo,,sin archivo,
-MS148,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS148,vanguardia,cero leído,0.0,cero leído,0.0
 MS148,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS149,blu,cero leído,0.0,cero leído,0.0
 MS149,cambio,sin archivo,,sin archivo,
@@ -1633,21 +1633,21 @@ MS149,caracol,sin archivo,,sin archivo,
 MS149,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS149,espectador,cero leído,0.0,cero leído,0.0
 MS149,heraldo,sin archivo,,sin archivo,
-MS149,infobae,cero por corte,0.0,cero por corte,0.0
+MS149,infobae,con nota,1.0,con nota,1.0
 MS149,las2orillas,cero leído,0.0,cero leído,0.0
 MS149,lasilla,sin archivo,,sin archivo,
 MS149,vanguardia,cero leído,0.0,cero leído,0.0
 MS149,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS150,blu,cero por corte,0.0,cero por corte,0.0
+MS150,blu,cero leído,0.0,cero leído,0.0
 MS150,cambio,cero leído,0.0,cero leído,0.0
 MS150,caracol,sin archivo,,sin archivo,
 MS150,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS150,espectador,cero por corte,0.0,cero por corte,0.0
+MS150,espectador,cero leído,0.0,cero leído,0.0
 MS150,heraldo,sin archivo,,sin archivo,
 MS150,infobae,sin archivo,,sin archivo,
 MS150,las2orillas,cero leído,0.0,cero leído,0.0
 MS150,lasilla,sin archivo,,sin archivo,
-MS150,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS150,vanguardia,cero leído,0.0,cero leído,0.0
 MS150,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS151,blu,con nota,1.0,con nota,1.0
 MS151,cambio,cero leído,0.0,cero leído,0.0
@@ -1708,7 +1708,7 @@ MS156,blu,cero leído,0.0,cero leído,0.0
 MS156,cambio,sin archivo,,sin archivo,
 MS156,caracol,sin decidir,,sin decidir,
 MS156,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS156,espectador,cero por corte,0.0,cero por corte,0.0
+MS156,espectador,cero leído,0.0,cero leído,0.0
 MS156,heraldo,sin archivo,,sin archivo,
 MS156,infobae,cero por corte,0.0,cero por corte,0.0
 MS156,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1790,7 +1790,7 @@ MS163,heraldo,sin archivo,,sin archivo,
 MS163,infobae,con nota,1.0,con nota,1.0
 MS163,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS163,lasilla,cero leído,0.0,cero leído,0.0
-MS163,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS163,vanguardia,cero leído,0.0,cero leído,0.0
 MS163,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS164,blu,con nota,1.0,con nota,1.0
 MS164,cambio,cero leído,0.0,cero leído,0.0
@@ -1798,10 +1798,10 @@ MS164,caracol,con nota,1.0,con nota,1.0
 MS164,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS164,espectador,con nota,1.0,con nota,1.0
 MS164,heraldo,sin archivo,,sin archivo,
-MS164,infobae,cero por corte,0.0,cero por corte,0.0
+MS164,infobae,cero leído,0.0,cero leído,0.0
 MS164,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS164,lasilla,cero por corte,0.0,cero por corte,0.0
-MS164,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS164,lasilla,cero leído,0.0,cero leído,0.0
+MS164,vanguardia,cero leído,0.0,cero leído,0.0
 MS164,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS165,blu,con nota,1.0,con nota,1.0
 MS165,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -1851,7 +1851,7 @@ MS169,blu,con nota,1.0,con nota,1.0
 MS169,cambio,cero leído,0.0,cero leído,0.0
 MS169,caracol,con nota,1.0,con nota,1.0
 MS169,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS169,espectador,cero por corte,0.0,cero por corte,0.0
+MS169,espectador,cero leído,0.0,cero leído,0.0
 MS169,heraldo,sin archivo,,sin archivo,
 MS169,infobae,sin archivo,,sin archivo,
 MS169,las2orillas,cero leído,0.0,cero leído,0.0
@@ -1878,7 +1878,7 @@ MS171,heraldo,sin archivo,,sin archivo,
 MS171,infobae,con nota,1.0,con nota,1.0
 MS171,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS171,lasilla,sin archivo,,sin archivo,
-MS171,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS171,vanguardia,cero leído,0.0,cero leído,0.0
 MS171,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS172,blu,con nota,1.0,con nota,1.0
 MS172,cambio,cero leído,0.0,cero leído,0.0
@@ -1897,7 +1897,7 @@ MS173,caracol,sin archivo,,con nota,1.0
 MS173,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS173,espectador,cero leído,0.0,cero leído,0.0
 MS173,heraldo,sin archivo,,sin archivo,
-MS173,infobae,cero por corte,0.0,cero por corte,0.0
+MS173,infobae,con nota,1.0,con nota,1.0
 MS173,las2orillas,cero leído,0.0,cero leído,0.0
 MS173,lasilla,sin archivo,,sin archivo,
 MS173,vanguardia,cero leído,0.0,cero leído,0.0
@@ -2079,12 +2079,12 @@ MS189,lasilla,sin archivo,,sin archivo,
 MS189,vanguardia,con nota,1.0,con nota,1.0
 MS189,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS190,blu,con nota,1.0,con nota,1.0
-MS190,cambio,cero por corte,0.0,cero por corte,0.0
+MS190,cambio,cero leído,0.0,cero leído,0.0
 MS190,caracol,con nota,1.0,con nota,1.0
 MS190,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS190,espectador,cero por corte,0.0,cero por corte,0.0
+MS190,espectador,cero leído,0.0,cero leído,0.0
 MS190,heraldo,sin archivo,,sin archivo,
-MS190,infobae,cero por corte,0.0,cero por corte,0.0
+MS190,infobae,con nota,1.0,con nota,1.0
 MS190,las2orillas,cero leído,0.0,cero leído,0.0
 MS190,lasilla,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS190,vanguardia,sin archivo,,con nota,1.0
@@ -2150,7 +2150,7 @@ MS196,caracol,cero por corte,0.0,cero por corte,0.0
 MS196,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS196,espectador,cero leído,0.0,cero leído,0.0
 MS196,heraldo,sin archivo,,sin archivo,
-MS196,infobae,cero por corte,0.0,cero por corte,0.0
+MS196,infobae,cero leído,0.0,cero leído,0.0
 MS196,las2orillas,cero leído,0.0,cero leído,0.0
 MS196,lasilla,sin archivo,,sin archivo,
 MS196,vanguardia,cero leído,0.0,cero leído,0.0
@@ -2269,7 +2269,7 @@ MS207,blu,sin decidir,,sin decidir,
 MS207,cambio,cero leído,0.0,cero leído,0.0
 MS207,caracol,sin archivo,,sin archivo,
 MS207,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS207,espectador,cero por corte,0.0,cero por corte,0.0
+MS207,espectador,cero leído,0.0,cero leído,0.0
 MS207,heraldo,sin archivo,,sin archivo,
 MS207,infobae,sin archivo,,sin archivo,
 MS207,las2orillas,cero leído,0.0,cero leído,0.0
@@ -2287,7 +2287,7 @@ MS208,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS208,lasilla,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS208,vanguardia,cero leído,0.0,cero leído,0.0
 MS208,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS209,blu,cero por corte,0.0,cero por corte,0.0
+MS209,blu,cero leído,0.0,cero leído,0.0
 MS209,cambio,cero leído,0.0,cero leído,0.0
 MS209,caracol,sin archivo,,sin archivo,
 MS209,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -2373,7 +2373,7 @@ MS216,heraldo,sin archivo,,sin archivo,
 MS216,infobae,con nota,1.0,con nota,1.0
 MS216,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS216,lasilla,cero leído,0.0,cero leído,0.0
-MS216,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS216,vanguardia,cero leído,0.0,cero leído,0.0
 MS216,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS217,blu,cero leído,0.0,cero leído,0.0
 MS217,cambio,cero leído,0.0,cero leído,0.0
@@ -2450,7 +2450,7 @@ MS223,heraldo,sin archivo,,sin archivo,
 MS223,infobae,sin archivo,,sin archivo,
 MS223,las2orillas,cero por corte,0.0,cero por corte,0.0
 MS223,lasilla,sin archivo,,sin archivo,
-MS223,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS223,vanguardia,cero leído,0.0,cero leído,0.0
 MS223,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS224,blu,con nota,1.0,con nota,1.0
 MS224,cambio,cero leído,0.0,cero leído,0.0
@@ -2496,7 +2496,7 @@ MS227,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS227,lasilla,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS227,vanguardia,con nota,1.0,con nota,1.0
 MS227,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS228,blu,con nota,1.0,con nota,1.0
+MS228,blu,sin decidir,,sin decidir,
 MS228,cambio,sin archivo,,sin archivo,
 MS228,caracol,con nota,1.0,con nota,1.0
 MS228,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -2628,13 +2628,13 @@ MS239,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS239,lasilla,cero leído,0.0,cero leído,0.0
 MS239,vanguardia,con nota,1.0,con nota,1.0
 MS239,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS240,blu,cero leído,0.0,cero leído,0.0
+MS240,blu,cero por corte,0.0,cero por corte,0.0
 MS240,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS240,caracol,cero por corte,0.0,cero por corte,0.0
+MS240,caracol,cero leído,0.0,cero leído,0.0
 MS240,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS240,espectador,cero por corte,0.0,cero por corte,0.0
+MS240,espectador,cero leído,0.0,cero leído,0.0
 MS240,heraldo,sin archivo,,sin archivo,
-MS240,infobae,cero por corte,0.0,cero por corte,0.0
+MS240,infobae,cero leído,0.0,cero leído,0.0
 MS240,las2orillas,cero leído,0.0,cero leído,0.0
 MS240,lasilla,sin archivo,,sin archivo,
 MS240,vanguardia,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -2661,7 +2661,7 @@ MS242,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS242,lasilla,cero leído,0.0,cero leído,0.0
 MS242,vanguardia,cero leído,0.0,cero leído,0.0
 MS242,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS243,blu,cero por corte,0.0,cero por corte,0.0
+MS243,blu,cero leído,0.0,cero leído,0.0
 MS243,cambio,cero leído,0.0,cero leído,0.0
 MS243,caracol,sin archivo,,sin archivo,
 MS243,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -2683,11 +2683,11 @@ MS244,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS244,lasilla,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS244,vanguardia,con nota,1.0,con nota,1.0
 MS244,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS245,blu,con nota,1.0,con nota,1.0
+MS245,blu,cero leído,0.0,cero leído,0.0
 MS245,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS245,caracol,con nota,1.0,con nota,1.0
 MS245,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS245,espectador,cero por corte,0.0,cero por corte,0.0
+MS245,espectador,cero leído,0.0,cero leído,0.0
 MS245,heraldo,sin archivo,,sin archivo,
 MS245,infobae,con nota,1.0,con nota,1.0
 MS245,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -2749,16 +2749,16 @@ MS250,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS250,lasilla,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS250,vanguardia,cero leído,0.0,cero leído,0.0
 MS250,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS251,blu,cero por corte,0.0,cero por corte,0.0
+MS251,blu,cero leído,0.0,cero leído,0.0
 MS251,cambio,sin archivo,,sin archivo,
 MS251,caracol,sin decidir,,sin decidir,
 MS251,colombiainforma,cero leído,0.0,cero leído,0.0
-MS251,espectador,cero por corte,0.0,cero por corte,0.0
+MS251,espectador,cero leído,0.0,cero leído,0.0
 MS251,heraldo,sin archivo,,sin archivo,
-MS251,infobae,cero por corte,0.0,cero por corte,0.0
+MS251,infobae,cero leído,0.0,cero leído,0.0
 MS251,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS251,lasilla,sin archivo,,sin archivo,
-MS251,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS251,vanguardia,cero leído,0.0,cero leído,0.0
 MS251,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS252,blu,cero leído,0.0,cero leído,0.0
 MS252,cambio,cero leído,0.0,cero leído,0.0
@@ -2830,7 +2830,7 @@ MS258,blu,cero leído,0.0,cero leído,0.0
 MS258,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS258,caracol,sin archivo,,sin archivo,
 MS258,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS258,espectador,cero por corte,0.0,cero por corte,0.0
+MS258,espectador,cero leído,0.0,cero leído,0.0
 MS258,heraldo,sin archivo,,sin archivo,
 MS258,infobae,sin archivo,,sin archivo,
 MS258,las2orillas,cero leído,0.0,cero leído,0.0
@@ -2962,7 +2962,7 @@ MS270,blu,con nota,1.0,con nota,1.0
 MS270,cambio,cero leído,0.0,cero leído,0.0
 MS270,caracol,con nota,1.0,con nota,1.0
 MS270,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS270,espectador,cero por corte,0.0,cero por corte,0.0
+MS270,espectador,cero leído,0.0,cero leído,0.0
 MS270,heraldo,sin archivo,,sin archivo,
 MS270,infobae,sin archivo,,sin archivo,
 MS270,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -2984,7 +2984,7 @@ MS272,blu,con nota,1.0,con nota,1.0
 MS272,cambio,sin archivo,,sin archivo,
 MS272,caracol,sin archivo,,sin archivo,
 MS272,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS272,espectador,cero por corte,0.0,cero por corte,0.0
+MS272,espectador,cero leído,0.0,cero leído,0.0
 MS272,heraldo,sin archivo,,sin archivo,
 MS272,infobae,sin archivo,,sin archivo,
 MS272,las2orillas,cero leído,0.0,cero leído,0.0
@@ -3079,7 +3079,7 @@ MS280,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS280,lasilla,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS280,vanguardia,cero leído,0.0,cero leído,0.0
 MS280,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS281,blu,cero por corte,0.0,cero por corte,0.0
+MS281,blu,cero leído,0.0,cero leído,0.0
 MS281,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS281,caracol,sin archivo,,sin archivo,
 MS281,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -3090,11 +3090,11 @@ MS281,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS281,lasilla,sin archivo,,sin archivo,
 MS281,vanguardia,cero leído,0.0,cero leído,0.0
 MS281,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS282,blu,cero por corte,0.0,cero por corte,0.0
+MS282,blu,cero leído,0.0,cero leído,0.0
 MS282,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS282,caracol,con nota,1.0,con nota,1.0
 MS282,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS282,espectador,cero por corte,0.0,cero por corte,0.0
+MS282,espectador,cero leído,0.0,cero leído,0.0
 MS282,heraldo,sin archivo,,sin archivo,
 MS282,infobae,sin archivo,,con nota,1.0
 MS282,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -3110,7 +3110,7 @@ MS283,heraldo,sin archivo,,sin archivo,
 MS283,infobae,con nota,1.0,con nota,1.0
 MS283,las2orillas,cero leído,0.0,cero leído,0.0
 MS283,lasilla,cero leído,0.0,cero leído,0.0
-MS283,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS283,vanguardia,cero leído,0.0,cero leído,0.0
 MS283,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS284,blu,con nota,1.0,con nota,1.0
 MS284,cambio,cero leído,0.0,cero leído,0.0
@@ -3149,7 +3149,7 @@ MS287,blu,con nota,1.0,con nota,1.0
 MS287,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS287,caracol,sin archivo,,sin archivo,
 MS287,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS287,espectador,cero por corte,0.0,cero por corte,0.0
+MS287,espectador,cero leído,0.0,cero leído,0.0
 MS287,heraldo,sin archivo,,sin archivo,
 MS287,infobae,sin archivo,,sin archivo,
 MS287,las2orillas,cero leído,0.0,cero leído,0.0
@@ -3294,7 +3294,7 @@ MS300,caracol,con nota,1.0,con nota,1.0
 MS300,colombiainforma,con nota,1.0,con nota,1.0
 MS300,espectador,con nota,1.0,con nota,1.0
 MS300,heraldo,sin archivo,,sin archivo,
-MS300,infobae,cero por corte,0.0,cero por corte,0.0
+MS300,infobae,cero leído,0.0,cero leído,0.0
 MS300,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS300,lasilla,sin archivo,,sin archivo,
 MS300,vanguardia,cero leído,0.0,cero leído,0.0
@@ -3312,14 +3312,14 @@ MS301,vanguardia,cero leído,0.0,cero leído,0.0
 MS301,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS302,blu,con nota,1.0,con nota,1.0
 MS302,cambio,sin archivo,,sin archivo,
-MS302,caracol,cero por corte,0.0,cero por corte,0.0
+MS302,caracol,con nota,1.0,con nota,1.0
 MS302,colombiainforma,cero leído,0.0,cero leído,0.0
 MS302,espectador,cero por corte,0.0,cero por corte,0.0
 MS302,heraldo,sin archivo,,sin archivo,
 MS302,infobae,sin decidir,,sin decidir,
 MS302,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS302,lasilla,sin archivo,,sin archivo,
-MS302,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS302,vanguardia,cero leído,0.0,cero leído,0.0
 MS302,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS303,blu,con nota,1.0,con nota,1.0
 MS303,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -3343,11 +3343,11 @@ MS304,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS304,lasilla,con nota,1.0,con nota,1.0
 MS304,vanguardia,sin archivo,,sin archivo,
 MS304,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS305,blu,cero por corte,0.0,cero por corte,0.0
+MS305,blu,cero leído,0.0,cero leído,0.0
 MS305,cambio,cero leído,0.0,cero leído,0.0
 MS305,caracol,sin archivo,,sin archivo,
 MS305,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS305,espectador,cero por corte,0.0,cero por corte,0.0
+MS305,espectador,cero leído,0.0,cero leído,0.0
 MS305,heraldo,sin archivo,,sin archivo,
 MS305,infobae,sin archivo,,sin archivo,
 MS305,las2orillas,cero leído,0.0,cero leído,0.0
@@ -3367,16 +3367,16 @@ MS306,vanguardia,cero leído,0.0,cero leído,0.0
 MS306,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS307,blu,con nota,1.0,con nota,1.0
 MS307,cambio,sin archivo,,sin archivo,
-MS307,caracol,cero por corte,0.0,cero por corte,0.0
+MS307,caracol,cero leído,0.0,cero leído,0.0
 MS307,colombiainforma,cero leído,0.0,cero leído,0.0
 MS307,espectador,cero leído,0.0,cero leído,0.0
 MS307,heraldo,sin archivo,,sin archivo,
 MS307,infobae,con nota,1.0,con nota,1.0
 MS307,las2orillas,cero leído,0.0,cero leído,0.0
 MS307,lasilla,cero leído,0.0,cero leído,0.0
-MS307,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS307,vanguardia,cero leído,0.0,cero leído,0.0
 MS307,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS308,blu,cero por corte,0.0,cero por corte,0.0
+MS308,blu,cero leído,0.0,cero leído,0.0
 MS308,cambio,sin archivo,,sin archivo,
 MS308,caracol,con nota,1.0,con nota,1.0
 MS308,colombiainforma,cero leído,0.0,cero leído,0.0
@@ -3432,12 +3432,12 @@ MS312,lasilla,cero leído,0.0,cero leído,0.0
 MS312,vanguardia,cero por corte,0.0,cero por corte,0.0
 MS312,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS313,blu,con nota,1.0,con nota,1.0
-MS313,cambio,cero por corte,0.0,cero por corte,0.0
+MS313,cambio,cero leído,0.0,cero leído,0.0
 MS313,caracol,con nota,1.0,con nota,1.0
 MS313,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS313,espectador,cero por corte,0.0,cero por corte,0.0
 MS313,heraldo,sin archivo,,sin archivo,
-MS313,infobae,cero por corte,0.0,cero por corte,0.0
+MS313,infobae,con nota,1.0,con nota,1.0
 MS313,las2orillas,cero leído,0.0,cero leído,0.0
 MS313,lasilla,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS313,vanguardia,sin archivo,,sin archivo,
@@ -3468,7 +3468,7 @@ MS316,blu,con nota,1.0,con nota,1.0
 MS316,cambio,cero leído,0.0,cero leído,0.0
 MS316,caracol,con nota,1.0,con nota,1.0
 MS316,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS316,espectador,cero por corte,0.0,cero por corte,0.0
+MS316,espectador,con nota,1.0,con nota,1.0
 MS316,heraldo,sin archivo,,sin archivo,
 MS316,infobae,con nota,1.0,con nota,1.0
 MS316,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -3501,23 +3501,23 @@ MS319,blu,con nota,1.0,con nota,1.0
 MS319,cambio,cero leído,0.0,cero leído,0.0
 MS319,caracol,sin archivo,,sin archivo,
 MS319,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS319,espectador,cero por corte,0.0,cero por corte,0.0
+MS319,espectador,cero leído,0.0,cero leído,0.0
 MS319,heraldo,sin archivo,,sin archivo,
 MS319,infobae,sin archivo,,sin archivo,
 MS319,las2orillas,cero leído,0.0,cero leído,0.0
 MS319,lasilla,sin archivo,,sin archivo,
 MS319,vanguardia,cero leído,0.0,cero leído,0.0
 MS319,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS320,blu,cero por corte,0.0,cero por corte,0.0
+MS320,blu,cero leído,0.0,cero leído,0.0
 MS320,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS320,caracol,sin archivo,,sin archivo,
 MS320,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS320,espectador,cero por corte,0.0,cero por corte,0.0
+MS320,espectador,cero leído,0.0,cero leído,0.0
 MS320,heraldo,sin archivo,,sin archivo,
 MS320,infobae,sin archivo,,sin archivo,
 MS320,las2orillas,cero leído,0.0,cero leído,0.0
 MS320,lasilla,sin archivo,,sin archivo,
-MS320,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS320,vanguardia,cero leído,0.0,cero leído,0.0
 MS320,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS321,blu,con nota,1.0,con nota,1.0
 MS321,cambio,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -3554,13 +3554,13 @@ MS323,vanguardia,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS323,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS324,blu,con nota,1.0,con nota,1.0
 MS324,cambio,cero leído,0.0,cero leído,0.0
-MS324,caracol,cero por corte,0.0,cero por corte,0.0
+MS324,caracol,cero leído,0.0,cero leído,0.0
 MS324,colombiainforma,cero leído,0.0,cero leído,0.0
 MS324,espectador,con nota,1.0,con nota,1.0
 MS324,heraldo,sin archivo,,sin archivo,
 MS324,infobae,con nota,1.0,con nota,1.0
 MS324,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS324,lasilla,sin archivo,,con nota,1.0
+MS324,lasilla,sin archivo,,sin archivo,
 MS324,vanguardia,cero leído,0.0,cero leído,0.0
 MS324,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS325,blu,con nota,1.0,con nota,1.0
@@ -3578,12 +3578,12 @@ MS326,blu,sin decidir,,sin decidir,
 MS326,cambio,sin archivo,,sin archivo,
 MS326,caracol,sin archivo,,sin archivo,
 MS326,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS326,espectador,cero por corte,0.0,cero por corte,0.0
+MS326,espectador,cero leído,0.0,cero leído,0.0
 MS326,heraldo,sin archivo,,sin archivo,
 MS326,infobae,sin archivo,,sin archivo,
 MS326,las2orillas,cero leído,0.0,cero leído,0.0
 MS326,lasilla,sin archivo,,sin archivo,
-MS326,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS326,vanguardia,cero leído,0.0,cero leído,0.0
 MS326,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS327,blu,con nota,1.0,con nota,1.0
 MS327,cambio,sin archivo,,sin archivo,
@@ -3592,7 +3592,7 @@ MS327,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS327,espectador,con nota,1.0,con nota,1.0
 MS327,heraldo,sin archivo,,sin archivo,
 MS327,infobae,sin archivo,,con nota,1.0
-MS327,las2orillas,con nota,1.0,con nota,1.0
+MS327,las2orillas,cero leído,0.0,cero leído,0.0
 MS327,lasilla,sin archivo,,sin archivo,
 MS327,vanguardia,con nota,1.0,con nota,1.0
 MS327,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
@@ -3611,12 +3611,12 @@ MS329,blu,con nota,1.0,con nota,1.0
 MS329,cambio,sin decidir,,sin decidir,
 MS329,caracol,con nota,1.0,con nota,1.0
 MS329,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
-MS329,espectador,con nota,1.0,con nota,1.0
+MS329,espectador,cero por corte,0.0,cero por corte,0.0
 MS329,heraldo,sin archivo,,sin archivo,
 MS329,infobae,con nota,1.0,con nota,1.0
 MS329,las2orillas,cero leído,0.0,cero leído,0.0
 MS329,lasilla,sin archivo,,sin archivo,
-MS329,vanguardia,con nota,1.0,con nota,1.0
+MS329,vanguardia,sin decidir,,sin decidir,
 MS329,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS330,blu,con nota,1.0,con nota,1.0
 MS330,cambio,cero leído,0.0,cero leído,0.0
@@ -3660,7 +3660,7 @@ MS333,heraldo,sin archivo,,sin archivo,
 MS333,infobae,sin archivo,,sin archivo,
 MS333,las2orillas,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS333,lasilla,sin archivo,,sin archivo,
-MS333,vanguardia,cero por corte,0.0,cero por corte,0.0
+MS333,vanguardia,cero leído,0.0,cero leído,0.0
 MS333,verdadabierta,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS334,blu,con nota,1.0,con nota,1.0
 MS334,cambio,cero por corte,0.0,cero por corte,0.0
@@ -3679,7 +3679,7 @@ MS335,caracol,sin archivo,,con nota,1.0
 MS335,colombiainforma,cero sin candidatas,0.0,cero sin candidatas,0.0
 MS335,espectador,cero leído,0.0,cero leído,0.0
 MS335,heraldo,sin archivo,,sin archivo,
-MS335,infobae,cero por corte,0.0,cero por corte,0.0
+MS335,infobae,con nota,1.0,con nota,1.0
 MS335,las2orillas,cero leído,0.0,cero leído,0.0
 MS335,lasilla,sin archivo,,sin archivo,
 MS335,vanguardia,cero leído,0.0,cero leído,0.0

@@ -1,0 +1,119 @@
+% Las cuentas, paso a paso: recorrido de toda la matemática del proyecto (sustituye a S/s1_incertidumbre.tex y absorbe
+% su tabla de intervalos y el recuadro de Bradley y Terry). Cifras por macros de cifras_canonicas, cifras_f11,
+% cifras_externos, cifras_v2, cifras_masacres y cifras_grupos.
+\section{Las cuentas, paso a paso}\label{s:cuentas}\label{s:incertidumbre}
+
+Esta sección recorre, en el orden del informe, cada cuenta que produce una cifra. Para cada una dice qué pregunta responde, cómo se calcula, cuánto da en estos datos y qué no dice. Los detalles de cada procedimiento están en las secciones que siguen.
+
+\subsection{De la nota a la celda, y de la celda a la cifra}
+
+\emph{Pregunta.} ¿Cuántas víctimas de la lista no tienen nota localizada en ningún medio? \emph{Cuenta.} Cada par formado por una víctima $i$ y un medio $j$ es una celda con uno de tres estados: con nota ($o_{ij}=1$, $y_{ij}=1$), en cero ($o_{ij}=1$, $y_{ij}=0$) o sin observar ($o_{ij}=0$). La cifra es el número de filas sin ningún uno,
+\[
+n_0=\#\Big\{i:\ \textstyle\sum_j o_{ij}\,y_{ij}=0\Big\}.
+\]
+\emph{En estos datos.} De \nCeldas{} celdas, \nUnos{} tienen nota, \nCeros{} están en cero y \nNA{} sin observar; $n_0=\nSinNota$ de \nVic{} (\pSinNota\,\%). \emph{Qué no dice.} Es un conteo del protocolo, condicionado a la lista, a los once medios y a las reglas de lectura; no es el número de muertes que no fueron noticia.
+
+\subsection{Las cotas por lo no observado}
+
+\emph{Pregunta.} ¿Qué valores podría tomar $n_0$ si las celdas sin observar se hubieran leído? \emph{Cuenta.} Contar todas como cero da el extremo superior; contarlas todas como nota, el inferior: las víctimas sin nota con sus once celdas observadas. \emph{En estos datos.} De \nCotaInf{} a \nSinNota{} (\pCotaInf\,\% a \pSinNota\,\%); las celdas que deciden la distancia son 40 de archivos que no existen para esas fechas. \emph{Qué no dice.} Es un intervalo de identificación sin modelo \citep{manski2003}: no tiene nivel de confianza y supone bien clasificadas las celdas observadas.
+
+\subsection{Los escenarios de error de lectura}
+
+\emph{Pregunta.} ¿Cuánto movería la cifra un error sistemático de una clase de códigos? \emph{Cuenta.} Se cambia una clase entera y se recuenta: retirar los unos que solo sostiene el adjudicador sube la cifra; contar como nota todo X, todo M y todo par de solo titular con el nombre la baja. \emph{En estos datos.} De \escAbajo{} a \escArriba; con además las 22 celdas de la revisión de ceros, de \exEscSinMin{} a \exEscSinMax. \emph{Qué no dice.} No son probabilidades: dicen cuánto se movería todo si una clase estuviera mal, no cuál lo está.
+
+\subsection{El acuerdo entre lectores: kappa}
+
+\emph{Pregunta.} ¿Dos lectores automáticos que no se ven coinciden más de lo que coincidirían al azar? \emph{Cuenta.} Con $p_o$ la coincidencia observada y $p_e=\sum_c p_{A,c}\,p_{B,c}$ la esperada si cada lector repartiera sus códigos al azar con sus propias frecuencias,
+\[
+\kappa=\frac{p_o-p_e}{1-p_e}
+\]
+\citep{cohen1960}. \emph{En estos datos.} En la decisión binaria, $p_o=0{,}933$ y $p_e=\pEsperado$, de modo que $\kappa=\kappaBin$ (de 0,80 a 0,89 remuestreando hechos, 2\,000 réplicas). \emph{Qué no dice.} Es acuerdo entre dos lectores que dependen del mismo texto, en los pares más cercanos a la víctima; no mide exactitud.
+
+\subsection{La cota de una muestra sin errores, con su tamaño efectivo}
+
+\emph{Pregunta.} Si en una muestra de ceros no aparece ninguna nota, ¿cuánto error podría haber en el universo? \emph{Cuenta.} La muestra es estratificada (33 estratos de medio por grado de la víctima) y cada celda pesa $N_h/n_h$. Con pesos desiguales, la muestra vale menos que su tamaño: el tamaño efectivo de \citet{kish1965survey} es $n_{\mathrm{ef}}=(\sum w)^2/\sum w^2$, y la cota superior del 95\,\% para cero casos es la de Clopper y Pearson con $n_{\mathrm{ef}}$, $1-0{,}025^{1/n_{\mathrm{ef}}}$. \emph{En estos datos.} 264 celdas, $n_{\mathrm{ef}}=\exKish$, cota de 1,7\,\% para las reglas sobre el catálogo; la búsqueda en cuerpos halló tres ceros falsos (0,95\,\%; de 0,16\,\% a 3,0\,\% con el intervalo de Korn y Graubard, tal como lo describe \citealt{ward2019kgnchs}). \emph{Qué no dice.} Vale para lo que el catálogo deja ver, no para notas fuera de él ni para las \exDirNoBajadas{} direcciones que no se bajaron.
+
+\subsection{Densidad y grados, con máscara}
+
+\emph{Pregunta.} ¿Qué parte de las celdas tiene nota? \emph{Cuenta.} La densidad es el número de aristas sobre las celdas observadas, $\sum_{ij}o_{ij}y_{ij}/\sum_{ij}o_{ij}$; el grado de una víctima es su número de medios con nota. \emph{En estos datos.} $\nUnos/\nObs=\cifDensidad$; con la máscara que no mira el resultado, que deja sin observar las celdas de El Heraldo de antes de septiembre de 2024, \cifSimetricaCeldasNota{} aristas y \cifSimetricaSinObservar{} sin observar. \emph{Qué no dice.} Una celda que solo puede quedar observada si vale uno no es ignorable \citep{little2019}; por eso el análisis principal usa la máscara simétrica.
+
+\subsection{El contraste de marco}
+
+\emph{Pregunta.} ¿Cuánto baja la cifra por sumar medios y cuánto por buscar mejor? \emph{Cuenta.} Se recalcula $n_0$ en cuatro combinaciones de marco (once medios, o once más la capa regional) y protocolo (el de cada capa, o el más estrecho para todos). \emph{En estos datos.} Con el protocolo de cada capa, de \exMarcoBaseSin{} a \exMarcoMixSin{} (cota \exMarcoMixCota); con un protocolo común, de \exMarcoComOnceSin{} a \exMarcoComMixSin{} (\exEfectoMarco{} víctimas por el marco), y en los once solos el protocolo completo quita \exEfectoProtocolo. \emph{Qué no dice.} Los pasos con catálogos externos no tienen cota propia: allí no hallar una nota no es un cero, y el \mTodo{} es un escenario acumulado de fuentes y búsqueda.
+
+\subsection{El nulo de márgenes fijos y cómo se muestrea}
+
+\emph{Pregunta.} ¿Qué forma tendría la red si solo la produjeran los grados? \emph{Cuenta.} El nulo es el conjunto de matrices con los mismos grados de víctima y de medio dentro de cada año y las mismas celdas sin observar. Bajo un modelo de Rasch con efectos de medio por año, $\operatorname{logit}\pr(y_{ij}=1)=\alpha_i+\gamma_{j,t(i)}$, todas son igual de probables, de modo que comparar con ese conjunto es una prueba condicional del modelo \citep{ponocny2001,chen2005rasch}. Se muestrea con una cadena que intercambia celdas entre dos medios y voltea ciclos sin cuerdas de tres o más medios \citep{rao1996,aoki2005}; el algoritmo de bola curva \citep{strona2014,carstens2015} queda como comprobación. \emph{En estos datos.} 20\,000 redes en cuatro cadenas desde inicios alejados; en casos pequeños enumerables la cadena es uniforme y conexa, y la bola curva queda partida en 7 de 100. \emph{Qué no dice.} En los datos reales la mezcla se comprueba de forma empírica (dos algoritmos, colas y factor de reducción de escala), no con una prueba.
+
+\subsection{El valor $p$ de Monte Carlo}
+
+\emph{Pregunta.} ¿Qué tan raro es lo observado entre las redes nulas? \emph{Cuenta.} Con $B$ redes y $c_{\ge}$, $c_{\le}$ las que tienen un valor mayor o igual (o menor o igual) que el observado,
+\[
+p=\min\Big\{1,\ 2\min\Big[\frac{1+c_{\ge}}{B+1},\ \frac{1+c_{\le}}{B+1}\Big]\Big\}
+\]
+\citep{phipson2010}; el $+1$ cuenta lo observado como una red más, y el mínimo posible es $2/(B+1)$. \emph{En estos datos.} Con $B=20\,000$, el mínimo es 0,0001; con 500 redes era 0,004, mayor que el umbral de Bonferroni para 24 contrastes. \emph{Qué no dice.} Un $p$ cerca del umbral cambia con el ruido de Monte Carlo: la región sin los dos regionales da de \vdPSinRegMin{} a \vdPSinRegMax{} en tres corridas, y se lee como indicio.
+
+\subsection{Muchos contrastes a la vez: Holm}
+
+\emph{Pregunta.} ¿Cuántos de los contrastes de la familia se apartan del nulo sin que lo explique el número de contrastes? \emph{Cuenta.} Holm \citep{holm1979} ordena los $p$ de menor a mayor y compara el $k$-ésimo con $0{,}05/(m-k+1)$, hasta el primero que no pasa; vale con cualquier dependencia entre los contrastes. \emph{En estos datos.} En la familia de 25, pasan la homofilia por hecho, la homofilia por región y la cercanía regional, en las tres corridas; Westfall y Young \citep{westfall1993} se usa solo dentro de la red por víctima. \emph{Qué no dice.} La familia se fijó antes del reanálisis, pero se eligió mirando estos datos: es una familia declarada, no un registro previo.
+
+\subsection{Anidamiento, modularidad y asortatividad}
+
+\emph{Pregunta.} ¿Las víctimas de los medios pequeños son un subconjunto de las de los grandes, hay comunidades, y los medios grandes cubren a víctimas poco cubiertas? \emph{Cuenta.} El NODF \citep{almeidaneto2008} promedia, sobre pares de nodos de distinto grado, el porcentaje de vecinos del de menor grado que también lo son del de mayor grado. La modularidad bipartita de \citet{barber2007} es $Q=\frac1E\sum_{ij}(y_{ij}-k_id_j/E)\,\mathbb{1}\{g_i=h_j\}$ en la mejor de cinco particiones. La asortatividad es la correlación entre los grados de los dos extremos de cada arista. \emph{En estos datos.} NODF de 56,21 frente a 56,97 en el nulo; modularidad a dos desviaciones del nulo; disasortatividad igual a la de los grados. \emph{Qué no dice.} Que la forma global la reproduzcan los grados no dice por qué los grados son los que son.
+
+\subsection{Homofilias y cercanía regional}
+
+\emph{Pregunta.} ¿La co-cobertura cae en víctimas del mismo hecho o de la misma región más de lo que dan los grados? \emph{Cuenta.} La homofilia por un atributo es la fracción de la co-cobertura víctima a víctima (pares con al menos un medio en común, ponderados por los medios que comparten) que cae en pares con el mismo atributo. La cercanía cuenta las aristas de los dos diarios con sede que llegan a víctimas de su región. \emph{En estos datos.} Hecho, región y cercanía a \vdZHecho, \vdZRegion{} y \vdZCercania{} desviaciones del nulo; ninguna de \vdRedesTres{} redes llega. De las 156 aristas de los dos diarios, 44 van a su región: el 28,2\,\%, frente al 13,4\,\% del nulo. \emph{Qué no dice.} Que un diario regional cubra su región es lo que se espera de su mandato; el resultado también comprueba que el instrumento recupera la proximidad.
+
+\subsection{La cercanía en un modelo condicional}
+
+\emph{Pregunta.} Para una misma víctima, ¿pesa más un diario de su región que otro medio? \emph{Cuenta.} Con $r_{ij}=1$ si el medio $j$ tiene sede en la región de la víctima, $\operatorname{logit}\pr(y_{ij}=1)=\alpha_i+\gamma_j+\beta r_{ij}$; condicionando en el grado de cada víctima, los $\alpha_i$ salen de la verosimilitud \citep{gail1981}. \emph{En estos datos.} $e^{\hat\beta}=9{,}1$, de 5,0 a 17,6 remuestreando hechos (1\,000 réplicas); remuestreando víctimas, de \exCerVicInf{} a \exCerVicSup. \emph{Qué no dice.} Es una razón de odds dentro de cada víctima; no es la razón de proporciones de aristas (28,2\,\% frente a 13,4\,\%), que compara víctimas distintas.
+
+\subsection{Por qué se remuestrean hechos}
+
+\emph{Pregunta.} ¿Cuál es la unidad que se repite? \emph{Cuenta.} Una nota sobre un ataque nombra a todas sus víctimas, así que las celdas de un mismo hecho no son independientes. Cada réplica sortea hechos completos con reemplazo, recalcula la cifra y el intervalo del 95\,\% es el de los percentiles 2,5 y 97,5; la marca PDET, que es del municipio, se remuestrea por municipio. \emph{En estos datos.} En 42 de los 43 pares de víctimas de un mismo hecho la fila de medios es idéntica. La brecha PDET es de \pdetDif{} puntos (\pdetDifICmun{} remuestreando municipios). \emph{Qué no dice.} Corrige los intervalos por la dependencia dentro del hecho, no la que pueda haber entre hechos del mismo medio o día.
+
+\subsection{La familia de modelos y la predicción por fila}
+
+\emph{Pregunta.} ¿Qué forma de la red reproduce un modelo con pocas piezas? \emph{Cuenta.} De $M_0$, una sola probabilidad, a $M_2$, $\operatorname{logit}p_{ij}=\gamma_j+\theta_i$ con $\theta_i\sim\Nor(0,\sigma^2)$, y de ahí a covariables, hecho, bloques, espacio latente y grafos exponenciales. Cada modelo se juzga por lo que reproduce de la red observada y por la log-verosimilitud predictiva de la fila completa de cada víctima retenida, integrando su propensión. Un efecto de hecho se juzga también por el bloque completo de cada hecho, que puntúa juntas las filas de sus víctimas. \emph{En estos datos.} Con la máscara original, $M_0$ predice unas 23 víctimas sin nota y $M_2$, 71; en la fila, $M_2$ supera a $M_1$ en \gGanFilaAct{} unidades (de \gGanFilaActLo{} a \gGanFilaActHi), y con la máscara de la red en \gGanFilaSim{} (de \gGanFilaSimLo{} a \gGanFilaSimHi). El efecto de hecho no aporta por fila (\gHechoFila) y sí por bloque (+\gHechoBloque, de \gHechoBloqueLo{} a \gHechoBloqueHi); la cercanía regional añade \gCercFila{} unidades con una razón de odds de \gCercOR. \emph{Qué no dice.} La propensión de la víctima resume a la vez cobertura y detectabilidad; ningún modelo que trate a las víctimas por separado reproduce la coincidencia dentro del hecho (\gCoincMdosch{} simulado frente a \gCoincObs), y los modelos con efecto de hecho quedan en la frontera del espacio de parámetros.
+
+\subsection{Captura y recaptura}
+
+\emph{Pregunta.} Si solo se tuviera la prensa, ¿cuántas víctimas sin nota se estimarían? \emph{Cuenta.} Cada medio es una lista; con $f_1$ y $f_2$ las víctimas halladas por uno y por dos medios, la cota de \citet{chao1987} es $\hat f_0=\frac{t-1}{t}\frac{f_1^2}{2f_2}$, y los modelos de \citet{darroch1993} y de Rasch dan otras formas a la heterogeneidad. \emph{En estos datos.} Con $f_1=\cifChaoFuno$, $f_2=\cifChaoFdos$ y $t=11$, la cota de Chao es \capChao; los estimadores van de \capMt{} a \capRasch{} frente a un conteo de \nSinNota. \emph{Qué no dice.} El conteo de referencia es el del protocolo, no una verdad sin error.
+
+\subsection{El texto: TF-IDF, vecinos y el nulo de la red de palabras}
+
+\emph{Pregunta.} ¿Qué notas se parecen, y por qué? \emph{Cuenta.} Cada nota es un vector de pesos $w_{td}=(1+\log\mathrm{tf}_{td})(1+\log\frac{1+N}{1+\mathrm{df}_t})$, normalizado; dos notas se parecen por el coseno entre sus vectores. En la red de palabras, dos términos se unen si coocurren más de lo que da una hipergeométrica con corrección de Bonferroni. \emph{En estos datos.} Los vecinos de una nota son del mismo hecho mucho más que al azar. En \exPalReplicas{} bipartitas nula con los mismos márgenes, a igual número de aristas, la transitividad nula es \exPalTransNulo{} frente a \exPalTrans. \emph{Qué no dice.} El nulo trata las notas como intercambiables; no descarta que parte de la estructura venga de notas de un mismo hecho.
+
+\subsection{Razón de odds con errores agrupados}
+
+\emph{Pregunta.} ¿Una masacre tiene más odds de nota que el asesinato de un líder? \emph{Cuenta.} Un logit por celda observada con efectos fijos de año, departamento y medio; los errores se agrupan por hecho, porque las celdas de un hecho comparten su cobertura. \emph{En estos datos.} \cifMasORNucleo{} (\cifMasORNucleoLo{} a \cifMasORNucleoHi) en el núcleo; \cifMasORComNucleo{} en los comerciales y \cifMasORAltNucleo{} en los alternativos. \emph{Qué no dice.} Los dos instrumentos reconocen la nota de forma distinta: en el mismo hecho, la masacre tiene nota en el \cifMasDosListasParPctMasacre\,\% de las celdas y la víctima en el \cifMasDosListasParPctVictima\,\%.
+
+\begin{recuadro}{Recuadro. Quién publica primero: el modelo de Bradley y Terry}
+Para cada hecho cubierto por $k$ medios con hora de publicación se forman sus $k(k-1)/2$ parejas, y en cada pareja gana el medio que publicó antes (con menos de una hora de diferencia, empate, fuera). El modelo de \citet{bradley1952} da a cada medio una fuerza $\lambda_j$ con $\pr(j\text{ antes que }l)=1/(1+e^{-(\lambda_j-\lambda_l)})$ y $\sum_j\lambda_j=0$; las fuerzas son las de máxima verosimilitud, que existen si cada medio gana y pierde alguna comparación encadenada \citep{ford1957ranking}. Con 1\,155 comparaciones de 239 hechos, Caracol Radio tiene fuerza \exBtCaracol{} (\exBtCaracolInf{} a \exBtCaracolSup) y llega primero aunque los empates se definan a 0, 30 o 120 minutos, entren como empates \citep{davidson1970ties} o cada hecho pese lo mismo. El segundo lugar de Blu Radio no es firme: con cada hecho pesando lo mismo, El Heraldo queda por delante, con intervalos que se cruzan. Es un orden de llegada en las notas recuperadas, no una medida de cobertura.
+\end{recuadro}
+
+\begin{table}[ht]
+\centering
+\caption{Qué intervalo lleva cada resultado y cómo se calcula.}\label{s:tab:incertidumbre}
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}p{3.8cm}L}
+\toprule
+Resultado & Procedimiento & Unidad y réplicas \\
+\midrule
+Cifra central (\nCotaInf{} a \nSinNota) & Cotas, sin modelo & Celdas sin observar como 0 o como 1 \\
+Brecha PDET & Remuestreo; permutación; Wald robusto & Municipios, 5\,000 (principal); hechos, 5\,000; permutación entre municipios, 10\,000 \\
+Kappa entre lectores & Remuestreo & Hechos, 2\,000 \\
+Revisión de ceros & Diseño estratificado; Korn y Graubard; tamaño efectivo de Kish & 264 celdas en 33 estratos \\
+Contrastes de red & Nulo de márgenes fijos; Holm; Westfall y Young por bloques & Cadena de lazos, 20\,000 redes en cuatro cadenas; bola curva, 20\,000, como comprobación \\
+Cercanía, modelo condicional & Verosimilitud condicional; remuestreo & Hechos, 1\,000 (víctimas, 200, como sensibilidad) \\
+Bondad de ajuste de modelos & Monte Carlo sin reajuste & 500 redes simuladas por modelo \\
+Predicción fuera de muestra & Remuestreo de las predicciones & Hechos, 1\,000 (diferencias pareadas) \\
+Captura y recaptura & Propio de cada estimador & \\
+Texto: vecinos, comunidades, vocabulario & Permutación; remuestreo & Notas, 999; grupos de hechos, 2\,000 \\
+Red de palabras & Nulo de la bipartita nota por término & 500 matrices \\
+Masacres frente a hechos de la lista & Logit con errores agrupados & Por hecho; por hecho y medio \\
+Fuerzas de Bradley y Terry & Remuestreo & Hechos con dos medios o más con hora, 500 \\
+\bottomrule
+\end{tabularx}
+\end{table}

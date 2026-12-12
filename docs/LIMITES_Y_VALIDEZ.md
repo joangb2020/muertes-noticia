@@ -38,7 +38,9 @@ especificidad de la lectura frente a una lectura humana.** El instrumento para h
 aplicado: una aplicación local de lectura a ciegas (fuera del repositorio porque lleva texto de las notas) con 400 pares
 en tres tandas (los unos de las 91 víctimas con nota en un solo medio, lo descartado para las víctimas sin nota y una
 muestra aleatoria estratificada por código y lector, con pesos), cinco repetidos por tanda, una submuestra del 20 % para
-un segundo lector y una búsqueda a mano de 15 de las 64 víctimas en los once medios. Ninguna respuesta humana existe
+un segundo lector y una búsqueda independiente de 15 de las 64 víctimas en los once medios, desde tres días antes del
+hecho y hecha antes de ver sus candidatas, que separa las notas dentro de la ventana de las posteriores (versión 2, con un
+plan de 9 h 36 min). Ninguna respuesta humana existe
 todavía; el diseño completo está en [ronda_2026-12-11/LECTURA_HUMANA.md](ronda_2026-12-11/LECTURA_HUMANA.md). Por eso la cifra central se dice «sin nota localizada bajo un
 protocolo de lectura automática».
 
@@ -119,10 +121,13 @@ todas las correcciones con cualquiera de las dos; la co-cobertura de pares de me
   añadió después de ver resultados ([ronda_2026-12-11/NULO_DE_LA_RED.md](ronda_2026-12-11/NULO_DE_LA_RED.md), sección 4).
 - **Convergencia de `lme4`.** Las salidas de M0 a M4h (`resultados/modelos_glmm.txt`, `resultados/modelos_hecho.txt`)
   traen avisos de Hessiano degenerado o casi no identificable; por su posición parecen de pliegues de la validación
-  cruzada, pero no se puede descartar que alguno sea de un ajuste principal. No hay diagnóstico de convergencia escrito.
-  En el reanálisis, el modelo con efecto de hecho da ajuste singular en los diez pliegues de la validación cruzada
-  (aviso en la salida de `analisis/ronda_2026-12-11/reanalisis/05_modelos_validacion.R`); la bondad de ajuste con bootstrap paramétrico que
-  reajusta el modelo, el modelo de hecho más cercanía y los modelos con la máscara simétrica no se corrieron.
+  cruzada, pero no se puede descartar que alguno sea de un ajuste principal. En el reanálisis, el modelo con efecto de
+  hecho da ajuste singular en los diez pliegues de la validación cruzada (aviso en la salida de
+  `analisis/ronda_2026-12-11/reanalisis/05_modelos_validacion.R`). Después se escribió el diagnóstico de convergencia con
+  las dos máscaras y se corrieron el modelo con cercanía y efecto de hecho: M1 a M3 y M2c convergen sin avisos, y los
+  modelos con efecto de hecho quedan en la frontera, donde no separan víctima de hecho
+  ([ronda_2026-12-12/MODELOS_DOS_MASCARAS.md](ronda_2026-12-12/MODELOS_DOS_MASCARAS.md)). La bondad de ajuste con bootstrap
+  paramétrico que reajusta el modelo no se corrió.
 - **Covariables de municipio.** `datos/territorio/covariables_municipio.csv` (PDET, ruralidad, pobreza) no tiene guion,
   versión ni fecha de las listas de origen en el repositorio, y no está en el manifiesto.
 - **Raíces fijas y guiones que faltan.** Los guiones de `insumos/` apuntan a dos raíces fijas de la máquina original

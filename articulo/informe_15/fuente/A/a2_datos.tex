@@ -1,0 +1,72 @@
+\section{Datos e instrumento de medición}\label{sec:datos}
+
+\subsection{La lista de referencia y los hechos}\label{sec:lista}
+
+La lista de referencia es la de líderes sociales, defensores de derechos humanos y firmantes del Acuerdo de Paz asesinados que publica Indepaz \citep{indepaz2026}, una organización no gubernamental que la arma triangulando organizaciones en terreno, testimonios, información oficial y revisión de prensa \citep{indepaz2025}. Para 2024 y 2025 la lista es una página web con tablas por año y rol (número, nombre, fecha, departamento, municipio y sector); se bajó el 27 de noviembre de 2026 y se guardó con su huella SHA-256. Las 430 filas de esos dos años se reducen a \nVic{} víctimas al unir a 12 personas que figuran a la vez como líder y como firmante: 196 de 2024 y 222 de 2025; 348 líderes y 70 firmantes.
+
+Un \emph{hecho} es el conjunto de víctimas de la lista con la misma fecha y el mismo municipio. Las \nVic{} víctimas forman \nHechos{} hechos: 386 de una víctima y 12 con dos o más, que reúnen 32 víctimas. El hecho importa porque una nota sobre un ataque puede nombrar a varias víctimas, y por eso los intervalos remuestrean hechos completos (\verS{s:incertidumbre}). La definición es operativa: dos víctimas de un mismo ataque con fechas distintas en la lista quedan en hechos distintos.
+
+\subsection{Los medios y sus catálogos}\label{sec:medios}
+
+El marco son once medios digitales cuyo archivo se puede recorrer completo con mapas del sitio o listados públicos fechados: cinco comerciales de alcance nacional (Caracol Radio, Infobae en su sección de Colombia, Blu Radio, El Espectador y Cambio), dos diarios con sede regional (El Heraldo, en la región Caribe, y Vanguardia, en el Nororiente) y cuatro independientes o alternativos (La Silla Vacía, Las2orillas, Colombia Informa y Verdad Abierta). Es una selección de conveniencia: quedan fuera grandes medios cuyos mapas del sitio solo listan los últimos días. Un mapa del sitio es la lista de direcciones que el medio publica para los buscadores, a menudo con fecha; recorrerlo da un catálogo de lo publicado sin usar el buscador interno del medio. Para cada año se recorrió del 29 de diciembre del año anterior al 21 de enero del siguiente.
+
+\subsection{Del archivo a la celda}\label{sec:flujo}
+
+La Tabla~\ref{tab:flujo} da los conteos de cada etapa.
+
+\paragraph{Candidatas.} Una nota es candidata de una víctima si su fecha cae entre tres días antes y veintiún días después del hecho, y si su dirección o su titular cumplen una regla: el nombre de la víctima (regla N), su municipio (P) o su rol (R), siempre con una palabra de muerte o violencia; una búsqueda ampliada propone además notas con anclas más débiles (apellido, municipio, rol u oficio). En siete medios el mapa da la fecha de última modificación, y allí las notas cercanas a la ventana entran con fecha por confirmar. En el núcleo se proponen \nCand{} pares nota y víctima sobre \nNotasCand{} notas distintas.
+
+\paragraph{Lectura.} La unidad de lectura es el par nota y víctima, con cuatro códigos: 1 (la nota identifica a la víctima por su nombre y trata de su muerte o de sus consecuencias inmediatas), M (la nombra, pero no trata de su muerte), 0 (no trata de ella) y X (podría ser ella, pero los datos no alcanzan). Ningún par recibe 1 sin el nombre de la víctima en la nota. Los lectores son tres:
+\begin{enumerate}
+\item un \emph{lector de reglas} determinista, que busca el nombre palabra por palabra (con clave fonética o razón de Levenshtein de 85 o más) y términos de muerte, y lee los \nLeidos{} pares leídos;
+\item un \emph{segundo lector}, un modelo de lenguaje de pesos abiertos que corre en un computador local con temperatura cero y salida obligada a un esquema, que no ve el código del primero y lee \nLeidosB{} pares: los de las tres reglas de candidatas y, entre los demás, los que tienen el nombre de la víctima en el cuerpo de la nota; los otros \nSoloA{} pares (\exSoloAAmpliada{} de la búsqueda ampliada sin el nombre en el cuerpo y \exSoloAArchivo{} de la copia del archivo de Internet) quedan con el código del lector de reglas, que por la regla del nombre solo puede ser 0, M o X: \exSoloACero{} en 0 y \exSoloAX{} en X;
+\item un \emph{adjudicador}, otro modelo de lenguaje, de uso comercial, que decide los desacuerdos viendo los dos códigos rotulados al azar, sin saber de qué lector es cada uno; dio el código final de \nAdjud{} de los \nDesac{} desacuerdos (eligió el código del lector de reglas en \nAdjA, el del segundo lector en \nAdjB{} y otro en \nAdjOtro).
+\end{enumerate}
+Quedan \nSinCodigo{} desacuerdos sin código final (356 sin adjudicar y 19 cuyo código dependía de la copia del archivo); están en celdas que ya tienen nota por otra candidata o que están sin observar, y ninguno cambia el estado de una celda.
+
+\paragraph{Celdas.} Una sola función, igual para todos los medios, decide el estado de cada celda a partir de los códigos de sus candidatas: con nota (alguna candidata es 1 dentro de la ventana), cero leído, cero sin candidatas (la ventana está observada y no hubo candidatas), cero por corte (las candidatas de las tres reglas se resolvieron sin un 1 y quedan candidatas de la búsqueda ampliada sin leer), sin archivo (el archivo del medio no cubre la ventana) y sin decidir. Los tres estados de fondo son con nota, en cero y sin observar (Tabla~\ref{tab:flujo}).
+
+
+\begin{table}[t]
+\centering
+\caption{Conteos del instrumento en el núcleo (2024 y 2025, once medios).}\label{tab:flujo}
+\small
+\begin{tabularx}{0.92\textwidth}{Lr}
+\toprule
+Etapa & $n$ \\
+\midrule
+Pares candidatos nota y víctima (sobre \nNotasCand{} notas) & \nCand \\
+\quad Sin leer: direcciones del archivo de Internet no bajadas & \exSinLeerArchivo \\
+\quad Sin leer: el resto (\exSinLeerRestoNota{} en celdas que ya tienen nota, \exSinLeerRestoSinObs{} en celdas sin observar y \exSinLeerRestoCorte{} en ceros por corte; \exSinLeerRestoTexto{} de ellos con texto descargado) & \exSinLeerResto \\
+Pares leídos por el lector de reglas & \nLeidos \\
+\quad También por el segundo lector (reglas N, P o R, o nombre en el cuerpo) & \nLeidosB \\
+\quad Solo por el lector de reglas & \nSoloA \\
+Desacuerdos entre los dos lectores, cuatro códigos & \nDesac \\
+\quad Con código final del adjudicador & \nAdjud \\
+\quad Sin código final & \nSinCodigo \\
+Códigos finales de los pares leídos: 1; M; 0; X; sin código final & 1\,373; 31; 15\,646; 114; \nSinCodigo \\
+\quad Pares en 1: por acuerdo de los dos lectores; por el adjudicador; por la copia del archivo & 1\,277; 56; 40 \\
+\midrule
+Celdas víctima por medio (\nVic{} por 11) & \nCeldas \\
+\quad Con nota localizada & \nUnos \\
+\quad En cero: leído; sin candidatas; por corte & \nCeroLeido; \nCeroSinCand; \nCeroCorte \\
+\quad Sin observar: sin archivo; sin decidir & \nSinArchivo; \nSinDecidir \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Lo que se sabe de la validez de la lectura}\label{sec:validez}
+
+\paragraph{Acuerdo entre lectores.} En los \nLeidosB{} pares que leyeron los dos lectores, la decisión binaria (1 frente a lo demás) coincide en el \acuerdoBin\,\% de los pares. Con $p_e=\sum_c p_{A,c}\,p_{B,c}=\pEsperado$, la coincidencia esperada si cada lector asignara sus códigos al azar con sus propias frecuencias, el kappa de \citet{cohen1960} es
+\begin{equation}\label{eq:kappa}
+\kappa=\frac{p_o-p_e}{1-p_e}=\frac{0{,}933-\pEsperado}{1-\pEsperado}=\kappaBin;
+\end{equation}
+con un intervalo del 95\,\% de 0,80 a 0,89 remuestreando hechos. Con los cuatro códigos es \kappaCuatro{} (de 0,58 a 0,76). El subconjunto es seleccionado: son los pares más cercanos a la víctima, donde el lector de reglas marca 1 en uno de cada tres. El kappa es acuerdo entre dos lectores automáticos que dependen del mismo texto; no mide exactitud, y no dice nada de los pares sin el nombre en el cuerpo ni de las notas que nunca fueron candidatas.
+
+\paragraph{Contraste con un catálogo externo.} GDELT, un índice público de noticias, halla el nombre de una víctima en el título de 86 notas de celdas del núcleo. En 82 la base ya tenía nota; en las otras 4 la nota ya era candidata y se había leído como cero. La comprobación cubre la etapa de candidatas para notas con el nombre en el título, que son las que la regla N encuentra por construcción; no cubre la lectura ni las notas sin pista en el titular. La sensibilidad del catálogo es baja: de las 771 celdas con nota del núcleo cuya ventana observa, halla el nombre en el 10,6\,\% (de 0,5\,\% a 27,6\,\% según el medio), de modo que no hallar nada en él no vale como cero.
+
+\paragraph{Errores en las dos direcciones.} Todos los pares en 1 vienen del acuerdo de los dos lectores (1\,277), del adjudicador (56) o de la copia del archivo de Internet (40); ninguno lo decidió solo el lector de reglas. Los falsos negativos y positivos posibles, y lo que miden las revisiones, están en las Secciones~\ref{sec:ceros} y~\ref{sec:falsos}.
+
+\subsection{Covariables del territorio}\label{sec:covariables}
+
+A cada víctima se le asignaron covariables de su municipio desde fuentes públicas: si pertenece a los 170 municipios de los Programas de Desarrollo con Enfoque Territorial (PDET), que el Acuerdo priorizó por conflicto, pobreza y débil presencia del Estado \citep{colombia2017pdet}; la proporción de población fuera de la cabecera \citep{dane2025proyecciones}; y la región (cinco regiones). Las \nVic{} víctimas están en 207 municipios, 92 de ellos PDET; \pdetN{} víctimas son de municipios PDET.

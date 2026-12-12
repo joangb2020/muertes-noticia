@@ -1,0 +1,16 @@
+\section{El estimando}\label{sec:estimando}
+
+Sea $i=1,\dots,\nVic$ una víctima de la lista y $j=1,\dots,11$ un medio. Sea $o_{ij}=1$ si la celda está observada (con nota o en cero) y $o_{ij}=0$ si está sin observar, y, en las celdas observadas, $y_{ij}=1$ si el protocolo localizó al menos una nota y $y_{ij}=0$ si no. La cantidad que este artículo mide es
+\begin{equation}\label{eq:estimando}
+n_0=\#\Big\{i:\ \textstyle\sum_j o_{ij}\,y_{ij}=0\Big\},
+\end{equation}
+el número de víctimas de la lista sin nota localizada bajo el protocolo en ninguno de los once medios. Es un conteo, no una estimación: con la lista, el marco y el protocolo fijos, $n_0=\nSinNota$.
+
+Lo que $n_0$ no fija es qué pasaría si las celdas sin observar se hubieran observado con el mismo instrumento. Sea $n_0^{c}$ ese número para una completación $c$ de las celdas sin observar. El conjunto de sus valores posibles es el intervalo
+\begin{equation}\label{eq:cotas}
+\underbrace{\#\{i:\ \textstyle\sum_j o_{ij}y_{ij}=0,\ o_{ij}=1\ \forall j\}}_{\nCotaInf}\ \le\ n_0^{c}\ \le\ \underbrace{n_0}_{\nSinNota},
+\end{equation}
+cuyo extremo inferior cuenta como nota toda celda sin observar y cuyo extremo superior, como cero. Es un intervalo de identificación sin modelo \citep{manski2003}, no un intervalo de confianza: no tiene nivel y supone que las celdas observadas están bien clasificadas.
+
+Tres cantidades quedan fuera de lo que se mide y se distinguen en todo el texto. La \emph{cobertura} de una víctima en un medio, $z_{ij}$, es si el medio publicó alguna nota sobre su muerte; $y_{ij}$ es su medición, que puede fallar en las dos direcciones (Sección~\ref{sec:validez}). La cobertura en un \emph{marco ampliado} de medios es otra cantidad, que depende de los medios añadidos y de cuánto de ellos se observa (Sección~\ref{sec:marcos}). Y el \emph{universo} de asesinatos con este perfil no se observa: la lista se arma en parte con prensa, de modo que la proporción sin nota entre las víctimas listadas no estima la del universo (Sección~\ref{sec:dependencia}).
+

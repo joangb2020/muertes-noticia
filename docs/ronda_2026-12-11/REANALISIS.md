@@ -207,8 +207,9 @@ calcula sobre los 13 253 pares leídos sin B.
 
 ## Lo que no se corrió
 
-- La bondad de ajuste con bootstrap paramétrico que reajusta el modelo en cada red simulada, y el modelo de hecho más
-  cercanía: quedaron descritos, no corridos.
+- La bondad de ajuste con bootstrap paramétrico que reajusta el modelo en cada red simulada quedó descrita, no corrida. El
+  modelo con cercanía y efecto de hecho (M2c y M2ch) se corrió después:
+  [`../ronda_2026-12-12/MODELOS_DOS_MASCARAS.md`](../ronda_2026-12-12/MODELOS_DOS_MASCARAS.md).
 - El modelo bayesiano no se recalculó (previa de sensibilidad, cadenas de 60 000), ni el AIC de los ERGM, ni el universo
   simulado de captura y recaptura; de captura solo se verificó la cota de Chao.
 - Las cadenas arrancan en la matriz observada; no es el método en paralelo de Besag y Clifford. Las cadenas del hecho
@@ -216,7 +217,10 @@ calcula sobre los 13 253 pares leídos sin B.
   conservador para Westfall y Young en la red por víctima y anticonservador para la prueba global. La versión final usa
   Holm de referencia, Westfall y Young por bloques y la prueba global solo en la red por víctima
   ([NULO_DE_LA_RED.md](NULO_DE_LA_RED.md)).
-- Los modelos con la máscara simétrica no se corrieron: los modelos usan la máscara original (255 celdas sin observar).
-  El ajuste con efecto de hecho es singular en los diez pliegues de la validación cruzada (aviso en la salida de
-  `05_modelos_validacion.R`).
+- Aquí los modelos usan la máscara original (255 celdas sin observar). Con la máscara simétrica se corrieron después, sin
+  que cambie ninguna conclusión (la ganancia de M2 sobre M1 por víctima completa pasa de 199 a 186, de 129 a 249):
+  [`../ronda_2026-12-12/MODELOS_DOS_MASCARAS.md`](../ronda_2026-12-12/MODELOS_DOS_MASCARAS.md). El ajuste con efecto de hecho
+  es singular en los diez pliegues de la validación cruzada (aviso en la salida de `05_modelos_validacion.R`): queda en la
+  frontera porque la varianza se va entera al efecto de hecho. Un efecto de hecho no mejora la predicción puntuando
+  víctimas sueltas (−1,6), pero sí puntuando el bloque completo de cada hecho (+22,7, de 3,2 a 52,9).
 - Toda la lectura es automática; ningún resultado tiene validación humana.

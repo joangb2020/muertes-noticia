@@ -6,47 +6,40 @@ Esta carpeta responde a «¿dónde está el video que resume el estudio, con qu�
 
 | Archivo | Qué es |
 |---|---|
-| `Muertes_Noticia_video.mp4` | El video: 1920 x 1080, 30 cuadros, H.264 y AAC, 2 min 29,5 s. Subtítulos dibujados en cada escena y música generada por código |
+| `Muertes_Noticia_video.mp4` | El video, versión 5.1 con narración: 1920 x 1080, 30 cuadros, H.264 y AAC, 3 min 21,8 s. Subtítulos dibujados en cada escena, voz sintética y música generada por código |
 | `subtitulos.srt` | Los mismos subtítulos aparte |
-| `GUION.md` | Locución con el momento en que entra cada frase, su ventana y la fuente de cada cifra en este repositorio; qué muestra cada escena; tabla de cifras. Explica cómo mezclar una locución grabada |
+| `GUION.md` | Locución con el momento en que entra cada frase, el subtítulo, la fuente de cada cifra y qué muestra cada escena |
+| `locucion.json` | El texto que lee la voz, por escena (las cifras escritas como se dicen) |
+| `voz/` | Las pistas de voz de cada escena |
 | `datos/agregados.json` | Agregados que dibujan las escenas: conteos y grados del núcleo, simulaciones de dos modelos sencillos, red de términos y mapa de las notas (sin identificadores) |
-| `codigo/estilo.py` | Paleta, tipografías, fondo y reloj de cada escena (cada escena dura lo que dice `guion.json`) |
-| `codigo/guion.json` | Escenas, duraciones, frases con sus tiempos y su fuente |
-| `codigo/escenas.py` | Las doce escenas en Manim, una clase por escena |
+| `codigo/guion_base.py`, `codigo/guion.json` | Escenas, frases, locución, fuentes y tiempos |
+| `codigo/escenas.py`, `codigo/estilo.py` | Las escenas en Manim (una clase por escena), paleta, tipografías y reloj de cada escena |
 | `codigo/datos_video.py` | Regenera desde `datos/base` la red anónima que dibujan las escenas y comprueba con `assert` los agregados contra la base |
-| `codigo/render.py` | Renderiza las escenas una por una (y fotogramas de revisión con `cuadros`) |
-| `codigo/musica.py` | Música generada por código, a −18 LUFS, con acentos en los tiempos de `guion.json` |
-| `codigo/montaje.py` | Une las escenas, escribe `subtitulos.srt`, pone la música y, con `--voz`, una locución grabada con la música atenuada debajo |
-| `codigo/guion_md.py` | Escribe `GUION.md` desde `guion.json` |
-| `codigo/revision.py`, `codigo/hoja.py` | Fotogramas del video final y hoja de contacto para revisarlo |
+| `codigo/voz_edge.py` | Genera las pistas de voz desde `locucion.json` con una voz sintética en español de Colombia (servicio en línea; solo recibe el texto de la locución) |
+| `codigo/sincroniza_voz.py`, `codigo/ajusta_duraciones.py` | Ajustan los tiempos de cada frase a su audio y alargan una escena si sus animaciones lo piden |
+| `codigo/render.py`, `codigo/musica.py`, `codigo/montaje.py` | Render de las escenas, música, y montaje con la voz encima y la música debajo |
+| `codigo/hacer.py` | Arma el video de punta a punta (`sin_voz` o `voz`) |
+| `codigo/guion_md.py` | Escribe `GUION.md` |
+| `codigo/revision.py`, `codigo/hoja.py`, `codigo/verifica_voz.py` | Fotogramas del video final, hoja de contacto y transcripción local del audio para comprobar que cada escena dice lo que debe |
+
+El orden de las cifras es el del informe: primero 64 víctimas sin nota localizada bajo el protocolo (15,3 %, con sus
+cotas), luego 53 con la capa regional (cota 17), y 38 (9,1 %) solo como escenario acumulado de fuentes y búsqueda, sin
+cota propia.
 
 ## Datos
 
 - La red que dibuja la escena de la red (418 puntos anónimos por 11 medios) **no se distribuye**: lleva una fila por
   víctima. Se regenera desde `datos/base` con `python -I -X utf8 video/codigo/datos_video.py`, que escribe
-  `video/datos/red_anonima_LOCAL.json` (orden barajado con semilla 20261211, sin identificadores; el `.gitignore` la
-  excluye) y comprueba los conteos, los grados de los medios y las dos simulaciones de `agregados.json`. Se comprobó que
-  la regenerada es idéntica a la usada para el video.
-- Los agregados del texto de las notas (red de términos y mapa de las notas) salieron del corpus local
-  (`analisis/texto/`), que no se distribuye: aquí solo se leen de `agregados.json`.
+  `video/datos/red_anonima_LOCAL.json` (sin identificadores; el `.gitignore` la excluye) y comprueba los agregados de
+  `agregados.json`. Con los agregados de esta versión, la comprobación pasa.
+- Los agregados del texto de las notas salieron del corpus local (`analisis/texto/`), que no se distribuye.
 
-## Requisitos
+## Requisitos y orden para regenerar
 
-Python 3.14 con `manim` 0.22, `numpy` y `Pillow`; `ffmpeg` en la ruta (se usó la 8.1); las fuentes Segoe UI y Cambria
-(las de Windows) y Consolas para las hojas de revisión. Los intermedios (escenas renderizadas, fondo, música) van a la
-carpeta de la variable de entorno `MN_VIDEO_TMP` o, si no existe, a una carpeta del directorio temporal del sistema.
-
-## Orden para regenerar
-
-Desde la raíz del repositorio:
+Python 3.14 con `manim`, `numpy`, `Pillow` y `edge-tts`; `faster-whisper` para la transcripción de control; `ffmpeg`
+en la ruta; las fuentes Segoe UI, Cambria y Consolas. Los intermedios van a la carpeta de la variable de entorno
+`MN_VIDEO_TMP` o a una carpeta del directorio temporal del sistema. Desde la raíz del repositorio:
 
 1. `python -I -X utf8 video/codigo/datos_video.py` (red anónima y comprobación de agregados).
-2. `python -I -X utf8 video/codigo/render.py` (las doce escenas; con `previa`, una versión rápida de baja resolución).
-3. `python -I -X utf8 video/codigo/musica.py`.
-4. `python -I -X utf8 video/codigo/montaje.py` (escribe `Muertes_Noticia_video.mp4` y `subtitulos.srt`; con
-   `--voz ruta.wav --salida otro.mp4`, la versión con locución).
-5. `python -I -X utf8 video/codigo/guion_md.py` (si se cambió `guion.json`).
-
-Los guiones perdieron el sufijo de versión que tenían; los `import`, los nombres de archivo y las rutas se ajustaron y
-todos se analizan sin errores de sintaxis, pero el video distribuido se renderizó con los nombres anteriores y no se
-volvió a renderizar con estos.
+2. `python -I -X utf8 video/codigo/voz_edge.py` (solo si cambia la locución; usa la red).
+3. `python -I -X utf8 video/codigo/hacer.py voz` (sincroniza, renderiza, monta y revisa).

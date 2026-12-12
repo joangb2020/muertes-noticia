@@ -1,6 +1,6 @@
-"""Estilo común de las escenas del video («¿Qué muertes son noticia?»).
+"""Estilo común de las escenas del video v4 («¿Qué muertes son noticia?»).
 
-Paleta y tipografías oscuras del proyecto: fondo #0f1216, superficie #191d24, tinta #edf0f1, gris #848d93,
+Paleta y tipografías de la exposición oscura: fondo #0f1216, superficie #191d24, tinta #edf0f1, gris #848d93,
 verde azulado #3cb5a3, ámbar #d99a2b; Cambria para cifras y títulos, Segoe UI para texto.
 
 Composición (1920 x 1080; marco Manim de 14,22 x 8 unidades, 1 unidad = 135 px):
@@ -14,10 +14,8 @@ Render: python -m manim render -qh --media_dir <MN_VIDEO_TMP>/media escenas.py <
 from manim import *
 import json, os
 import numpy as np
-import tempfile as _tf
-TMPV = os.environ.get("MN_VIDEO_TMP", os.path.join(_tf.gettempdir(), "muertes_noticia_video")).replace("\\", "/")
 
-if os.environ.get("VIDEO_PREVIA"):              # previa rápida: misma composición, menos píxeles y cuadros
+if os.environ.get("MN_PREVIA"):              # previa rápida: misma composición, menos píxeles y cuadros
     config.pixel_width, config.pixel_height, config.frame_rate = 960, 540, 15
 else:
     config.pixel_width, config.pixel_height, config.frame_rate = 1920, 1080, 30
@@ -26,7 +24,7 @@ config.background_color = BG
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 DATOS = os.path.join(AQUI, "..", "datos")
-TMP = TMPV + ""
+TMP = __import__("os").environ.get("MN_VIDEO_TMP", __import__("os").path.join(__import__("tempfile").gettempdir(), "muertes_noticia_video")).replace(chr(92), "/")
 G = json.load(open(os.path.join(AQUI, "guion.json"), encoding="utf-8"))
 ESC = {e["clave"]: e for e in G["escenas"]}
 TOTAL = sum(e["dur"] for e in G["escenas"])
@@ -60,7 +58,7 @@ def MK(markup, px=30, color=INK, font=SANS, **kw):
 
 def fondo():
     """degradado radial suave (más claro arriba al centro, viñeta en los bordes y abajo), como imagen de fondo"""
-    p = os.path.join(TMP, "fondo.png")
+    p = os.path.join(TMP, "fondo_v4.png")
     if not os.path.exists(p):
         from PIL import Image
         os.makedirs(TMP, exist_ok=True)
@@ -85,7 +83,9 @@ def bloques(txt, ancho=62):
     """parte un subtítulo en dos renglones equilibrados si pasa de 'ancho' caracteres"""
     if len(txt) <= ancho:
         return [txt]
-    pal = txt.split()
+    import re as _re
+    txt = _re.sub(r"(\d) (%|\d{3}\b)", "\\1\u00a0\\2", txt)      # «10,0 %» y «4 598» no se parten entre renglones
+    pal = txt.split(" ")
     mejor, dif = None, 10 ** 9
     for i in range(1, len(pal)):
         a, b = " ".join(pal[:i]), " ".join(pal[i:])
@@ -171,7 +171,13 @@ class Escena(Scene):
     def construct(self):
         self.construir()
         self.hasta(self.e["dur"])
-        assert abs(self.reloj - self.e["dur"]) < 0.06, f"{self.clave}: dura {self.reloj:.2f} s y debía durar {self.e['dur']} s"
+        # si las animaciones no caben en la ventana de la voz, la escena dura lo que piden las animaciones:
+        # se anota la duración real y ajusta_duraciones.py alarga la escena en el guion (y corre la voz siguiente)
+        p = os.path.join(TMP, "duraciones_reales.json")
+        d = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+        d[self.clave] = round(self.reloj, 3)
+        json.dump(d, open(p, "w", encoding="utf-8"))
+        assert self.reloj >= self.e["dur"] - 0.06, f"{self.clave}: dura {self.reloj:.2f} s y debía durar {self.e['dur']} s"
 
     def construir(self):
         raise NotImplementedError

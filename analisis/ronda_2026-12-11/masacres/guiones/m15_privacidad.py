@@ -34,7 +34,7 @@ REG = {  # tabla: (columnas de conteo, ¿totales por fila conocidos?, ¿totales 
     "m10_cercania_descriptivo.csv": (["regionales_celdas_su_region", "regionales_celdas_fuera"], False, False),
 }
 TOL = {"anio", "redes", "R_boot", "convergencia", "rhat", "periodo", "medios", "departamentos_sin_variacion_quitados"}   # el último cuenta departamentos, no hechos ni personas
-for f in sorted((AQUI / "tablas").glob("*.csv")):
+for f in sorted((AQUI / "tablas").glob("*.csv")) + sorted((AQUI / "parte3/tablas").glob("*.csv")) + sorted((AQUI / "parte3/anio2026/tablas").glob("*.csv")):
     T = pd.read_csv(f, dtype=str, keep_default_na=False)
     cols, ft, ct = REG.get(f.name, (None, False, False))
     if cols is None:      # sin registro: toda columna con enteros se trata como conteo, salvo las tolerantes
