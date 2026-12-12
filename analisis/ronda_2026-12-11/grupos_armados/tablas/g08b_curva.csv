@@ -1,0 +1,12 @@
+especificacion,escala,estimacion,ic_inf,ic_sup,p
+sin controles,razón de odds,1.91,1.09,3.33,0.0231
+año y rol,razón de odds,1.91,1.09,3.34,0.0234
+"año, rol y PDET",razón de odds,1.71,0.96,3.04,0.0694
+"año, rol y capital",razón de odds,2.03,1.14,3.58,0.0154
+"año, rol y región",razón de odds,2.31,1.2,4.47,0.0125
+"año, rol, PDET, capital y región (principal)",razón de odds,2.68,1.22,5.87,0.0139
+principal más hecho de varias víctimas y figura pública,razón de odds,2.59,1.18,5.68,0.0181
+"principal, efecto marginal promedio",puntos porcentuales,12.1,,,
+"lineal, principal sin efectos fijos de departamento",puntos porcentuales,10.8,2.5,19.1,0.0107
+"lineal, principal con efectos fijos de departamento",puntos porcentuales,5.6,-2.4,13.7,0.1685
+logística condicional por departamento,razón de odds,1.97,0.81,4.8,0.1337

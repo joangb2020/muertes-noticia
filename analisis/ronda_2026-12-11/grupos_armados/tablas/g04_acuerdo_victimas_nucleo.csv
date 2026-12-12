@@ -1,0 +1,13 @@
+familia,par,victimas,si_primera,si_segunda,ambas,ninguna,acuerdo,kappa,p_segunda_si_primera,p_segunda_si_no_primera
+Clan del Golfo,Indepaz frente a UCDP,354,156,64,59,193,0.712,0.377,0.378,0.025
+Clan del Golfo,Indepaz frente a prensa,354,156,94,72,176,0.701,0.366,0.462,0.111
+Clan del Golfo,UCDP frente a prensa,354,64,94,36,232,0.757,0.307,0.562,0.2
+Disidencias,Indepaz frente a UCDP,354,206,142,125,131,0.723,0.464,0.607,0.115
+Disidencias,Indepaz frente a prensa,354,206,123,102,127,0.647,0.327,0.495,0.142
+Disidencias,UCDP frente a prensa,354,142,123,74,163,0.669,0.297,0.521,0.231
+ELN,Indepaz frente a UCDP,354,156,86,71,183,0.718,0.398,0.455,0.076
+ELN,Indepaz frente a prensa,354,156,132,86,152,0.672,0.324,0.551,0.232
+ELN,UCDP frente a prensa,354,86,132,58,194,0.712,0.337,0.674,0.276
+Otros narcoparamilitares,Indepaz frente a UCDP,354,12,14,0,328,0.927,-0.038,0.0,0.041
+Otros narcoparamilitares,Indepaz frente a prensa,354,12,13,0,329,0.929,-0.037,0.0,0.038
+Otros narcoparamilitares,UCDP frente a prensa,354,14,13,8,335,0.969,0.576,0.571,0.015

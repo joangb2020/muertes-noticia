@@ -32,7 +32,7 @@ En las pruebas contra redes barajadas, el valor $p$ de dos colas es
 \begin{equation}\label{s:eq:pmc}
 p=\min\Big\{1,\ 2\min\Big[\frac{1+c_{\ge}}{B+1},\ \frac{1+c_{\le}}{B+1}\Big]\Big\},
 \end{equation}
-con $c_{\ge}$ y $c_{\le}$ las redes con estadístico mayor o igual (o menor o igual) que el observado. El $+1$ cuenta la red observada como una más \citep{phipson2010}; el mínimo posible es $2/(B+1)$ en dos colas (0,004 con $B=500$; 0,002 con $B=1\,000$) y $1/(B+1)$ en una cola (0,0002 con $B=5\,000$). Si $p=2q$, con $q$ la cola activa, y las redes fueran independientes, el error de Monte Carlo de $p$ es aproximadamente $2\sqrt{q(1-q)/B}$: con $p=0{,}04$ y $B=1\,000$, unos 0,009. Las redes guardadas salen de una cadena y tienen autocorrelación (de retardo uno, 0,10 en el NODF), que aumenta ese error. Por eso un valor $p$ cercano a un umbral se lee con su error, y un contraste cuya cola no se puede resolver con el $B$ usado se lee por su distancia al nulo.
+con $c_{\ge}$ y $c_{\le}$ las redes con estadístico mayor o igual (o menor o igual) que el observado. El $+1$ cuenta la red observada como una más \citep{phipson2010}; el mínimo posible es $2/(B+1)$ en dos colas (0,004 con $B=500$; 0,002 con $B=1\,000$) y $1/(B+1)$ en una cola (0,0002 con $B=5\,000$). Si $p=2q$, con $q$ la cola activa, y las redes fueran independientes, el error de Monte Carlo de $p$ es aproximadamente $2\sqrt{q(1-q)/B}$: con $p=0{,}04$ y $B=1\,000$, unos 0,009. Las redes guardadas salen de una cadena y tienen autocorrelación (de retardo uno, de 0,02 a 0,34 según el estadístico), que aumenta ese error. Por eso un valor $p$ cercano a un umbral se lee con su error, y un contraste cuya cola no se puede resolver con el $B$ usado se lee por su distancia al nulo.
 
 En la bondad de ajuste de los modelos el valor $p$ tiene la misma forma con $B=500$ redes simuladas del modelo, y su mínimo es 0,004. La simulación usa los parámetros estimados sin reajustar el modelo en cada red, de modo que el valor $p$ es aproximado en las dos direcciones.
 
@@ -46,7 +46,7 @@ Cuando la pregunta es si una etiqueta se asocia con algo, la etiqueta se baraja 
 
 \subsection{Intervalos de modelos}
 
-En las regresiones logísticas de la brecha PDET, los intervalos son de Wald con errores estándar robustos agrupados por municipio, o de Wald del modelo mixto con efecto aleatorio de municipio. En el modelo logístico condicional de la cercanía regional, el intervalo del modelo se contrasta con 200 réplicas que remuestrean víctimas. En la predicción fuera de muestra, el área bajo la curva lleva un intervalo por 200 remuestreos de hechos de las predicciones ya obtenidas, sin reajustar el modelo en cada réplica. En el modelo bayesiano (\verS{s:bayes}) los intervalos son de credibilidad. En captura y recaptura, cada estimador lleva su propio intervalo (\verS{s:captura}).
+En las regresiones logísticas de la brecha PDET, los intervalos son de Wald con errores estándar robustos agrupados por municipio, o de Wald del modelo mixto con efecto aleatorio de municipio. En el modelo logístico condicional de la cercanía regional, el intervalo es de percentiles con 1\,000 réplicas que remuestrean hechos completos: de 5,0 a 17,6; remuestreando víctimas (200 réplicas) va de \exCerVicInf{} a \exCerVicSup, y el de Wald, de 5,0 a \exCerWaldSup. En la predicción fuera de muestra, las diferencias pareadas del área bajo la curva llevan un intervalo por 1\,000 remuestreos de hechos de las predicciones ya obtenidas, sin reajustar el modelo en cada réplica. En el modelo bayesiano (\verS{s:bayes}) los intervalos son de credibilidad. En captura y recaptura, cada estimador lleva su propio intervalo (\verS{s:captura}).
 
 \begin{table}[t]
 \centering
@@ -65,10 +65,12 @@ Fuerzas de Bradley y Terry & Remuestreo & Hechos con dos medios o más con hora,
 Diferencias de coseno entre notas & Remuestreo; permutación & Hechos dentro de año y rol, 999 \\
 Vecinos del mapa de las notas & Permutación de etiquetas & Notas, 999; rol entre grupos de hechos, 999 \\
 Palabras distintivas & Mayor entre el error del método y el remuestreo & Hechos, 200; Bonferroni sobre el vocabulario \\
-Contrastes de red & Nulo de márgenes fijos & 1\,000 redes (500 en homofilias; 300 en modularidad; 5\,000 en cercanía) \\
-Cercanía, modelo condicional & Verosimilitud condicional; remuestreo & Víctimas, 200 \\
+Contrastes de red & Nulo de márgenes fijos; Holm de referencia; Westfall y Young por bloques & Cadena de lazos, 20\,000 redes en cuatro cadenas de 5\,000 desde inicios alejados, las mismas para todos los contrastes; máscara simétrica (bola curva, 20\,000, como comprobación) \\
+Cercanía, modelo condicional & Verosimilitud condicional; remuestreo & Hechos, 1\,000 (víctimas, 200, como sensibilidad) \\
 Bondad de ajuste de modelos & Monte Carlo sin reajuste & 500 redes simuladas por modelo \\
-Área bajo la curva fuera de muestra & Remuestreo de las predicciones & Hechos, 200 \\
+Área bajo la curva fuera de muestra & Remuestreo de las predicciones & Hechos, 1\,000 (diferencias pareadas) \\
+Acuerdo entre lectores (kappa) & Remuestreo & Hechos, 2\,000 \\
+Revisión de ceros & Diseño estratificado; Korn y Graubard; tamaño efectivo de Kish & 264 celdas en 33 estratos, pesos por estrato \\
 Estabilidad de bloques & Remuestreo y reajuste & Hechos, 200 \\
 Captura y recaptura & Propio de cada estimador & \\
 Misma fotografía & Permutación & Imágenes dentro de cada medio, 1\,000 \\

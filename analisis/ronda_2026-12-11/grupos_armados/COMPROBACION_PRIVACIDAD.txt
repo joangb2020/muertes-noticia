@@ -1,0 +1,28 @@
+Comprobacion automatica de privacidad (g13) sobre lo que no lleva LOCAL en la ruta.
+Archivos revisados: 25
+  cifras_grupos.csv
+  prompts\atrib_v1_esquema.json
+  tablas\g04_acuerdo_departamental.csv
+  tablas\g04_acuerdo_municipal_indepaz_ucdp.csv
+  tablas\g04_acuerdo_victimas_nucleo.csv
+  tablas\g04_departamentos_tres_medidas.csv
+  tablas\g04_resumen.json
+  tablas\g05_unidades_resumen.csv
+  tablas\g07_acuerdo.json
+  tablas\g07_codigo_final_por_grupo.csv
+  tablas\g07_codigo_final_por_medio.csv
+  tablas\g07_final.json
+  tablas\g08b_curva.csv
+  tablas\g08b_periodos.csv
+  tablas\g08b_resumen.json
+  tablas\g08_descriptivo.csv
+  tablas\g08_modelos.csv
+  tablas\g08_resumen.json
+  tablas\g09c_encuadre.csv
+  tablas\g09c_medio_familia.csv
+  tablas\g09c_resumen.json
+  tablas\g09_resumen.json
+  tablas\g10_masacres.json
+  tablas\g10_masacres_presencia.csv
+  cifras_grupos.csv (macros)
+Hallazgos: 0

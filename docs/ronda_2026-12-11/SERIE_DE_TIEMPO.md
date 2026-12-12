@@ -47,8 +47,17 @@ nota.
   tres años que no bastan para separarla del pico inicial.
 - En cada semestre el anidamiento es el que dictan los grados, la red es disasortativa y la cercanía regional aparece en
   las dieciséis ventanas.
-- Primera nota: mediana al día siguiente del hecho en todos los años; 79,3 % de las víctimas del panel ancho con nota la
-  tienen dentro del día 21.
+- Primera nota recuperada: mediana al día siguiente del hecho en todos los años. Entre las 474 víctimas del panel ancho
+  (ocho medios, octubre de 2023 a septiembre de 2026) con nota fechada en esos medios, la primera nota recuperada salió el
+  mismo día del hecho en el 35 %, al día siguiente o antes en el 74 % y en los tres primeros días en el 96 %. Es la
+  primera nota que recuperó el instrumento, que deja de leer una celda al hallar una nota: el día real de la primera
+  publicación en esos medios es ese o anterior (si las candidatas sin leer fueran notas, el mismo día subiría a lo sumo dos
+  puntos sobre el total, de 27,8 % a 29,8 % de las 598 víctimas). Las 474 son el 79,3 % de las 598 víctimas del panel:
+  ese porcentaje es la proporción con nota, no un resultado de tiempo. Como una nota solo cuenta si sale entre tres días
+  antes y veintiún días después de la fecha de la lista, la ventana no se puede justificar con estos datos y la curva no
+  tiene censura: es una distribución acumulada truncada en el día 21 por definición. Guiones `g06_primera_nota.R` y, para
+  esta reconciliación, `analisis/ronda_2026-12-11/verificaciones/texto_tiempo/guiones/v4_04_primera_nota.R`
+  (`tablas/primera_nota_v4.csv`).
 
 ## Límites
 

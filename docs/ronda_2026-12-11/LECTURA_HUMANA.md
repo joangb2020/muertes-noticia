@@ -1,7 +1,8 @@
 # Diseño de la validación por lectura humana (preparado el 11 de diciembre de 2026, sin aplicar)
 
 Este documento responde: ¿cómo se va a medir el error de la lectura automática con una lectura humana, qué estima cada
-parte y cómo se calcula? **Ninguna lectura humana se ha hecho todavía**: lo que hay es el diseño, la aplicación de lectura
+parte y cómo se calcula? **No se ha hecho ninguna muestra sistemática de lectura humana** (solo cinco positivos revisados
+a mano como ilustración, ver [../LIMITES_Y_VALIDEZ.md](../LIMITES_Y_VALIDEZ.md)): lo que hay es el diseño, la aplicación de lectura
 y el guion de cálculo, probado solo con respuestas sintéticas. Guiones y plantilla sin datos:
 `analisis/ronda_2026-12-11/lectura_humana/`. La aplicación con los textos y la clave de los casos llevan nombres y texto de
 prensa y no están en el repositorio.

@@ -89,7 +89,8 @@ comparación con las cifras de referencia en `resultados/COMPROBACION.md`.
   de cada medio en cada año y las celdas sin observar (intercambios de tipo curveball entre filas de medios, solo en
   columnas observadas en las dos filas y del mismo año; 2 000 redes). El muestreador no es una cadena con
   calentamiento: cada red nula parte de la matriz observada y recibe 400 pasos por año, y las redes son reinicios
-  independientes. Lo mismo con el hecho como nodo. Modularidad: la partición sale de Louvain (`igraph`) sobre la red
+  independientes. Lo mismo con el hecho como nodo. Esta etapa es exploratoria: el nulo de referencia del artículo es
+  la cadena de lazos del reanálisis, con la bola curva como comprobación (`docs/ronda_2026-12-11/NULO_DE_LA_RED.md`). Modularidad: la partición sale de Louvain (`igraph`) sobre la red
   bipartita tratada como red de un modo, que optimiza la modularidad de Newman; sobre esa partición se evalúa la
   modularidad bipartita de Barber (observado con 20 semillas, se informa la semilla 1; nulo de 300 redes con una
   semilla). Modelos sencillos (una probabilidad, una por medio) y captura y recaptura.

@@ -45,6 +45,12 @@
 \newcommand{\pr}{\Pr}
 \newcolumntype{L}{>{\raggedright\arraybackslash}X}
 
-% Cifras (una macro por cifra; ver CIFRAS_POR_CONFIRMAR.md)
+% Cifras (una macro por cifra, con su fuente al lado)
 \input{cifras_canonicas}
 \input{cifras_manuscrito}
+\input{cifras_grupos}
+\input{cifras_externos}
+\input{cifras_v2}
+\input{cifras_masacres}
+% Filas de tabla generadas por guion: \input primitivo, expandible, para que \bottomrule pueda seguir al archivo.
+\makeatletter\newcommand{\filasTabla}[1]{\@@input #1 }\makeatother

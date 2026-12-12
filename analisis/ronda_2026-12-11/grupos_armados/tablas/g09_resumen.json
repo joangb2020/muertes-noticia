@@ -1,0 +1,82 @@
+{
+ "indepaz": {
+  "victimas_con_familia": 375,
+  "victimas_por_familia": {
+   "Clan del Golfo": 182,
+   "Disidencias": 250,
+   "ELN": 190,
+   "Otros narcoparamilitares": 15
+  },
+  "proyeccion_familias": {
+   "Clan del Golfo y Disidencias": 76,
+   "Clan del Golfo y ELN": 89,
+   "Clan del Golfo y Otros narcoparamilitares": 0,
+   "Disidencias y ELN": 141,
+   "Disidencias y Otros narcoparamilitares": 11,
+   "ELN y Otros narcoparamilitares": "<5"
+  },
+  "nota": "nulo nacional de g09 (2 000 redes, cuatro familias); el resultado principal es g09c"
+ },
+ "nombra": {
+  "victimas_con_familia": 213,
+  "victimas_por_familia": {
+   "Clan del Golfo": 94,
+   "Disidencias": 123,
+   "ELN": 132,
+   "Otros narcoparamilitares": 13
+  },
+  "proyeccion_familias": {
+   "Clan del Golfo y Disidencias": 28,
+   "Clan del Golfo y ELN": 61,
+   "Clan del Golfo y Otros narcoparamilitares": 13,
+   "Disidencias y ELN": 70,
+   "Disidencias y Otros narcoparamilitares": "<5",
+   "ELN y Otros narcoparamilitares": "<5"
+  },
+  "nota": "nulo nacional de g09 (2 000 redes, cuatro familias); el resultado principal es g09c"
+ },
+ "atribuye": {
+  "victimas_con_familia": 91,
+  "victimas_por_familia": {
+   "Clan del Golfo": 26,
+   "Disidencias": 43,
+   "ELN": 36,
+   "Otros narcoparamilitares": "<5"
+  },
+  "proyeccion_familias": {
+   "Clan del Golfo y Disidencias": 0,
+   "Clan del Golfo y ELN": "<5",
+   "Clan del Golfo y Otros narcoparamilitares": "<5",
+   "Disidencias y ELN": 12,
+   "Disidencias y Otros narcoparamilitares": 0,
+   "ELN y Otros narcoparamilitares": 0
+  },
+  "nota": "nulo nacional de g09 (2 000 redes, cuatro familias); el resultado principal es g09c"
+ },
+ "departamento_por_familia_prensa_frente_a_indepaz": {
+  "nombra": {
+   "aristas_prensa": 69,
+   "aristas_indepaz": 68,
+   "comunes": 53,
+   "jaccard": 0.631,
+   "jaccard_nulo_media": 0.576,
+   "jaccard_nulo_ic95": [
+    0.522,
+    0.631
+   ],
+   "p": 0.053
+  },
+  "atribuye": {
+   "aristas_prensa": 34,
+   "aristas_indepaz": 68,
+   "comunes": 26,
+   "jaccard": 0.342,
+   "jaccard_nulo_media": 0.328,
+   "jaccard_nulo_ic95": [
+    0.291,
+    0.378
+   ],
+   "p": 0.3973
+  }
+ }
+}

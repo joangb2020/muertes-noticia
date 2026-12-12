@@ -157,7 +157,12 @@ Codifica la relación entre esta nota y la víctima a codificar: <nombre>.
 | `pendiente_wayback` | par del archivo de Internet sin código | vacío | 2 229 |
 | vacío | no leído | vacío | 1 728 |
 
-Códigos finales en el núcleo: 1 373 en 1, 31 en M, 15 646 en 0, 114 en X y 4 313 sin código. De los 1 373 unos, 1 277
+Los 3 938 pares sin leer son 2 210 del archivo de Internet no bajados (dentro de `pendiente_wayback`, con 19 leídos sin
+código) y los 1 728 de `fuente_codigo` vacío: 1 372 en celdas que ya tienen nota, 260 en celdas sin observar y 96 en
+ceros por corte; los 7 pares con texto descargado sin leer están dentro de estos 1 728, no aparte. De los 17 539 leídos,
+4 286 tienen B y 13 253 no (12 704 `cuerpo` y 549 `wayback` con el código de A).
+
+Códigos finales en el núcleo: 1 373 en 1, 31 en M, 15 646 en 0, 114 en X y 4 313 sin código (375 leídos y 3 938 sin leer). De los 1 373 unos, 1 277
 son `doble`, 56 `adjudicado` y 40 `wayback`: **ningún 1 lo decidió un solo lector**.
 
 ## 7. Adjudicación de los desacuerdos
@@ -259,7 +264,7 @@ print(kappa(D.codigo_A == "1", D.codigo_B == "1"))          # 4 286; 0,9330; 0,8
 
 `CV/c05_conjunto_eval.py` y `CV/c05b_evaluar.py`. Conjunto de 685 pares (554 notas) con referencias **automáticas**: el
 código final de la versión 9 de la base y las etiquetas de un revisor que es otro modelo de lenguaje. Partición por nota
-(30 % a desarrollo, semilla 20261127): 211 pares de desarrollo y 474 de evaluación (el documento de insumos dice 476).
+(30 % a desarrollo, semilla 20261127): 211 pares de desarrollo y 474 de evaluación (una versión anterior del documento de insumos y del suplemento decía 476).
 Resultados en evaluación:
 
 | Codificador | Referencia | n | Kappa binario | Sensibilidad | Especificidad |

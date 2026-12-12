@@ -1,0 +1,56 @@
+{
+ "desacuerdos": 155,
+ "adjudicador_eligio_modelo_local": 89,
+ "adjudicador_eligio_reglas": 64,
+ "adjudicador_eligio_un_tercer_codigo": "<5",
+ "final_atribuye": 171,
+ "final_no_atribuye": 429,
+ "victimas_con_mencion": 213,
+ "victimas_con_atribucion": 93,
+ "notas_con_atribucion": 164,
+ "quien_atribuye_solo_modelo_local_pct": {
+  "la nota": 47,
+  "autoridades": 38,
+  "comunidad u organizaciones": 14
+ },
+ "quien_atribuye_nota": "lo codifico solo el modelo local; porcentajes sobre los pares en que el modelo local y el codigo final dicen atribuye; categorias con menos de cinco pares omitidas",
+ "diferencias_por_grupo_ic95_puntos": {
+  "reglas: EMC menos ELN": [
+   -10.1,
+   18.0
+  ],
+  "reglas: EMC menos Clan del Golfo": [
+   -18.1,
+   15.4
+  ],
+  "reglas: Clan del Golfo menos ELN": [
+   -10.7,
+   20.1
+  ],
+  "modelo_local: EMC menos ELN": [
+   14.7,
+   50.3
+  ],
+  "modelo_local: EMC menos Clan del Golfo": [
+   -3.7,
+   33.2
+  ],
+  "modelo_local: Clan del Golfo menos ELN": [
+   1.2,
+   33.2
+  ],
+  "final: EMC menos ELN": [
+   2.0,
+   43.7
+  ],
+  "final: EMC menos Clan del Golfo": [
+   -8.1,
+   35.3
+  ],
+  "final: Clan del Golfo menos ELN": [
+   -9.0,
+   26.2
+  ]
+ },
+ "nota": "kappa de cada lector frente al codigo final omitido: esta inflado por construccion"
+}

@@ -1,0 +1,41 @@
+base_celdas_masacres.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+base_masacres.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m01_por_anio.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m01_por_region.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m05b_titulares.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m07_flujo.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m07_kappa.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m07_kappa_extra.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m08_estados.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m08_sin_nota.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m09_familia_n24_actual.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m09_familia_n24_simetrica.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m09_familia_n4_actual.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m09_familia_n4_simetrica.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m09b_resolucion.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m10_cercania_descriptivo.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m10_cercania_modelos.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m10_cercania_perfil.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m10_cercania_unidad.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m11_atributos.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m11_contraste.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m11_contraste_por_anio.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m11_dos_listas.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m11_por_medio.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m11_por_tipo_de_medio.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m11_sensibilidad.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m11_spearman.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m11_tipo_masacre.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m12_fuera_de_lista.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m14_cifras.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m16_calibracion.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+m16_escenarios.csv: casillas de 1 a 4 en columnas de conteo = 0; filas o columnas con una sola «<5» y total conocido = 0
+archivos de texto revisados fuera de LOCAL: 68
+ids públicos 2022: Spearman entre número del id y fecha = 0.009 (orden de fecha = 1)
+ids públicos 2023: Spearman entre número del id y fecha = -0.054 (orden de fecha = 1)
+ids públicos 2024: Spearman entre número del id y fecha = 0.056 (orden de fecha = 1)
+ids públicos 2025: Spearman entre número del id y fecha = 0.155 (orden de fecha = 1)
+base_masacres.csv: combinaciones año, región y tamaño = 32; con menos de cinco masacres = 0
+base_masacres.csv: columnas = id_publico, anio, region, tamano, grado_sim, obs_sim, sin_nota_sim
+base_celdas_masacres.csv: columnas = id_publico, medio, estado_sim, y_sim, estado_act, y_act
+problemas en total: 0 (detalle en datos_LOCAL/m15_privacidad_detalle_LOCAL.csv)

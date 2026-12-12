@@ -1,0 +1,42 @@
+{
+ "unidades": 600,
+ "con_codigo_B": 600,
+ "acuerdo_bruto": 0.742,
+ "kappa_tres_codigos": 0.411,
+ "kappa_tres_codigos_ic95": [
+  0.305,
+  0.509
+ ],
+ "kappa_atribuye": 0.414,
+ "kappa_atribuye_ic95": [
+  0.308,
+  0.509
+ ],
+ "tabla_A_por_B": {
+  "atribuye": {
+   "atribuye": 115,
+   "contexto": 56,
+   "descarta": 0
+  },
+  "contexto": {
+   "atribuye": 98,
+   "contexto": 330,
+   "descarta": 0
+  },
+  "descarta": {
+   "atribuye": 0,
+   "contexto": "<5",
+   "descarta": 0
+  }
+ },
+ "B_por_codigo": {
+  "contexto": 387,
+  "atribuye": 213
+ },
+ "A_por_codigo": {
+  "contexto": 428,
+  "atribuye": 171,
+  "descarta": "<5"
+ },
+ "nota": "descarta casi no aparece (A lo usa en menos de cinco pares, B nunca): el kappa de tres codigos es en la practica el binario"
+}

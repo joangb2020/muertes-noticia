@@ -5,13 +5,17 @@ sociales y firmantes de paz registrados por Indepaz. Cada víctima se une a cada
 sobre su muerte; la red bipartita víctima por medio, con las celdas que el archivo del medio no cubre marcadas como
 sin observar, es el objeto del análisis. El núcleo son 2024 y 2025 con once medios nacionales: 418 víctimas, 398
 hechos, 4 598 celdas; 64 víctimas (15,3 %) sin nota localizada, 28 (6,7 % de las 418) si solo se cuentan
-las que, además, tienen sus once celdas observadas (cota inferior; hay 217 víctimas con las once observadas). Con un
-marco ampliado (los ocho regionales de la base, dos catálogos externos de prensa y mapas de medios locales) quedan 38
-(9,1 %), con otro estimando. En la red, frente a un nulo que conserva los grados de víctimas y medios y las celdas sin
-observar (20 000 redes, familia de 25 contrastes corregida), por encima de los grados solo quedan el hecho y la región:
-las víctimas de un mismo hecho y de una misma región comparten medios más de lo esperado, y los dos diarios regionales
-del marco cubren su región: 44 de sus 156 aristas (28,2 %) van a víctimas de su región frente a 13,4 % en el nulo
-(máscara simétrica de El Heraldo). Anidamiento, asortatividad y modularidad son los que dictan los grados.
+las que, además, tienen sus once celdas observadas (cota inferior; hay 217 víctimas con las once observadas). La cifra
+cambia con los medios y con la estrategia de búsqueda, que no son lo mismo: sumar los ocho medios de la capa regional de
+la base, leídos con su propio protocolo, la baja a 53 (13 víctimas menos si las dos capas se buscan con el mismo
+protocolo), y las búsquedas en catálogos externos de prensa y en medios locales, a 38 (9,1 %), un escenario acumulado
+de fuentes y búsqueda sin cota inferior propia y con otro estimando. En la red, frente a un nulo que conserva los grados
+de víctimas y medios y las celdas sin observar (cadena de lazos, 20 000 redes, familia de 25 contrastes con Holm como
+corrección de referencia), los grados reproducen el anidamiento, la modularidad y la asortatividad, pero no la
+co-cobertura de las víctimas de un mismo hecho ni la de los dos diarios regionales del marco con su región: 44 de sus
+156 aristas (28,2 %) van a víctimas de su región frente a 13,4 % en el nulo (máscara simétrica de El Heraldo). Esas dos,
+con la homofilia por región, pasan la corrección por comparaciones múltiples; la homofilia por región sin los dos
+diarios regionales y la co-cobertura entre pares de medios quedan al borde.
 
 El repositorio tiene tres partes separadas:
 
@@ -20,8 +24,9 @@ El repositorio tiene tres partes separadas:
 - `datos/`: la base ampliada completa (`datos/base/`, con `MANIFIESTO.json` de huellas SHA-256) y las covariables
   de municipio (`datos/territorio/`).
 - `analisis/`: el código de los cálculos, que lee solo `datos/` y escribe en `resultados/`; en
-  `analisis/ronda_2026-12-11/`, los guiones, tablas de agregados y figuras de los estudios complementarios del 11 de
-  diciembre de 2026 (con un `LEEME.md` por estudio; la mayoría requiere la base de trabajo y no se repite desde aquí).
+  `analisis/ronda_2026-12-11/`, los guiones, tablas de agregados y figuras de los estudios complementarios y de las
+  verificaciones de diciembre de 2026 (con un `LEEME.md` por estudio; la mayoría requiere la base de trabajo y no se
+  repite desde aquí).
 - `articulo/` y `video/`: el texto del estudio y el video, con sus fuentes.
 
 `METODO.md` describe el procedimiento y el instrumento de lectura; `DATOS.md`, qué datos van y cuáles no;
@@ -42,7 +47,7 @@ Para responder cualquier «¿y esto cómo se hizo?» sin haber visto el proceso,
 | [`docs/DECISIONES.md`](docs/DECISIONES.md) | Cada decisión de diseño con sus alternativas y su sensibilidad |
 | [`docs/LIMITES_Y_VALIDEZ.md`](docs/LIMITES_Y_VALIDEZ.md) | Lo que la base no puede decir y la validación que hubo |
 | [`docs/GLOSARIO.md`](docs/GLOSARIO.md) | Los términos del estudio |
-| [`docs/ronda_2026-12-11/`](docs/ronda_2026-12-11/) | Estudios complementarios del 11 de diciembre de 2026: masacres, grupos armados, revisión de los ceros, serie de tiempo, reanálisis de la red, marco ampliado, diseño de la lectura humana y bibliografía |
+| [`docs/ronda_2026-12-11/`](docs/ronda_2026-12-11/) | Estudios complementarios de diciembre de 2026: masacres, grupos armados, revisión de los ceros, serie de tiempo, reanálisis de la red, marco ampliado, diseño de la lectura humana y bibliografía; y las verificaciones posteriores a dos revisiones externas: el nulo de la red ([`NULO_DE_LA_RED.md`](docs/ronda_2026-12-11/NULO_DE_LA_RED.md)) y el contraste de medios y búsqueda con la estabilidad de las conclusiones ([`CONTRASTE_DE_MARCO.md`](docs/ronda_2026-12-11/CONTRASTE_DE_MARCO.md)) |
 
 ## Cómo correrlo
 
@@ -50,7 +55,9 @@ Requisitos: Python 3.14 y R 4.6 con los paquetes de `entorno/` (`requirements.tx
 cálculos no usa red.
 
 ```
-python comprobar.py                      # huellas de datos/base y cifras ancla; falla si algo no coincide
+python comprobar.py                      # huellas de datos/base y de las tablas complementarias, y cifras ancla
+                                         # (núcleo, masacres y grupos armados); falla si algo no coincide
+python comprobar.py --actualizar-tablas  # reescribe analisis/ronda_2026-12-11/MANIFIESTO_TABLAS.json
 python correr_calculos.py                # todas las etapas de cálculo, en orden
 python correr_calculos.py ancla red      # solo esas etapas
 python correr_calculos.py --listar       # etapas y guiones
@@ -92,6 +99,7 @@ de referencia.
 | Sensibilidad | `analisis/sensibilidad/` | se repite desde este repositorio |
 | Bloques estocásticos: estabilidad, bloques condicionados a los grados, razón de Pearson | `analisis/bloques/` | se repite desde este repositorio (las réplicas condicionadas a los grados, de unos 90 s cada una, se corren a mano) |
 | Texto de las notas | `analisis/texto/` | requiere el corpus local, que no se distribuye |
+| Masacres, grupos armados y verificaciones | `analisis/ronda_2026-12-11/masacres/`, `grupos_armados/`, `verificaciones/` | requieren la base de trabajo y la caché local; `comprobar.py` verifica las huellas de sus tablas agregadas (`MANIFIESTO_TABLAS.json`) y sus cifras ancla |
 
 La red por año y los efectos por medio no están en este repositorio.
 
@@ -99,7 +107,7 @@ La red por año y los efectos por medio no están en este repositorio.
 
 ```
 README.md, METODO.md, DATOS.md, LICENSE
-comprobar.py            huellas de datos/base y cifras ancla
+comprobar.py            huellas de datos/base y de las tablas complementarias, y cifras ancla
 correr_calculos.py      mando único de la etapa de cálculos
 auditar.py              revisión de contenido (nombres, direcciones de notas, correos, claves, palabras)
 entorno/                versiones de Python, R y paquetes

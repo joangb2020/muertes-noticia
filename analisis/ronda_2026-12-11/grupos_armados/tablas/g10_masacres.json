@@ -1,0 +1,29 @@
+{
+ "masacres": 337,
+ "victimas_lista_2022_2025": 876,
+ "municipios_con_masacre": 187,
+ "municipios_con_victima": 321,
+ "disputa": {
+  "pct_masacres": 40.9,
+  "pct_victimas": 49.3,
+  "diferencia_puntos": -8.4,
+  "ic95_remuestreo_municipios": [
+   -17.0,
+   0.5
+  ],
+  "pct_municipios_con_masacre": 34.2,
+  "pct_municipios_con_victima": 32.1
+ },
+ "pdet": {
+  "pct_masacres": 32.9,
+  "pct_victimas": 55.1,
+  "diferencia_puntos": -22.2,
+  "ic95_remuestreo_municipios": [
+   -29.1,
+   -14.7
+  ],
+  "pct_municipios_con_masacre": 33.7,
+  "pct_municipios_con_victima": 38.3
+ },
+ "parte2_notas_de_masacres": "no hecha: F14 no ha dejado RESULTADOS.md ni su tabla final de notas con texto al correr este guion"
+}

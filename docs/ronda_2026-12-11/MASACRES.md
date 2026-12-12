@@ -1,97 +1,172 @@
-# Estudio complementario: las masacres como segunda red (piloto, 11 de diciembre de 2026)
+# Estudio complementario: las masacres como segunda red (12 de diciembre de 2026)
 
-Este documento responde: ¿qué pasa si en lugar de víctimas con nombre se toman las masacres de Indepaz y se arma con el
-mismo procedimiento una red masacre por medio? Qué se preguntó, cómo se hizo, qué salió, sus límites y qué guiones lo
-producen. Solo agregados. Los guiones y sus salidas viven fuera de este repositorio, en la carpeta de trabajo del
-proyecto `ronda_2026-12-11_tarde/F4_masacres/` (los archivos con datos por hecho llevan `LOCAL` y no salen de ella).
+Este documento responde: si en lugar de víctimas con nombre se toman las masacres de Indepaz y se arma con el mismo
+instrumento una red masacre por medio, ¿cuántas quedan sin nota localizada, qué estructura tiene la red y se cubre una
+masacre más o menos que el asesinato de un líder o un firmante? Qué se preguntó, cómo se hizo, qué salió, sus límites y
+qué guion produce cada cifra. Es la versión que usa el capítulo de masacres del suplemento del artículo; reemplaza a una
+lectura de prueba anterior con un solo lector, cuyas cifras (154 masacres con 1 499 celdas observadas, densidad 0,351,
+17 sin nota, razón de odds 2,19, Spearman 0,96) ya no valen.
+
+Solo agregados. Guiones, tablas y figuras: `analisis/ronda_2026-12-11/masacres/` (`guiones/`, `tablas/`, `figuras/`,
+`DICCIONARIO.md`, `guiones/correr_analisis.sh`, que rehace el análisis sin red). Cada cifra de este documento está en
+`tablas/m14_cifras.csv`, que escribe `guiones/m14_cifras.py` (las mismas macros que usa el artículo). Todo lo que
+identifica un hecho (municipio, fecha, direcciones, texto, víctimas de la lista) queda fuera del repositorio; las tablas
+publicadas llevan identificadores al azar y conteos de 1 a 4 como «<5», con el control `tablas/m15_privacidad.txt`
+(`guiones/m15_privacidad.py`: cero problemas).
 
 ## Qué se preguntó
 
-¿Las masacres (homicidio de tres o más personas en estado de indefensión en un mismo hecho, según la definición de
-Indepaz) reciben más o menos nota localizada que los asesinatos de líderes y firmantes, en los mismos once medios, y
-la red que forman tiene la misma estructura?
+1. ¿Cuántas masacres quedan sin nota localizada (bajo el protocolo) en los mismos once medios?
+2. ¿La red masacre por medio tiene la estructura de la red de líderes y firmantes frente al nulo de márgenes fijos?
+3. A igual año, departamento y medio, ¿una masacre tiene más o menos odds de nota que un asesinato de la lista, y cuánto de
+   esa diferencia es del instrumento?
 
 ## Cómo se hizo
 
-- **Lista.** Tabla de masacres de Indepaz (una tabla HTML por año, con fecha, departamento, municipio y número de
-  víctimas, sin nombres), bajada el 11 de diciembre de 2026 en una sola petición; no forma parte del manifiesto de la
-  lista de líderes de este repositorio. 2024: 76 masacres y 267 víctimas; 2025: 78 y 256. Piloto: 154
-  masacres en 114 municipios (`f4_01_inventario.py`).
-- **Candidatas** (`f4_02_candidatas.py`). Las mismas piezas del instrumento de la base (normalización, control de
-  departamento, léxico de muerte, fecha en hora de Bogotá, márgenes de fecha, cobertura del catálogo por medio y día),
-  con anclas de masacre en el slug y el titular, y la misma ventana de tres días antes a veintiuno después:
-
-| Regla | Anclas | Pares | Direcciones |
-|---|---|---|---|
-| P1 | municipio de la masacre y marca de hecho colectivo (masacre, triple homicidio, tres o más víctimas) | 808 | 787 |
-| P2 | municipio y palabra de muerte, sin marca colectiva | 2 077 | 1 980 |
-| D | marca colectiva y departamento o subregión, sin municipio | 499 | 344 |
-| S | «masacre» sin ningún lugar | 3 021 | 437 |
-
-  93 celdas con más de cinco candidatas P2 (ciudades grandes) quedan saturadas y no se leen, como en la base.
-- **Lectura** (`f4_lector.py`, `f4_03_lectura.py`). Una masacre no tiene nombre; la regla equivalente a «ningún 1 sin
-  el nombre» exige a la vez el municipio (con departamento compatible si es homónimo), una marca de hecho colectivo, la
-  fecha de publicación en la ventana, que la nota trate del hecho (municipio y muerte en el titular o en los cuatro
-  primeros párrafos, o titular con marca colectiva y el departamento) y, si otra masacre ocurrió en el mismo municipio a 30
-  días o menos, que el número de víctimas las distinga. Recuentos de tres o más municipios son M. Un solo lector de
-  reglas: no hubo lector B ni adjudicador. El titular basta para un 1 si cumple todo con fecha fiable.
-- **Texto.** Unas 400 direcciones ya tenían texto en la caché de la base; se bajaron 243 páginas más con la librería de
-  descarga del proyecto (tarea `masacres_piloto_2026-12-11`, 250 peticiones contando siete `robots.txt`, todas con
-  respuesta 200; solo HTML; `f4_04_bajar.py`).
-- **Red** (`f4_05_red.py`). Celdas con los mismos estados de la base; nulo curveball por año que conserva grados y celdas
-  sin observar, 1 000 redes, semilla 20261211.
-- **Contraste** (`f4_06_cruce.py`, `f4_06b_recuperacion.py`). Masacres frente a los 386 hechos de la lista que no
-  coinciden con una masacre, a igual año y departamento (pesos de Cochran, Mantel y Haenszel; permutación del tipo dentro
-  de estrato, 2 000 permutaciones) y logit por celda con efectos fijos de año, departamento y medio y errores agrupados
-  por hecho.
-- **Validación de la lectura** (`f4_08_muestra_validacion.py`). Dos muestras a ciegas de 32 pares, estratificadas por el
-  código del lector, codificadas por un segundo lector automático (un modelo de lenguaje, el mismo que diseñó la regla).
-  No hubo lectura humana.
+- **Lista** (`guiones/m01_inventario.py`; `tablas/m01_por_anio.csv`, `m01_por_region.csv`). Indepaz entiende por masacre
+  el homicidio de tres o más personas en estado de indefensión en un mismo hecho; su tabla da fecha, departamento,
+  municipio y número de víctimas, sin nombres. 340 masacres de 2022 a 2025 (93, 93, 76 y 78); el núcleo comparable con la
+  red de líderes son las 154 de 2024 y 2025, con 523 víctimas. El 73,5 % tiene exactamente tres víctimas. Las filas de
+  2022 y 2023 con departamento y municipio intercambiados o con erratas se corrigen por guion.
+- **Candidatas** (`guiones/m02_candidatas.py`). Las piezas del instrumento de la base sin cambios (normalización, control
+  de departamento, léxico de muerte, fecha en hora de Bogotá con márgenes, cobertura del catálogo por medio y día), con
+  cuatro anclas sobre la dirección y el titular: municipio con marca de hecho colectivo, municipio con palabra de muerte,
+  marca colectiva con departamento o subregión, y «masacre» sin lugar. Ventana de tres días antes a veintiún días
+  después. Además, por el nombre, las notas que la base leyó como nota de una víctima de la lista muerta en esa masacre,
+  y el listado del archivo de Internet de El Heraldo de 2024. 11 036 pares candidatos (sin las celdas saturadas).
+- **Lectura** (`guiones/m03_lectura_A.py`, `m05_lector_B.py`, `m06_lotes_adjudicacion.py`, `m07_union.py`; instrucciones
+  en `prompts/`). Tres lectores automáticos, como en la base: el lector de reglas (A), que da un 1 solo con municipio,
+  marca colectiva, fecha en la ventana y la muerte en el titular o la entrada; el lector B del instrumento (el mismo modelo
+  local, con los mismos pesos y parámetros), con un libro de códigos propio que identifica el hecho por municipio, fecha
+  a tres días o menos y varias muertes; y el adjudicador del instrumento para los desacuerdos binarios, a ciegas sobre
+  qué código es de cada lector. Los cuerpos de las notas que solo tenían titular se bajaron con la librería del proyecto
+  (`guiones/m04_bajar.py`, `m04b_bajar_titulares.py`; solo HTML). Ninguna persona leyó estas notas.
+- **Red** (`guiones/m08_base.py`, `m09_red_nulo.R`, `m09b_resolucion.R`, `m10_cercania.R`). Estados de celda como en la
+  base; máscara simétrica de El Heraldo como principal (la de la base, como sensibilidad). Nulo de márgenes fijos por
+  año con intercambios entre filas de medios restringidos a celdas observadas: cuatro cadenas de 5 000 redes (20 000),
+  familia de diecisiete contrastes fijada antes de calcularla, correcciones de Holm y de Westfall y Young.
+- **Contraste con la red de líderes** (`guiones/m11_contraste.py`). Logit por celda observada con efectos fijos de año,
+  departamento y medio, errores agrupados por hecho, frente a los 386 hechos de la lista del núcleo que no coinciden con
+  una masacre. La parte del instrumento se estima con las víctimas que están en las dos listas.
+- **Escenarios del titular** (`guiones/m16_escenarios.py`; `tablas/m16_escenarios.csv`, `m16_calibracion.csv`).
 
 ## Qué salió
 
-Estados de las 1 694 celdas (154 masacres por once medios):
+**Lectura** (`tablas/m07_flujo.csv`, `m07_kappa.csv`):
 
-| Estado | 2024 | 2025 | Total |
+| | Pares |
+|---|---|
+| Candidatos | 11 036 |
+| Con cuerpo (o titular y entradilla de pago) | 6 482 |
+| Solo titular o dirección | 4 554 |
+| Leídos también por el lector B | 2 545 |
+| Desacuerdos binarios, adjudicados | 458 (el adjudicador eligió B en 301, A en 96 y otro código en 61) |
+| Desacuerdos entre 0, M y X, sin código final | 340 |
+| Con código final 1 | 1 717 (911 por acuerdo de A y B, 267 adjudicados, 120 por el nombre, 419 solo de A por titular) |
+
+- Kappa binario entre A y B: 0,64 (0,57 a 0,69, remuestreo de masacres; los 2 545 pares no son una muestra de las
+  candidatas); 0,57 sin la muestra de ceros «masacre» sin lugar; cuatro códigos, 0,50. Por año: 0,48, 0,56, 0,70 y 0,67
+  (2022 a 2025). Sin los pares en que A dio X: 0,72. Es más bajo que el de la base (0,85).
+- De los unos de titular que se pudieron leer con cuerpo, el 92,6 % siguió en 1 (550 de 594). Ninguna celda con nota del
+  núcleo queda apoyada solo en un titular; en los cuatro años quedan 132 de 1 052 (12,5 %), todas de 2022 y 2023.
+
+**La base** (`tablas/m08_estados.csv`, `m08_sin_nota.csv`; máscara simétrica):
+
+| Estado | 2024 y 2025 | 2022 a 2025 |
+|---|---|---|
+| Celdas | 1 694 | 3 740 |
+| Con nota | 571 | 975 |
+| Cero leído | 416 | 739 |
+| Cero sin candidatas | 490 | 988 |
+| Cero por corte | 37 | 189 |
+| Sin archivo | 118 | 739 |
+| Sin decidir | 62 | 110 |
+| Densidad sobre observadas | 0,377 | 0,337 |
+
+- Medios con nota por masacre en el núcleo: 3,71 (desviación 2,09); 30 (19,5 %) con seis o más.
+- **Masacres sin nota localizada (bajo el protocolo), núcleo: 14 de 154 (9,1 %)**; 6 si las celdas sin decidir fueran
+  nota; cota inferior (sin nota con las once celdas observadas y resueltas): menos de cinco. En la red de líderes, con los
+  mismos medios, 64 de 418 (15,3 %), con un instrumento que exige el nombre: las dos cifras no se comparan sin esa
+  condición.
+- Cuatro años: 41 de 340 (12,1 %); 33 con la máscara de la base y 57 con los unos de titular en cero. En 2022 y 2023
+  faltan medios y notas: esos años sirven para la dirección de los contrastes, no para niveles.
+
+**Escenarios del titular** (`tablas/m16_escenarios.csv`):
+
+| | Como está | Ponderado (92,6 % confirmado con cuerpo) | Unos de titular en cero |
 |---|---|---|---|
-| Con nota | 237 | 289 | 526 |
-| Cero leído | 44 | 66 | 110 |
-| Cero sin candidatas | 232 | 261 | 493 |
-| Cero por corte (regla S o P2 saturada sin leer) | 207 | 163 | 370 |
-| Sin archivo | 68 | 27 | 95 |
-| Sin decidir | 48 | 52 | 100 |
+| Densidad, núcleo | 0,377 | 0,377 | 0,377 |
+| Densidad, cuatro años | 0,337 | 0,335 | 0,300 |
+| Sin nota localizada, núcleo | 14 | 14,0 | 14 |
+| Sin nota localizada, cuatro años | 41 | 41,3 | 57 |
+| Razón de odds frente a los hechos de la lista, núcleo | 2,69 (2,10 a 3,45) | 2,69 | 2,69 (2,10 a 3,45) |
 
-| | Masacres | Líderes y firmantes, víctima como nodo | Líderes y firmantes, hecho como nodo |
-|---|---|---|---|
-| Nodos | 154 | 418 | 398 |
-| Celdas observadas | 1 499 de 1 694 | 4 343 de 4 598 | 4 161 de 4 378 |
-| Aristas | 526 | 1 075 | 1 000 |
-| Densidad | 0,351 | 0,248 | 0,240 |
-| Sin nota localizada | 17 (11,0 %) | 64 (15,3 %) | 64 (16,1 %) |
-| Medios con nota, media | 3,42 | 2,57 | 2,51 |
-| NODF observado frente a media nula (corrida propia de este estudio, 1 000 redes, semilla 20261211; la de `resultados/` da 57,41 y p 0,028) | 66,46 frente a 66,79 (p = 0,46) | 56,74 frente a 57,42 (p = 0,020) | 56,38 frente a 57,01 (p = 0,038) |
-| Asortatividad observada frente a nula | −0,260 frente a −0,253 (p = 0,70) | −0,274 frente a −0,293 (p = 0,12) | −0,285 frente a −0,301 (p = 0,21) |
+**Frente al nulo** (`tablas/m09_familia_n24_simetrica.csv`, `m09_familia_n4_simetrica.csv`, `m09b_resolucion.csv`):
 
-- Ninguna de las 17 masacres sin nota tiene todas sus celdas observadas y resueltas: la cifra se mueve entre 6 (si las
-  celdas sin decidir fueran 1) y 17.
-- A igual año y departamento, una masacre tiene más nota localizada: +0,089 en la proporción de medios observados con
-  nota y +0,76 medios (39 estratos con los dos tipos; p = 0,0005). En el logit por celda, odds 2,19 veces mayores (IC 95 %
-  1,72 a 2,80).
-- Los medios se ordenan casi igual en las dos redes (Spearman 0,96 entre las proporciones de hechos con nota por medio).
-- 22 víctimas de la lista murieron en una masacre del piloto (mismo municipio y fecha a un día o menos). De sus 158 pares
-  con 1 en la base, 67 (42 %) son también nota con 1 de la masacre; de sus 105 celdas con nota, en 75 (71 %) el mismo
-  medio tiene nota de la masacre.
-- Validación con el segundo lector automático, muestra limpia (semilla 20261212): acuerdo binario 27 de 32, kappa binario
-  0,67, kappa con cuatro códigos 0,42.
+- Núcleo: pasan Holm y Westfall y Young con margen la cercanía regional (29 aristas de El Heraldo y Vanguardia hacia
+  masacres de su región frente a 18,4 en el nulo; z 5,27) y la homofilia de la co-cobertura por departamento (0,1012
+  frente a 0,0977; z 3,66). La homofilia por región (z 3,22) queda al borde: pasa Holm con las 20 000 redes (p ajustado
+  0,045), pero en una de las cuatro cadenas de 5 000 y en el 50 % de las submuestras de 5 000. Sin los dos diarios
+  regionales la región no se aparta (z 0,86): es un solo hallazgo, el de los dos regionales.
+- Anidamiento (NODF 70,61 frente a 70,68), asortatividad, ciclos de cuatro, modularidad y co-cobertura entre pares de
+  medios quedan dentro del nulo.
+- Resolución: con 500 redes no pasa ninguno (el p mínimo alcanzable no basta); con 1 000, la homofilia por departamento
+  pasa en el 85 % de las submuestras y la cercanía en el 100 %; con 2 000, en el 100 % las dos.
+- Cuatro años: pasan Holm la cercanía (z 4,82), la homofilia por departamento (z 4,77) y la modularidad por debajo del
+  nulo (z −2,34); esta última no se toma como hallazgo porque 2022 y 2023 tienen otra composición de medios observados.
+
+**Cercanía regional** (`tablas/m10_cercania_descriptivo.csv`, `m10_cercania_modelos.csv`, `m10_cercania_perfil.csv`): los
+dos diarios regionales tienen nota en el 85 % de las celdas observadas de masacres de su región (34 celdas) y en el 44 %
+de las de fuera; los demás medios, 34 % y 36 %. Logit condicional por masacre con efectos fijos de medio: 30,2 (perfil
+7,6 a 205; Firth 24,1); cuatro años, 12,1 (4,6 a 35). Con pocas celdas, solo la dirección se sostiene (en la red de
+líderes la razón es 9,1).
+
+**Masacre frente a asesinato de la lista** (`tablas/m11_contraste.csv`, `m11_por_tipo_de_medio.csv`,
+`m11_contraste_por_anio.csv`, `m11_dos_listas.csv`, `m11_tipo_masacre.csv`, `m11_spearman.csv`):
+
+| Marco | Razón de odds (IC 95 %) |
+|---|---|
+| Núcleo, once medios (154 masacres, 386 hechos) | 2,69 (2,10 a 3,45); con errores agrupados también por medio, 1,81 a 4,00 |
+| Núcleo, medios comerciales | 3,50 (2,60 a 4,70) |
+| Núcleo, los dos regionales | 3,46 (2,33 a 5,14) |
+| Núcleo, alternativos | 0,76 (0,44 a 1,31) |
+| 2022 y 2023 | 2,29 (1,77 a 2,97); con los ceros por corte sin observar, 4,44 |
+| Cuatro años, panel de cinco medios | 2,24 (1,79 a 2,79) |
+| Núcleo sin la regla de nombre | 2,61 |
+
+- La interacción entre masacre y tipo de medio tiene una razón de verosimilitudes de 34,7 con dos grados de libertad
+  (p < 0,0001): los alternativos no cubren más las masacres. Por año, 2,48; 2,21; 2,84; 2,77. Spearman del orden de los
+  medios entre las dos redes: 0,95 en el núcleo.
+- **Parte del instrumento.** En las 300 celdas víctima por medio de las 40 víctimas que están en las dos listas, el mismo
+  hecho tiene nota en el 38,7 % de las celdas de la víctima y en el 48,0 % de las de su masacre: razón marginal 1,46
+  (1,21 sin la regla de nombre). Como el hecho es el mismo, esa diferencia es del instrumento.
+- Dentro de la red de masacres (cuatro años): cuatro víctimas o más, 2,80 (1,86 a 4,20); capital de departamento, 1,59
+  (1,01 a 2,48); con una víctima de la lista, 4,45 con la regla de nombre y 3,19 (1,54 a 6,63) sin ella.
+- En el 83,2 % de las celdas en que una víctima de las dos listas tiene nota, el mismo medio tiene nota de su masacre; sin
+  la regla de nombre, el instrumento de lugar reconoce 119 de las 207 notas de esas víctimas.
 
 ## Límites
 
-- Lectura toda automática y con un solo lector; el segundo lector de la validación también es automático y no es
-  independiente de quien escribió la regla.
-- Los instrumentos difieren: el de líderes busca nombres y el de masacres, lugar y marca colectiva (el titular da el 68 %
-  de los unos del piloto). La comparación de niveles (odds 2,19) mezcla cobertura e instrumento; la de órdenes entre
-  medios (Spearman 0,96) es más firme.
-- 370 celdas por corte cuentan como cero observado; una muestra de 43 direcciones de la regla S sugiere unas 29 notas
-  detrás (cálculo grueso, sin intervalo).
-- El Heraldo antes de septiembre de 2024 queda sin archivo: aquí no se usó el archivo de Internet.
-- La lista de masacres tiene su propio criterio de entrada y también se arma en parte con prensa.
+- Toda la lectura es automática; el acuerdo entre lectores (0,64) es más bajo que el de la base y es acuerdo, no validez.
+  No hay validación humana.
+- El nivel de la razón frente a la red de líderes mezcla cobertura e instrumento: las víctimas de las dos listas atribuyen
+  al instrumento una razón de cerca de 1,5. Se sostienen la dirección en los medios comerciales y regionales, la ausencia
+  de brecha en los alternativos y el orden de los medios.
+- La cercanía regional se apoya en pocas celdas: solo su dirección.
+- 2022 y 2023: faltan medios, parte del catálogo y notas sin bajar; solo dirección dentro de cada año.
+- La lista de masacres tiene su propio criterio de entrada (tres o más muertos en indefensión) y se arma en parte con
+  prensa; no se contrastó con otra serie (informes de la Oficina de la ONU para los Derechos Humanos, alertas de la
+  Defensoría), que se publican como documentos.
+
+## De dónde sale cada cifra
+
+| Cifra | Guion | Tabla |
+|---|---|---|
+| 340 y 154 masacres; 73,5 % con tres víctimas | `guiones/m01_inventario.py` | `tablas/m01_por_anio.csv` |
+| Flujo de lectura, kappa | `guiones/m07_union.py` | `tablas/m07_flujo.csv`, `m07_kappa.csv`, `m07_kappa_extra.csv` |
+| Estados, densidad, 14 sin nota, 6, menos de cinco, 41 | `guiones/m08_base.py` | `tablas/m08_estados.csv`, `m08_sin_nota.csv` |
+| Familia de contrastes y resolución | `guiones/m09_red_nulo.R`, `m09b_resolucion.R` | `tablas/m09_familia_*.csv`, `m09b_resolucion.csv` |
+| Cercanía regional | `guiones/m10_cercania.R` | `tablas/m10_*.csv` |
+| Razones de odds, parte del instrumento, Spearman | `guiones/m11_contraste.py` | `tablas/m11_*.csv` |
+| Escenarios del titular, 92,6 % | `guiones/m16_escenarios.py` | `tablas/m16_escenarios.csv`, `m16_calibracion.csv` |
+| Todas, como macros del artículo | `guiones/m14_cifras.py` | `tablas/m14_cifras.csv` |

@@ -85,7 +85,7 @@ Una fila por medio (20).
 
 | Columna | Tipo | Valores | Qué es |
 |---|---|---|---|
-| `medio` | texto | clave corta: espectador, caracol, infobae, blu, cambio, heraldo, vanguardia, lasilla, las2orillas, colombiainforma, verdadabierta, pulzo y ocho regionales | Llave |
+| `medio` | texto | clave corta: espectador, caracol, infobae, blu, cambio, heraldo, vanguardia, lasilla, las2orillas, colombiainforma, verdadabierta, pulzo y los ocho medios de la capa regional | Llave |
 | `capa` | texto | nacional (12), regional (8) | |
 | `tipo` | texto | comercial; independiente o alternativo; regional con sede (marco nacional); fuera del marco; regional | Clasificación del medio |
 | `marco` | texto | once medios (11), regional (8), fuera del marco (Pulzo) | |

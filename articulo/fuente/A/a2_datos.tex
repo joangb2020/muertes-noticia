@@ -19,7 +19,7 @@ La Figura~\ref{fig:instrumento} resume el instrumento y la Tabla~\ref{tab:flujo}
 \paragraph{Lectura.} La unidad de lectura es el par nota y víctima, con cuatro códigos: 1 (la nota identifica a la víctima por su nombre y trata de su muerte o de sus consecuencias inmediatas), M (la nombra, pero no trata de su muerte), 0 (no trata de ella) y X (podría ser ella, pero los datos no alcanzan). Ningún par recibe 1 sin el nombre de la víctima en la nota. Los lectores son tres:
 \begin{enumerate}
 \item un \emph{lector de reglas} determinista, que busca el nombre palabra por palabra (con clave fonética o razón de Levenshtein de 85 o más) y términos de muerte, y lee los \nLeidos{} pares leídos;
-\item un \emph{segundo lector}, un modelo de lenguaje de pesos abiertos que corre en un computador local con temperatura cero y salida obligada a un esquema, que no ve el código del primero y lee \nLeidosB{} pares: los de las tres reglas de candidatas y, entre los demás, los que tienen el nombre de la víctima en el cuerpo de la nota; los otros \nSoloA{} pares, sin el nombre en el cuerpo, quedan con el código del lector de reglas, que por la regla del nombre solo puede ser 0, M o X;
+\item un \emph{segundo lector}, un modelo de lenguaje de pesos abiertos que corre en un computador local con temperatura cero y salida obligada a un esquema, que no ve el código del primero y lee \nLeidosB{} pares: los de las tres reglas de candidatas y, entre los demás, los que tienen el nombre de la víctima en el cuerpo de la nota; los otros \nSoloA{} pares (\exSoloAAmpliada{} de la búsqueda ampliada sin el nombre en el cuerpo y \exSoloAArchivo{} de la copia del archivo de Internet) quedan con el código del lector de reglas, que por la regla del nombre solo puede ser 0, M o X: \exSoloACero{} en 0 y \exSoloAX{} en X;
 \item un \emph{adjudicador}, otro modelo de lenguaje, de uso comercial, que decide los desacuerdos viendo los dos códigos rotulados al azar, sin saber de qué lector es cada uno; dio el código final de \nAdjud{} de los \nDesac{} desacuerdos (eligió el código del lector de reglas en \nAdjA, el del segundo lector en \nAdjB{} y otro en \nAdjOtro).
 \end{enumerate}
 Quedan \nSinCodigo{} desacuerdos sin código final (356 sin adjudicar y 19 cuyo código dependía de la copia del archivo); están en celdas que ya tienen nota por otra candidata o que están sin observar, y ninguno cambia el estado de una celda.
@@ -53,16 +53,15 @@ Quedan \nSinCodigo{} desacuerdos sin código final (356 sin adjudicar y 19 cuyo 
 Etapa & $n$ \\
 \midrule
 Pares candidatos nota y víctima (sobre \nNotasCand{} notas) & \nCand \\
-\quad Sin leer: direcciones del archivo de Internet no bajadas & 2\,210 \\
-\quad Sin leer: celda ya confirmada con un 1 & 1\,728 \\
-\quad Con texto descargado, sin leer & 7 \\
+\quad Sin leer: direcciones del archivo de Internet no bajadas & \exSinLeerArchivo \\
+\quad Sin leer: el resto (\exSinLeerRestoNota{} en celdas que ya tienen nota, \exSinLeerRestoSinObs{} en celdas sin observar y \exSinLeerRestoCorte{} en ceros por corte; \exSinLeerRestoTexto{} de ellos con texto descargado) & \exSinLeerResto \\
 Pares leídos por el lector de reglas & \nLeidos \\
 \quad También por el segundo lector (reglas N, P o R, o nombre en el cuerpo) & \nLeidosB \\
 \quad Solo por el lector de reglas & \nSoloA \\
 Desacuerdos entre los dos lectores, cuatro códigos & \nDesac \\
 \quad Con código final del adjudicador & \nAdjud \\
 \quad Sin código final & \nSinCodigo \\
-Códigos finales: 1; M; 0; X; sin código final & 1\,373; 31; 15\,646; 114; \nSinCodigo \\
+Códigos finales de los pares leídos: 1; M; 0; X; sin código final & 1\,373; 31; 15\,646; 114; \nSinCodigo \\
 \quad Pares en 1: por acuerdo de los dos lectores; por el adjudicador; por la copia del archivo & 1\,277; 56; 40 \\
 \midrule
 Celdas víctima por medio (\nVic{} por 11) & \nCeldas \\

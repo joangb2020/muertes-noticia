@@ -1,0 +1,55 @@
+{
+ "remuestreo_hecho_modelo_principal": {
+  "C(cat)[T.1]": [
+   0.34,
+   4.65
+  ],
+  "C(cat)[T.2]": [
+   0.84,
+   14.19
+  ],
+  "disputa": [
+   1.23,
+   6.64
+  ]
+ },
+ "remuestras_validas": 988,
+ "panel": {
+  "P5": {
+   "victimas": 1006,
+   "sin_nota": 502,
+   "por_categoria": {
+    "0": {
+     "victimas": 109,
+     "pct_sin_nota": 45.0
+    },
+    "1": {
+     "victimas": 406,
+     "pct_sin_nota": 55.9
+    },
+    "2": {
+     "victimas": 491,
+     "pct_sin_nota": 46.0
+    }
+   }
+  },
+  "P8": {
+   "victimas": 597,
+   "sin_nota": 122,
+   "por_categoria": {
+    "0": {
+     "victimas": 68,
+     "pct_sin_nota": 17.6
+    },
+    "1": {
+     "victimas": 244,
+     "pct_sin_nota": 20.9
+    },
+    "2": {
+     "victimas": 285,
+     "pct_sin_nota": 20.7
+    }
+   }
+  }
+ }
+}

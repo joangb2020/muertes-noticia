@@ -90,7 +90,7 @@ cabecera.
 | Qué | Cómo se pidió | Cortesía |
 |---|---|---|
 | Mapas del núcleo de 2024 | guion previo con `curl`, un hilo por sitio, mismo agente de usuario | 3,5 s tras cada petición; `robots.txt` bajado una vez por sitio y evaluado por dirección; registro de 2 160 filas |
-| Mapas del núcleo de 2025 | guion del piloto de 2025 con `curl`, mismo agente de usuario | **1,2 s** entre peticiones; `robots.txt` comprobado con una sola ruta de prueba por sitio, no por dirección |
+| Mapas del núcleo de 2025 | guion de la primera descarga de 2025 con `curl`, mismo agente de usuario | **1,2 s** entre peticiones; `robots.txt` comprobado con una sola ruta de prueba por sitio, no por dirección |
 | GDELT | consultas SQL en la consola de BigQuery (sección 5.1) | no aplica: no se piden páginas a los medios |
 | Media Cloud | cliente oficial `mediacloud` 5.2.0 (sección 5.2) | esperas propias; sin bitácora en disco |
 
@@ -316,7 +316,8 @@ mapas y qué hay fuera de los once medios.
 | `marco_ampliado_pr_2026-12-11` y `marco_ampliado_wayback_2026-12-11` | 90, 52 y 10 | 54 |
 | `lectura_mediacloud_2026-12-11` | 250 | 235 (46 de `robots.txt`) |
 
-La última lectura usó el mismo protocolo de la base (lector de reglas, `qwen3:8b` y adjudicación ciega), fuera de ella.
+La última lectura usó el mismo protocolo de lectura de la base (lector de reglas, `qwen3:8b` y adjudicación ciega), fuera
+de ella; la búsqueda de candidatas sí es distinta en cada fuente.
 
 ### 5.4 La escalera 64, 63, 47, 43, 40, 38
 
@@ -328,12 +329,14 @@ Víctimas del núcleo sin nota localizada, según lo que se mire:
 | 63 (15,1 %) | Una celda de El Heraldo sin archivo gana nota tras leer la coincidencia de GDELT con el protocolo; sigue dentro de los once medios |
 | 47 (11,2 %) | Más 16 víctimas con nota confirmada en medios del catálogo de GDELT fuera de los once |
 | 43 (10,3 %) | Más 4 víctimas con nota en medios locales pequeños halladas por Media Cloud y GDELT, leídas con el protocolo |
-| 40 (9,6 %) | Más la capa regional de la base (ocho medios con el protocolo completo) |
+| 40 (9,6 %) | Más la capa regional de la base (ocho medios con su propio protocolo: primera pasada y extra, sin búsqueda ampliada, solo celdas dentro del alcance de cada medio) |
 | 38 (9,1 %) | Más notas recuperadas del archivo de Internet, mapas del sitio de seis medios locales y el corpus de violencia de Media Cloud de enero a julio de 2024 |
 
-Límites: los escalones 47 y 43 dependen de cuánto ve cada catálogo (del 3 % al 89 % de cada medio) y de qué consultas se
-hicieron; no son proporciones de un marco definido y no tienen cota inferior con sentido. El orden es el cronológico de
-los cruces. Detalle, incertidumbre y atribución por tipo de medio en [ronda_2026-12-11/MARCO_AMPLIADO.md](ronda_2026-12-11/MARCO_AMPLIADO.md).
+Límites: cada escalón cambia a la vez los medios y la búsqueda; son escenarios acumulados de fuentes y búsqueda, y 38 no
+tiene cota inferior propia. Los escalones 47 y 43 dependen de cuánto ve cada catálogo (del 3 % al 89 % de cada medio) y
+de qué consultas se hicieron; no son proporciones de un marco definido y no tienen cota inferior con sentido. El orden es
+el cronológico de los cruces. El contraste que separa los medios de la búsqueda está en
+[ronda_2026-12-11/CONTRASTE_DE_MARCO.md](ronda_2026-12-11/CONTRASTE_DE_MARCO.md). Detalle, incertidumbre y atribución por tipo de medio en [ronda_2026-12-11/MARCO_AMPLIADO.md](ronda_2026-12-11/MARCO_AMPLIADO.md).
 
 ## 6. Cuántas peticiones, por tarea y por medio
 

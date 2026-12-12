@@ -1,0 +1,425 @@
+{
+ "descripcion": "Huellas SHA-256 de las tablas públicas de analisis/ronda_2026-12-11 (masacres, grupos armados y verificaciones); las escribe comprobar.py --actualizar-tablas",
+ "archivos": [
+  {
+   "archivo": "grupos_armados/FUENTES_INDEPAZ.csv",
+   "bytes": 1714,
+   "sha256": "cf003d74e9a2903127c84a535a276691de0d661cf2c8f5ae2582e992a50fee8d"
+  },
+  {
+   "archivo": "grupos_armados/cifras_grupos.csv",
+   "bytes": 4950,
+   "sha256": "8e44b7f2c3279871d1a431b068f1fb458833338e6a31ac4b88486383be5ab595"
+  },
+  {
+   "archivo": "grupos_armados/tablas/extraccion_paginas.csv",
+   "bytes": 2365,
+   "sha256": "fa1e7e101fceff73ae914c33fe49aea488eb4cb10f159139cd1c3910f4bda4c8"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g04_acuerdo_departamental.csv",
+   "bytes": 2333,
+   "sha256": "dfb1c654de88952e94806a6f0edcfb234aab433d45617f978b38a1009ae18f95"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g04_acuerdo_municipal_indepaz_ucdp.csv",
+   "bytes": 1356,
+   "sha256": "e72fcfc7d50605427d18098b0583a2b70004b70bcef946832521ea442c2cf4af"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g04_acuerdo_victimas_nucleo.csv",
+   "bytes": 1051,
+   "sha256": "a43eb33ad081c55cdbde9f2ff98b3f701d82d49a6844043c9737e10987c5f0b7"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g04_departamentos_tres_medidas.csv",
+   "bytes": 1863,
+   "sha256": "1ad5f08b6146826ddde31a97c342963af8ac4a2c3adfdd60d588b37224afcfe7"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g04_resumen.json",
+   "bytes": 918,
+   "sha256": "51ccf311f719200d11c1b7a604e1f8d6dffadacaee4bc2ba937c9efa0a68a6e3"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g05_unidades_resumen.csv",
+   "bytes": 222,
+   "sha256": "13e460ded8bfb81f5882bf9d32d9058464a5b88bb7c9746069555b3b4aac7aa7"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g07_acuerdo.json",
+   "bytes": 751,
+   "sha256": "01ee1fb9d907f09df120aeed1e5795574c54ade9b891db0105df1e777812355f"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g07_codigo_final_por_grupo.csv",
+   "bytes": 500,
+   "sha256": "bc725051a5ae6c70b92772fa35f64bf2cb91d08f182e3e5e3b0a112dafd04698"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g07_codigo_final_por_medio.csv",
+   "bytes": 280,
+   "sha256": "78b043f06037c202b1deab10fa0e5bc67c813ebe2e77e9598d840575e3d5ee4a"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g07_final.json",
+   "bytes": 1276,
+   "sha256": "d65e1f330252fbdcfb933b6c08d43217a4bd2e4b2bde0a7a184c9932c39f424b"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g08_descriptivo.csv",
+   "bytes": 460,
+   "sha256": "fd0afa6ad1c25a06473ea3b81887dfe0e6ba22b23d3b28ca6414181d487785e6"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g08_modelos.csv",
+   "bytes": 8200,
+   "sha256": "4fac384081e3857e1132c9405f8585e588d11474a7df3604b3cee1d275c4ff19"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g08_resumen.json",
+   "bytes": 766,
+   "sha256": "e6b35ed544f9f90725196f80254d316c773141667972a164d8eda2d58b3de8c6"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g08b_curva.csv",
+   "bytes": 835,
+   "sha256": "1e55f68101ffdaa5bd85abba8be07a4a393fa7d9c10975dedd02db100edb4641"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g08b_periodos.csv",
+   "bytes": 461,
+   "sha256": "8bd218263ae6a974e7601a4f13bba121225595fa2f311493d0949b3d9d3298c1"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g08b_resumen.json",
+   "bytes": 524,
+   "sha256": "b367c2460eeb1d49c09ba120dab2e4e3cc7c0be9092ef8a0afd0367ac479f891"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g09_resumen.json",
+   "bytes": 2124,
+   "sha256": "5cd37752add99d51aef813d77461d90959559efdcef7b369b4df4b322b711668"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g09c_encuadre.csv",
+   "bytes": 3761,
+   "sha256": "ee34c51d0d9d4b8090ffe1e26deeb4ecf188c678f72686b46a361f3a3dbc3a53"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g09c_medio_familia.csv",
+   "bytes": 14557,
+   "sha256": "ed0b23f0540497ee19c9c39f943efef72351114adef0f566511fb5d35953e4b2"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g09c_resumen.json",
+   "bytes": 1277,
+   "sha256": "83558e404f7ef2c7b036a4dabf48b41b1ff1a7fb9f9fd87b01b786a9c9dc7e95"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g10_masacres.json",
+   "bytes": 701,
+   "sha256": "8655ed11cfc1e303e20509d1f469c201cd48fc77958ced50b29e5bbf14b1cb04"
+  },
+  {
+   "archivo": "grupos_armados/tablas/g10_masacres_presencia.csv",
+   "bytes": 406,
+   "sha256": "20902ae48e1e19be78afa51d261316614e9bac37f1c6b84104d450550396d380"
+  },
+  {
+   "archivo": "masacres/tablas/base_celdas_masacres.csv",
+   "bytes": 184549,
+   "sha256": "58369580e61756900501f40192152761a460375b4d7b73e62d392d961e22eb85"
+  },
+  {
+   "archivo": "masacres/tablas/base_masacres.csv",
+   "bytes": 12946,
+   "sha256": "0b5cf1bb2625239b34d882538f41eb7155f639d5e1c16dca5e1c82853722bb95"
+  },
+  {
+   "archivo": "masacres/tablas/m01_por_anio.csv",
+   "bytes": 124,
+   "sha256": "81b2249931c45f2a668bd5b18d1810bbbf98c57cf5fc12a73299c23214d8700c"
+  },
+  {
+   "archivo": "masacres/tablas/m01_por_region.csv",
+   "bytes": 159,
+   "sha256": "7d7957a960a71458829f98e8d85a8770a52fcbd9d7404f8c8480e68abbfe1fcd"
+  },
+  {
+   "archivo": "masacres/tablas/m05b_titulares.csv",
+   "bytes": 36,
+   "sha256": "4d6ec17e0f239612c2ebc61f34ad8cd10afb48f51e3fa5df8728a6cb4bfc5a53"
+  },
+  {
+   "archivo": "masacres/tablas/m07_flujo.csv",
+   "bytes": 669,
+   "sha256": "208ef3fa915fded747b70e0a30e8e61033a8e62247b1f347081f2ff194b79ce3"
+  },
+  {
+   "archivo": "masacres/tablas/m07_kappa.csv",
+   "bytes": 665,
+   "sha256": "15e9b9aa3ebb2117cb8a80bb300bfc31a7ee8d931f34ba6f8ba489eff31e4c9d"
+  },
+  {
+   "archivo": "masacres/tablas/m07_kappa_extra.csv",
+   "bytes": 966,
+   "sha256": "d38028e3c085b6b4c02840f00453cd384ca5a7a30a63f847284ae178fd4652f9"
+  },
+  {
+   "archivo": "masacres/tablas/m08_estados.csv",
+   "bytes": 641,
+   "sha256": "ea3cc2fb224bf3fbd93919aae81825d13dfa4bae9145ef065f604a9606ad17db"
+  },
+  {
+   "archivo": "masacres/tablas/m08_sin_nota.csv",
+   "bytes": 227,
+   "sha256": "841b37e787f05603f81ff0750920511e77503df56ff53674a2c29b70b016adfe"
+  },
+  {
+   "archivo": "masacres/tablas/m09_familia_n24_actual.csv",
+   "bytes": 4688,
+   "sha256": "31ac882882a703790cd8cb8806f817fde428240287ba3782b4297394a0e00f8d"
+  },
+  {
+   "archivo": "masacres/tablas/m09_familia_n24_simetrica.csv",
+   "bytes": 4741,
+   "sha256": "60abe529ffdf61cef4ef2421a7a50e68f49d9d3d38166315db20e55f6196263e"
+  },
+  {
+   "archivo": "masacres/tablas/m09_familia_n4_actual.csv",
+   "bytes": 4716,
+   "sha256": "642e2e490fb94893658b856254192e694e9ac684d0e6f8e8aee81db08a8c3ff0"
+  },
+  {
+   "archivo": "masacres/tablas/m09_familia_n4_simetrica.csv",
+   "bytes": 4838,
+   "sha256": "2f42d36108cf72d6f09d1ee6761be650e22f86809f45d15c6c5b380a4132eb1c"
+  },
+  {
+   "archivo": "masacres/tablas/m09b_resolucion.csv",
+   "bytes": 1303,
+   "sha256": "717a8d34278c8be909bc5612de3f7613f8cc0207fc74170c3c0f582769254b69"
+  },
+  {
+   "archivo": "masacres/tablas/m10_cercania_descriptivo.csv",
+   "bytes": 327,
+   "sha256": "0eba846b7dc843a506a06f0c01bf50ba44e418dd1611163d0db2061bbf4af822"
+  },
+  {
+   "archivo": "masacres/tablas/m10_cercania_modelos.csv",
+   "bytes": 3326,
+   "sha256": "fec9d0d220a18f8fa1873853ef97e7da5df8b09e320777a9ce68a646f1c4d794"
+  },
+  {
+   "archivo": "masacres/tablas/m10_cercania_perfil.csv",
+   "bytes": 190,
+   "sha256": "80653a170e20db475e3f905de62cff6484645bad7e1d23e04dcbcdbdae78d04b"
+  },
+  {
+   "archivo": "masacres/tablas/m10_cercania_unidad.csv",
+   "bytes": 413,
+   "sha256": "3d403abb7676af91cbdc9686a76ae265b21a7fa123d368d9057d0c64133aa877"
+  },
+  {
+   "archivo": "masacres/tablas/m11_atributos.csv",
+   "bytes": 326,
+   "sha256": "fd438737b274d7e34416a3f5a7f33e23d07afea19ffe1300ea484cbcfb83a050"
+  },
+  {
+   "archivo": "masacres/tablas/m11_contraste.csv",
+   "bytes": 1600,
+   "sha256": "a24ebd101a4ce3899e7d29743af5baac7f3d5a9aa2a9e06df35d4076241d7b8f"
+  },
+  {
+   "archivo": "masacres/tablas/m11_contraste_por_anio.csv",
+   "bytes": 391,
+   "sha256": "642ba9f4e1451b4e94b08734e0ab84fc7dd9b476ec425a99ff847ca1f6e3c447"
+  },
+  {
+   "archivo": "masacres/tablas/m11_dos_listas.csv",
+   "bytes": 676,
+   "sha256": "f03b1b2c189250f925d399b11076b9948996ac17008de866e1c4b0d6848a0f84"
+  },
+  {
+   "archivo": "masacres/tablas/m11_por_medio.csv",
+   "bytes": 1929,
+   "sha256": "7b1f1f457c481c7f1000a8cf9ec588d2fc1fd4a10c7437b62b16642b00d1fff0"
+  },
+  {
+   "archivo": "masacres/tablas/m11_por_tipo_de_medio.csv",
+   "bytes": 953,
+   "sha256": "868f5e2b002707ccc479e51ad3d4dbadc3a94101a359a1f17751e5fa152d683a"
+  },
+  {
+   "archivo": "masacres/tablas/m11_sensibilidad.csv",
+   "bytes": 784,
+   "sha256": "ee362e04609f03befe5cf625c3920cdca9539d32825c0cd966d2f6b0573c6c16"
+  },
+  {
+   "archivo": "masacres/tablas/m11_spearman.csv",
+   "bytes": 134,
+   "sha256": "0f2a2c7ee73dc0aef35c23a6826ef29fba040482cef5b5cd4095843c828a0dae"
+  },
+  {
+   "archivo": "masacres/tablas/m11_tipo_masacre.csv",
+   "bytes": 834,
+   "sha256": "d09448e16f555b17a1fbae3c4172fbd588edcf6debd98fd477deaabaf6ae28e9"
+  },
+  {
+   "archivo": "masacres/tablas/m12_fuera_de_lista.csv",
+   "bytes": 259,
+   "sha256": "07f3f28209561fd7ccf592172a95e163cb6494983006646e17998b2c8cf65b15"
+  },
+  {
+   "archivo": "masacres/tablas/m14_cifras.csv",
+   "bytes": 14996,
+   "sha256": "58c373532968c3aa6db5bb02ac205f9dd7a77f637edf42368366ff48bd449588"
+  },
+  {
+   "archivo": "masacres/tablas/m15_privacidad.txt",
+   "bytes": 4764,
+   "sha256": "46227fc7ad0691bd2a02f4316fc697d1c65cf09185fa9052446e2ee17148eeb1"
+  },
+  {
+   "archivo": "masacres/tablas/m16_calibracion.csv",
+   "bytes": 196,
+   "sha256": "e4c5cf49697f03c12eb2566fa422f971f69e02a0896a636b00dcd15a957240e1"
+  },
+  {
+   "archivo": "masacres/tablas/m16_escenarios.csv",
+   "bytes": 1160,
+   "sha256": "6e007759214b91ea95da86ed8ade6bbcbbd62437291a22dd0839f82c22566959"
+  },
+  {
+   "archivo": "verificaciones/conciliacion/v3_01_agregados.csv",
+   "bytes": 2944,
+   "sha256": "009585c7c0a46a338790cabd3b343a20eb59f7cc28af30602454f37028fbc741"
+  },
+  {
+   "archivo": "verificaciones/conciliacion/v3_02_agregados.csv",
+   "bytes": 4403,
+   "sha256": "8014eabef3f4cd3d89e2008bdadbb29a0e31c95fa3529b359bc6c62cdbb7036f"
+  },
+  {
+   "archivo": "verificaciones/conciliacion/v3_02_marco_puro.csv",
+   "bytes": 523,
+   "sha256": "693e41ed9f35de7f213d1315511963fe1e960b9517424d6fac137356008e69ca"
+  },
+  {
+   "archivo": "verificaciones/conciliacion/v3_03_escalera.csv",
+   "bytes": 286,
+   "sha256": "311da5b6c59579becc0963a38265aeded0c951590e80d48780f7db530ff8c621"
+  },
+  {
+   "archivo": "verificaciones/conciliacion/v3_04b_cercania_nulo.csv",
+   "bytes": 1680,
+   "sha256": "132f993fc97ddaa4ffc030c0d24386ad30884749896ac3b63c9094d0bb3e8c98"
+  },
+  {
+   "archivo": "verificaciones/contradicciones/v1_01_flujo.json",
+   "bytes": 122,
+   "sha256": "10f9d4bc58faf5d922f5709f9dde6ab729ec07bd80558517a4ec0170ab5a24c5"
+  },
+  {
+   "archivo": "verificaciones/integracion/MANIFIESTO_CANONICO_v2.csv",
+   "bytes": 20621,
+   "sha256": "b8468282635c04b7351b940023ee7c60809a7a389a9cf4f30063fc6244588394"
+  },
+  {
+   "archivo": "verificaciones/integracion/x01_flujo.json",
+   "bytes": 315,
+   "sha256": "ef25560ad6a99ba64da30f91b1afefd6d48a93994d126f47689d425bef33399d"
+  },
+  {
+   "archivo": "verificaciones/nulo/tablas/v2_01_casos.csv",
+   "bytes": 5802,
+   "sha256": "c3a019feec309b2d2d4a1ae54b6b775d006dc3d5e555735729eee3c230adea8c"
+  },
+  {
+   "archivo": "verificaciones/nulo/tablas/v2_01_simulaciones.csv",
+   "bytes": 44191,
+   "sha256": "d61795f557a17f6790fecc9c012c0223f41d9da6ed9d2a29116b11f078a5b463"
+  },
+  {
+   "archivo": "verificaciones/nulo/tablas/v2_01b_nucleo_exacto.csv",
+   "bytes": 18636,
+   "sha256": "1a8976151950f72a06129c26072a00e6deacfbe971a4149843097b22bdcbf5e9"
+  },
+  {
+   "archivo": "verificaciones/nulo/tablas/v2_03_colas.csv",
+   "bytes": 1391,
+   "sha256": "13817b7d552d0df321d3f53939076e0fe0faee5f7d51684896d24e6ebd289285"
+  },
+  {
+   "archivo": "verificaciones/nulo/tablas/v2_03_contrastes.csv",
+   "bytes": 66854,
+   "sha256": "46a62bfff6cf45f0ea1098937ec681ac1c7e8b07a307b1286fdb71658ae446f5"
+  },
+  {
+   "archivo": "verificaciones/nulo/tablas/v2_03_correcciones.csv",
+   "bytes": 58498,
+   "sha256": "ae0a1e9203934931f1f9e2e3738bec8a819fc809aa6f21c4aea2687ec7e8c057"
+  },
+  {
+   "archivo": "verificaciones/nulo/tablas/v2_03_curveball_v2_frente_F9.csv",
+   "bytes": 11044,
+   "sha256": "4b66f3eb0c0183130941fc3aa61f58de1b2a105687d61ea5625883f7eae91a0f"
+  },
+  {
+   "archivo": "verificaciones/nulo/tablas/v2_03_global.csv",
+   "bytes": 2334,
+   "sha256": "72e986faa18297dd81f538cba9dd4e09e02e6a57ad06d5999e37f2e61a05e1f1"
+  },
+  {
+   "archivo": "verificaciones/nulo/tablas/v2_03_lazos_frente_curveball.csv",
+   "bytes": 10961,
+   "sha256": "5df7991aac71bec17a2a959c1a0e696817298ae9787188af8d23892705276215"
+  },
+  {
+   "archivo": "verificaciones/texto_tiempo/tablas/bt_fuerzas_reestimadas.csv",
+   "bytes": 924,
+   "sha256": "0d9aacb490f1aa7cfb13529afe98a4159303ee304efc6c606e41a63ee94116a1"
+  },
+  {
+   "archivo": "verificaciones/texto_tiempo/tablas/bt_intervalos_ponderada_davidson.csv",
+   "bytes": 580,
+   "sha256": "3f94fda8ada25c1e988cc110b8bc24e4941ed69e7e3b9ff2519537698d8b4a6c"
+  },
+  {
+   "archivo": "verificaciones/texto_tiempo/tablas/bt_sensibilidad_ventana_ponderacion.csv",
+   "bytes": 1963,
+   "sha256": "0ad7f4b15228112f6239c0e22ec9a0149edabd2088941cf53a53bfd5b001f6cd"
+  },
+  {
+   "archivo": "verificaciones/texto_tiempo/tablas/primera_nota_v4.csv",
+   "bytes": 1628,
+   "sha256": "98d08abeee6c6926872959b424d04c1d534fce883fe938049d5819c0dca987bb"
+  },
+  {
+   "archivo": "verificaciones/texto_tiempo/tablas/red_palabras_nulo_completo.csv",
+   "bytes": 13044,
+   "sha256": "aa1ba19491ec9e1ca701ab3ab4e8f8638304c0f08d175ff30b1a4772b1e3b1d8"
+  },
+  {
+   "archivo": "verificaciones/texto_tiempo/tablas/red_palabras_nulo_igual_densidad.csv",
+   "bytes": 36450,
+   "sha256": "cca35337c30c86e36397484b13c8d7c50e5074727520e632c0f0e69c64a542ca"
+  },
+  {
+   "archivo": "verificaciones/texto_tiempo/tablas/red_palabras_v4.json",
+   "bytes": 5075,
+   "sha256": "3d9980485961da61093179afad2500d5a6831385e74a48a8ec63fe6ea13fec2f"
+  },
+  {
+   "archivo": "verificaciones/texto_tiempo/tablas/vocabulario_A_v4.json",
+   "bytes": 3802,
+   "sha256": "4802d37c919c6c05f1d6c8748275d7fd77fb1fa3188a6e13f3580c054b61bde6"
+  },
+  {
+   "archivo": "verificaciones/texto_tiempo/tablas/vocabulario_B_v4.json",
+   "bytes": 6963,
+   "sha256": "85716142c291ebd31a6827ea402c8f2063027c3c38261fcb8326932235491056"
+  }
+ ]
+}

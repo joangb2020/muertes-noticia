@@ -1,0 +1,341 @@
+id_publico,anio,region,tamano,grado_sim,obs_sim,sin_nota_sim
+MS001,2023,Suroccidente,3,2,7,0
+MS002,2023,Suroccidente,3,3,10,0
+MS003,2025,Antioquia y Chocó,3,3,8,0
+MS004,2023,Suroccidente,3,3,9,0
+MS005,2025,Antioquia y Chocó,3,0,8,1
+MS006,2024,otras regiones,sin publicar,3,10,0
+MS007,2024,Nororiente,3,3,10,0
+MS008,2025,Suroccidente,4 o más o sin dato,6,10,0
+MS009,2022,Suroccidente,3,2,7,0
+MS010,2022,"Centro, sur y oriente",3,1,6,0
+MS011,2024,Suroccidente,4 o más o sin dato,4,11,0
+MS012,2022,Caribe,3,0,6,1
+MS013,2025,otras regiones,sin publicar,8,11,0
+MS014,2023,Suroccidente,4 o más o sin dato,5,8,0
+MS015,2025,Caribe,3,4,9,0
+MS016,2025,Suroccidente,3,5,10,0
+MS017,2023,Suroccidente,3,0,8,1
+MS018,2025,Antioquia y Chocó,3,5,11,0
+MS019,2025,Suroccidente,3,2,10,0
+MS020,2024,Caribe,4 o más o sin dato,6,10,0
+MS021,2024,Suroccidente,3,2,7,0
+MS022,2023,"Centro, sur y oriente",4 o más o sin dato,4,9,0
+MS023,2025,Suroccidente,3,6,11,0
+MS024,2025,Caribe,3,6,10,0
+MS025,2022,"Centro, sur y oriente",4 o más o sin dato,2,5,0
+MS026,2025,otras regiones,sin publicar,6,11,0
+MS027,2022,otras regiones,sin publicar,3,6,0
+MS028,2025,Nororiente,3,3,10,0
+MS029,2022,Suroccidente,4 o más o sin dato,5,8,0
+MS030,2025,Nororiente,3,4,10,0
+MS031,2024,otras regiones,sin publicar,4,9,0
+MS032,2024,Antioquia y Chocó,3,4,10,0
+MS033,2025,Suroccidente,3,5,10,0
+MS034,2025,Nororiente,3,5,11,0
+MS035,2023,Suroccidente,4 o más o sin dato,2,9,0
+MS036,2023,Nororiente,3,1,9,0
+MS037,2023,"Centro, sur y oriente",3,0,7,1
+MS038,2022,Caribe,3,1,5,0
+MS039,2024,Suroccidente,4 o más o sin dato,4,9,0
+MS040,2023,"Centro, sur y oriente",4 o más o sin dato,1,7,0
+MS041,2025,otras regiones,sin publicar,5,11,0
+MS042,2024,Suroccidente,4 o más o sin dato,6,10,0
+MS043,2023,Caribe,3,2,6,0
+MS044,2024,"Centro, sur y oriente",3,6,10,0
+MS045,2025,"Centro, sur y oriente",3,0,9,1
+MS046,2022,"Centro, sur y oriente",3,1,5,0
+MS047,2023,Caribe,3,2,8,0
+MS048,2024,Caribe,3,6,10,0
+MS049,2023,sin publicar,sin publicar,2,7,0
+MS050,2023,Suroccidente,3,1,8,0
+MS051,2024,Antioquia y Chocó,3,4,9,0
+MS052,2025,Antioquia y Chocó,3,4,10,0
+MS053,2025,otras regiones,sin publicar,7,10,0
+MS054,2023,Suroccidente,3,2,8,0
+MS055,2025,Nororiente,3,1,7,0
+MS056,2022,Suroccidente,4 o más o sin dato,0,6,1
+MS057,2024,"Centro, sur y oriente",3,3,7,0
+MS058,2022,Caribe,3,2,6,0
+MS059,2023,Antioquia y Chocó,3,4,10,0
+MS060,2023,Caribe,3,2,8,0
+MS061,2022,"Centro, sur y oriente",4 o más o sin dato,3,7,0
+MS062,2024,Suroccidente,3,2,10,0
+MS063,2023,Caribe,3,3,8,0
+MS064,2023,Suroccidente,3,2,8,0
+MS065,2022,"Centro, sur y oriente",3,2,6,0
+MS066,2022,Nororiente,3,3,6,0
+MS067,2023,sin publicar,sin publicar,0,8,1
+MS068,2022,Suroccidente,3,1,8,0
+MS069,2022,Nororiente,3,0,7,1
+MS070,2022,Suroccidente,4 o más o sin dato,2,6,0
+MS071,2025,Suroccidente,3,7,11,0
+MS072,2022,"Centro, sur y oriente",4 o más o sin dato,3,7,0
+MS073,2023,Suroccidente,4 o más o sin dato,7,9,0
+MS074,2022,Suroccidente,3,0,7,1
+MS075,2022,otras regiones,sin publicar,1,7,0
+MS076,2024,Caribe,4 o más o sin dato,7,9,0
+MS077,2024,"Centro, sur y oriente",3,3,10,0
+MS078,2024,Caribe,3,0,9,1
+MS079,2024,"Centro, sur y oriente",3,2,10,0
+MS080,2024,otras regiones,sin publicar,3,10,0
+MS081,2022,Nororiente,3,0,5,1
+MS082,2022,"Centro, sur y oriente",3,2,6,0
+MS083,2024,Antioquia y Chocó,3,5,10,0
+MS084,2022,"Centro, sur y oriente",4 o más o sin dato,1,3,0
+MS085,2022,Caribe,3,2,7,0
+MS086,2024,Suroccidente,3,1,10,0
+MS087,2025,Caribe,3,5,11,0
+MS088,2022,Antioquia y Chocó,3,3,7,0
+MS089,2025,Antioquia y Chocó,3,3,9,0
+MS090,2025,Caribe,3,0,11,1
+MS091,2022,Antioquia y Chocó,3,0,6,1
+MS092,2022,Antioquia y Chocó,3,2,7,0
+MS093,2023,"Centro, sur y oriente",3,3,9,0
+MS094,2025,Suroccidente,3,4,9,0
+MS095,2025,otras regiones,sin publicar,3,11,0
+MS096,2022,Suroccidente,3,2,6,0
+MS097,2024,Suroccidente,3,1,10,0
+MS098,2025,"Centro, sur y oriente",3,7,11,0
+MS099,2022,Suroccidente,4 o más o sin dato,2,7,0
+MS100,2023,"Centro, sur y oriente",4 o más o sin dato,4,9,0
+MS101,2024,otras regiones,sin publicar,7,10,0
+MS102,2024,Antioquia y Chocó,3,4,10,0
+MS103,2023,Antioquia y Chocó,3,3,10,0
+MS104,2025,Suroccidente,3,3,11,0
+MS105,2022,"Centro, sur y oriente",4 o más o sin dato,2,7,0
+MS106,2023,sin publicar,sin publicar,2,8,0
+MS107,2024,Caribe,3,3,8,0
+MS108,2025,Caribe,3,0,11,1
+MS109,2023,Caribe,3,4,9,0
+MS110,2024,Suroccidente,4 o más o sin dato,3,11,0
+MS111,2022,Nororiente,3,2,7,0
+MS112,2024,Suroccidente,3,5,10,0
+MS113,2023,Antioquia y Chocó,3,2,7,0
+MS114,2024,Suroccidente,3,2,8,0
+MS115,2023,Antioquia y Chocó,3,3,8,0
+MS116,2024,Caribe,3,2,10,0
+MS117,2023,Caribe,3,1,8,0
+MS118,2024,"Centro, sur y oriente",3,7,10,0
+MS119,2023,Suroccidente,3,4,9,0
+MS120,2023,Suroccidente,3,2,7,0
+MS121,2024,Antioquia y Chocó,3,5,9,0
+MS122,2023,Suroccidente,3,1,9,0
+MS123,2022,Caribe,3,1,7,0
+MS124,2022,Suroccidente,3,2,7,0
+MS125,2024,Nororiente,3,6,11,0
+MS126,2022,otras regiones,sin publicar,2,7,0
+MS127,2023,Suroccidente,4 o más o sin dato,4,8,0
+MS128,2024,Nororiente,3,4,10,0
+MS129,2023,"Centro, sur y oriente",3,3,7,0
+MS130,2025,Caribe,3,6,11,0
+MS131,2022,Caribe,3,1,7,0
+MS132,2022,otras regiones,sin publicar,4,7,0
+MS133,2024,Caribe,4 o más o sin dato,2,10,0
+MS134,2025,Suroccidente,4 o más o sin dato,4,10,0
+MS135,2022,Suroccidente,4 o más o sin dato,3,7,0
+MS136,2024,Nororiente,3,3,9,0
+MS137,2022,"Centro, sur y oriente",3,2,6,0
+MS138,2023,Suroccidente,3,6,10,0
+MS139,2023,Suroccidente,3,3,9,0
+MS140,2023,"Centro, sur y oriente",3,2,10,0
+MS141,2025,Suroccidente,3,2,8,0
+MS142,2022,Suroccidente,3,2,7,0
+MS143,2022,"Centro, sur y oriente",3,1,7,0
+MS144,2022,Suroccidente,4 o más o sin dato,1,7,0
+MS145,2023,"Centro, sur y oriente",4 o más o sin dato,4,8,0
+MS146,2022,"Centro, sur y oriente",3,1,6,0
+MS147,2024,Suroccidente,4 o más o sin dato,0,8,1
+MS148,2022,Suroccidente,3,1,7,0
+MS149,2023,Suroccidente,3,0,7,1
+MS150,2022,Caribe,3,0,7,1
+MS151,2024,Suroccidente,3,7,11,0
+MS152,2023,"Centro, sur y oriente",3,2,9,0
+MS153,2022,Suroccidente,3,2,7,0
+MS154,2022,"Centro, sur y oriente",3,1,6,0
+MS155,2024,Caribe,3,1,10,0
+MS156,2023,Nororiente,3,0,7,1
+MS157,2023,Caribe,3,6,9,0
+MS158,2024,Caribe,3,3,9,0
+MS159,2024,otras regiones,sin publicar,9,11,0
+MS160,2023,Caribe,3,4,9,0
+MS161,2025,Nororiente,3,5,10,0
+MS162,2025,Nororiente,3,0,5,1
+MS163,2023,Caribe,3,4,9,0
+MS164,2023,Caribe,3,3,10,0
+MS165,2023,Antioquia y Chocó,3,2,8,0
+MS166,2023,Antioquia y Chocó,3,5,9,0
+MS167,2025,Suroccidente,4 o más o sin dato,8,11,0
+MS168,2024,Suroccidente,3,1,5,0
+MS169,2022,Caribe,3,2,8,0
+MS170,2025,Suroccidente,4 o más o sin dato,2,11,0
+MS171,2023,Caribe,3,2,8,0
+MS172,2024,Antioquia y Chocó,3,6,10,0
+MS173,2023,Suroccidente,3,0,8,1
+MS174,2023,Nororiente,3,1,7,0
+MS175,2022,Suroccidente,4 o más o sin dato,3,7,0
+MS176,2024,Caribe,3,4,10,0
+MS177,2022,Suroccidente,3,3,7,0
+MS178,2022,Nororiente,4 o más o sin dato,4,7,0
+MS179,2022,Caribe,3,1,5,0
+MS180,2025,Suroccidente,3,3,10,0
+MS181,2024,Suroccidente,3,3,10,0
+MS182,2024,Suroccidente,4 o más o sin dato,4,11,0
+MS183,2024,"Centro, sur y oriente",3,0,9,1
+MS184,2022,Suroccidente,3,2,7,0
+MS185,2022,Suroccidente,3,3,7,0
+MS186,2024,Suroccidente,3,5,10,0
+MS187,2024,"Centro, sur y oriente",3,5,11,0
+MS188,2023,Antioquia y Chocó,3,4,10,0
+MS189,2022,Nororiente,4 o más o sin dato,3,7,0
+MS190,2023,Antioquia y Chocó,3,2,9,0
+MS191,2025,"Centro, sur y oriente",3,5,11,0
+MS192,2024,Antioquia y Chocó,3,3,9,0
+MS193,2024,Suroccidente,3,2,9,0
+MS194,2022,Caribe,3,1,7,0
+MS195,2025,"Centro, sur y oriente",3,0,7,1
+MS196,2023,"Centro, sur y oriente",3,0,9,1
+MS197,2024,Suroccidente,3,6,10,0
+MS198,2025,Suroccidente,3,3,9,0
+MS199,2022,Antioquia y Chocó,3,3,7,0
+MS200,2025,Caribe,3,4,11,0
+MS201,2024,Suroccidente,4 o más o sin dato,6,10,0
+MS202,2023,Caribe,3,1,7,0
+MS203,2025,Caribe,3,3,8,0
+MS204,2025,Suroccidente,3,1,9,0
+MS205,2022,Caribe,3,0,5,1
+MS206,2022,"Centro, sur y oriente",4 o más o sin dato,2,7,0
+MS207,2022,Caribe,3,0,5,1
+MS208,2025,"Centro, sur y oriente",3,2,10,0
+MS209,2022,otras regiones,sin publicar,0,7,1
+MS210,2025,Caribe,3,3,10,0
+MS211,2023,sin publicar,sin publicar,6,8,0
+MS212,2024,Caribe,3,4,10,0
+MS213,2022,Nororiente,4 o más o sin dato,4,7,0
+MS214,2025,otras regiones,sin publicar,5,8,0
+MS215,2025,Suroccidente,3,5,10,0
+MS216,2023,Caribe,3,4,9,0
+MS217,2024,"Centro, sur y oriente",3,0,10,1
+MS218,2022,Caribe,3,1,6,0
+MS219,2022,Caribe,3,2,7,0
+MS220,2024,Antioquia y Chocó,3,4,8,0
+MS221,2024,Suroccidente,3,5,10,0
+MS222,2025,otras regiones,sin publicar,1,8,0
+MS223,2022,Suroccidente,4 o más o sin dato,2,7,0
+MS224,2024,Caribe,4 o más o sin dato,5,10,0
+MS225,2024,otras regiones,sin publicar,5,10,0
+MS226,2025,Suroccidente,4 o más o sin dato,4,10,0
+MS227,2024,Caribe,3,5,10,0
+MS228,2023,"Centro, sur y oriente",3,4,8,0
+MS229,2024,Suroccidente,3,4,10,0
+MS230,2023,"Centro, sur y oriente",3,5,8,0
+MS231,2025,Suroccidente,3,3,9,0
+MS232,2022,Nororiente,4 o más o sin dato,1,6,0
+MS233,2023,Suroccidente,4 o más o sin dato,3,8,0
+MS234,2024,Nororiente,3,9,10,0
+MS235,2024,Suroccidente,4 o más o sin dato,5,11,0
+MS236,2025,Antioquia y Chocó,3,4,11,0
+MS237,2025,Nororiente,3,3,9,0
+MS238,2022,"Centro, sur y oriente",4 o más o sin dato,5,7,0
+MS239,2025,Antioquia y Chocó,3,5,10,0
+MS240,2023,Suroccidente,3,0,9,1
+MS241,2023,Suroccidente,3,2,7,0
+MS242,2025,Suroccidente,3,2,9,0
+MS243,2022,Caribe,3,1,7,0
+MS244,2024,otras regiones,sin publicar,5,10,0
+MS245,2023,Suroccidente,3,3,9,0
+MS246,2022,Suroccidente,3,0,3,1
+MS247,2025,otras regiones,sin publicar,5,10,0
+MS248,2025,Suroccidente,3,5,11,0
+MS249,2025,Caribe,3,0,9,1
+MS250,2025,Antioquia y Chocó,3,1,10,0
+MS251,2023,Suroccidente,3,0,7,1
+MS252,2025,Suroccidente,3,3,9,0
+MS253,2023,Suroccidente,4 o más o sin dato,5,10,0
+MS254,2023,sin publicar,sin publicar,5,8,0
+MS255,2022,"Centro, sur y oriente",4 o más o sin dato,1,6,0
+MS256,2024,Caribe,4 o más o sin dato,6,11,0
+MS257,2023,Caribe,3,2,8,0
+MS258,2023,Caribe,3,0,7,1
+MS259,2022,"Centro, sur y oriente",3,2,6,0
+MS260,2022,Suroccidente,3,1,6,0
+MS261,2023,Caribe,3,2,8,0
+MS262,2025,Suroccidente,4 o más o sin dato,6,11,0
+MS263,2023,Nororiente,3,2,7,0
+MS264,2022,"Centro, sur y oriente",3,0,7,1
+MS265,2025,Nororiente,3,2,11,0
+MS266,2023,Caribe,3,2,7,0
+MS267,2024,Suroccidente,3,3,9,0
+MS268,2023,Caribe,3,5,9,0
+MS269,2022,Suroccidente,3,2,7,0
+MS270,2023,"Centro, sur y oriente",3,2,8,0
+MS271,2024,Antioquia y Chocó,3,4,8,0
+MS272,2022,Suroccidente,3,1,6,0
+MS273,2024,"Centro, sur y oriente",3,0,10,1
+MS274,2023,"Centro, sur y oriente",3,4,8,0
+MS275,2025,otras regiones,sin publicar,6,11,0
+MS276,2025,otras regiones,sin publicar,5,10,0
+MS277,2025,Antioquia y Chocó,3,5,11,0
+MS278,2022,Suroccidente,3,2,6,0
+MS279,2025,Suroccidente,3,5,10,0
+MS280,2024,Suroccidente,3,3,11,0
+MS281,2022,Caribe,3,1,7,0
+MS282,2023,sin publicar,sin publicar,1,8,0
+MS283,2023,"Centro, sur y oriente",4 o más o sin dato,2,10,0
+MS284,2022,Antioquia y Chocó,3,2,7,0
+MS285,2024,otras regiones,sin publicar,1,11,0
+MS286,2023,Antioquia y Chocó,3,1,6,0
+MS287,2022,Suroccidente,3,1,7,0
+MS288,2025,Nororiente,3,3,10,0
+MS289,2025,Caribe,3,4,11,0
+MS290,2023,Suroccidente,3,5,10,0
+MS291,2023,Suroccidente,3,0,7,1
+MS292,2022,Suroccidente,3,3,8,0
+MS293,2023,sin publicar,sin publicar,5,10,0
+MS294,2025,Nororiente,3,7,11,0
+MS295,2024,Suroccidente,3,5,11,0
+MS296,2023,Caribe,3,2,7,0
+MS297,2025,"Centro, sur y oriente",3,2,9,0
+MS298,2024,Suroccidente,4 o más o sin dato,2,10,0
+MS299,2024,"Centro, sur y oriente",3,1,9,0
+MS300,2023,Caribe,3,3,9,0
+MS301,2025,"Centro, sur y oriente",3,0,11,1
+MS302,2023,Nororiente,3,1,7,0
+MS303,2023,"Centro, sur y oriente",3,3,9,0
+MS304,2025,Suroccidente,3,3,10,0
+MS305,2022,"Centro, sur y oriente",3,0,7,1
+MS306,2025,Suroccidente,3,2,11,0
+MS307,2023,Suroccidente,3,2,9,0
+MS308,2023,"Centro, sur y oriente",3,1,7,0
+MS309,2022,Antioquia y Chocó,3,2,7,0
+MS310,2024,Caribe,3,0,10,1
+MS311,2022,Antioquia y Chocó,3,2,7,0
+MS312,2025,"Centro, sur y oriente",3,2,10,0
+MS313,2023,"Centro, sur y oriente",3,2,9,0
+MS314,2024,Nororiente,3,4,11,0
+MS315,2025,Suroccidente,3,3,11,0
+MS316,2023,"Centro, sur y oriente",4 o más o sin dato,4,9,0
+MS317,2022,Caribe,3,0,7,1
+MS318,2025,Suroccidente,3,6,11,0
+MS319,2022,Caribe,3,1,7,0
+MS320,2022,Nororiente,4 o más o sin dato,0,7,1
+MS321,2023,sin publicar,sin publicar,4,8,0
+MS322,2022,Suroccidente,3,3,7,0
+MS323,2025,"Centro, sur y oriente",3,2,11,0
+MS324,2023,Suroccidente,3,3,9,0
+MS325,2022,"Centro, sur y oriente",4 o más o sin dato,4,8,0
+MS326,2022,Nororiente,3,0,5,1
+MS327,2023,sin publicar,sin publicar,5,7,0
+MS328,2022,"Centro, sur y oriente",3,1,5,0
+MS329,2023,"Centro, sur y oriente",3,5,8,0
+MS330,2025,otras regiones,sin publicar,7,11,0
+MS331,2022,Suroccidente,3,3,7,0
+MS332,2024,Nororiente,3,4,10,0
+MS333,2023,"Centro, sur y oriente",3,3,8,0
+MS334,2025,"Centro, sur y oriente",3,5,10,0
+MS335,2023,Caribe,3,1,8,0
+MS336,2022,Nororiente,4 o más o sin dato,3,6,0
+MS337,2022,Suroccidente,4 o más o sin dato,2,7,0
+MS338,2024,"Centro, sur y oriente",3,1,8,0
+MS339,2022,"Centro, sur y oriente",4 o más o sin dato,5,7,0
+MS340,2022,Caribe,3,1,7,0

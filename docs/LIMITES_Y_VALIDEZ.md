@@ -1,7 +1,7 @@
 # Límites y validez: lo que la base no puede decir
 
 Este documento responde a «¿hasta dónde se le puede creer a la base?». Enumera lo que la base no mide, la validación que
-hubo de verdad y la que no, la dirección de cada error y qué partes son piloto. Cada punto lleva la cifra y el guion o la
+hubo de verdad y la que no, la dirección de cada error y qué partes son exploratorias. Cada punto lleva la cifra y el guion o la
 tabla que la sostiene. Las decisiones que producen estos límites, con sus alternativas, están en
 [DECISIONES.md](DECISIONES.md).
 
@@ -44,9 +44,10 @@ protocolo de lectura automática».
 
 ## 3. Qué decide solo el lector de reglas
 
-El lector B lee 4 286 de los 17 539 pares leídos del núcleo. Los demás (12 704 de la búsqueda ampliada sin el nombre de
-la víctima en el cuerpo) reciben 0 o X de la confirmación por el cuerpo del instrumento (`confirmar_por_cuerpo`), no de
-un segundo lector. Su exactitud depende de que esa función reconozca el nombre (dos tokens del nombre a cuatro palabras o
+El lector B lee 4 286 de los 17 539 pares leídos del núcleo. Los otros 13 253 quedan con el código del lector de reglas,
+sin segundo lector (código final: 13 222 en 0 y 31 en X; 1 764 de ellos leídos solo con el titular): 12 704 de la
+búsqueda ampliada sin el nombre de la víctima en el cuerpo, que reciben 0 o X de la confirmación por el cuerpo del
+instrumento (`confirmar_por_cuerpo`), y 549 de la copia del archivo de Internet con solo el código de A. Su exactitud depende de que esa función reconozca el nombre (dos tokens del nombre a cuatro palabras o
 menos, con clave fonética o razón de Levenshtein de 85 o más). El kappa de 0,85 no dice nada sobre esos pares: se calcula
 en un subconjunto donde los unos son cerca de un tercio (33,9 % según A y 34,3 % según B). Un nombre escrito de otra forma en la nota
 (alias, nombre civil o de guerra, nombre indígena, segundo apellido omitido) puede dar un falso 0.
@@ -113,10 +114,15 @@ todas las correcciones con cualquiera de las dos; la co-cobertura de pares de me
   qué contrastes son afirmaciones del estudio ni corregir por comparaciones múltiples; algunos dependen de la
   definición (modularidad: semilla 1 frente a mejor de cinco; NODF con víctimas de grado cero o sin ellas) y de la corrida
   (NODF con el hecho como nodo, 0,040 o 0,058). La familia declarada y corregida está en el reanálisis: por encima de los
-  grados quedan solo el hecho y la región (homofilia por hecho, por región y cercanía regional).
+  grados quedan solo el hecho y la región (homofilia por hecho, por región y cercanía regional). Esa familia se fijó antes
+  del reanálisis, pero se eligió durante la exploración de los mismos datos: no es un registro previo, y la cercanía se
+  añadió después de ver resultados ([ronda_2026-12-11/NULO_DE_LA_RED.md](ronda_2026-12-11/NULO_DE_LA_RED.md), sección 4).
 - **Convergencia de `lme4`.** Las salidas de M0 a M4h (`resultados/modelos_glmm.txt`, `resultados/modelos_hecho.txt`)
   traen avisos de Hessiano degenerado o casi no identificable; por su posición parecen de pliegues de la validación
   cruzada, pero no se puede descartar que alguno sea de un ajuste principal. No hay diagnóstico de convergencia escrito.
+  En el reanálisis, el modelo con efecto de hecho da ajuste singular en los diez pliegues de la validación cruzada
+  (aviso en la salida de `analisis/ronda_2026-12-11/reanalisis/05_modelos_validacion.R`); la bondad de ajuste con bootstrap paramétrico que
+  reajusta el modelo, el modelo de hecho más cercanía y los modelos con la máscara simétrica no se corrieron.
 - **Covariables de municipio.** `datos/territorio/covariables_municipio.csv` (PDET, ruralidad, pobreza) no tiene guion,
   versión ni fecha de las listas de origen en el repositorio, y no está en el manifiesto.
 - **Raíces fijas y guiones que faltan.** Los guiones de `insumos/` apuntan a dos raíces fijas de la máquina original
@@ -138,14 +144,17 @@ todas las correcciones con cualquiera de las dos; la co-cobertura de pares de me
   algún mapa diario tiene un tope de direcciones por respuesta. En Cambio el código pide a lo sumo diez hojas por mes. No
   se midió cuántas notas cuya fecha de última modificación cae fuera del periodo pedido quedaron fuera del catálogo.
 - **Momento de la descarga.** Los catálogos de 2024 y 2025 del núcleo se bajaron con guiones anteriores a este
-  repositorio; 2025 se armó en más de una descarga (Infobae 2025 junta un piloto cortado a mediados de agosto, un relleno
+  repositorio; 2025 se armó en más de una descarga (Infobae 2025 junta una primera descarga cortada a mediados de agosto, un relleno
   de noviembre de 2026 y el mapa de 2026), y los listados de WordPress de 2025 se pidieron desde el 1 de enero de 2025, no
   desde el 29 de diciembre. La fecha exacta de cada descarga no está en el repositorio.
 - **Medio que reescribe notas.** Infobae publica con frecuencia notas de agencias o de otros medios; cuenta como un medio
   más, lo que puede subir el grado de víctimas ya cubiertas.
 - **Muestreador del nulo.** En la corrida de este repositorio cada red nula parte de la observada y recibe 400 pasos por
   año; los márgenes se conservan por construcción, pero no hay diagnóstico de mezcla ni comprobación de uniformidad. El
-  reanálisis con cadenas largas está en [ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md).
+  reanálisis con cadenas largas está en [ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md); ese
+  intercambio (curveball restringido) no es irreducible para toda máscara, y la referencia del artículo es una cadena de
+  lazos con soporte y uniformidad comprobados en casos pequeños enumerables, que en estos datos da las mismas medias, colas
+  y valores p ([ronda_2026-12-11/NULO_DE_LA_RED.md](ronda_2026-12-11/NULO_DE_LA_RED.md)).
 - **Hechos.** Un hecho es misma fecha y mismo municipio. Dos víctimas de un mismo ataque registradas con fechas distintas
   quedan en hechos distintos.
 - **Sexo.** Inferido del nombre de pila; 124 de las 418 quedan sin determinar. «ND» no quiere decir hombre.
@@ -156,16 +165,24 @@ todas las correcciones con cualquiera de las dos; la co-cobertura de pares de me
 - **Versiones de librerías** el día de cada descarga: no quedaron registradas.
 - **`robots.txt`:** se guardó la copia de la última consulta, no la de cada día.
 
-## 8. Partes que son piloto
+## 8. Partes exploratorias y complementarias
 
-- **Capa regional** (ocho medios): sin búsqueda ampliada, con alcance definido por el propio corpus.
+- **Capa regional** (ocho medios: tres diarios regionales, cuatro periódicos locales y Radio Nacional, que entra con
+  alcance nacional): sin búsqueda ampliada, ni confirmación por el cuerpo, ni archivo de Internet, ni lectura dirigida;
+  con alcance definido por el propio corpus.
 - **Años 2022, 2023 y 2026**: en la base, pero fuera del núcleo; 2026 cortado en la lista. En La Silla Vacía de 2022
   (catálogo con una sola dirección) y de 2023 hasta septiembre, la regla de cobertura da días por cubiertos que no lo
   están, y la base trata esas celdas como ceros sin candidatas cuando son celdas sin observar
   ([ronda_2026-12-11/SERIE_DE_TIEMPO.md](ronda_2026-12-11/SERIE_DE_TIEMPO.md)). No afecta al núcleo.
 - **Marco ampliado** (capa regional, catálogos externos GDELT y Media Cloud, mapas de medios locales; 64 baja a 38):
   cambia el estimando; cada catálogo ve una
-  fracción distinta de cada medio, así que sus escalones no son proporciones de un marco definido.
-- **Masacres y grupos armados**: estudios complementarios con un solo lector de reglas
-  ([ronda_2026-12-11/](ronda_2026-12-11/)).
+  fracción distinta de cada medio, así que sus escalones no son proporciones de un marco definido. 38 es un escenario
+  acumulado de fuentes y búsqueda, sin cota inferior propia; con el mismo protocolo en las dos capas, la capa regional
+  quita 13 víctimas y la búsqueda pesa más
+  ([ronda_2026-12-11/CONTRASTE_DE_MARCO.md](ronda_2026-12-11/CONTRASTE_DE_MARCO.md)).
+- **Masacres y grupos armados**: estudios complementarios leídos solo por lectores automáticos, con dos lectores y
+  adjudicador: en las masacres, el lector de reglas, el lector B y el adjudicador del instrumento (kappa binario 0,64); en
+  la atribución de grupos armados, un lector de reglas y el modelo local, con adjudicador (kappa 0,41)
+  ([ronda_2026-12-11/MASACRES.md](ronda_2026-12-11/MASACRES.md),
+  [ronda_2026-12-11/GRUPOS_ARMADOS.md](ronda_2026-12-11/GRUPOS_ARMADOS.md)).
 - **Campos de encuadre** del lector B y cálculos sobre el texto (`analisis/texto/`): sin validar.

@@ -1,0 +1,67 @@
+version,medio,familia,notas_del_medio,observado,esperado,razon,p,q
+nombra,El Espectador,Clan del Golfo,125,12.0,15.53,0.77,0.1368,0.3762
+nombra,El Espectador,Disidencias,125,13.0,20.38,0.64,0.0146,0.0623
+nombra,El Espectador,ELN,125,23.0,26.07,0.88,0.3038,0.5897
+nombra,Caracol Radio,Clan del Golfo,276,23.0,37.82,0.61,0.0002,0.0016
+nombra,Caracol Radio,Disidencias,276,38.0,42.6,0.89,0.252,0.5197
+nombra,Caracol Radio,ELN,276,32.0,47.06,0.68,0.0002,0.0016
+nombra,Infobae,Clan del Golfo,220,45.0,32.34,1.39,0.0004,0.0026
+nombra,Infobae,Disidencias,220,59.0,44.67,1.32,0.0002,0.0016
+nombra,Infobae,ELN,220,57.0,44.62,1.28,0.001,0.0055
+nombra,Blu Radio,Clan del Golfo,223,41.0,38.82,1.06,0.6187,0.8854
+nombra,Blu Radio,Disidencias,223,24.0,30.02,0.8,0.097,0.291
+nombra,Blu Radio,ELN,223,30.0,32.14,0.93,0.6439,0.8854
+nombra,Cambio,Clan del Golfo,5,<5,,,0.4616,0.7413
+nombra,Cambio,Disidencias,5,<5,,,1.0,1.0
+nombra,Cambio,ELN,5,<5,,,1.0,1.0
+nombra,El Heraldo,Clan del Golfo,106,7.0,12.21,0.57,0.017,0.0623
+nombra,El Heraldo,Disidencias,106,14.0,15.03,0.93,0.8291,1.0
+nombra,El Heraldo,ELN,106,9.0,12.14,0.74,0.1674,0.3858
+nombra,Vanguardia,Clan del Golfo,111,13.0,14.53,0.89,0.6799,0.8975
+nombra,Vanguardia,Disidencias,111,14.0,13.6,1.03,1.0,1.0
+nombra,Vanguardia,ELN,111,22.0,19.63,1.12,0.4718,0.7413
+nombra,La Silla Vacía,Clan del Golfo,36,<5,,,1.0,1.0
+nombra,La Silla Vacía,Disidencias,36,12.0,9.2,1.3,0.1622,0.3858
+nombra,La Silla Vacía,ELN,36,6.0,5.07,1.18,0.7631,0.9686
+nombra,Las2orillas,Clan del Golfo,6,<5,,,0.6131,0.8854
+nombra,Las2orillas,Disidencias,6,<5,,,0.1754,0.3858
+nombra,Las2orillas,ELN,6,<5,,,0.0152,0.0623
+nombra,Colombia Informa,Clan del Golfo,33,18.0,10.14,1.78,0.0002,0.0016
+nombra,Colombia Informa,Disidencias,33,6.0,6.0,1.0,1.0,1.0
+nombra,Colombia Informa,ELN,33,14.0,9.61,1.46,0.0424,0.1399
+nombra,Verdad Abierta,Clan del Golfo,1,,,,,
+nombra,Verdad Abierta,Disidencias,1,,,,,
+nombra,Verdad Abierta,ELN,1,,,,,
+atribuye,El Espectador,Clan del Golfo,125,0.0,2.22,0.0,0.0812,0.7127
+atribuye,El Espectador,Disidencias,125,5.0,5.95,0.84,0.7361,1.0
+atribuye,El Espectador,ELN,125,10.0,8.52,1.17,0.5009,1.0
+atribuye,Caracol Radio,Clan del Golfo,276,10.0,9.33,1.07,0.9113,1.0
+atribuye,Caracol Radio,Disidencias,276,10.0,14.3,0.7,0.0808,0.7127
+atribuye,Caracol Radio,ELN,276,12.0,11.8,1.02,1.0,1.0
+atribuye,Infobae,Clan del Golfo,220,10.0,7.99,1.25,0.3966,1.0
+atribuye,Infobae,Disidencias,220,28.0,22.27,1.26,0.0184,0.6071
+atribuye,Infobae,ELN,220,7.0,7.51,0.93,1.0,1.0
+atribuye,Blu Radio,Clan del Golfo,223,16.0,15.11,1.06,0.8449,1.0
+atribuye,Blu Radio,Disidencias,223,8.0,11.85,0.68,0.0864,0.7127
+atribuye,Blu Radio,ELN,223,<5,,,1.0,1.0
+atribuye,Cambio,Clan del Golfo,5,0.0,0.0,,1.0,1.0
+atribuye,Cambio,Disidencias,5,<5,,,1.0,1.0
+atribuye,Cambio,ELN,5,0.0,0.12,0.0,1.0,1.0
+atribuye,El Heraldo,Clan del Golfo,106,<5,,,0.1272,0.7809
+atribuye,El Heraldo,Disidencias,106,5.0,6.11,0.82,0.6285,1.0
+atribuye,El Heraldo,ELN,106,<5,,,0.8003,1.0
+atribuye,Vanguardia,Clan del Golfo,111,5.0,5.5,0.91,1.0,1.0
+atribuye,Vanguardia,Disidencias,111,7.0,6.47,1.08,0.9677,1.0
+atribuye,Vanguardia,ELN,111,5.0,5.53,0.9,0.9939,1.0
+atribuye,La Silla Vacía,Clan del Golfo,36,0.0,0.25,0.0,1.0,1.0
+atribuye,La Silla Vacía,Disidencias,36,6.0,4.44,1.35,0.4308,1.0
+atribuye,La Silla Vacía,ELN,36,<5,,,1.0,1.0
+atribuye,Las2orillas,Clan del Golfo,6,0.0,0.1,0.0,1.0,1.0
+atribuye,Las2orillas,Disidencias,6,<5,,,0.142,0.7809
+atribuye,Las2orillas,ELN,6,0.0,0.06,0.0,1.0,1.0
+atribuye,Colombia Informa,Clan del Golfo,33,6.0,4.17,1.44,0.1692,0.7976
+atribuye,Colombia Informa,Disidencias,33,<5,,,0.6525,1.0
+atribuye,Colombia Informa,ELN,33,<5,,,1.0,1.0
+atribuye,Verdad Abierta,Clan del Golfo,1,,,,,
+atribuye,Verdad Abierta,Disidencias,1,,,,,
+atribuye,Verdad Abierta,ELN,1,,,,,

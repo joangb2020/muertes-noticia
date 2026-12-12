@@ -1,0 +1,16 @@
+etapa,pares
+pares candidatos (sin P2 saturadas),11036
+leídos con texto de cuerpo o de pago,6482
+leídos solo por el titular del mapa o el slug,4554
+con código heredado de la base por nombre,128
+leídos también por el lector B,2545
+"desacuerdos entre A y B (cuatro códigos, sin pendientes resueltos por B)",798
+"de ellos, en la decisión binaria",458
+desacuerdos adjudicados,458
+desacuerdos sin código final,340
+pares con código final 1,1717
+fuente del código final: solo_A,8363
+fuente del código final: acuerdo_AB,1747
+fuente del código final: adjudicado,458
+fuente del código final: desacuerdo_sin_adjudicar,340
+fuente del código final: base_por_nombre,128

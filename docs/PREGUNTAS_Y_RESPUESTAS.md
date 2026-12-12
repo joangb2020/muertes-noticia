@@ -19,8 +19,8 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 6. **¿La lista de Indepaz es independiente de la prensa?** No: se arma en parte con prensa. La proporción sin nota en la
    lista tiende a ser menor que en el universo de muertes; cuánto, no se sabe. → [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md), sección 5.
 7. **¿El kappa de 0,85 vale para los 17 539 pares leídos?** No: solo para los 4 286 con dos lectores, donde los unos son
-   cerca de un tercio. Los 12 704 pares de ampliadas sin el nombre en el cuerpo los decidió la confirmación por el cuerpo
-   sin segundo lector. → [INSTRUMENTO_DE_LECTURA.md](INSTRUMENTO_DE_LECTURA.md), secciones 4 y 9.
+   cerca de un tercio. Los otros 13 253 no tienen segundo lector: 12 704 ampliadas sin el nombre en el cuerpo, que decidió
+   la confirmación por el cuerpo, y 549 de la copia del archivo de Internet con solo el código de A. → [INSTRUMENTO_DE_LECTURA.md](INSTRUMENTO_DE_LECTURA.md), secciones 4 y 9.
 8. **¿Algún 1 lo decidió un solo lector?** Ninguno: de los 1 373 pares con 1, 1 277 son acuerdo de A y B, 56 adjudicados
    y 40 del archivo de Internet (con A y B o adjudicados). → [INSTRUMENTO_DE_LECTURA.md](INSTRUMENTO_DE_LECTURA.md), sección 6.
 9. **¿Los ceros son ceros?** Son «sin nota localizada»: 2 193 leídos, 975 sin ninguna candidata (el cero más débil) y 100
@@ -69,8 +69,9 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
     celda no observada. → [DECISIONES.md](DECISIONES.md), D2.
 30. **¿Por qué Pulzo está fuera?** Su mapa mensual está truncado (125 direcciones o menos por mes). → [CONSULTAS.md](CONSULTAS.md), 2.2.
 31. **¿Infobae no repite notas de otros?** A veces; cuenta como un medio más. → [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md).
-32. **¿Qué es la capa regional?** Ocho medios con alcance definido por el corpus; fuera de su alcance la celda es
-    estructural, no dato. No entra al núcleo. → [GLOSARIO.md](GLOSARIO.md).
+32. **¿Qué es la capa regional?** Ocho medios (tres diarios regionales, cuatro periódicos locales y Radio Nacional) con
+    alcance definido por el corpus y su propio protocolo de búsqueda; fuera de su alcance la celda es estructural, no
+    dato. No entra al núcleo. → [GLOSARIO.md](GLOSARIO.md).
 33. **¿Qué es el panel de ocho?** Los once menos Caracol, Infobae y El Heraldo, para comparar años. → `f5_base.py`.
 
 ## D. Los catálogos
@@ -110,7 +111,8 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 54. **¿Cuánto se pierde con las prioridades 4 y 5?** Hay una muestra de 300 direcciones por año diseñada para estimarlo
     (Horvitz-Thompson), pero en la base del núcleo no hay ningún par de búsqueda ampliada de prioridad 4 o 5: esa muestra
     no se leyó para esta base y la pérdida no está estimada. La revisión de ceros midió algo parecido por otra vía (0 de
-    264 ceros falsos por reglas sobre el catálogo). → `verdad.py`, `tasa_omitida`; [ronda_2026-12-11/REVISION_DE_CEROS.md](ronda_2026-12-11/REVISION_DE_CEROS.md).
+    264 ceros falsos por reglas sobre el catálogo, cota superior 1,7 %; 3 de 264 al buscar el nombre en cuerpos ya
+    descargados). → `verdad.py`, `tasa_omitida`; [ronda_2026-12-11/REVISION_DE_CEROS.md](ronda_2026-12-11/REVISION_DE_CEROS.md).
 55. **¿Qué es el cero sin candidatas?** Una celda observada donde el instrumento no propuso nada: 975. Depende de que el
     titular dé una pista. → [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md), sección 7.
 56. **¿Se probó el instrumento?** 93 pruebas automáticas (75 pasan, 6 fallan por nombres ficticios desalineados, 12 se
@@ -172,8 +174,9 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 89. **¿Y sin El Heraldo de 2024?** Si las celdas sin archivo de El Heraldo de 2024 dejan de
     contar como sin observar (la salida dice «se ignoran»), la cota inferior sube de 28 a 47. → `resultados/red_base_red.txt`.
 90. **¿Y con medios fuera del marco?** La escalera del marco ampliado va 64, 63, 47, 43, 40 y 38 (9,1 %): con los ocho
-    regionales de la base, dos catálogos externos y mapas de medios locales. Cambia el estimando y no tiene cota inferior
-    propia. → [ronda_2026-12-11/MARCO_AMPLIADO.md](ronda_2026-12-11/MARCO_AMPLIADO.md).
+    medios de la capa regional de la base, dos catálogos externos y mapas de medios locales. Son escenarios acumulados de
+    fuentes y búsqueda: cambia el estimando y 38 no tiene cota inferior propia. Con el mismo protocolo en las dos capas,
+    la capa regional quita 13 víctimas (85 a 72); con el de cada capa, 64 baja a 53 (cota 17). → [ronda_2026-12-11/MARCO_AMPLIADO.md](ronda_2026-12-11/MARCO_AMPLIADO.md), [ronda_2026-12-11/CONTRASTE_DE_MARCO.md](ronda_2026-12-11/CONTRASTE_DE_MARCO.md).
 91. **¿Con el hecho como nodo?** 64 de 398 hechos sin nota (16,1 %). → [DECISIONES.md](DECISIONES.md), D4.
 
 ## I. La red y el nulo
@@ -186,22 +189,27 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 96. **¿Se comprobó que muestrea uniforme?** No en `resultados/`: los márgenes se conservan por construcción, pero no hay
     diagnóstico de mezcla escrito. El reanálisis con cuatro cadenas largas (R-hat de 0,9999 a 1,0004) da una media nula
     del NODF muy parecida (56,97 con otra máscara) y muestra que el curveball restringido no es
-    irreducible para toda máscara, sin efecto en ninguna decisión. → [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md), sección 7; [ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md).
+    irreducible para toda máscara. La referencia del artículo es una cadena de lazos cuyo soporte completo y uniformidad
+    se comprobaron en 100 casos pequeños enumerables; con 20 000 redes de cada cadena, medias, colas y valores p
+    coinciden y ninguna decisión cambia. → [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md), sección 7; [ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md); [ronda_2026-12-11/NULO_DE_LA_RED.md](ronda_2026-12-11/NULO_DE_LA_RED.md).
 97. **¿Qué da el anidamiento?** NODF 56,74 frente a 57,41 nulo, p 0,028 (dos colas). → `resultados/red_nulo_victima.txt`.
 98. **¿Y la asortatividad?** −0,274 frente a −0,293, p 0,104. → ídem.
 99. **¿Cómo se calcula el valor p?** (1 + c)/(B + 1) por cola, doblado y con tope 1, salvo la suma de z², que es de una
     cola (exceso): (1 + 2)/2 001 = 0,0015. → `02_nulo_margenes_fijos.R`.
 100. **¿Hay corrección por comparaciones múltiples?** En `resultados/` cada contraste se informa por separado, sin familia
-     declarada: son exploratorios. La familia de 24 (25 con la cercanía regional), declarada antes de correr y corregida
-     por Bonferroni, Holm y Westfall y Young con 20 000 redes, está en [ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md):
-     pasan la homofilia por hecho y por región y la cercanía regional (con cualquier máscara); anidamiento, asortatividad
-     y modularidad no.
+     declarada: son exploratorios. La familia de 24 (25 con la cercanía regional, añadida después de ver resultados) se
+     fijó antes del reanálisis, pero se eligió durante la exploración de los mismos datos: es una familia declarada, no un
+     registro previo. Corregida con Holm (la de referencia), Bonferroni y Westfall y Young por bloques, con 20 000 redes
+     de la cadena de lazos, pasan la homofilia por hecho y por región y la cercanía regional (con cualquier máscara); la
+     región sin los dos diarios regionales y la G² de pares quedan al borde; anidamiento, asortatividad y modularidad no.
+     → [ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md), [ronda_2026-12-11/NULO_DE_LA_RED.md](ronda_2026-12-11/NULO_DE_LA_RED.md).
 102b. **¿Cuánto vale la cercanía regional y en qué unidad?** En aristas: con la máscara simétrica, 44 de las 156 aristas de
      El Heraldo y Vanguardia (28,2 %) van a víctimas de su región, frente a 13,4 % bajo el nulo; con la actual, 57 de 189.
      Razón de odds condicional 9,1 (5,0 a 17,6 por remuestreo de hechos). → [ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md).
 101. **¿Qué modularidad?** Louvain (Newman, red de un modo) para la partición y Barber evaluada después: 0,2378 (semilla
      1), nulo 0,2335, p 0,339. La conclusión depende de la definición: con el mejor de cinco semillas en observado y en
-     nulo (y la máscara simétrica) da p 0,034, que tampoco pasa la corrección de la familia. → `analisis/red/03_modularidad.R`.
+     nulo (y la máscara simétrica) da p 0,034 con la bola curva y 0,036 con la cadena de lazos, que tampoco pasa la
+     corrección de la familia. → `analisis/red/03_modularidad.R`.
 102. **¿Qué es la suma de z²?** Suma sobre los 55 pares de medios del z de su co-cobertura frente al nulo: 106,77 frente a
      54,97, p 0,0015. Hay otra «suma de z²» frente a independencia (898) en los modelos: son estadísticos distintos. Ojo también con el NODF: el del nulo quita las víctimas de grado cero (56,74) y el de
      `funciones.R` las conserva (40,69); el cuadro de modelos usa `nodf_proy`, que las quita. → `analisis/modelos/funciones.R`.
@@ -211,7 +219,9 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 103. **¿Qué modelos?** M0 a M4 (logísticos con `lme4`), M4h (por hecho), M5 (bloques), M6 (espacio latente propio), M7
      (ERGM) y bayesianos con detección imperfecta. → [`../METODO.md`](../METODO.md).
 104. **¿Cómo se juzga el ajuste?** 500 redes simuladas con la máscara de celdas sin observar; p mínimo posible 0,004. → `resultados/modelos/tabla_gof_p.csv`.
-105. **¿Qué AUC?** Por hechos completos: M1 y M2 0,796; M4h 0,807. → `resultados/modelos/tabla_prediccion.csv`.
+105. **¿Qué AUC?** Por hechos completos, con las predicciones de los diez pliegues juntas: M1 y M2 0,796; M4h 0,807.
+     Promediado por pliegue, como en el artículo: M1 y M2 0,807; M4h 0,812. Las diferencias pareadas (0,0002 y 0,010) son
+     del agrupado. → `resultados/modelos/tabla_prediccion.csv`; [DECISIONES.md](DECISIONES.md), D5.
 106. **¿Cuántos bloques?** El paquete elige 2 × 4 por ICL; con el ICL del ajuste propio, 2 × 5 es mayor, pero los dos ICL no están
      en la misma escala y el ajuste propio muestra óptimos locales: no es una comparación limpia. → `resultados/sensibilidad_sbm_K.txt`.
 107. **¿Las celdas sin observar entran a los modelos?** Fuera de la verosimilitud en M0 a M5, salvo en los bloques con
@@ -259,6 +269,7 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 ## O. Límites
 
 125. **¿Qué no puede decir la base?** Si el medio publicó, por qué, con qué extensión o audiencia. → [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md).
-126. **¿Qué es piloto?** Capa regional, otros años, marco ampliado, masacres, grupos armados, encuadre. → ídem, 8.
+126. **¿Qué es exploratorio o complementario?** Capa regional, otros años, marco ampliado, masacres, grupos armados,
+     encuadre. → ídem, 8; [ronda_2026-12-11/MASACRES.md](ronda_2026-12-11/MASACRES.md), [ronda_2026-12-11/GRUPOS_ARMADOS.md](ronda_2026-12-11/GRUPOS_ARMADOS.md).
 127. **¿Qué haría falta primero?** Una lectura humana con muestra probabilística, incluidas víctimas sin nota y víctimas de
      un solo medio. → ídem, 2.

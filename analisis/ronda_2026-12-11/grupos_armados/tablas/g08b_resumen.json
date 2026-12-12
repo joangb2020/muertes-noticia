@@ -1,0 +1,29 @@
+{
+ "paneles": {
+  "P5": {
+   "victimas_F8": 1008,
+   "victimas_con_municipio": 1006,
+   "interaccion_razon": 1.42,
+   "interaccion_ic": [
+    0.8,
+    2.52
+   ],
+   "interaccion_p": 0.2342
+  },
+  "P8": {
+   "victimas_F8": 598,
+   "victimas_con_municipio": 597,
+   "interaccion_razon": 2.91,
+   "interaccion_ic": [
+    1.13,
+    7.52
+   ],
+   "interaccion_p": 0.0274
+  }
+ },
+ "rango_razon_odds_curva": [
+  1.71,
+  2.68
+ ],
+ "victimas_sin_municipio": "<5 (registros de la lista sin municipio; no se cruzan con la cobertura)"
+}

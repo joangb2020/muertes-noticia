@@ -1,0 +1,5 @@
+escenario,unos_de_titular,densidad_nucleo,sin_nota_nucleo,densidad_cuatro,sin_nota_cuatro,or_nucleo,or_lo,or_hi,densidad_nucleo_p025,densidad_nucleo_p975,sin_nota_nucleo_p025,sin_nota_nucleo_p975,densidad_cuatro_p025,densidad_cuatro_p975,sin_nota_cuatro_p025,sin_nota_cuatro_p975,or_nucleo_p025,or_nucleo_p975,unos_adjudicados_sin_marca,celdas_que_dependen_solo_de_ellos_nucleo,celdas_que_dependen_solo_de_ellos_cuatro
+S0 como está,419.0,0.3771466314398943,14.0,0.337253545485991,41.0,2.690382073500265,2.096188076581544,3.45300871724046,,,,,,,,,,,,,
+"S1 ponderado por la calibración con cuerpo (50 réplicas; media, percentiles 2,5 y 97,5)",419.0,0.37714663143989435,14.0,0.33547670535649254,41.32,2.6903820735002655,,,0.3771466314398943,0.3771466314398943,14.0,14.0,0.3340514492225248,0.3369076444136977,41.0,43.0,2.690382073500265,2.690382073500265,,,
+S2 unos de titular a 0,419.0,0.3771466314398943,14.0,0.3001053001053001,57.0,2.690382073500265,2.096188076581544,3.45300871724046,,,,,,,,,,,,,
+S3 unos adjudicados sin marca colectiva a 0,,0.375,14.0,0.3344875346260388,43.0,2.6542468519243427,2.0678028485392463,3.4070106615469102,,,,,,,,,,,16.0,4.0,9.0

@@ -1,0 +1,177 @@
+pares sin hecho: 0 
+hechos 239 comparaciones (todas) 1305 empates <1 h 150 
+
+Réplica del algoritmo publicado frente a la caché publicada:
+         medio replica publicada
+           blu  1.2191    1.2191
+        cambio  0.0248    0.0248
+       caracol  1.5448    1.5448
+    espectador -0.0467   -0.0467
+       heraldo  0.7841    0.7841
+       infobae  0.7578    0.7578
+   las2orillas -2.7684   -2.7684
+       lasilla  0.1508    0.1508
+    vanguardia  0.1062    0.1062
+ verdadabierta -1.7725   -1.7725
+comparaciones sin empate: 1155 
+
+Victorias y derrotas por medio (regla publicada):
+       blu cambio caracol espectador heraldo infobae las2orillas lasilla
+gana   265     31     320        106      83     209           0      50
+pierde 154     52     122        259      72     208          23      82
+       vanguardia verdadabierta
+gana           91             0
+pierde        176             7
+medios sin ninguna victoria (MLE pura no existe para ellos): las2orillas verdadabierta 
+grafo de victorias entre los 8 medios con victorias fuertemente conexo: TRUE 
+convergencia MAP 0  MLE 0 
+
+remuestreo principal en 43 s; réplicas MLE sin solución: 0 
+
+Fuerzas (centradas):
+         medio publicada pub_inf pub_sup map_centrada map_inf map_sup
+       caracol     1.545   1.013   1.914        1.539   0.999   1.884
+           blu     1.219   0.661   1.573        1.213   0.631   1.538
+       heraldo     0.784   0.207   1.193        0.780   0.130   1.212
+       infobae     0.758   0.218   1.050        0.752   0.228   1.037
+       lasilla     0.151  -0.493   0.545        0.147  -0.443   0.588
+    vanguardia     0.106  -0.431   0.511        0.102  -0.463   0.418
+        cambio     0.025  -0.760   0.476        0.023  -0.709   0.531
+    espectador    -0.047  -0.555   0.242       -0.051  -0.644   0.246
+ verdadabierta    -1.772  -2.897  -1.707       -1.744  -2.858  -1.667
+   las2orillas    -2.768  -3.551  -1.811       -2.760  -3.579  -1.755
+ mle_centrada8 mle_inf mle_sup gana pierde map_centrada8
+         0.985   0.704   1.295  320    122         0.976
+         0.658   0.384   0.914  265    154         0.650
+         0.226  -0.201   0.685   83     72         0.217
+         0.194  -0.067   0.460  209    208         0.189
+        -0.423  -0.895   0.064   50     82        -0.416
+        -0.463  -0.828  -0.156   91    176        -0.461
+        -0.560  -1.251   0.149   31     52        -0.540
+        -0.617  -0.883  -0.380  106    259        -0.614
+            NA      NA      NA    0      7            NA
+            NA      NA      NA    0     23            NA
+MAP: Caracol supera a Blu en 0.958 de las réplicas; a cada uno de los demás en al menos 0.994 
+MLE (8): Caracol supera a Blu en 0.958 de las réplicas; a cada uno de los demás en al menos 0.994 
+MLE (8): Blu supera a cada uno de los otros seis en al menos 0.94 de las réplicas
+diferencia máxima |MAP - publicada| (centradas sobre 10): 0.0281 
+orden publicado: caracol blu heraldo infobae lasilla vanguardia cambio espectador verdadabierta las2orillas 
+orden MAP:       caracol blu heraldo infobae lasilla vanguardia cambio espectador verdadabierta las2orillas 
+orden MLE (8):   caracol blu heraldo infobae lasilla vanguardia cambio espectador 
+
+Sensibilidad (fuerzas centradas):
+ ventana_min empates comparaciones_decididas         medio excluye_empates
+           0       0                    1305           blu           1.169
+           0       0                    1305        cambio           0.060
+           0       0                    1305       caracol           1.388
+           0       0                    1305    espectador          -0.039
+           0       0                    1305       heraldo           0.872
+           0       0                    1305       infobae           0.712
+           0       0                    1305   las2orillas          -2.748
+           0       0                    1305       lasilla           0.147
+           0       0                    1305    vanguardia           0.178
+           0       0                    1305 verdadabierta          -1.738
+          30      71                    1234           blu           1.215
+          30      71                    1234        cambio           0.017
+          30      71                    1234       caracol           1.460
+          30      71                    1234    espectador          -0.015
+          30      71                    1234       heraldo           0.789
+          30      71                    1234       infobae           0.729
+          30      71                    1234   las2orillas          -2.751
+          30      71                    1234       lasilla           0.199
+          30      71                    1234    vanguardia           0.097
+          30      71                    1234 verdadabierta          -1.738
+          60     150                    1155           blu           1.213
+          60     150                    1155        cambio           0.023
+          60     150                    1155       caracol           1.539
+          60     150                    1155    espectador          -0.051
+          60     150                    1155       heraldo           0.780
+          60     150                    1155       infobae           0.752
+          60     150                    1155   las2orillas          -2.760
+          60     150                    1155       lasilla           0.147
+          60     150                    1155    vanguardia           0.102
+          60     150                    1155 verdadabierta          -1.744
+         120     247                    1058           blu           1.233
+         120     247                    1058        cambio           0.015
+         120     247                    1058       caracol           1.626
+         120     247                    1058    espectador          -0.099
+         120     247                    1058       heraldo           0.913
+         120     247                    1058       infobae           0.770
+         120     247                    1058   las2orillas          -2.778
+         120     247                    1058       lasilla           0.012
+         120     247                    1058    vanguardia           0.078
+         120     247                    1058 verdadabierta          -1.770
+ davidson davidson_nu ponderada_hecho
+    1.169          NA           0.596
+    0.060          NA          -0.360
+    1.388          NA           1.178
+   -0.039          NA          -0.379
+    0.872          NA           0.784
+    0.712          NA           0.465
+   -2.748          NA          -1.444
+    0.147          NA          -0.211
+    0.178          NA           0.169
+   -1.738          NA          -0.798
+    1.259       0.127           0.621
+    0.047       0.127          -0.385
+    1.497       0.127           1.220
+    0.025       0.127          -0.367
+    0.844       0.127           0.742
+    0.767       0.127           0.447
+   -2.977       0.127          -1.430
+    0.225       0.127          -0.188
+    0.134       0.127           0.128
+   -1.821       0.127          -0.787
+    1.308       0.290           0.604
+    0.128       0.290          -0.367
+    1.617       0.290           1.281
+    0.041       0.290          -0.414
+    0.881       0.290           0.721
+    0.832       0.290           0.459
+   -3.263       0.290          -1.423
+    0.208       0.290          -0.215
+    0.173       0.290           0.137
+   -1.926       0.290          -0.781
+    1.410       0.532           0.619
+    0.146       0.532          -0.389
+    1.781       0.532           1.333
+    0.075       0.532          -0.449
+    1.071       0.532           0.815
+    0.904       0.532           0.501
+   -3.665       0.532          -1.422
+    0.157       0.532          -0.353
+    0.214       0.532           0.128
+   -2.092       0.532          -0.783
+
+Ponderada por hecho y Davidson (regla de menos de una hora), con intervalos de 500 remuestreos de hechos:
+         medio ponderada_hecho pond_inf pond_sup davidson_menos_1h dav_inf
+       caracol           1.281    0.885    1.682             1.617   1.055
+       heraldo           0.721    0.173    1.194             0.881   0.291
+           blu           0.604    0.213    0.992             1.308   0.754
+       infobae           0.459    0.039    0.802             0.832   0.230
+    vanguardia           0.137   -0.352    0.620             0.173  -0.429
+       lasilla          -0.215   -0.844    0.236             0.208  -0.468
+        cambio          -0.367   -1.468    0.505             0.128  -0.663
+    espectador          -0.414   -0.913   -0.073             0.041  -0.543
+ verdadabierta          -0.781   -1.774   -0.738            -1.926  -3.538
+   las2orillas          -1.423   -2.098   -0.690            -3.263  -4.289
+ dav_sup
+   1.999
+   1.278
+   1.707
+   1.171
+   0.562
+   0.646
+   0.619
+   0.354
+  -1.807
+  -1.973
+nu de Davidson (regla publicada): 0.2902 
+Ponderada: Caracol supera a Blu en 1 de las réplicas
+Davidson: Caracol supera a Blu en 0.956 de las réplicas
+
+pares por hecho (distribución):
+
+ 1  3  6 10 15 21 28 36 
+76 70 42 23 17  6  3  2 
+listo

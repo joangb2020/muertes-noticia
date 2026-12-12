@@ -1,7 +1,6 @@
 % Cifras del artículo A, del suplemento y del informe completo.
-% Cada macro lleva al lado su fuente. «» marca las que dependen del reanálisis de y están
-% listadas en CIFRAS_POR_CONFIRMAR.md. Si existe F9_reanalisis\cifras_canonicas.tex, estas macros se
-% redefinen a partir de él (ver la sección «Integración» de CIFRAS_POR_CONFIRMAR.md).
+% Cada macro lleva al lado su fuente. Las que dependen del reanálisis de la red se redefinen en
+% cifras_canonicas.tex, que se carga antes.
 
 % --- Base (K = entrega_v13\resultados\cifras.csv; INS = INSUMOS_Y_PROCEDIMIENTO.md)
 \newcommand{\nVic}{418}            % K c03_victimas
@@ -18,15 +17,15 @@
 \newcommand{\nConNota}{354}
 \newcommand{\nNotasUno}{1\,195}    % notas distintas con código 1 (T1)
 
-% --- Flujo de lectura
+% --- Flujo de lectura (INS §6 a §8; reanálisis)
 \newcommand{\nCand}{\cifParesCandidatos}
 \newcommand{\nNotasCand}{6\,539}
 \newcommand{\nLeidos}{\cifParesLeidos}
 \newcommand{\nLeidosB}{\cifParesLectorB}
 \newcommand{\nSoloA}{\cifParesSoloLectorA}
 \newcommand{\nDesac}{\cifDesacuerdos}
-\newcommand{\nAdjud}{\cifAdjudicadosConCodigoFinal}   % F9: desacuerdos con código final del adjudicador
-\newcommand{\nAdjA}{232}           % F9 RESULTADOS §6, dentro de los 769
+\newcommand{\nAdjud}{\cifAdjudicadosConCodigoFinal}   % reanálisis: desacuerdos con código final del adjudicador
+\newcommand{\nAdjA}{232}           % reanálisis, flujo de lectura, dentro de los 769
 \newcommand{\nAdjB}{113}
 \newcommand{\nAdjOtro}{45}
 \newcommand{\nSinCodigo}{\cifLeidosSinCodigoFinal}
@@ -35,60 +34,27 @@
 \newcommand{\kappaBin}{0,85}
 \newcommand{\kappaCuatro}{0,67}
 
-% --- Dirección del error y revisión de ceros
+% --- Dirección del error (reanálisis) y revisión de ceros
 \newcommand{\escArriba}{\cifEscenarioArribaMax}
 \newcommand{\escAbajo}{\cifEscenarioAbajoMin}
 \newcommand{\escFtres}{\cifEscenarioFtresSinNota}
 \newcommand{\cerosFalsosCenso}{\cifEscenarioFtresCerosFalsos}
 
-% --- Ceros
+% --- Ceros (revisión de ceros)
 \newcommand{\nCeroSinCand}{975}
 \newcommand{\nCeroLeido}{2\,193}
 \newcommand{\nCeroCorte}{100}
 \newcommand{\nSinArchivo}{209}
 \newcommand{\nSinDecidir}{46}
 
-% --- Red frente al nulo
-\newcommand{\nRedes}{1\,000}
-\newcommand{\nRedesHom}{500}
-\newcommand{\nRedesQ}{300}
-\newcommand{\nodfObs}{56,74}
-\newcommand{\nodfNulo}{57,41}
-\newcommand{\zNodf}{\ensuremath{-2{,}4}}
-\newcommand{\pNodf}{0,028}         % 2(1+13)/1001
-\newcommand{\nodfMedObs}{71,61}
-\newcommand{\nodfMedNulo}{64,98}
-\newcommand{\pNodfMed}{0,022}      % 2(1+10)/1001
-\newcommand{\asortObs}{\ensuremath{-0{,}274}}
-\newcommand{\asortNulo}{\ensuremath{-0{,}293}}
-\newcommand{\pAsort}{0,12}
-\newcommand{\modObs}{0,240}
-\newcommand{\modNulo}{0,234}
-\newcommand{\zMod}{1,8}
-\newcommand{\zHomHecho}{7,1}
-\newcommand{\zHomRegion}{8,9}
-\newcommand{\zHomRol}{\ensuremath{-1{,}2}}
-\newcommand{\zHomSector}{1,3}
-\newcommand{\Sobs}{110,4}
-\newcommand{\Snulo}{54,9}
-\newcommand{\pS}{0,006}
-\newcommand{\nParesBajos}{19}
-\newcommand{\SaltoObs}{89,9}
-\newcommand{\SaltoNulo}{36,0}
-\newcommand{\SaltoMax}{71,3}
+% --- Red frente al nulo: las macros de la corrida anterior (1 000 redes) se retiraron tras las dos
+% revisiones externas. Las cifras vigentes de la red salen de cifras_canonicas.tex.
 
-% --- Cercanía regional (H_medios_regionales; h02, h03b)
+% --- Cercanía regional con la máscara original (H_medios_regionales; h02, h03b). Solo quedan las que usa a5_red.tex.
 \newcommand{\cerAristas}{57}
 \newcommand{\cerTotal}{189}
 \newcommand{\cerObs}{30,2}
 \newcommand{\cerNulo}{16,2}
-\newcommand{\cerNuloIC}{12,7 a 19,6}
-\newcommand{\zCer}{8,0}
-\newcommand{\orCer}{9,0}
-\newcommand{\orCerIC}{5,1 a 15,9}
-\newcommand{\nacObs}{353,2}
-\newcommand{\nacNulo}{358,8}
-\newcommand{\zNac}{\ensuremath{-3{,}8}}
 
 % --- Cifra central y territorio (B_territorio)
 \newcommand{\pdetSin}{43}
@@ -103,14 +69,14 @@
 \newcommand{\pdetOR}{1,87}
 \newcommand{\pdetORIC}{0,99 a 3,55}
 
-% --- Marco de medios
+% --- Marco de medios (marco ampliado, escalera.csv)
 \newcommand{\mRelee}{63}
 \newcommand{\mGdelt}{47}
 \newcommand{\mMC}{43}
 \newcommand{\mRegional}{40}
 \newcommand{\mTodo}{38}
 
-% --- Modelos
+% --- Modelos (el reanálisis los rehace con reajuste)
 \newcommand{\gofMdosSin}{71}
 \newcommand{\gofMdosSeis}{42}
 

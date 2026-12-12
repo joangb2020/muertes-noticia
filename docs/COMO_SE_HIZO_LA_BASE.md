@@ -25,6 +25,7 @@ flowchart TD
   P -->|"bajadas y extraídas"| R["17 539 pares leídos<br/>(lector A o confirmación del cuerpo en todos)"]
   R -->|"primera pasada, extra, ampliadas con nombre en el cuerpo, archivo"| B["4 286 pares con lector B"]
   R -->|"ampliadas sin nombre en el cuerpo"| CU["12 704 pares decididos por la confirmación del cuerpo (0 o X)"]
+  R -->|"copia del archivo de Internet sin B"| WA["549 pares con solo el código de A"]
   B --> AC["3 517 acuerdos A = B"]
   B --> DS["769 desacuerdos"]
   DS --> AD["390 adjudicados<br/>(+4 del archivo de Internet)"]
@@ -33,6 +34,7 @@ flowchart TD
   AC --> E
   AD --> E
   CU --> E
+  WA --> E
   E --> U1["1 075 con nota (1)"]
   E --> Z1["2 193 cero leído"]
   E --> Z2["975 cero sin candidatas"]
@@ -51,8 +53,8 @@ La misma información en tabla, con su comprobación:
 | Medios | | 11 del marco | `datos/base/medios_v10.csv`, `marco == "once medios"` |
 | Celdas | 418 × 11 | 4 598 | `celdas_v10.csv` del núcleo |
 | Candidatas | catálogos de 2024 y 2025 | 21 477 pares, 6 539 notas | `pares_v10.csv` del núcleo |
-| Lectura | 21 477 pares | 17 539 leídos; 3 938 sin leer (2 210 del archivo de Internet no bajados; de los otros 1 728: 1 372 en celdas que ya tenían un 1, 255 en celdas sin archivo, 96 en ceros por corte y 5 en celdas sin decidir) | columna `leida` |
-| Lector B | 17 539 | 4 286 | `codigo_B` no vacío |
+| Lectura | 21 477 pares | 17 539 leídos; 3 938 sin leer (2 210 del archivo de Internet no bajados; de los otros 1 728: 1 372 en celdas que ya tenían un 1, 255 en celdas sin archivo, 96 en ceros por corte y 5 en celdas sin decidir; los 7 pares con texto descargado sin leer están dentro de estos 1 728) | columna `leida` |
+| Lector B | 17 539 | 4 286; los otros 13 253 sin segundo lector (12 704 por la confirmación del cuerpo y 549 del archivo de Internet con solo A; código final 13 222 en 0 y 31 en X) | `codigo_B` no vacío |
 | Desacuerdos | 4 286 | 769 (A ≠ B) | `codigo_A != codigo_B` |
 | Adjudicación | 769 | 390 vigentes (+4 del archivo) | `fuente_codigo == "adjudicado"` |
 | Celdas | 4 598 | 1 075 / 2 193 / 975 / 100 / 209 / 46 | `codigo_celda`; `python comprobar.py` |
@@ -97,7 +99,8 @@ La misma información en tabla, con su comprobación:
 ## Etapa 2. Los medios y el marco
 
 - **Decisión.** Once medios nacionales con archivo recorrible (lista en [GLOSARIO.md](GLOSARIO.md), entrada «Marco»);
-  Pulzo queda fuera por mapa truncado; ocho regionales forman una capa aparte con alcance propio. Ver
+  Pulzo queda fuera por mapa truncado; ocho medios (tres diarios regionales, cuatro periódicos locales y Radio Nacional,
+  de alcance nacional) forman una capa regional aparte, con alcance y protocolo de búsqueda propios. Ver
   [DECISIONES.md](DECISIONES.md), D2.
 - **Salida.** `medios_v10.csv`.
 
@@ -175,8 +178,9 @@ La misma información en tabla, con su comprobación:
 - Lector A en todos los pares leídos; confirmación por el cuerpo en las ampliadas; lector B en primera pasada, extra y
   ampliadas con el nombre en el cuerpo. El ciclo de lectura deja de leer una celda al hallar un 1 provisional. Detalle en
   [INSTRUMENTO_DE_LECTURA.md](INSTRUMENTO_DE_LECTURA.md).
-- **Conteos.** 17 539 leídos; 4 286 con B; 3 517 acuerdos; 769 desacuerdos; 12 704 pares decididos por la confirmación
-  del cuerpo.
+- **Conteos.** 17 539 leídos; 4 286 con B; 3 517 acuerdos; 769 desacuerdos; 13 253 sin B: 12 704 pares decididos por la
+  confirmación del cuerpo y 549 de la copia del archivo de Internet con solo el código de A (1 764 de los 13 253 leídos
+  solo con el titular).
 
 ## Etapa 8. El Heraldo de 2024 por el archivo de Internet (`insumos/04_cuerpos_y_lectura/wayback_heraldo_v12/`, `a10*`)
 

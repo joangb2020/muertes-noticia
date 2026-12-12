@@ -1,0 +1,164 @@
+clave,valor,fuente
+gaFilasExtraidas,3 830,g03
+gaPaginasRevisadas,seis,g12 (lista de paginas revisadas)
+gaPaginasAnexo,veintiuna,g12
+gaMunNarcoUno,332,"g03, tabla 2 de I3"
+gaMunPosfarcUno,141,"g03, tabla 8 de I3"
+gaMunElnUno,184,"g03, tabla 17 de I3"
+gaMunAlguna,491,g04
+gaMunDisputa,144,g04
+gaMunTotal,1 122,g04
+gaKappaMunMismoClan,"0,13",g04
+gaKappaMunDosClan,"0,32",g04
+gaKappaMunClan,"0,47",g04
+gaKappaMunMismoDis,"0,38",g04
+gaKappaMunDosDis,"0,53",g04
+gaKappaMunDis,"0,60",g04
+gaKappaMunMismoEln,"0,24",g04
+gaKappaMunDosEln,"0,41",g04
+gaKappaMunEln,"0,54",g04
+gaKappaMunOtros,"0,02",g04
+gaRhoTasaIUClan,"0,49",g04
+gaRhoTasaIPClan,"0,68",g04
+gaRhoTasaUPClan,"0,62",g04
+gaRhoTasaIUDis,"0,84",g04
+gaRhoTasaIPDis,"0,74",g04
+gaRhoTasaUPDis,"0,79",g04
+gaRhoTasaIUEln,"0,67",g04
+gaRhoTasaIPEln,"0,44",g04
+gaRhoTasaUPEln,"0,42",g04
+gaRhoTasaMin,"0,42",g04
+gaRhoTasaMax,"0,84",g04
+gaRhoIcincoDis,"0,92",g04
+gaRhoIcincoEln,"0,86",g04
+gaKappaVicIPClan,"0,37",g04
+gaKappaVicUPClan,"0,31",g04
+gaKappaVicIPDis,"0,33",g04
+gaKappaVicUPDis,"0,30",g04
+gaKappaVicIPEln,"0,32",g04
+gaKappaVicUPEln,"0,34",g04
+gaVicConCuerpo,354,g04
+gaUnidades,600,g07
+gaAcuerdoAB,"74,2",g07
+gaKappaTres,"0,41",g07
+gaKappaTresInf,"0,30",g07
+gaKappaTresSup,"0,51",g07
+gaKappaAtr,"0,41",g07
+gaDesacuerdos,155,g07
+gaFinalA,64,g07
+gaFinalB,89,g07
+gaFinAtribuye,171,g07
+gaVicMencion,213,g07
+gaVicAtribucion,93,g07b
+gaQuienNota,47,g07b
+gaQuienAutoridades,38,g07b
+gaQuienComunidad,14,g07b
+gaPctAtrEmcFin,"44,7",g07b
+gaPctAtrEmcB,"56,0",g07b
+gaPctAtrEmcA,"31,9",g07b
+gaPctAtrElnFin,"20,7",g07b
+gaPctAtrElnB,"22,2",g07b
+gaPctAtrElnA,"27,8",g07b
+gaDifEmcElnFinInf,"2,0",g07b
+gaDifEmcElnFinSup,"43,7",g07b
+gaDifEmcElnAInf,"-10,1",g07b
+gaDifEmcElnASup,"18,0",g07b
+gaVentanaReglas,90,g05
+gaOrDisputa,"2,68",g08
+gaOrDisputaInf,"1,22",g08
+gaOrDisputaSup,"5,87",g08
+gaOrDisputaCota,"3,51",g08
+gaOrDisputaCotaInf,"0,92",g08
+gaOrDisputaCotaSup,"13,38",g08
+gaOrIntens,"1,06",g08
+gaOrIntensInf,"0,71",g08
+gaOrIntensSup,"1,59",g08
+gaOrDosVeinte,"1,72",g08
+gaOrDosVeinteInf,"0,45",g08
+gaOrDosVeinteSup,"6,58",g08
+gaOrUcdpDos,"0,75",g08
+gaOrUcdpDosInf,"0,28",g08
+gaOrUcdpDosSup,"1,95",g08
+gaOrMediosDisputa,"0,81",g08
+gaOrMediosDisputaInf,"0,62",g08
+gaOrMediosDisputaSup,"1,06",g08
+gaEventosCota,28,g08
+gaBootDisputaInf,"1,23",g08
+gaBootDisputaSup,"6,64",g08
+gaPctSinDisputa,"19,5",g08
+gaPctSinDisputaInf,"14,5",g08
+gaPctSinDisputaSup,"24,9",g08
+gaPctSinNingunaUna,"11,3",g08
+gaPctSinNingunaUnaInf,"7,2",g08
+gaPctSinNingunaUnaSup,"15,8",g08
+gaNcatNinguna,43,"g08 (solo el numero de victimas, sin el sin nota)"
+gaCurvaMin,"1,71",g08b
+gaCurvaMax,"2,68",g08b
+gaCurvaSin,"1,91",g08b
+gaCurvaPdet,"1,71",g08b
+gaCurvaPdetInf,"0,96",g08b
+gaCurvaPdetSup,"3,04",g08b
+gaCurvaHecho,"2,59",g08b
+gaLpmSinEf,"10,8",g08b
+gaLpmSinEfInf,"2,5",g08b
+gaLpmSinEfSup,"19,1",g08b
+gaLpmConEf,"5,6",g08b
+gaLpmConEfInf,"-2,4",g08b
+gaLpmConEfSup,"13,7",g08b
+gaCondDep,"1,97",g08b
+gaCondDepInf,"0,81",g08b
+gaCondDepSup,"4,80",g08b
+gaPerCincoNuc,"1,33",g08b
+gaPerCincoNucInf,"0,80",g08b
+gaPerCincoNucSup,"2,23",g08b
+gaPerCincoFue,"0,57",g08b
+gaPerCincoFueInf,"0,36",g08b
+gaPerCincoFueSup,"0,90",g08b
+gaPerOchoNuc,"2,28",g08b
+gaPerOchoNucInf,"1,17",g08b
+gaPerOchoNucSup,"4,42",g08b
+gaPerOchoFue,"0,53",g08b
+gaPerOchoFueInf,"0,19",g08b
+gaPerOchoFueSup,"1,52",g08b
+gaIntCinco,"1,42",g08b
+gaIntCincoInf,"0,80",g08b
+gaIntCincoSup,"2,52",g08b
+gaPanelCincoN,1 006,g08b
+gaPanelCincoFocho,1 008,g08b
+gaIntOcho,"2,91",g08b
+gaIntOchoInf,"1,13",g08b
+gaIntOchoSup,"7,52",g08b
+gaPanelOchoN,597,g08b
+gaPanelOchoFocho,598,g08b
+gaRedes,10 000,g09c
+gaCasillas,33,g09c
+gaRedVicFamIndepaz,371,g09c
+gaRedVicFamNombra,213,g09c
+gaRedVicFamAtribuye,91,g09c
+gaEstablesIndepazTexto,"tres casillas pasan la corrección en las tres semillas: Infobae cubre más víctimas ligadas a las disidencias (1,16 de lo esperado; $q$ de hasta 0,007); Cambio cubre menos víctimas ligadas al ELN (0,50 de lo esperado; $q$ de hasta 0,090); El Heraldo cubre menos víctimas ligadas a las disidencias (0,81 de lo esperado; $q$ de hasta 0,077)",g09c
+gaEstablesAtribuyeTexto,solo una casilla pasa la corrección en las tres semillas: Colombia Informa cubre menos víctimas ligadas al ELN de las que esperaría el nulo (menos de cinco),g09c
+gaNacionalIndepaz,cinco,g09c
+gaSoloNacionalTexto,Blu Radio con el Clan del Golfo y Vanguardia con el Clan del Golfo,g09c
+gaEncInfobaeClan,"1,39",g09c
+gaEncCaracolClan,"0,61",g09c
+gaEncQNombraTexto,nueve casillas,g09c
+gaEncQAtribuyeTexto,ninguna casilla pasa la corrección,g09c
+gaJacDep,"0,34",g09
+gaJacDepNulo,"0,33",g09
+gaJacDepP,"0,40",g09
+gaJacDepNombra,"0,63",g09
+gaJacDepNombraNulo,"0,58",g09
+gaJacDepNombraP,"0,053",g09
+gaMasacres,337,g10
+gaMasDisputaPct,"40,9",g10
+gaVicDisputaPct,"49,3",g10
+gaMasDif,"-8,4",g10
+gaMasDifInf,"-17,0",g10
+gaMasDifSup,"0,5",g10
+gaMasMunDisp,"34,2",g10
+gaVicMunDisp,"32,1",g10
+gaMasPdetPct,"32,9",g10
+gaVicPdetPct,"55,1",g10
+gaMasPdetDif,"-22,2",g10
+gaMasPdetDifInf,"-29,1",g10
+gaMasPdetDifSup,"-14,7",g10

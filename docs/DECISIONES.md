@@ -41,10 +41,15 @@ sobre `datos/base/` que se puede repetir con el fragmento de la sección final.
 - **Por qué.** Solo en medios cuyo catálogo cubre todo el periodo se puede distinguir un cero de una celda no observada.
   Los grandes medios sin archivo recorrible (El Tiempo, Semana, El Colombiano, El País, RCN) no permiten esa distinción.
   No hubo criterio de audiencia ni de representatividad.
-- **Qué cambia.** La cifra central baja al ampliar el marco: 64 con los once medios; 63, 47, 43, 40 y 38 (9,1 %) en los escalones del
-  marco ampliado (`articulo_2026-12/fuentes_externas/cruce/RESULTADOS_CRUCE.md`, fuera del repositorio; ver
-  [CONSULTAS.md](CONSULTAS.md)). Los escalones exploratorios no son proporciones de un marco definido: cada catálogo
-  externo ve una fracción distinta de cada medio. El orden de los escalones es el orden en que se hicieron los cruces.
+- **Qué cambia.** La cifra central baja al sumar medios y fuentes: 64 con los once medios; 63, 47, 43, 40 y 38 (9,1 %) en
+  los escalones del marco ampliado (`articulo_2026-12/fuentes_externas/cruce/RESULTADOS_CRUCE.md`, fuera del
+  repositorio; ver [CONSULTAS.md](CONSULTAS.md)). Los escalones exploratorios no son proporciones de un marco definido:
+  cada catálogo externo ve una fracción distinta de cada medio, y cada escalón cambia a la vez los medios y la búsqueda
+  (escenarios acumulados de fuentes y búsqueda; 38 no tiene cota inferior propia). El orden de los escalones es el orden
+  en que se hicieron los cruces. Con el mismo protocolo en las dos capas, sumar la capa regional deja 13 víctimas menos
+  sin nota (85 a 72); con el de cada capa, de 64 a 53 (cota 17). La búsqueda pesa más que los medios: en los once solos,
+  el protocolo de la base frente al común son 21 víctimas
+  ([ronda_2026-12-11/CONTRASTE_DE_MARCO.md](ronda_2026-12-11/CONTRASTE_DE_MARCO.md)).
 
 ## D3. Una nota basta
 
@@ -67,7 +72,9 @@ sobre `datos/base/` que se puede repetir con el fragmento de la sección final.
 - **Cuidado: dos matrices de hecho.** En el nulo (`analisis/red/02_nulo_margenes_fijos.R`) la celda del hecho es sin
   observar si ninguna víctima tiene 1 y **alguna** está sin observar (218 celdas); en los modelos por hecho
   (`01b_hecho.R`, `05b_bayes_hecho.R`), solo si **todas** están sin observar (217). Las cifras «con el hecho como nodo» de
-  los dos grupos de guiones no usan exactamente la misma matriz.
+  los dos grupos de guiones no usan exactamente la misma matriz. El reanálisis de la red usa la regla de los modelos: la
+  celda del hecho queda sin observar solo si todas sus víctimas lo están
+  (`analisis/ronda_2026-12-11/reanalisis/comun.R`).
 - **Qué cambia.** Con el hecho como nodo: 398 hechos, 64 sin nota (16,1 %) y NODF 56,38 frente a 56,74 con la víctima;
   el nulo con el hecho como nodo da p de 0,040 a 0,058 según la corrida (`analisis/red/02_nulo_margenes_fijos.R`,
   `resultados/red_nulo_hecho.txt`, [`../resultados/COMPROBACION.md`](../resultados/COMPROBACION.md)).
@@ -80,7 +87,10 @@ sobre `datos/base/` que se puede repetir con el fragmento de la sección final.
   remuestrear víctimas sueltas se subestima la varianza, y una validación cruzada por celdas deja ver en el entrenamiento
   a la víctima hermana del mismo hecho.
 - **Qué cambia.** El AUC por hechos completos de M1 y M2 es 0,796 y el de M4h 0,807 (`resultados/modelos/tabla_prediccion.csv`);
-  con 5 y 10 pliegues y tres semillas va de 0,796 a 0,801 (`resultados/sensibilidad/cv_pliegues.csv`). El remuestreo por
+  con 5 y 10 pliegues y tres semillas va de 0,796 a 0,801 (`resultados/sensibilidad/cv_pliegues.csv`). Estas cifras son
+  el AUC agrupado (las predicciones de los diez pliegues juntas); el artículo da el promedio por pliegue, M1 y M2 0,807 y
+  M4h 0,812. Las diferencias pareadas (M2 − M1 0,0002; M4h − M2 0,010, con 1 000 remuestreos de hechos) se calculan
+  sobre el agrupado ([ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md)). El remuestreo por
   hecho no resuelve la dependencia entre hechos del mismo municipio o semana.
 
 ## D6. Qué cuenta como sin observar

@@ -4,7 +4,7 @@ Cada análisis tiene decisiones de ajuste: un umbral, un número de grupos, una 
 
 \subsection{Red y modelos}
 
-\begin{table}[ht]
+\begin{table}[!htbp]
 \centering
 \caption{Sensibilidad de la red y de los modelos.}\label{s:tab:sensred}
 \footnotesize
@@ -21,7 +21,7 @@ Decaimiento del grado en el ERGM & 0,5 & 0,25, 0,5, 1 y 2 & Con 2 (mejor AIC ent
 Umbral de víctima muy cubierta & 6 medios (43) & De 4 a 8 & $S$ sin ellas: $p=0{,}57$ con 4, 0,16 con 5 y 6, 0,03 a 0,05 con 7, 0,008 con 8 \\
 Umbral de la proyección víctima a víctima & 3 medios & 2, 3 y 4 & Los bloques son clases de cobertura en los tres (NMI de 0,44 a 0,60 con los medios con nota, nulo 0,03 a 0,04) \\
 Región en la cercanía & Cinco regiones & Departamento de sede & Núcleo: 18,9 con 12 celdas, inestable; red de 26: 9,5 (5,6 a 16,2) \\
-Corrida y máscara del nulo & 20\,000 redes, cuatro cadenas, máscara que no mira el resultado & 1\,000 redes con la máscara original; otras semillas & NODF de todos los pares: $p$ de 0,016 a 0,046; homofilias por hecho y región lejos del nulo en todas \\
+Corrida y máscara del nulo & Cadena de lazos, 20\,000 redes, cuatro cadenas, máscara que no mira el resultado & Bola curva con 20\,000 redes (dos corridas); 1\,000 redes con la máscara original; otras semillas & NODF de todos los pares: $p$ de 0,016 a 0,046; homofilias por hecho y región lejos del nulo en todas \\
 Estabilidad de los bloques & Una semilla & 200 remuestreos de hechos & $2\times4$ en 178 de 200; Rand ajustado 0,83 en víctimas y 0,71 en medios \\
 Profundidad de lectura & Leer todo & Tope, dirigida, todo & 77, 65 y 64 sin nota \\
 Marco de medios & Once & Seis marcos anidados & De 64 a 63, 47, 43, 40 y 38 sin nota \\
@@ -34,7 +34,7 @@ Días festivos & Observados & Sin observar & Extremo inferior del conteo: de 28 
 
 \subsection{Texto e imágenes}
 
-\begin{table}[ht]
+\begin{table}[!htbp]
 \centering
 \caption{Sensibilidad del texto y de las imágenes.}\label{s:tab:senstexto}
 \footnotesize

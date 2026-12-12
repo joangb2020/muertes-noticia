@@ -1,0 +1,232 @@
+{
+ "B": 500,
+ "observada": {
+  "aristas": 828,
+  "terminos_con_arista": 148,
+  "comunidades": 6,
+  "comunidades_4_o_mas": 6,
+  "modularidad": 0.4817616543910167,
+  "transitividad": 0.49869305451829726,
+  "triangulos": 2671,
+  "soporte_triangulos": 0.6936936936936937
+ },
+ "nulo_completo": {
+  "aristas": {
+   "observado": 828,
+   "nulo_media": 1.988,
+   "nulo_p2_5": 0.0,
+   "nulo_p97_5": 5.0,
+   "nulo_max": 8.0,
+   "p_superior": 0.001996007984031936,
+   "replicas_validas": 500
+  },
+  "terminos_con_arista": {
+   "observado": 148,
+   "nulo_media": 3.884,
+   "nulo_p2_5": 0.0,
+   "nulo_p97_5": 10.0,
+   "nulo_max": 15.0,
+   "p_superior": 0.001996007984031936,
+   "replicas_validas": 500
+  },
+  "comunidades": {
+   "observado": 6,
+   "nulo_media": 1.896,
+   "nulo_p2_5": 0.0,
+   "nulo_p97_5": 5.0,
+   "nulo_max": 7.0,
+   "p_superior": 0.017964071856287425,
+   "replicas_validas": 500
+  },
+  "comunidades_4_o_mas": {
+   "observado": 6,
+   "nulo_media": 0.004,
+   "nulo_p2_5": 0.0,
+   "nulo_p97_5": 0.0,
+   "nulo_max": 1.0,
+   "p_superior": 0.001996007984031936,
+   "replicas_validas": 500
+  },
+  "modularidad": {
+   "observado": 0.4817616543910167,
+   "nulo_media": 0.19878628631711398,
+   "nulo_p2_5": -1.0,
+   "nulo_p97_5": 0.7586371947770167,
+   "nulo_max": 0.8473864992570367,
+   "p_superior": 0.41317365269461076,
+   "replicas_validas": 500
+  },
+  "transitividad": {
+   "observado": 0.49869305451829726,
+   "nulo_media": 0.0,
+   "nulo_p2_5": 0.0,
+   "nulo_p97_5": 0.0,
+   "nulo_max": 0.0,
+   "p_superior": 0.022727272727272728,
+   "replicas_validas": 43
+  },
+  "triangulos": {
+   "observado": 2671,
+   "nulo_media": 0.0,
+   "nulo_p2_5": 0.0,
+   "nulo_p97_5": 0.0,
+   "nulo_max": 0.0,
+   "p_superior": 0.001996007984031936,
+   "replicas_validas": 500
+  },
+  "soporte_triangulos": {
+   "observado": 0.6936936936936937,
+   "nulo": "sin valores"
+  }
+ },
+ "observada_igual_densidad": {
+  "aristas": 828,
+  "terminos_con_arista": 148,
+  "comunidades": 6,
+  "comunidades_4_o_mas": 6,
+  "modularidad": 0.4817299983102351,
+  "transitividad": 0.49869305451829726,
+  "triangulos": 2671,
+  "soporte_triangulos": 0.6936936936936937
+ },
+ "nulo_igual_densidad": {
+  "aristas": {
+   "observado": 828,
+   "nulo_media": 828.0,
+   "nulo_p2_5": 828.0,
+   "nulo_p97_5": 828.0,
+   "nulo_max": 828.0,
+   "p_superior": 1.0,
+   "replicas_validas": 500
+  },
+  "terminos_con_arista": {
+   "observado": 148,
+   "nulo_media": 159.268,
+   "nulo_p2_5": 157.0,
+   "nulo_p97_5": 160.0,
+   "nulo_max": 160.0,
+   "p_superior": 1.0,
+   "replicas_validas": 500
+  },
+  "comunidades": {
+   "observado": 6,
+   "nulo_media": 7.89,
+   "nulo_p2_5": 6.475000000000001,
+   "nulo_p97_5": 9.0,
+   "nulo_max": 10.0,
+   "p_superior": 1.0,
+   "replicas_validas": 500
+  },
+  "comunidades_4_o_mas": {
+   "observado": 6,
+   "nulo_media": 7.884,
+   "nulo_p2_5": 6.475000000000001,
+   "nulo_p97_5": 9.0,
+   "nulo_max": 10.0,
+   "p_superior": 1.0,
+   "replicas_validas": 500
+  },
+  "modularidad": {
+   "observado": 0.4817299983102351,
+   "nulo_media": 0.31418878028949077,
+   "nulo_p2_5": 0.3021373327801889,
+   "nulo_p97_5": 0.3265221760028541,
+   "nulo_max": 0.3352565519310396,
+   "p_superior": 0.001996007984031936,
+   "replicas_validas": 500
+  },
+  "transitividad": {
+   "observado": 0.49869305451829726,
+   "nulo_media": 0.12363519891920952,
+   "nulo_p2_5": 0.10689193270806686,
+   "nulo_p97_5": 0.1433661138008134,
+   "nulo_max": 0.15297663903541825,
+   "p_superior": 0.001996007984031936,
+   "replicas_validas": 500
+  },
+  "triangulos": {
+   "observado": 2671,
+   "nulo_media": 447.736,
+   "nulo_p2_5": 363.475,
+   "nulo_p97_5": 551.525,
+   "nulo_max": 614.0,
+   "p_superior": 0.001996007984031936,
+   "replicas_validas": 500
+  },
+  "soporte_triangulos": {
+   "observado": 0.6936936936936937,
+   "nulo_media": 0.5240400117551886,
+   "nulo_p2_5": 0.5,
+   "nulo_p97_5": 0.5487933290665015,
+   "nulo_max": 0.5582905466626397,
+   "p_superior": 0.001996007984031936,
+   "replicas_validas": 500
+  }
+ },
+ "vocabulario_A": {
+  "n_terminos": 19,
+  "terminos": [
+   "departamento",
+   "region",
+   "grupos_armados",
+   "farc",
+   "disidencias",
+   "victimas",
+   "ejercito",
+   "eln",
+   "ilegales",
+   "proceso",
+   "firmante_de_paz",
+   "homicidios",
+   "clan_del_golfo",
+   "miembros",
+   "asesinatos",
+   "integrantes",
+   "municipios",
+   "ilegal",
+   "santander"
+  ],
+  "firmante": {
+   "notas": 133,
+   "uso": 0.3403244954491491,
+   "ic95": [
+    0.2936540502757139,
+    0.3886662679425837
+   ],
+   "notas_con_alguno": 1.0,
+   "notas_con_alguno_ic95": [
+    1.0,
+    1.0
+   ]
+  },
+  "lider": {
+   "notas": 998,
+   "uso": 0.1599514819111908,
+   "ic95": [
+    0.14078657940261877,
+    0.17938673297645702
+   ],
+   "notas_con_alguno": 0.8306613226452906,
+   "notas_con_alguno_ic95": [
+    0.782477130616026,
+    0.8731366229401714
+   ]
+  },
+  "diferencia": {
+   "valor": 0.18037301353795832,
+   "ic95": [
+    0.12972330399182566,
+    0.23159005189303633
+   ]
+  },
+  "razon": {
+   "valor": 2.127673288066853,
+   "ic95": [
+    1.7567578680911593,
+    2.546946600081285
+   ]
+  },
+  "grupos_de_hechos": 308
+ },
+ "segundos": 140
+}

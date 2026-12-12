@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "relacion": {"type": "string", "enum": ["atribuye", "contexto", "descarta"]},
+    "quien_atribuye": {"type": "string", "enum": ["la nota", "autoridades", "comunidad u organizaciones", "el propio grupo", "otra fuente", "no aplica"]},
+    "motivo": {"type": "string"}
+  },
+  "required": ["relacion", "quien_atribuye", "motivo"]
+}

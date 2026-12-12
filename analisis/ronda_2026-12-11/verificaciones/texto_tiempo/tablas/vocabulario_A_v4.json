@@ -1,0 +1,205 @@
+{
+ "observada": {
+  "aristas": 828,
+  "terminos_con_arista": 148,
+  "comunidades": 6,
+  "comunidades_4_o_mas": 6,
+  "modularidad": 0.4817616543910167,
+  "transitividad": 0.49869305451829726,
+  "triangulos": 2671,
+  "soporte_triangulos": 0.6936936936936937
+ },
+ "vocabulario_A": {
+  "publicada": {
+   "n_terminos": 19,
+   "terminos": [
+    "departamento",
+    "region",
+    "grupos_armados",
+    "farc",
+    "disidencias",
+    "victimas",
+    "ejercito",
+    "eln",
+    "ilegales",
+    "proceso",
+    "firmante_de_paz",
+    "homicidios",
+    "clan_del_golfo",
+    "miembros",
+    "asesinatos",
+    "integrantes",
+    "municipios",
+    "ilegal",
+    "santander"
+   ],
+   "firmante": {
+    "notas": 133,
+    "uso": 0.3403244954491491,
+    "ic95": [
+     0.2936540502757139,
+     0.3886662679425837
+    ],
+    "notas_con_alguno": 1.0,
+    "notas_con_alguno_ic95": [
+     1.0,
+     1.0
+    ]
+   },
+   "lider": {
+    "notas": 998,
+    "uso": 0.1599514819111908,
+    "ic95": [
+     0.14078657940261877,
+     0.17938673297645702
+    ],
+    "notas_con_alguno": 0.8306613226452906,
+    "notas_con_alguno_ic95": [
+     0.782477130616026,
+     0.8731366229401714
+    ]
+   },
+   "diferencia": {
+    "valor": 0.18037301353795832,
+    "ic95": [
+     0.12972330399182566,
+     0.23159005189303633
+    ]
+   },
+   "razon": {
+    "valor": 2.127673288066853,
+    "ic95": [
+     1.7567578680911593,
+     2.546946600081285
+    ]
+   },
+   "grupos_de_hechos": 308
+  },
+  "sin_palabra_de_rol": {
+   "n_terminos": 18,
+   "terminos": [
+    "departamento",
+    "region",
+    "grupos_armados",
+    "farc",
+    "disidencias",
+    "victimas",
+    "ejercito",
+    "eln",
+    "ilegales",
+    "proceso",
+    "homicidios",
+    "clan_del_golfo",
+    "miembros",
+    "asesinatos",
+    "integrantes",
+    "municipios",
+    "ilegal",
+    "santander"
+   ],
+   "firmante": {
+    "notas": 133,
+    "uso": 0.30785296574770266,
+    "ic95": [
+     0.260233918128655,
+     0.3573143757721095
+    ],
+    "notas_con_alguno": 0.9774436090225563,
+    "notas_con_alguno_ic95": [
+     0.95236660929432,
+     1.0
+    ]
+   },
+   "lider": {
+    "notas": 998,
+    "uso": 0.16755733689601426,
+    "ic95": [
+     0.14743411536027484,
+     0.18816567012486474
+    ],
+    "notas_con_alguno": 0.8306613226452906,
+    "notas_con_alguno_ic95": [
+     0.782477130616026,
+     0.8731366229401714
+    ]
+   },
+   "diferencia": {
+    "valor": 0.1402956288516884,
+    "ic95": [
+     0.08776276353958615,
+     0.1924627522223562
+    ]
+   },
+   "razon": {
+    "valor": 1.8372992281367875,
+    "ic95": [
+     1.4872158898417716,
+     2.237903655462519
+    ]
+   },
+   "grupos_de_hechos": 308
+  },
+  "sin_rol_ni_trayectoria": {
+   "n_terminos": 16,
+   "terminos": [
+    "departamento",
+    "region",
+    "grupos_armados",
+    "disidencias",
+    "victimas",
+    "ejercito",
+    "eln",
+    "ilegales",
+    "homicidios",
+    "clan_del_golfo",
+    "miembros",
+    "asesinatos",
+    "integrantes",
+    "municipios",
+    "ilegal",
+    "santander"
+   ],
+   "firmante": {
+    "notas": 133,
+    "uso": 0.27114661654135336,
+    "ic95": [
+     0.22399641942244994,
+     0.3226631662149955
+    ],
+    "notas_con_alguno": 0.9548872180451128,
+    "notas_con_alguno_ic95": [
+     0.9062433226495726,
+     0.993008207070707
+    ]
+   },
+   "lider": {
+    "notas": 998,
+    "uso": 0.16796092184368738,
+    "ic95": [
+     0.14669885425196952,
+     0.1885621775889591
+    ],
+    "notas_con_alguno": 0.8166332665330661,
+    "notas_con_alguno_ic95": [
+     0.7560648073186528,
+     0.8669213564337698
+    ]
+   },
+   "diferencia": {
+    "valor": 0.10318569469766598,
+    "ic95": [
+     0.04799465722539633,
+     0.1593243619679117
+    ]
+   },
+   "razon": {
+    "valor": 1.6143434649262975,
+    "ic95": [
+     1.271599671315196,
+     2.0095770643733792
+    ]
+   },
+   "grupos_de_hechos": 308
+  }
+ }
+}

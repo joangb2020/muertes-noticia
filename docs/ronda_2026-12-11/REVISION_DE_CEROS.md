@@ -36,7 +36,12 @@ y adjudicación ciega por otro modelo de lenguaje). Ninguna persona leyó estos 
 - Catálogos independientes: 0 contradicciones confirmadas (límite superior bruto del IC 95 % 0,2 % en GDELT y 0,8 % en
   Media Cloud; 1,9 % en GDELT si se corrige por su baja sensibilidad). Como emparejan por titular, comparten el punto
   ciego del instrumento.
-- Muestra: 0 de 264 ceros falsos por las reglas que miran el catálogo (límite superior 1,7 %); 3 de 264 por G0.
+- Muestra (universo: las 3 268 celdas en cero; 33 estratos con pesos de diseño): las reglas que miran el catálogo (G1 a G4)
+  hallaron 0 ceros falsos de 264 (límite superior del 95 % de 1,7 %, Clopper y Pearson con el tamaño efectivo de Kish de
+  212); con la búsqueda en cuerpos ya descargados (G0), 3 de 264 (0,95 % ponderado; 0,16 % a 3,0 %, Korn y Graubard). Los
+  tres ceros falsos de la muestra vinieron de G0. La cota de 1,7 % vale para lo que el catálogo deja ver: no cubre notas
+  fuera del catálogo, las 31 direcciones que quedaron sin bajar por el tope de 250 peticiones, cuerpos nunca descargados
+  ni errores comunes de los lectores (`f9_censo_cuerpos.py`, `f9_salida.txt`; `f5_salida.txt` para las 31).
 - **Censo G0**: 22 de 3 268 celdas (0,67 %) tienen una nota ya descargada, para otra víctima o como contexto, que nombra a
   esta víctima en el cuerpo y trata de su muerte. Son de 19 víctimas; 3 de ellas están entre las 64.
 
@@ -44,13 +49,15 @@ y adjudicación ciega por otro modelo de lenguaje). Ninguna persona leyó estos 
 |---|---|---|---|---|
 | Base de este repositorio | | 1 075 | 0,248 | 64 |
 | Más el censo de cuerpos ya descargados | 22 (0,7 %) | 1 097 | 0,253 | 61 |
-| Más la cota del resto de la búsqueda generosa | 0 de 264 (0 a 1,7 %) | 1 097 a 1 153 | 0,253 a 0,265 | 61 o menos (no se recalculó con las celdas de la cota) |
+| Más la cota del resto de la búsqueda generosa (reglas sobre el catálogo, sin G0) | 0 de 264 (0 a 1,7 %) | 1 097 a 1 153 | 0,253 a 0,265 | 61 o menos (no se recalculó con las celdas de la cota) |
 
 ## Límites
 
 - Lectura automática; el adjudicador es otro modelo, no una persona.
 - No ve las notas que el catálogo no tiene ni las que nunca se descargaron y no nombran a la víctima en el titular: 22 es
   lo hallado, no el total.
-- La cota inferior (28) no se recalculó con las 22 celdas.
+- La cota inferior (28) no se recalculó en la base con las 22 celdas; un recuento posterior la da en 27, y las víctimas
+  que estas celdas rescatan están todas entre las 26 que ganan nota en el marco ampliado
+  ([CONTRASTE_DE_MARCO.md](CONTRASTE_DE_MARCO.md)).
 - Versión de Ollama 0.40.19 (la base usó 0.40.18), mismo modelo y huella de instrucción.
 - Las 22 celdas no se incorporaron a la base.

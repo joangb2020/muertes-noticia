@@ -1,0 +1,51 @@
+{
+ "municipios": 1122,
+ "municipios_alguna_familia_2022": 491,
+ "municipios_dos_o_mas_2022": 144,
+ "municipios_por_familia_2022": {
+  "Clan del Golfo": 326,
+  "Disidencias": 160,
+  "ELN": 161,
+  "Otros narcoparamilitares": 18
+ },
+ "municipios_ucdp_2022_2025": {
+  "Clan del Golfo": 176,
+  "Disidencias": 171,
+  "ELN": 116,
+  "Otros narcoparamilitares": 28
+ },
+ "spearman_municipal_n3": {
+  "rho": 0.565,
+  "p": 1.963395924979939e-95
+ },
+ "spearman_municipal_intensidad": {
+  "rho": 0.583,
+  "p": 4.777697437081567e-103
+ },
+ "pdet_por_n3": {
+  "0": 0.014,
+  "1": 0.268,
+  "2": 0.474,
+  "3": 0.467
+ },
+ "victimas_por_categoria": {
+  "dos o tres": {
+   "victimas": 492,
+   "nucleo": 205,
+   "pdet": 0.644,
+   "capital": 0.185
+  },
+  "ninguna": {
+   "victimas": 109,
+   "nucleo": 43,
+   "pdet": 0.037,
+   "capital": 0.009
+  },
+  "una": {
+   "victimas": 407,
+   "nucleo": 170,
+   "pdet": 0.545,
+   "capital": 0.115
+  }
+ }
+}
