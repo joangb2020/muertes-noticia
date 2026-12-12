@@ -13,18 +13,18 @@
   },
   {
    "archivo": "masacres_parte3/anio2026/tablas/m07_flujo.csv",
-   "bytes": 660,
-   "sha256": "8835da9b1e796a0c2f056eb010c10c878f70c4adb2db65ef0c0e2ecbb5c4145c"
+   "bytes": 663,
+   "sha256": "881b6a42559f46a6ce2959731f237aafc54f0d8e793956598b823a1e363631f7"
   },
   {
    "archivo": "masacres_parte3/anio2026/tablas/m07_kappa.csv",
-   "bytes": 660,
-   "sha256": "0b5335fe8aad6a30b1c48059bd2b1f9ad4e1d28536b07c1c1d949c8438f21e17"
+   "bytes": 657,
+   "sha256": "8388a47cafbf621d504fd29db16670376a77135525803ac51829681eef4e67b5"
   },
   {
    "archivo": "masacres_parte3/anio2026/tablas/m07_kappa_extra.csv",
-   "bytes": 691,
-   "sha256": "3dc7d5e2cb2991b5100feb5a22ac620b6aa140f2d01e1015d0c385e13de14503"
+   "bytes": 769,
+   "sha256": "d4bb082664bdd346c8158c93712cb47701060c42c4c05b0cc7910c1a7c417347"
   },
   {
    "archivo": "masacres_parte3/tablas/p01_logit_sin_nota.csv",
@@ -59,7 +59,7 @@
   {
    "archivo": "masacres_parte3/tablas/p12_por_anio.csv",
    "bytes": 1332,
-   "sha256": "3bb8a351ba6f2003ca25e671d06eb84a290d1aeaeb01c2e6366c9378e88ea924"
+   "sha256": "e8a92738dcee47ecce4e2abe043f1b2fe5bf4b655e79732db64390b188cd6b75"
   },
   {
    "archivo": "modelos_dos_mascaras/tablas/01_actual_ajuste.csv",

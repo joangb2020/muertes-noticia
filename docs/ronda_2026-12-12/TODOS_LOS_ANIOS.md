@@ -159,14 +159,15 @@ Los niveles no se comparan entre años.
 | 2023 | 93 | 7 | 0,300 | 12 (12,9 %) | <5 | 31,1 % | 2,63 (1,80 a 3,84) |
 | 2024 | 76 | 10 | 0,379 | 6 (7,9 %) | <5 | 15,0 % | 2,72 (1,88 a 3,94) |
 | 2025 | 78 | 11 | 0,372 | 8 (10,3 %) | <5 | 17,6 % | 2,77 (1,93 a 3,98) |
-| 2026, provisional | 96 | 10 | 0,298 | 12 (12,5 %) | 7 | 26,1 % | 1,99 (1,29 a 3,07) |
+| 2026, hasta el 2 de octubre | 96 | 10 | 0,296 | 14 (14,6 %) | 7 | 26,1 % | 1,97 (1,27 a 3,06) |
 
 - En todos los años la masacre tiene más odds de nota y ningún intervalo toca el uno; la proporción de hechos sin nota es
   menor en las masacres que en la lista del mismo panel.
-- **2026 es provisional.** Llega al 2 de octubre, el corte de la lista de líderes (96 masacres); el lector de reglas leyó
-  todos los pares, pero el segundo lector solo la mitad (510 de 1 011), con un kappa binario de 0,43 en esos pares. La
-  tubería de 2026 está en `analisis/ronda_2026-12-12/masacres_parte3/anio2026/`; al terminar la lectura se repite
-  `p12_por_anio.py`.
+- **2026 llega al 2 de octubre**, el corte de la lista de líderes (96 masacres). El lector de reglas leyó los 3 063
+  pares candidatos y el segundo lector 1 011 de ellos, con un kappa binario de 0,66 (0,57 a 0,74); los 170 desacuerdos
+  en la decisión binaria pasaron por el adjudicador, como en los otros años.
+  La tubería de 2026 está en `analisis/ronda_2026-12-12/masacres_parte3/anio2026/` (tablas `m07_*.csv`) y la fila del
+  año sale de `p12_por_anio.py`.
 - **2020 y 2021 no se leyeron**: la lista de masacres los trae, pero no hay catálogos de los once medios para esos años
   (los mapas del proyecto empiezan en diciembre de 2021).
 

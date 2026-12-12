@@ -5,7 +5,7 @@ instrumento una red masacre por medio, ¿cuántas quedan sin nota localizada, qu
 estructura tiene la red y se cubre una masacre más o menos que el asesinato de un líder o un firmante? Qué se preguntó,
 cómo se hizo, qué salió, sus límites y qué guion produce cada cifra. Es la versión que usa el informe de entrega
 (`articulo/informe_15/informe_15.pdf`: sección 7 del cuerpo y capítulo de masacres del suplemento). Los cuatro años de 2022 a
-2025 están completos; 2026 se leyó aparte y es provisional (ver «Por año»). Reemplaza a una lectura de prueba anterior con
+2025 están completos; 2026 se leyó aparte, hasta el 2 de octubre (ver «Por año»). Reemplaza a una lectura de prueba anterior con
 un solo lector y a una versión intermedia con 2022 y 2023 a medias (41 sin nota en cuatro años, kappa 0,64), cuyas cifras ya
 no valen.
 
@@ -216,10 +216,10 @@ líderes la razón es 9,1).
 
 ## Por año
 
-Cada año con su propio panel de medios, de 2022 a 2026 (2026 provisional, hasta el 2 de octubre); la tabla completa y los
+Cada año con su propio panel de medios, de 2022 a 2026 (2026 hasta el 2 de octubre: 96 masacres, 14 sin nota localizada, 14,6 %); la tabla completa y los
 paneles están en [`../ronda_2026-12-12/TODOS_LOS_ANIOS.md`](../ronda_2026-12-12/TODOS_LOS_ANIOS.md)
 (`masacres_parte3/guiones/p12_por_anio.py`). En todos los años la masacre tiene más odds de nota que el asesinato de un
-líder o un firmante del mismo panel (2,45; 2,63; 2,72 y 2,77 de 2022 a 2025, y 1,99 en 2026; ningún intervalo toca el uno),
+líder o un firmante del mismo panel (2,45; 2,63; 2,72 y 2,77 de 2022 a 2025, y 1,97 en 2026; ningún intervalo toca el uno),
 y la proporción de hechos sin nota es menor en las masacres que en la lista. Los niveles no se comparan entre años. Las
 masacres de 2020 y 2021 no se leyeron: para esos años no hay catálogos de los once medios.
 
@@ -247,8 +247,8 @@ masacres de 2020 y 2021 no se leyeron: para esos años no hay catálogos de los 
   al instrumento una razón de cerca de 1,5. Se sostienen la dirección en los medios comerciales y regionales, la ausencia
   de brecha en los alternativos y el orden de los medios.
 - La cercanía regional se apoya en pocas celdas: solo su dirección.
-- 2022 y 2023: faltan medios y parte del catálogo; solo dirección dentro de cada año. 2026 es provisional (el segundo lector
-  leyó la mitad de sus pares).
+- 2022 y 2023: faltan medios y parte del catálogo; solo dirección dentro de cada año. 2026 llega al 2 de octubre, el corte de
+  la lista de líderes (kappa binario de 0,66 entre lectores ese año).
 - La lista de masacres tiene su propio criterio de entrada (tres o más muertos en indefensión) y se arma en parte con
   prensa; no se contrastó con otra serie (informes de la Oficina de la ONU para los Derechos Humanos, alertas de la
   Defensoría), que se publican como documentos.
@@ -268,7 +268,7 @@ masacres de 2020 y 2021 no se leyeron: para esos años no hay catálogos de los 
 | Sin nota por atributo, un solo medio, tipo de medio | `masacres_parte3/guiones/p01_sin_nota.py` | `masacres_parte3/tablas/p01_*.csv` |
 | Capa regional | `masacres_parte3/guiones/p02_regional.py` | `masacres_parte3/tablas/p02_*.csv` |
 | Instrumento frente a cobertura | `masacres_parte3/guiones/p03_instrumento_cobertura.py` | `masacres_parte3/tablas/p03_instrumento_cobertura.csv` |
-| Por año, con 2026 provisional | `masacres_parte3/guiones/p12_por_anio.py` | `masacres_parte3/tablas/p12_por_anio.csv` |
+| Por año, 2026 hasta el 2 de octubre | `masacres_parte3/guiones/p12_por_anio.py` | `masacres_parte3/tablas/p12_por_anio.csv` |
 | Figuras de la lectura profunda | `masacres_parte3/guiones/p04_figuras.py` | `masacres_parte3/figuras/` |
 
 Rutas sin prefijo: `analisis/ronda_2026-12-11/masacres/`; con `masacres_parte3/`: `analisis/ronda_2026-12-12/masacres_parte3/`.

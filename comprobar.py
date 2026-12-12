@@ -71,7 +71,8 @@ ESPERADAS_ANIOS = {
     "victimas_panel_ocho": 598,
     "sin_nota_panel_ocho": 122,
     "masacres_por_anio_2022_a_2025": 340,
-    "masacres_2026_provisional": 96,
+    "masacres_2026_hasta_2_de_octubre": 96,
+    "masacres_2026_sin_nota": 14,
 }
 
 # Cifras ancla de masacres (sección de masacres del suplemento; macros de articulo/fuente/cifras_masacres.tex)
@@ -126,7 +127,8 @@ def cifras_anios():
         "victimas_panel_ocho": int(d[("P8", "todo")]["victimas"]),
         "sin_nota_panel_ocho": int(d[("P8", "todo")]["sin_nota"]),
         "masacres_por_anio_2022_a_2025": sum(int(m[a]["masacres"]) for a in ("2022", "2023", "2024", "2025")),
-        "masacres_2026_provisional": int(m["2026"]["masacres"]),
+        "masacres_2026_hasta_2_de_octubre": int(m["2026"]["masacres"]),
+        "masacres_2026_sin_nota": int(m["2026"]["sin_nota"]),
     }
 
 

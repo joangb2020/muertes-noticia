@@ -2,7 +2,7 @@
 
 Continúa `analisis/ronda_2026-12-11/masacres/`. Responde: ¿qué distingue a las masacres sin nota localizada (bajo el
 protocolo)?, ¿qué añade la capa regional de la base?, ¿cuánto de la diferencia con la lista de líderes es instrumento y
-cuánto cobertura?, y ¿cómo se ve cada año de 2022 a 2026 con el panel de medios de cada año (2026, provisional)? La base
+cuánto cobertura?, y ¿cómo se ve cada año de 2022 a 2026 con el panel de medios de cada año (2026, hasta el 2 de octubre)? La base
 de masacres de 2022 a 2025 se completó con una tercera vuelta de descargas y está en
 `analisis/ronda_2026-12-11/masacres/tablas/`. Resultados: `docs/ronda_2026-12-11/MASACRES.md`.
 

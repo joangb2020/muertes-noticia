@@ -3,14 +3,14 @@ pares candidatos (sin P2 saturadas),3063
 leídos con texto de cuerpo o de pago,2238
 leídos solo por el titular del mapa o el slug,825
 con código heredado de la base por nombre,57
-leídos también por el lector B,510
-"desacuerdos entre A y B (cuatro códigos, sin pendientes resueltos por B)",206
-"de ellos, en la decisión binaria",124
-desacuerdos adjudicados,124
-desacuerdos sin código final,82
-pares con código final 1,593
-fuente del código final: solo_A,2496
-fuente del código final: acuerdo_AB,304
-fuente del código final: adjudicado,124
-fuente del código final: desacuerdo_sin_adjudicar,82
+leídos también por el lector B,1011
+"desacuerdos entre A y B (cuatro códigos, sin pendientes resueltos por B)",312
+"de ellos, en la decisión binaria",170
+desacuerdos adjudicados,170
+desacuerdos sin código final,142
+pares con código final 1,580
+fuente del código final: solo_A,1995
+fuente del código final: acuerdo_AB,699
+fuente del código final: adjudicado,170
+fuente del código final: desacuerdo_sin_adjudicar,142
 fuente del código final: base_por_nombre,57

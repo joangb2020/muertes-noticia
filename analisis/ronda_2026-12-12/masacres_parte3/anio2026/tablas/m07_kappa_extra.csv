@@ -1,9 +1,10 @@
 subconjunto,n_pares,kappa_binario,acuerdo
-año 2026,510,0.42768194899455186,0.7568627450980392
-sin las X del lector A,403,0.20201531285751984,0.7766749379652605
+año 2026,1011,0.6622808568834814,0.8318496538081108
+sin las X del lector A,874,0.7033002042063373,0.851258581235698
 "sin las X del lector A, núcleo",0,,
-"unos de A con cuerpo leídos por B, regla D: parte con código final 1",30,,0.8666666666666667
-"unos de A con cuerpo leídos por B, regla P1: parte con código final 1",285,,0.8912280701754386
-"unos de A con cuerpo leídos por B, regla P2: parte con código final 1",27,,0.7407407407407407
-"unos de A con cuerpo leídos por B, regla S: parte con código final 1",17,,0.7647058823529411
-"unos de A con cuerpo leídos por B, todas las reglas: parte con código final 1",359,,0.871866295264624
+"unos de A con cuerpo leídos por B, regla D: parte con código final 1",46,,0.8913043478260869
+"unos de A con cuerpo leídos por B, regla N: parte con código final 1",2,,1.0
+"unos de A con cuerpo leídos por B, regla P1: parte con código final 1",366,,0.8825136612021858
+"unos de A con cuerpo leídos por B, regla P2: parte con código final 1",42,,0.6428571428571429
+"unos de A con cuerpo leídos por B, regla S: parte con código final 1",23,,0.782608695652174
+"unos de A con cuerpo leídos por B, todas las reglas: parte con código final 1",479,,0.8580375782881002
