@@ -20,6 +20,10 @@ analisis/historico/integracion/x01_flujo.json -export-ignore
 analisis/historico/integracion/x01_flujo_desglose.py -export-ignore
 video/** export-ignore
 laboratorio/** export-ignore
+# y las carpetas mismas, para que no queden vacías dentro del comprimido
+laboratorio export-ignore
+video export-ignore
+articulo/anteriores export-ignore
 docs/bibliografia/herramientas/** export-ignore
 articulo/corto/cifras_provisionales/** export-ignore
 correr_calculos.py export-ignore
