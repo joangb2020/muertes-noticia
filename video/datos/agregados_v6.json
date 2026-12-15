@@ -1,0 +1,886 @@
+{
+ "cif": {
+  "nVic": 418.0,
+  "cifLideres": 348.0,
+  "cifFirmantes": 70.0,
+  "cifMedios": 11.0,
+  "nCeldas": 4598.0,
+  "nUnos": 1075.0,
+  "nCeros": 3268.0,
+  "nNA": 255.0,
+  "nSinNota": 64.0,
+  "pSinNota": 15.3,
+  "nCotaInf": 28.0,
+  "cifSinNotaConSinObservar": 36.0,
+  "cifEscenarioAbajoMin": 53.0,
+  "cifEscenarioArribaMax": 68.0,
+  "senEscenarioMinimo": 23.0,
+  "senCotaCorteSinObservar": 24.0,
+  "cifEscenarioCensoSinNota": 61.0,
+  "exMarcoMixSin": 53.0,
+  "exMarcoMixCota": 17.0,
+  "mTodo": 38.0,
+  "jugMatrices": 188.0,
+  "jugNodfMedia": 55.38481744155503,
+  "jugNodfObs": 60.18518518518518,
+  "jugLlegan": 24.0,
+  "jugP": 0.1276595744680851,
+  "redNodfObs": 56.2108711452122,
+  "redNodfNulo": 56.9700413225521,
+  "nulB": 20000.0,
+  "vdZHecho": 6.8,
+  "vdZRegion": 7.3,
+  "vdZCercania": 7.7,
+  "anioNucleoCercania": 44.0,
+  "anioNucleoCercaniaMedia": 20.8526,
+  "anioNucleoHomHecho": 0.00222865000711271,
+  "anioNucleoHomHechoMedia": 0.00181330492199725,
+  "anioNucleoHomRegion": 0.232799089572763,
+  "anioNucleoHomRegionMedia": 0.223303538574612,
+  "cifHechosVariasVictimas": 12.0,
+  "famN": 25.0,
+  "famBonf": 0.002,
+  "famHolmDenom": 22.0,
+  "famHolmCuarto": 0.002272727272727273,
+  "vdPSinRegMin": 0.0021,
+  "vdPSinRegMax": 0.0023,
+  "nulPMin": 9.99950002499875e-05,
+  "senCotaPCercania": 0.00027,
+  "senCotaPHomHecho": 0.00034,
+  "senCotaPHomRegion": 0.00047,
+  "cifCercAristasSuRegion": 44.0,
+  "cifCercAristas": 156.0,
+  "cifCercPctAristas": 28.2,
+  "cifCercPctAristasNulo": 13.4,
+  "cifCercOR": 9.1,
+  "cercORInfHechos": 4.98020234222546,
+  "cifCercORsupHechos": 17.6,
+  "gofMunoSinNota": 17.09,
+  "gofMdosSinNota": 71.656,
+  "gofMdosSinNotaLo": 57.475,
+  "gofMdosSinNotaHi": 86.0,
+  "gofB": 500.0,
+  "cifCoincidenciaFilaIgual": 42.0,
+  "cifParesVictimasMismoHecho": 43.0,
+  "senGananciaMdos": 185.9,
+  "senGananciaMdosLi": 129.8,
+  "senGananciaMdosLs": 248.3,
+  "nConNota": 354.0,
+  "capMt": 6.1,
+  "capLC": 17.0,
+  "capChao": 52.3,
+  "capRasch": 96.3,
+  "gSeisSim": 37.0,
+  "redNodfP": 0.0186990650467477,
+  "cercBoot": 1000.0,
+  "aristasMascaraRed": 1042.0,
+  "celdasSinObservarMascaraRed": 288.0,
+  "cifCercORinfHechos": 4.98
+ },
+ "txt": {
+  "nVic": "418",
+  "cifLideres": "348",
+  "cifFirmantes": "70",
+  "cifMedios": "11",
+  "nCeldas": "4 598",
+  "nUnos": "1 075",
+  "nCeros": "3 268",
+  "nNA": "255",
+  "nSinNota": "64",
+  "pSinNota": "15,3",
+  "nCotaInf": "28",
+  "cifSinNotaConSinObservar": "36",
+  "cifEscenarioAbajoMin": "53",
+  "cifEscenarioArribaMax": "68",
+  "senEscenarioMinimo": "23",
+  "senCotaCorteSinObservar": "24",
+  "cifEscenarioCensoSinNota": "61",
+  "exMarcoMixSin": "53",
+  "exMarcoMixCota": "17",
+  "mTodo": "38",
+  "jugMatrices": "188",
+  "jugNodfMedia": "55,38",
+  "jugNodfObs": "60,19",
+  "jugLlegan": "24",
+  "jugP": "0,128",
+  "redNodfObs": "56,21",
+  "redNodfNulo": "56,97",
+  "nulB": "20 000",
+  "vdZHecho": "6,8",
+  "vdZRegion": "7,3",
+  "vdZCercania": "7,7",
+  "anioNucleoCercania": "44",
+  "anioNucleoCercaniaMedia": "20,9",
+  "anioNucleoHomHecho": "0,0022",
+  "anioNucleoHomHechoMedia": "0,0018",
+  "anioNucleoHomRegion": "0,233",
+  "anioNucleoHomRegionMedia": "0,223",
+  "cifHechosVariasVictimas": "12",
+  "famN": "25",
+  "famBonf": "0,002",
+  "famHolmDenom": "22",
+  "famHolmCuarto": "0,00227",
+  "vdPSinRegMin": "0,0021",
+  "vdPSinRegMax": "0,0023",
+  "nulPMin": "0,0001",
+  "senCotaPCercania": "0,00027",
+  "senCotaPHomHecho": "0,00034",
+  "senCotaPHomRegion": "0,00047",
+  "cifCercAristasSuRegion": "44",
+  "cifCercAristas": "156",
+  "cifCercPctAristas": "28,2",
+  "cifCercPctAristasNulo": "13,4",
+  "cifCercOR": "9,1",
+  "cercORInfHechos": "5,0",
+  "cifCercORsupHechos": "17,6",
+  "gofMunoSinNota": "17,1",
+  "gofMdosSinNota": "71,7",
+  "gofMdosSinNotaLo": "57,5",
+  "gofMdosSinNotaHi": "86,0",
+  "gofB": "500",
+  "cifCoincidenciaFilaIgual": "42",
+  "cifParesVictimasMismoHecho": "43",
+  "senGananciaMdos": "185,9",
+  "senGananciaMdosLi": "129,8",
+  "senGananciaMdosLs": "248,3",
+  "nConNota": "354",
+  "capMt": "6,1",
+  "capLC": "17",
+  "capChao": "52,3",
+  "capRasch": "96,3",
+  "gSeisSim": "37",
+  "redNodfP": "0,019",
+  "cercBoot": "1 000",
+  "aristasMascaraRed": "1042",
+  "celdasSinObservarMascaraRed": "288",
+  "cifCercORinfHechos": "4,98"
+ },
+ "juguete": {
+  "medios": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "M": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "aporte_medios": 3.75,
+  "aporte_victimas": 12.5,
+  "pares_medios": 6,
+  "pares_victimas": 21,
+  "nodf_total": 60.18518518518518,
+  "matrices": 188,
+  "llegan": 24,
+  "media": 55.38481744155503,
+  "hist": [
+   [
+    45.0617,
+    2
+   ],
+   [
+    45.679,
+    6
+   ],
+   [
+    45.9877,
+    6
+   ],
+   [
+    47.5309,
+    2
+   ],
+   [
+    49.3827,
+    4
+   ],
+   [
+    49.6914,
+    12
+   ],
+   [
+    50.6173,
+    6
+   ],
+   [
+    52.1605,
+    6
+   ],
+   [
+    52.4691,
+    6
+   ],
+   [
+    54.6296,
+    6
+   ],
+   [
+    54.9383,
+    6
+   ],
+   [
+    55.8642,
+    18
+   ],
+   [
+    56.1728,
+    12
+   ],
+   [
+    56.4815,
+    12
+   ],
+   [
+    56.7901,
+    12
+   ],
+   [
+    58.3333,
+    12
+   ],
+   [
+    58.642,
+    36
+   ],
+   [
+    60.1852,
+    24
+   ]
+  ]
+ },
+ "nulo_nodf_total": {
+  "hist": [
+   1,
+   0,
+   2,
+   1,
+   3,
+   0,
+   1,
+   8,
+   7,
+   15,
+   22,
+   32,
+   43,
+   68,
+   90,
+   110,
+   146,
+   217,
+   265,
+   360,
+   408,
+   531,
+   671,
+   791,
+   889,
+   1012,
+   1140,
+   1193,
+   1313,
+   1311,
+   1375,
+   1283,
+   1229,
+   1112,
+   1044,
+   838,
+   704,
+   564,
+   385,
+   301,
+   192,
+   147,
+   80,
+   42,
+   33,
+   12,
+   5,
+   4
+  ],
+  "bordes": [
+   55.5327661736805,
+   55.58198291372312,
+   55.63119965376573,
+   55.68041639380834,
+   55.72963313385096,
+   55.77884987389357,
+   55.82806661393619,
+   55.877283353978804,
+   55.926500094021414,
+   55.97571683406403,
+   56.02493357410665,
+   56.07415031414926,
+   56.123367054191874,
+   56.17258379423449,
+   56.2218005342771,
+   56.27101727431972,
+   56.320234014362335,
+   56.369450754404944,
+   56.41866749444756,
+   56.46788423449018,
+   56.51710097453279,
+   56.566317714575405,
+   56.61553445461802,
+   56.66475119466063,
+   56.71396793470325,
+   56.763184674745865,
+   56.812401414788475,
+   56.86161815483109,
+   56.91083489487371,
+   56.96005163491632,
+   57.009268374958936,
+   57.05848511500155,
+   57.10770185504416,
+   57.15691859508678,
+   57.206135335129396,
+   57.255352075172006,
+   57.30456881521462,
+   57.35378555525724,
+   57.40300229529985,
+   57.452219035342466,
+   57.50143577538508,
+   57.55065251542769,
+   57.59986925547031,
+   57.64908599551293,
+   57.69830273555554,
+   57.74751947559815,
+   57.79673621564077,
+   57.84595295568338,
+   57.895169695726
+  ],
+  "media": 56.97004132255206,
+  "q025": 56.35749805269526,
+  "q975": 57.50503132344044,
+  "obs": 56.2108711452122,
+  "B": 20000
+ },
+ "escalera": {
+  "0": {
+   "media": 26.049797220955,
+   "q025": 24.983494736069,
+   "q975": 27.1258631000317,
+   "observado": 56.2002067676193
+  },
+  "1": {
+   "media": 41.8300623425073,
+   "q025": 40.0641994761374,
+   "q975": 43.5829712958293,
+   "observado": 56.2002067676193
+  },
+  "2": {
+   "media": 32.5258973346945,
+   "q025": 32.0601531913321,
+   "q975": 33.0484903124836,
+   "observado": 56.2002067676193
+  },
+  "3": {
+   "media": 56.9656309174179,
+   "q025": 56.3535439535523,
+   "q975": 57.4998989216531,
+   "observado": 56.2002067676193
+  },
+  "s_hom_hecho": {
+   "media": 0.00181330492199725,
+   "q025": 0.00169519654796339,
+   "q975": 0.00192043245293755,
+   "observado": 0.00222865000711271,
+   "z": 6.83361264498636
+  },
+  "s_hom_region": {
+   "media": 0.223303538574612,
+   "q025": 0.220873441130447,
+   "q975": 0.226006745222628,
+   "observado": 0.232799089572763,
+   "z": 7.25117621574869
+  },
+  "s_cercania": {
+   "media": 20.8526,
+   "q025": 15.0,
+   "q975": 27.0,
+   "observado": 44.0,
+   "z": 7.7383511944681
+  }
+ },
+ "familia": [
+  {
+   "id": "cercania",
+   "p": 9.99950002499875e-05,
+   "rango": 1,
+   "nombre": "Cercanía regional",
+   "inf": 9.99950002499875e-05,
+   "sup": 0.000265599807640888,
+   "pasa": 1,
+   "umbral": 0.002,
+   "p_holm": 0.0024998750062496873
+  },
+  {
+   "id": "hom_hecho",
+   "p": 9.99950002499875e-05,
+   "rango": 2,
+   "nombre": "Homofilia por hecho",
+   "inf": 9.99950002499875e-05,
+   "sup": 0.000340589179853404,
+   "pasa": 1,
+   "umbral": 0.0020833333333333333,
+   "p_holm": 0.0024998750062496873
+  },
+  {
+   "id": "hom_region",
+   "p": 9.99950002499875e-05,
+   "rango": 3,
+   "nombre": "Homofilia por región",
+   "inf": 9.99950002499875e-05,
+   "sup": 0.000472188402274942,
+   "pasa": 1,
+   "umbral": 0.002173913043478261,
+   "p_holm": 0.0024998750062496873
+  },
+  {
+   "id": "hom_region_sin_reg",
+   "p": 0.00229988500574971,
+   "rango": 4,
+   "nombre": "Región sin los dos diarios regionales",
+   "inf": 0.001799358966677342,
+   "sup": 0.002800411044822078,
+   "pasa": 0,
+   "umbral": 0.002272727272727273,
+   "p_holm": 0.05059747012649362
+  },
+  {
+   "id": "pares_anio_v2",
+   "p": 0.00369981500924954,
+   "rango": 5,
+   "nombre": "Pares de medios, 2025",
+   "inf": 0.003041267964213033,
+   "sup": 0.004358362054286047,
+   "pasa": 0,
+   "umbral": 0.002380952380952381,
+   "p_holm": 0.07769611519424034
+  },
+  {
+   "id": "pares_v",
+   "p": 0.00419979001049947,
+   "rango": 6,
+   "nombre": "Asociación entre pares de medios",
+   "inf": 0.0035594775867561854,
+   "sup": 0.004840102434242755,
+   "pasa": 0,
+   "umbral": 0.0025,
+   "p_holm": 0.08399580020998941
+  },
+  {
+   "id": "nodf_fil_v",
+   "p": 0.00549972501374931,
+   "rango": 7,
+   "nombre": "NODF entre medios",
+   "inf": 0.00448302239718618,
+   "sup": 0.00651642763031244,
+   "pasa": 0,
+   "umbral": 0.002631578947368421,
+   "p_holm": 0.10449477526123689
+  },
+  {
+   "id": "pares_anio_v1",
+   "p": 0.00699965001749913,
+   "rango": 8,
+   "nombre": "Pares de medios, 2024",
+   "inf": 0.006123353984846862,
+   "sup": 0.007875946050151399,
+   "pasa": 0,
+   "umbral": 0.002777777777777778,
+   "p_holm": 0.12599370031498436
+  },
+  {
+   "id": "pares_anio_h1",
+   "p": 0.0111994400279986,
+   "rango": 9,
+   "nombre": "Pares de medios, 2024, hecho",
+   "inf": 0.01049643894242633,
+   "sup": 0.01190244111357087,
+   "pasa": 0,
+   "umbral": 0.0029411764705882353,
+   "p_holm": 0.1903904804759762
+  },
+  {
+   "id": "hom_region_una",
+   "p": 0.016099195040248,
+   "rango": 10,
+   "nombre": "Región, hechos de una víctima",
+   "inf": 0.015158870348284746,
+   "sup": 0.017039519732211253,
+   "pasa": 0,
+   "umbral": 0.003125,
+   "p_holm": 0.257587120643968
+  },
+  {
+   "id": "nodf_col_v",
+   "p": 0.0175991200439978,
+   "rango": 11,
+   "nombre": "NODF entre víctimas",
+   "inf": 0.01631870070479266,
+   "sup": 0.018879539383202942,
+   "pasa": 0,
+   "umbral": 0.0033333333333333335,
+   "p_holm": 0.26398680065996705
+  },
+  {
+   "id": "nodf_v",
+   "p": 0.0186990650467477,
+   "rango": 12,
+   "nombre": "NODF total",
+   "inf": 0.0173763883348447,
+   "sup": 0.0200217417586507,
+   "pasa": 0,
+   "umbral": 0.0035714285714285718,
+   "p_holm": 0.26398680065996705
+  },
+  {
+   "id": "alt_v",
+   "p": 0.0259987000649968,
+   "rango": 13,
+   "nombre": "Víctimas solo en independientes",
+   "inf": 0.02424866247141563,
+   "sup": 0.02774873765857797,
+   "pasa": 0,
+   "umbral": 0.0038461538461538464,
+   "p_holm": 0.3379831008449584
+  },
+  {
+   "id": "nodf_h",
+   "p": 0.031898405079746,
+   "rango": 14,
+   "nombre": "NODF total, hecho como nodo",
+   "inf": 0.030336355144564668,
+   "sup": 0.03346045501492733,
+   "pasa": 0,
+   "umbral": 0.004166666666666667,
+   "p_holm": 0.38278086095695196
+  },
+  {
+   "id": "pares_h",
+   "p": 0.032198390080496,
+   "rango": 15,
+   "nombre": "Pares de medios, hecho como nodo",
+   "inf": 0.03054739357120708,
+   "sup": 0.03384938658978492,
+   "pasa": 0,
+   "umbral": 0.004545454545454546,
+   "p_holm": 0.38278086095695196
+  },
+  {
+   "id": "alt_h",
+   "p": 0.0337983100844958,
+   "rango": 16,
+   "nombre": "Solo en independientes, hecho como nodo",
+   "inf": 0.03220705106624708,
+   "sup": 0.03538956910274452,
+   "pasa": 0,
+   "umbral": 0.005,
+   "p_holm": 0.38278086095695196
+  },
+  {
+   "id": "modularidad",
+   "p": 0.0363981800909954,
+   "rango": 17,
+   "nombre": "Modularidad (Barber)",
+   "inf": 0.03496713336330196,
+   "sup": 0.03782922681868884,
+   "pasa": 0,
+   "umbral": 0.005555555555555556,
+   "p_holm": 0.38278086095695196
+  },
+  {
+   "id": "c4_v",
+   "p": 0.0620968951552422,
+   "rango": 18,
+   "nombre": "Ciclos de cuatro",
+   "inf": 0.05957958665105302,
+   "sup": 0.06461420365943138,
+   "pasa": 0,
+   "umbral": 0.00625,
+   "p_holm": 0.4967751612419376
+  },
+  {
+   "id": "asort_v",
+   "p": 0.0650967451627419,
+   "rango": 19,
+   "nombre": "Asortatividad de grado",
+   "inf": 0.06301676540575538,
+   "sup": 0.06717672491972843,
+   "pasa": 0,
+   "umbral": 0.0071428571428571435,
+   "p_holm": 0.4967751612419376
+  },
+  {
+   "id": "c4_h",
+   "p": 0.0965951702414879,
+   "rango": 20,
+   "nombre": "Ciclos de cuatro, hecho como nodo",
+   "inf": 0.09412056235123006,
+   "sup": 0.09906977813174572,
+   "pasa": 0,
+   "umbral": 0.008333333333333333,
+   "p_holm": 0.5795710214489274
+  },
+  {
+   "id": "asort_h",
+   "p": 0.106394680265987,
+   "rango": 21,
+   "nombre": "Asortatividad, hecho como nodo",
+   "inf": 0.1036521305495063,
+   "sup": 0.1091372299824677,
+   "pasa": 0,
+   "umbral": 0.01,
+   "p_holm": 0.5795710214489274
+  },
+  {
+   "id": "pares_anio_h2",
+   "p": 0.142492875356232,
+   "rango": 22,
+   "nombre": "Pares de medios, 2025, hecho",
+   "inf": 0.138491296720375,
+   "sup": 0.14649445399208902,
+   "pasa": 0,
+   "umbral": 0.0125,
+   "p_holm": 0.5795710214489274
+  },
+  {
+   "id": "hom_sector",
+   "p": 0.197690115494225,
+   "rango": 23,
+   "nombre": "Homofilia por sector",
+   "inf": 0.1943102992426017,
+   "sup": 0.20106993174584828,
+   "pasa": 0,
+   "umbral": 0.016666666666666666,
+   "p_holm": 0.593070346482675
+  },
+  {
+   "id": "hom_rol",
+   "p": 0.293885305734713,
+   "rango": 24,
+   "nombre": "Homofilia por rol",
+   "inf": 0.28622282022343626,
+   "sup": 0.30154779124598974,
+   "pasa": 0,
+   "umbral": 0.025,
+   "p_holm": 0.593070346482675
+  },
+  {
+   "id": "jac_v",
+   "p": 0.391280435978201,
+   "rango": 25,
+   "nombre": "Jaccard entre grupos de medios",
+   "inf": 0.38438665540972367,
+   "sup": 0.39817421654667834,
+   "pasa": 0,
+   "umbral": 0.05,
+   "p_holm": 0.593070346482675
+  }
+ ],
+ "nodf_total_holm": {
+  "p": 0.0186990650467477,
+  "p_holm": 0.26398680065996705,
+  "rango": 12
+ },
+ "gof": {
+  "sin_nota": {
+   "obs": 64.0,
+   "M1": [
+    10.0,
+    17.09,
+    25.0
+   ],
+   "M2": [
+    57.475,
+    71.656,
+    86.0
+   ],
+   "M2c": [
+    58.0,
+    72.608,
+    87.0
+   ],
+   "M4h": [
+    57.0,
+    72.24,
+    88.0
+   ]
+  },
+  "seis_o_mas": {
+   "obs": 37.0,
+   "M1": [
+    1.0,
+    3.856,
+    8.0
+   ],
+   "M2": [
+    27.0,
+    37.736,
+    49.0
+   ],
+   "M2c": [
+    26.0,
+    37.782,
+    50.0
+   ],
+   "M4h": [
+    24.0,
+    35.496,
+    49.0
+   ]
+  },
+  "coincidencia_hecho": {
+   "obs": 0.9767,
+   "M1": [
+    0.0,
+    0.069,
+    0.1628
+   ],
+   "M2": [
+    0.0233,
+    0.0991,
+    0.2093
+   ],
+   "M2c": [
+    0.0233,
+    0.1012,
+    0.2093
+   ],
+   "M4h": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "cercania": {
+   "obs": 44.0,
+   "M1": [
+    16.0,
+    23.066,
+    31.0
+   ],
+   "M2": [
+    16.475,
+    23.682,
+    32.0
+   ],
+   "M2c": [
+    41.0,
+    49.854,
+    58.0
+   ],
+   "M4h": [
+    14.0,
+    22.82,
+    31.0
+   ]
+  }
+ },
+ "captura": [
+  {
+   "nombre": "Efecto por medio",
+   "est": 6.1,
+   "lo": 1.2,
+   "hi": 11.4
+  },
+  {
+   "nombre": "Sin heterogeneidad",
+   "est": 12.0,
+   "lo": 4.9,
+   "hi": 19.7
+  },
+  {
+   "nombre": "Clases latentes bayesianas",
+   "est": 17.0,
+   "lo": 8.0,
+   "hi": 29.0
+  },
+  {
+   "nombre": "Cota inferior de Chao",
+   "est": 52.3,
+   "lo": 30.7,
+   "hi": 89.2
+  },
+  {
+   "nombre": "Cuasisimetría de Darroch",
+   "est": 66.5,
+   "lo": 41.2,
+   "hi": 96.9
+  },
+  {
+   "nombre": "Cobertura de muestra",
+   "est": 68.5,
+   "lo": 44.6,
+   "hi": 94.8
+  },
+  {
+   "nombre": "Rasch con efecto normal",
+   "est": 96.3,
+   "lo": 58.2,
+   "hi": 159.6
+  }
+ ],
+ "captura_contienen": 4,
+ "fig04": {
+  "cifSinNota": 64.0,
+  "cifSinNotaPct": 15.3,
+  "cifCotaInferior": 28.0,
+  "cifEscenarioAbajoMin": 53.0,
+  "cifEscenarioArribaMax": 68.0,
+  "senEscenarioMinimo": 23.0,
+  "cifEscenarioCensoSinNota": 61.0,
+  "exMarcoMixSin": 53.0,
+  "exMarcoMixCota": 17.0,
+  "exMarcoMixPct": 12.7,
+  "senCotaCorteSinObservar": 24.0,
+  "mTodo": 38.0,
+  "calculado:mTodo/cifVictimas": 9.1
+ },
+ "fuentes": {
+  "cifras": "repositorio_pipeline/cifras/cifras.csv y resultados/cifras_generadas/cifras_sensibilidad.csv",
+  "figuras": "repositorio_pipeline/figuras/salida/fig04, fig05b, fig06a, fig06b (_datos.csv)",
+  "tablas": "repositorio_pipeline/resultados/para_figuras/juguete_*.csv, nulo_lazos_estadisticos.csv, escalera_peldanos.csv"
+ }
+}

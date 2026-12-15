@@ -1,151 +1,226 @@
 1
-00:00:00,400 --> 00:00:04,290
-Indepaz lista a los líderes sociales y firmantes de paz asesinados en Colombia.
+00:00:00,400 --> 00:00:04,310
+Indepaz registra asesinatos de líderes
+sociales y firmantes de paz en Colombia.
 
 2
-00:00:04,570 --> 00:00:10,610
-Entre 2024 y 2025 son 418. ¿Cuáles llegaron a la prensa?
+00:00:04,750 --> 00:00:09,830
+En 2024 y 2025 se cuentan
+418 víctimas distintas.
 
 3
-00:00:11,200 --> 00:00:13,970
-Las buscamos en el archivo de once medios digitales.
+00:00:09,930 --> 00:00:11,950
+¿Para cuántas no se localiza una nota?
 
 4
-00:00:14,050 --> 00:00:18,190
-Cada víctima frente a cada medio es una celda: 4 598.
+00:00:13,400 --> 00:00:18,850
+Cada celda cruza una víctima
+con uno de once medios digitales.
 
 5
-00:00:18,650 --> 00:00:22,690
-Si hay al menos una nota localizada, hay arista: 1 075.
+00:00:19,150 --> 00:00:23,670
+Verde indica nota localizada. Gris, cero
+según el protocolo. Ámbar, dato faltante.
 
 6
-00:00:23,870 --> 00:00:29,280
-En los once medios, 64 quedan sin nota localizada: el 15,3 %.
+00:00:24,520 --> 00:00:29,990
+Hay 64 víctimas sin nota
+localizada bajo el protocolo.
 
 7
-00:00:29,450 --> 00:00:32,640
-A 36 de ellas les falta algún archivo sin observar.
+00:00:30,390 --> 00:00:30,550
+Para 36 faltan datos.
 
 8
-00:00:32,860 --> 00:00:37,860
-Por eso, en los once medios, la cifra va de 6,7 % a 15,3 %.
+00:00:30,650 --> 00:00:34,010
+Si apareciera una nota para cada
+una de ellas, quedarían 28.
 
 9
-00:00:38,700 --> 00:00:43,890
-Leer más a fondo la bajó de 77 a 65; el último paso, a 64.
+00:00:34,410 --> 00:00:39,910
+Si no apareciera ninguna, seguirían siendo
+64. Son límites de identificación.
 
 10
-00:00:44,290 --> 00:00:49,650
-Al sumar la capa regional de la base quedan 53, con una cota de 17 por lo no observado.
+00:00:41,520 --> 00:00:46,090
+Al cambiar las reglas de lectura,
+el recuento va de 53 a 68.
 
 11
-00:00:49,930 --> 00:00:58,170
-Con catálogos externos, archivo web y medios locales, el escenario acumulado llega a 38: el 9,1 %, sin cota propia.
+00:00:46,190 --> 00:00:49,050
+Con los faltantes, de 23 a 68.
 
 12
-00:00:59,930 --> 00:01:08,610
-En ese escenario, en los municipios PDET sigue sin nota localizada el 13,2 %; en los demás, el 4,5 %.
+00:00:51,520 --> 00:00:55,490
+El grado cuenta conexiones.
+El NODF mide anidamiento.
 
 13
-00:01:08,660 --> 00:01:14,420
-En las capitales, el 3,5 %; fuera de ellas, el 10,0 %. Ninguna murió en un hecho con varias víctimas.
+00:00:55,770 --> 00:00:58,550
+¿Qué fracción de la lista más
+corta está en la más larga?
 
 14
-00:01:15,410 --> 00:01:20,580
-Prensa y lista no son independientes: aproximadamente un tercio de las notas menciona a Indepaz.
+00:00:58,890 --> 00:01:03,790
+Los dos medios de la segunda víctima están
+entre los tres de la primera. Dos de dos.
 
 15
-00:01:20,680 --> 00:01:25,380
-Puede haber notas que el instrumento no halló: se revisan los ceros y se suman medios.
+00:01:04,070 --> 00:01:08,530
+Los empates de grado aportan cero.
+Se excluyen los nodos aislados.
 
 16
-00:01:26,390 --> 00:01:29,800
-En la red de los once medios, ¿y si la cobertura fuera al azar?
+00:01:08,970 --> 00:01:13,890
+Al promediar los 27 pares
+y multiplicar por 100, resulta 60,19.
 
 17
-00:01:29,860 --> 00:01:33,080
-Habría 22 víctimas sin nota y 10 muy cubiertas.
+00:01:14,370 --> 00:01:17,390
+24 matrices con esos
+grados alcanzan ese máximo.
 
 18
-00:01:33,180 --> 00:01:37,480
-Hay 64 y 43: unas muertes son mucho más noticia que otras.
+00:01:20,520 --> 00:01:23,110
+Se barajan las conexiones
+sin tocar los faltantes.
 
 19
-00:01:37,940 --> 00:01:41,720
-Sobre los grados persisten dos señales: el mismo hecho y la región.
+00:01:23,490 --> 00:01:26,510
+Fijar un solo lado subestima
+el anidamiento entre víctimas.
 
 20
-00:01:42,650 --> 00:01:44,280
-Una es la cercanía regional.
+00:01:26,790 --> 00:01:29,350
+Con los grados de cada víctima
+y de cada medio por año,
 
 21
-00:01:44,640 --> 00:01:51,650
-De 156 enlaces víctima y medio de los dos diarios, 44 van a víctimas de su región: el 28,2 %.
+00:01:29,450 --> 00:01:31,590
+la media se acerca al valor observado.
 
 22
-00:01:51,700 --> 00:01:54,960
-Con los mismos grados se esperaría el 13,4 %.
+00:01:31,930 --> 00:01:33,950
+El contraste total no supera Holm.
 
 23
-00:01:56,470 --> 00:01:59,120
-Ahora el texto como red: cada palabra es un nodo.
+00:01:36,520 --> 00:01:40,390
+Ninguna de las 20 000 redes
+alcanza la coincidencia observada
 
 24
-00:01:59,460 --> 00:02:02,860
-Dos palabras se unen si aparecen juntas más de lo que daría el azar.
+00:01:40,490 --> 00:01:42,130
+por hecho o por región,
+ni la cercanía al diario.
 
 25
-00:02:03,200 --> 00:02:07,520
-Una comunidad es un grupo de palabras muy unidas entre sí. Salen seis.
+00:01:42,290 --> 00:01:45,150
+z mide la distancia
+en desviaciones estándar.
 
 26
-00:02:08,040 --> 00:02:14,080
-Las notas de firmantes usan más el vocabulario del conflicto armado: de 9 a 18 puntos más, según cómo se defina.
+00:01:45,310 --> 00:01:47,970
+Solo la cercanía supera
+el doble de lo esperado.
 
 27
-00:02:15,200 --> 00:02:19,250
-¿Qué acerca a dos notas? Sobre todo, el hecho que cuentan.
+00:01:51,520 --> 00:01:54,630
+Con 25 pruebas aumenta
+el riesgo de falsas alarmas.
 
 28
-00:02:19,470 --> 00:02:24,410
-Cerca del 40 % de sus vecinos cuenta el mismo hecho; al azar, menos del 1 %.
+00:01:54,990 --> 00:02:00,430
+Bonferroni divide 0,05 entre 25.
+El límite común queda en 0,002.
 
 29
-00:02:24,930 --> 00:02:27,870
-Compartir hecho se asocia más con parecerse que compartir medio.
+00:02:00,990 --> 00:02:03,250
+Holm ordena los valores p de menor a mayor
 
 30
-00:02:28,980 --> 00:02:36,230
-En la lista hay 154 masacres de 2024 y 2025; con la misma red, 14 quedan sin nota localizada.
+00:02:03,350 --> 00:02:08,470
+y divide 0,05 por el número de pruebas
+restantes. Se detiene al primer fallo.
 
 31
-00:02:36,470 --> 00:02:40,910
-Frente al asesinato de un líder o firmante, la razón de odds es 2,69.
+00:02:08,650 --> 00:02:13,510
+Tres señales superan ambos ajustes.
+La cuarta depende del método de simulación.
 
 32
-00:02:41,590 --> 00:02:46,190
-Unas tres veces y media en comerciales y regionales; sin brecha en los alternativos.
+00:02:13,930 --> 00:02:15,790
+El análisis es exploratorio.
 
 33
-00:02:47,750 --> 00:02:50,930
-Lo que sigue: los grupos armados, como tercer modo de la red.
+00:02:22,320 --> 00:02:26,830
+Para una misma víctima,
+la coincidencia regional se asocia
 
 34
-00:02:50,980 --> 00:02:54,960
-Y un registro oficial de muertes, que no nace de la prensa.
+00:02:26,930 --> 00:02:28,270
+con una razón de odds de 9,1,
+ajustada por medio.
 
 35
-00:02:55,940 --> 00:02:57,410
-Tres cosas se sostienen.
+00:02:28,590 --> 00:02:32,650
+Se remuestrean hechos completos con reemplazo
+y se reajusta el modelo 1 000 veces.
 
 36
-00:02:57,670 --> 00:03:05,450
-Bajo el protocolo, 64 víctimas, el 15,3 %, quedan sin nota localizada; 38 es un escenario ampliado.
+00:02:33,070 --> 00:02:39,090
+El 95 % central va de 5,0 a 17,6,
+por encima de 1, referencia de igualdad.
 
 37
-00:03:05,810 --> 00:03:10,290
-Los grados explican el anidamiento; el hecho y la región son señales que persisten.
+00:02:41,520 --> 00:02:44,070
+Sin heterogeneidad
+se simulan unas 17 víctimas
 
 38
-00:03:10,910 --> 00:03:16,490
-Aproximadamente un tercio de las notas menciona a Indepaz; compartir hecho se asocia más con parecerse que compartir medio.
+00:02:44,170 --> 00:02:48,090
+sin nota localizada bajo
+el protocolo. Con ella, unas 72.
+
+39
+00:02:48,770 --> 00:02:51,830
+La banda central de 500
+simulaciones incluye el recuento,
+
+40
+00:02:51,930 --> 00:02:54,550
+pero el modelo subestima
+la coincidencia dentro del hecho.
+
+41
+00:02:57,520 --> 00:03:00,330
+En captura y recaptura,
+cada medio es una lista.
+
+42
+00:03:00,630 --> 00:03:05,370
+Hay notas para 354 víctimas.
+¿Cuántas faltarían?
+
+43
+00:03:05,650 --> 00:03:08,290
+Según el modelo, de 6 a 96.
+
+44
+00:03:08,790 --> 00:03:11,430
+Cuatro de siete intervalos
+incluyen el recuento.
+
+45
+00:03:12,520 --> 00:03:15,930
+Quedan 64 víctimas sin nota
+localizada bajo el protocolo.
+
+46
+00:03:16,030 --> 00:03:19,430
+La cercanía regional destaca
+incluso al fijar los grados.
+
+47
+00:03:19,530 --> 00:03:23,290
+En captura y recaptura importa cómo
+se modelan las diferencias entre víctimas.
