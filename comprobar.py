@@ -267,7 +267,8 @@ def main():
         fallas += not ok
     for base_m, pats_m, man_m, desc_m in GRUPOS_HUELLAS:
         print(f"== Huellas: {desc_m} ({man_m.relative_to(RAIZ).as_posix()}) ==")
-        if fuera_del_comprimido(base_m):
+        # el comprimido puede traer la carpeta vacía: lo que decide es que falte su manifiesto
+        if fuera_del_comprimido(base_m) or fuera_del_comprimido(man_m):
             print(f"AVISO     {base_m.relative_to(RAIZ).as_posix()} no está (no viene en el comprimido): no se comprueba")
             continue
         actuales = archivos_de(base_m, pats_m)

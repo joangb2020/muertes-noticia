@@ -1,5 +1,5 @@
 {
- "descripcion": "Huellas SHA-256: documentos en PDF: informe de entrega y versión extensa; las escribe comprobar.py --actualizar-tablas",
+ "descripcion": "Huellas SHA-256: documentos anteriores en PDF; las escribe comprobar.py --actualizar-tablas",
  "archivos": [
   {
    "archivo": "articulo_A.pdf",

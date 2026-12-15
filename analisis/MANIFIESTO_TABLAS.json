@@ -1,5 +1,5 @@
 {
- "descripcion": "Huellas SHA-256 de las tablas públicas de los estudios (rutas relativas a analisis/); las escribe comprobar.py --actualizar-tablas",
+ "descripcion": "Huellas SHA-256: tablas públicas de los estudios (analisis/); las escribe comprobar.py --actualizar-tablas",
  "archivos": [
   {
    "archivo": "a01_base_y_cifra/conciliacion/v3_01_agregados.csv",
@@ -488,8 +488,8 @@
   },
   {
    "archivo": "a07_texto_y_grupos/grupos_armados/FUENTES_INDEPAZ.csv",
-   "bytes": 1714,
-   "sha256": "cf003d74e9a2903127c84a535a276691de0d661cf2c8f5ae2582e992a50fee8d"
+   "bytes": 1708,
+   "sha256": "768f3488530a88ac7e8ab48de1b56d56b4eab8bafe7708017446b30cbd5f9061"
   },
   {
    "archivo": "a07_texto_y_grupos/grupos_armados/cifras_grupos.csv",
