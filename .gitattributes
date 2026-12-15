@@ -15,6 +15,7 @@ insumos/02_mapas_del_sitio/robots/** -text
 # comprimido), comprobar.py no exige las huellas de lo que aquí queda fuera.
 articulo/anteriores/** export-ignore
 analisis/historico/** export-ignore
+analisis/historico/integracion -export-ignore
 analisis/historico/integracion/x01_flujo.json -export-ignore
 analisis/historico/integracion/x01_flujo_desglose.py -export-ignore
 video/** export-ignore

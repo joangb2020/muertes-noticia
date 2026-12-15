@@ -3,7 +3,7 @@
 Uso:
   python figuras/hacer_figuras.py              todas
   python figuras/hacer_figuras.py --solo fig03 una (o varias: --solo fig01 fig05)
-  python figuras/hacer_figuras.py --corto      solo las seis del corto
+  python figuras/hacer_figuras.py --corto      solo las siete del corto
 Cada figura escribe figNN.pdf (vectorial, fuentes incrustadas), figNN.png (300 ppp) y figNN_datos.csv.
 """
 import argparse
@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.join(AQUI, "corto"))
 sys.path.insert(0, os.path.join(AQUI, "extendido"))
 
 CORTO = [("fig01", "fig01_matriz"), ("fig02", "fig02_embudo"), ("fig03", "fig03_juguete"), ("fig04", "fig04_cifra"),
-         ("fig05", "fig05_escalera_holm"), ("fig06", "fig06_modelos_captura")]
+         ("fig05", "fig05_escalera_holm"), ("fig06", "fig06_modelos_captura"), ("fig07", "fig07_masacres")]
 EXTENDIDO = [("ext01", "ext01_grados"), ("ext02", "ext02_escalera_completa"), ("ext03", "ext03_curva_captura"),
              ("ext04", "ext04_panel_masacres"), ("ext06", "ext06_familia_contrastes")]
 

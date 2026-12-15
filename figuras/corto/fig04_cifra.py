@@ -100,7 +100,8 @@ def dibujar():
     y = filas_y[5]
     S.otro_estimando(ax, mtodo, y, s=36)
     ax.text(mtodo + 1.4, y, "{} ({}), sin cota propia".format(S.num(mtodo), S.pct(100 * mtodo / N)), ha="left",
-            va="center", fontsize=S.T_BASE, fontweight="bold", color=S.AZUL)
+            va="center", fontsize=S.T_BASE, fontweight="bold", color=S.AZUL,
+            bbox=dict(facecolor="white", edgecolor="none", pad=0.6))
 
     etiquetas = [
         "Conteo bajo el protocolo; con\narchivo completo, entre 28 y 64",

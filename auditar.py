@@ -72,9 +72,10 @@ EXENTOS_PALABRA = {"auditar.py"}
 PROSA = {".md", ".tex", ".txt"}
 # documentos ya entregados, con huella propia: no se reescriben
 CONGELADOS = ("articulo/anteriores/",)
-# la declaración de cada documento (artículo y documento extendido) es el único lugar donde se nombran las
-# herramientas de inteligencia artificial; las demás palabras vetadas siguen vetadas allí
-DECLARACION = {"s5_declaraciones.tex", "p8_declaraciones.tex"}
+# la declaración de cada documento (artículo y documento extendido) y el párrafo de la introducción del artículo que
+# presenta a los lectores automáticos son los únicos lugares donde se nombran las herramientas de inteligencia
+# artificial; las demás palabras vetadas siguen vetadas allí
+DECLARACION = {"s5_declaraciones.tex", "p8_declaraciones.tex", "s1_introduccion.tex"}
 PALABRAS_IA = {"claude", "anthropic", "codex", "kimi", "asistentes", "asistente", "chatgpt", "gpt"}
 # correos de autores de terceros dentro de estilos bibliográficos
 TERCEROS = {".bst"}

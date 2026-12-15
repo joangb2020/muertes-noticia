@@ -1,0 +1,79 @@
+clave,valor_dibujado,nota
+m11_por_medio:2024-2025:caracol:hecho de la lista:size,362,Caracol Radio: hechos de la lista observados
+m11_por_medio:2024-2025:caracol:hecho de la lista:sum,216,Caracol Radio: hechos de la lista con nota
+m11_por_medio:2024-2025:caracol:hecho de la lista:pct,59.7,Caracol Radio: punto verde (%)
+base_celdas_masacres:2024-2025:caracol:observadas,131,Caracol Radio: masacres observadas (y_sim no vacío)
+base_celdas_masacres:2024-2025:caracol:con_nota,104,Caracol Radio: masacres con nota (y_sim = 1)
+base_celdas_masacres:2024-2025:caracol:pct,79.4,Caracol Radio: punto azul (%)
+m11_por_medio:2024-2025:infobae:hecho de la lista:size,385,Infobae: hechos de la lista observados
+m11_por_medio:2024-2025:infobae:hecho de la lista:sum,170,Infobae: hechos de la lista con nota
+m11_por_medio:2024-2025:infobae:hecho de la lista:pct,44.2,Infobae: punto verde (%)
+base_celdas_masacres:2024-2025:infobae:observadas,141,Infobae: masacres observadas (y_sim no vacío)
+base_celdas_masacres:2024-2025:infobae:con_nota,109,Infobae: masacres con nota (y_sim = 1)
+base_celdas_masacres:2024-2025:infobae:pct,77.3,Infobae: punto azul (%)
+m11_por_medio:2024-2025:blu:hecho de la lista:size,375,Blu Radio: hechos de la lista observados
+m11_por_medio:2024-2025:blu:hecho de la lista:sum,162,Blu Radio: hechos de la lista con nota
+m11_por_medio:2024-2025:blu:hecho de la lista:pct,43.2,Blu Radio: punto verde (%)
+base_celdas_masacres:2024-2025:blu:observadas,138,Blu Radio: masacres observadas (y_sim no vacío)
+base_celdas_masacres:2024-2025:blu:con_nota,97,Blu Radio: masacres con nota (y_sim = 1)
+base_celdas_masacres:2024-2025:blu:pct,70.3,Blu Radio: punto azul (%)
+m11_por_medio:2024-2025:espectador:hecho de la lista:size,384,El Espectador: hechos de la lista observados
+m11_por_medio:2024-2025:espectador:hecho de la lista:sum,138,El Espectador: hechos de la lista con nota
+m11_por_medio:2024-2025:espectador:hecho de la lista:pct,35.9,El Espectador: punto verde (%)
+base_celdas_masacres:2024-2025:espectador:observadas,141,El Espectador: masacres observadas (y_sim no vacío)
+base_celdas_masacres:2024-2025:espectador:con_nota,103,El Espectador: masacres con nota (y_sim = 1)
+base_celdas_masacres:2024-2025:espectador:pct,73.0,El Espectador: punto azul (%)
+m11_por_medio:2024-2025:cambio:hecho de la lista:size,364,Cambio: hechos de la lista observados
+m11_por_medio:2024-2025:cambio:hecho de la lista:sum,16,Cambio: hechos de la lista con nota
+m11_por_medio:2024-2025:cambio:hecho de la lista:pct,4.4,Cambio: punto verde (%)
+base_celdas_masacres:2024-2025:cambio:observadas,145,Cambio: masacres observadas (y_sim no vacío)
+base_celdas_masacres:2024-2025:cambio:con_nota,20,Cambio: masacres con nota (y_sim = 1)
+base_celdas_masacres:2024-2025:cambio:pct,13.8,Cambio: punto azul (%)
+m11_por_medio:2024-2025:heraldo:hecho de la lista:size,216,El Heraldo: hechos de la lista observados
+m11_por_medio:2024-2025:heraldo:hecho de la lista:sum,50,El Heraldo: hechos de la lista con nota
+m11_por_medio:2024-2025:heraldo:hecho de la lista:pct,23.1,El Heraldo: punto verde (%)
+base_celdas_masacres:2024-2025:heraldo:observadas,86,El Heraldo: masacres observadas (y_sim no vacío)
+base_celdas_masacres:2024-2025:heraldo:con_nota,44,El Heraldo: masacres con nota (y_sim = 1)
+base_celdas_masacres:2024-2025:heraldo:pct,51.2,El Heraldo: punto azul (%)
+m11_por_medio:2024-2025:vanguardia:hecho de la lista:size,385,Vanguardia: hechos de la lista observados
+m11_por_medio:2024-2025:vanguardia:hecho de la lista:sum,85,Vanguardia: hechos de la lista con nota
+m11_por_medio:2024-2025:vanguardia:hecho de la lista:pct,22.1,Vanguardia: punto verde (%)
+base_celdas_masacres:2024-2025:vanguardia:observadas,136,Vanguardia: masacres observadas (y_sim no vacío)
+base_celdas_masacres:2024-2025:vanguardia:con_nota,68,Vanguardia: masacres con nota (y_sim = 1)
+base_celdas_masacres:2024-2025:vanguardia:pct,50.0,Vanguardia: punto azul (%)
+m11_por_medio:2024-2025:colombiainforma:hecho de la lista:size,385,Colombia Informa: hechos de la lista observados
+m11_por_medio:2024-2025:colombiainforma:hecho de la lista:sum,41,Colombia Informa: hechos de la lista con nota
+m11_por_medio:2024-2025:colombiainforma:hecho de la lista:pct,10.6,Colombia Informa: punto verde (%)
+base_celdas_masacres:2024-2025:colombiainforma:observadas,152,Colombia Informa: masacres observadas (y_sim no vacío)
+base_celdas_masacres:2024-2025:colombiainforma:con_nota,7,Colombia Informa: masacres con nota (y_sim = 1)
+base_celdas_masacres:2024-2025:colombiainforma:pct,4.6,Colombia Informa: punto azul (%)
+m11_por_medio:2024-2025:lasilla:hecho de la lista:size,386,La Silla Vacía: hechos de la lista observados
+m11_por_medio:2024-2025:lasilla:hecho de la lista:sum,33,La Silla Vacía: hechos de la lista con nota
+m11_por_medio:2024-2025:lasilla:hecho de la lista:pct,8.5,La Silla Vacía: punto verde (%)
+base_celdas_masacres:2024-2025:lasilla:observadas,137,La Silla Vacía: masacres observadas (y_sim no vacío)
+base_celdas_masacres:2024-2025:lasilla:con_nota,17,La Silla Vacía: masacres con nota (y_sim = 1)
+base_celdas_masacres:2024-2025:lasilla:pct,12.4,La Silla Vacía: punto azul (%)
+m11_por_medio:2024-2025:las2orillas:hecho de la lista:size,385,Las2orillas: hechos de la lista observados
+m11_por_medio:2024-2025:las2orillas:hecho de la lista:sum,<5,Las2orillas: con nota (casilla de 1 a 4)
+calculado:4/m11_por_medio:2024-2025:las2orillas:hecho de la lista:size,1.0,Las2orillas: círculo hueco en el máximo posible (%)
+base_celdas_masacres:2024-2025:las2orillas:observadas,153,Las2orillas: masacres observadas (y_sim no vacío)
+base_celdas_masacres:2024-2025:las2orillas:con_nota,1,Las2orillas: masacres con nota (y_sim = 1)
+base_celdas_masacres:2024-2025:las2orillas:pct,0.7,Las2orillas: punto azul (%)
+m11_por_medio:2024-2025:verdadabierta:hecho de la lista:size,385,Verdad Abierta: hechos de la lista observados
+m11_por_medio:2024-2025:verdadabierta:hecho de la lista:sum,0,Verdad Abierta: hechos de la lista con nota
+m11_por_medio:2024-2025:verdadabierta:hecho de la lista:pct,0.0,Verdad Abierta: punto verde (%)
+base_celdas_masacres:2024-2025:verdadabierta:observadas,154,Verdad Abierta: masacres observadas (y_sim no vacío)
+base_celdas_masacres:2024-2025:verdadabierta:con_nota,1,Verdad Abierta: masacres con nota (y_sim = 1)
+base_celdas_masacres:2024-2025:verdadabierta:pct,0.6,Verdad Abierta: punto azul (%)
+cifMasORNucleo,2.69,(b) Los once medios: razón de odds
+cifMasORNucleoLo,2.10,(b) Los once medios: extremo inferior del 95 %
+cifMasORNucleoHi,3.45,(b) Los once medios: extremo superior del 95 %
+cifMasORComNucleo,3.50,(b) Comerciales: razón de odds
+cifMasORComNucleoLo,2.60,(b) Comerciales: extremo inferior del 95 %
+cifMasORComNucleoHi,4.70,(b) Comerciales: extremo superior del 95 %
+cifMasORRegNucleo,3.46,(b) Regionales: razón de odds
+cifMasORRegNucleoLo,2.33,(b) Regionales: extremo inferior del 95 %
+cifMasORRegNucleoHi,5.14,(b) Regionales: extremo superior del 95 %
+cifMasORAltNucleo,0.76,(b) Independientes: razón de odds
+cifMasORAltNucleoLo,0.44,(b) Independientes: extremo inferior del 95 %
+cifMasORAltNucleoHi,1.31,(b) Independientes: extremo superior del 95 %

@@ -1,6 +1,6 @@
 # Figuras
 
-`python figuras/hacer_figuras.py` dibuja todas en `figuras/salida/` (`--corto` solo las seis del documento corto;
+`python figuras/hacer_figuras.py` dibuja todas en `figuras/salida/` (`--corto` solo las siete del documento corto;
 `--solo fig03` una). Cada figura deja `figNN.pdf` (vectorial, fuentes incrustadas, 16 cm de ancho exactos),
 `figNN.png` (300 ppp) y `figNN_datos.csv` (`clave,valor_dibujado,nota`: un número dibujado por fila, con la clave de
 `cifras/cifras.csv` o, para series, la tabla de origen y la fila).
@@ -24,7 +24,7 @@
 Colores: verde, nota u observado; gris claro, cero; ámbar, sin observar; azul y naranja, contrastes; gris, lo nulo.
 Todo se distingue también en gris por luminosidad y trazo.
 
-## Las seis figuras del documento corto
+## Las siete figuras del documento corto
 
 | Figura | Qué muestra | Entradas | Guion | CSV | Lectura en una frase |
 |---|---|---|---|---|---|
@@ -34,12 +34,13 @@ Todo se distingue también en gris por luminosidad y trazo.
 | 4 (`fig04`) | La cifra y sus distancias en un eje de víctimas | `cifras.csv` | `corto/fig04_cifra.py` | `fig04_datos.csv` | 64 es un conteo; lo no observado y la lectura dicen cuánto podría moverse. |
 | 5 (`fig05`) | (a) Escalera de nulos; (b) los 25 valores p con Holm | `escalera_peldanos.csv`, `nulo_contrastes.csv`, `nulo_correcciones.csv`, `nulo_lazos_estadisticos.csv` | `corto/fig05_escalera_holm.py` | `fig05a_datos.csv`, `fig05b_datos.csv` | El anidamiento queda cerca de lo que dan ambos grados, y la región y la cercanía no. |
 | 6 (`fig06`) | (a) Bondad de ajuste de cuatro variantes ($L_0$, $L_\sigma$, $L_{\sigma c}$, $L_h$) en cinco estadísticos, con el NODF total; (b) captura y recaptura frente al conteo | `modelos_bondad_ajuste.csv`, `captura_estimadores.csv`, `cifras.csv` | `corto/fig06_modelos_captura.py` | `fig06a_datos.csv`, `fig06b_datos.csv` | Las bandas son diagnósticos descriptivos, y la prensa sola da de 6 a 96 según la forma de la heterogeneidad. |
+| 7 (`fig07`) | (a) Por medio, porcentaje de hechos observados con nota localizada en la red de hechos de la lista y en la de masacres, en tres capas; (b) razón de odds de nota de la masacre, todos los medios y por capa | `m11_por_medio.csv`, `base_masacres.csv`, `base_celdas_masacres.csv` (en `analisis/a05_masacres/masacres/tablas/`), `m11_por_tipo_de_medio.csv`, `m11_contraste.csv`, `medios_base.csv`, `cifras.csv` | `corto/fig07_masacres.py` | `fig07_datos.csv` | Los medios que más cubren a los líderes cubren más aún las masacres; los independientes no. |
 
 ## Pies vigentes (los pule el documento)
 
 En el artículo, `fig03.pdf` es la Figura 2 y `fig02.pdf` la Figura 3. Todas están dibujadas a 16 cm: se incluyen a
 `\textwidth` para que ningún rótulo baje de 8 pt. Alturas: Figura 1, 11,0 cm; Figura 2, 11,6; Figura 3, 10,0; Figura 4,
-7,4; Figura 5, 14,9; Figura 6, 12,2.
+7,4; Figura 5, 14,9; Figura 6, 12,2; Figura 7, 6,6.
 
 **Figura 1 (`fig01`).** Matriz de incidencia del núcleo 2024 y 2025: 11 medios (filas, con su número exacto de
 víctimas con nota) por 418 víctimas (columnas sin identificadores). Celda: nota (verde), cero (gris) o sin observar
@@ -98,6 +99,14 @@ estimación e intervalo del 95 % de cada método (log-lineales y Huggins: perfil
 cobertura: remuestreo de seudopoblación; clases latentes: credibilidad; Rasch normal: verosimilitud truncada), frente al
 conteo de 64 y su intervalo de identificación de 28 a 64. Cómo leerla: las bandas son diagnósticos descriptivos, y la
 prensa sola da de 6 a 96 según la forma de la heterogeneidad.
+
+**Figura 7 (`fig07`).** Masacres y hechos de la lista leídos con el mismo instrumento, núcleo 2024 y 2025. (a) Para
+cada medio, porcentaje de hechos observados con nota localizada: verde, los 386 hechos de la lista que no coinciden con
+una masacre; azul, las 154 masacres (máscara simétrica). En Las2orillas, la casilla de hechos de la lista es «<5»
+(de 1 a 4) y el círculo hueco va en el máximo posible, 4 de 385. (b) Razón de odds de nota de una masacre frente a un
+hecho de la lista a igual año, departamento y medio (logit con efectos fijos; intervalo de Wald del 95 % con errores
+agrupados por hecho), escala logarítmica; raya en 1. Cómo leerla: los medios que más cubren los hechos de la lista
+cubren más aún las masacres (Spearman de 0,95 entre las dos columnas de a), salvo los independientes.
 
 ## Figuras del documento extendido
 

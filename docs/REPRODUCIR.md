@@ -21,8 +21,8 @@ el documento extendido (`articulo/extendido/compilar.py`), que se anuncia como a
 
 ## Cachés
 
-Las 20 000 redes del nulo de lazos y las de la bola curva viven en `resultados/cache/nulo/` (44 MB, fuera de git; vienen
-en el comprimido de la entrega). Sus huellas SHA-256 están en `cifras/HUELLAS_CACHE.json`; `comprobar.py` las verifica
+Las 20 000 redes del nulo de lazos y las de la bola curva viven en `resultados/cache/nulo/` (44 MB, versionadas en
+el repositorio y en el comprimido de la entrega). Sus huellas SHA-256 están en `cifras/HUELLAS_CACHE.json`; `comprobar.py` las verifica
 y avisa si faltan. Sin la caché, los modos `verificar` y `rapido` recalculan todo salvo siete tablas del nulo
 (`nulo_lazos_tablas`, `familia_simetrica`, `familia_actual`, `c2_escalera`, `c3_tabla_por_anio`, `c4_red_barajada`,
 `c5_exportar_nulo`), que se saltan con aviso y se leen de sus salidas versionadas (`resultados/para_figuras/` y las

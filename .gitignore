@@ -1,10 +1,14 @@
 # Resultados intermedios que se regeneran al correr los cálculos
-/resultados/cache/
+/resultados/cache/*
 /resultados/modelos/cache/
 /resultados/modelos/cache_*/
 /resultados/sensibilidad/*.rds
 /resultados/_mando*.log
 *.rds
+# la caché del nulo sí se versiona (43 MB): con ella, el modo rápido corre todas las etapas desde un clon
+!/resultados/cache/nulo/
+!/resultados/cache/nulo/**/
+!/resultados/cache/nulo/**/*.rds
 
 # Registros de cada guion (los escribe reproducir.py)
 /resultados/registros/

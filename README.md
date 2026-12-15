@@ -22,9 +22,14 @@ python reproducir.py verificar  # segundos: huellas de la base y de las cachés,
 python reproducir.py --listar   # etapas y guiones
 ```
 
-El modo rápido usa la caché del nulo (`resultados/cache/nulo/`, 44 MB, fuera de git, incluida en el comprimido de la
-entrega); sin ella salta con aviso siete tablas del nulo y usa sus salidas versionadas. Detalle de modos, tiempos,
-cachés y etapas que necesitan archivos de trabajo: [`docs/REPRODUCIR.md`](docs/REPRODUCIR.md).
+El modo rápido usa la caché del nulo (`resultados/cache/nulo/`, 44 MB, versionada con sus huellas): desde un clon
+recalcula cada cifra, tabla y figura y compila los dos documentos en unos minutos. Si la caché falta, salta con aviso
+siete tablas del nulo y usa sus salidas versionadas. Requisitos (Python, R y LaTeX) en `entorno/`; detalle de modos,
+tiempos, cachés y etapas que necesitan archivos de trabajo: [`docs/REPRODUCIR.md`](docs/REPRODUCIR.md).
+
+**Documentos.** El artículo está en [`articulo/corto/`](articulo/corto/) (PDF `redes - proyecto - joan bofill.pdf`) y
+su respaldo, con los cálculos completos, en [`articulo/extendido/documento_extendido.pdf`](articulo/extendido/documento_extendido.pdf).
+Qué contiene la base: [`DATOS.md`](DATOS.md). Cómo se construyó y se analizó: [`METODO.md`](METODO.md).
 
 **Mapa.**
 
@@ -32,7 +37,7 @@ cachés y etapas que necesitan archivos de trabajo: [`docs/REPRODUCIR.md`](docs/
 |---|---|
 | `datos/` | La base congelada (`datos/base/`, con huellas en `MANIFIESTO.json`), covariables de municipio y el juguete. |
 | `insumos/` | El código que construyó la base, en orden (lista, mapas del sitio, candidatas, lectura, adjudicación, base). |
-| `analisis/` | Los cálculos, por tema: `a01` base y cifra, `a02` red, `a03` modelos, `a04` captura y recaptura, `a05` masacres, `a06` años, `a07` texto y grupos, `a08` lectura humana, `a09` generadores de cifras; `comun/` funciones compartidas. Correspondencia con la organización anterior: [`analisis/LEEME.md`](analisis/LEEME.md). |
+| `analisis/` | Los cálculos, por tema: `a01` base y cifra, `a02` red, `a03` modelos, `a04` captura y recaptura, `a05` masacres, `a06` años, `a07` texto y grupos, `a08` lectura humana, `a09` generadores de cifras, `a10` sensibilidad; `comun/` funciones compartidas. Correspondencia con la organización anterior: [`analisis/LEEME.md`](analisis/LEEME.md). |
 | `cifras/` | Registro único de cifras (`cifras.csv`, `cifras.tex`), referencia congelada y prueba de identidad. |
 | `resultados/` | Salidas; `para_figuras/` es la entrada única de las figuras. |
 | `figuras/` | Guiones de las figuras y sus salidas. |
