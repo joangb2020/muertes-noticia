@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio del texto: ¿Qué muertes son noticia?</title>
+<style>/*CSS_BASE*/
+/* propios del laboratorio del texto */
+.guionl { display: none; font-size: .8rem; color: var(--ink-2); margin: 0; border-left: 3px solid var(--accent2); padding: .05rem 0 .05rem .6rem; font-style: italic; }
+.guionl b { color: var(--accent2); font-style: normal; }
+html.notas .guionl { display: block; }
+#guion { display: none; left: 50%; bottom: 3.2rem; max-width: 70vw; }
+#guion.ver { display: block; }
+html.presentar .guionl { display: none; }
+@media (max-height: 800px) { .guionl { font-size: .76rem; } .lado h2 { font-size: 1.12rem; } }
+.buscar { display: flex; gap: .35rem; }
+.buscar input { flex: 1; min-width: 0; font: 600 .8rem var(--f-ui); color: var(--ink); background: var(--surface-2); border: 1px solid var(--line-2); border-radius: 7px; padding: .32rem .5rem; }
+.chips.uno { grid-template-columns: 1fr; }
+.chip .sw { width: .7rem; height: .7rem; border-radius: 50%; flex: none; }
+.ficha { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: .5rem .75rem; font-size: .8rem; }
+.ficha h3 { margin: 0 0 .2rem; font: 600 1.15rem var(--f-display); }
+.ficha .meta { color: var(--ink-2); }
+.ficha table { width: 100%; border-collapse: collapse; margin-top: .3rem; font-size: .76rem; }
+.ficha td { padding: .08rem .2rem; border-top: 1px solid var(--line); }
+.ficha td.n { text-align: right; font-family: var(--f-mono); color: var(--ink-2); white-space: nowrap; }
+.ficha .vacia { color: var(--muted); }
+.tabla { width: 100%; border-collapse: collapse; font-size: .78rem; }
+.tabla th { text-align: left; font: 600 .7rem var(--f-ui); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: .15rem .25rem; }
+.tabla td { padding: .14rem .25rem; border-top: 1px solid var(--line); }
+.tabla td.n { text-align: right; font-family: var(--f-mono); white-space: nowrap; }
+.tabla tr.sel td { background: var(--accent2-soft); }
+.leyclic span { pointer-events: auto; cursor: pointer; }
+.leyclic span.apag { opacity: .35; }
+.ficha.flot { position: absolute; top: .6rem; right: .6rem; width: 17.5rem; max-height: calc(100% - 1.2rem); overflow-y: auto; display: none; box-shadow: var(--shadow); opacity: .97; }
+#l2z { white-space: nowrap; font-size: 2.2rem; }
+@media (max-height: 920px) {
+  #chips1 { gap: .14rem; }
+  #chips1 .chip { padding: .06rem .45rem; font-size: .76rem; }
+  #p1 .grande b { font-size: 2rem; }
+  #p1 .lado { gap: .4rem; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="marca"><span class="k">Laboratorio del texto</span><span class="t">¿Qué muertes son noticia?</span></div>
+  <nav class="tabs" id="tabs">
+    <button data-p="1"><b>1</b>Red de palabras</button>
+    <button data-p="2"><b>2</b>Frente al azar</button>
+    <button data-p="3"><b>3</b>Mapa de las notas</button>
+    <button data-p="4"><b>4</b>Palabras distintivas</button>
+    <button data-p="5"><b>5</b>Quién mata en el texto</button>
+  </nav>
+  <button id="tema" title="Cambiar entre tema oscuro y claro">Tema</button>
+</header>
+
+<main>
+  <!-- ============================== 1 ============================== -->
+  <section class="pieza" id="p1">
+    <div class="lienzo">
+      <canvas id="c1"></canvas>
+      <div class="leyenda" id="ley1"></div>
+      <div class="ficha flot" id="f1"></div>
+    </div>
+    <aside class="lado">
+      <div class="eyebrow">Pieza 1 · la red de palabras</div>
+      <h2>Seis comunidades de vocabulario en la red de palabras</h2>
+      <p class="mirar"><b>Cómo leerla.</b> Cada punto es un término; dos se unen si aparecen juntos en más notas de lo esperado (Bonferroni sobre <span id="m1pares"></span> pares). Color: comunidad. Puntero y clic: ficha; arrastre y rueda: mover y acercar.</p>
+      <p class="guionl" id="g1"></p>
+      <div class="buscar"><input id="q1" list="dl1" placeholder="Buscar un término" autocomplete="off"><datalist id="dl1"></datalist><button class="b" id="b1lim">Limpiar</button></div>
+      <div class="desl"><span>Peso mínimo</span><input type="range" id="r1" min="0" max="100" value="0"><output id="o1"></output></div>
+      <div class="rot">Comunidad · términos · uso <span style="color:var(--accent2)">firmantes</span> / líderes</div>
+      <div class="chips uno" id="chips1"></div>
+      <div class="ctl">
+        <button class="b" id="b1todas">Todas</button>
+        <button class="b" id="b1mover">Reacomodar</button>
+        <button class="b" id="b1enc">Encuadrar</button>
+        <button class="b" id="b1rot">Rótulos: algunos</button>
+      </div>
+      <div class="lectura">
+        <div class="grande"><b id="l1ar"></b><span>aristas a la vista<br><span id="l1ar2"></span></span></div>
+        <div class="tiles">
+          <div class="tile"><b id="l1te"></b><span>términos con arista a la vista</span></div>
+          <div class="tile"><b id="l1en"></b><span>aristas que unen comunidades</span></div>
+          <div class="tile"><b id="l1mo"></b><span>modularidad de la partición</span></div>
+        </div>
+        <p class="frase" id="l1frase"></p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================== 2 ============================== -->
+  <section class="pieza" id="p2">
+    <div class="lienzo"><canvas id="c2"></canvas></div>
+    <aside class="lado">
+      <div class="eyebrow">Pieza 2 · frente al azar</div>
+      <h2 id="t2">Ninguna de las 500 redes del nulo llega a la modularidad ni a la transitividad observadas</h2>
+      <p class="mirar"><b>Cómo leerla.</b> Cada fila es una referencia nula: la línea va del 2,5&nbsp;% al 97,5&nbsp;% de sus redes (en el recableo de 500 redes, media ± 2 desviaciones estándar, porque de ese cálculo se guardaron la media, la desviación y el máximo); el punto es su media y la raya fina su máximo. La línea vertical de color es la red observada. Las filas «aquí» se calculan en el navegador al abrir la pieza.</p>
+      <p class="guionl" id="g2"></p>
+      <div class="ctl">
+        <button class="b pri" id="b2rec">Recablear 50 redes más</button>
+        <button class="b" id="b2er">50 redes al azar más</button>
+        <button class="b" id="b2bor">Borrar</button>
+      </div>
+      <p class="nota" id="n2"></p>
+      <div class="lectura">
+        <div class="grande"><b id="l2z"></b><span id="l2zs"></span></div>
+        <div class="tiles">
+          <div class="tile"><b id="l2mo"></b><span>modularidad observada</span></div>
+          <div class="tile"><b id="l2mm"></b><span>máximo de la matriz nula</span></div>
+          <div class="tile"><b id="l2mn"></b><span>máximo del recableo</span></div>
+        </div>
+        <div class="tiles">
+          <div class="tile"><b id="l2tr"></b><span>transitividad observada</span></div>
+          <div class="tile"><b id="l2tm"></b><span>máximo de la matriz nula</span></div>
+          <div class="tile"><b id="l2trc"></b><span id="l2trcs">media del recableo aquí</span></div>
+        </div>
+        <p class="frase" id="l2frase"></p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================== 3 ============================== -->
+  <section class="pieza" id="p3">
+    <div class="lienzo">
+      <canvas id="c3"></canvas>
+      <div class="leyenda leyclic" id="ley3"></div>
+    </div>
+    <aside class="lado">
+      <div class="eyebrow">Pieza 3 · el mapa de las notas</div>
+      <h2 id="t3">Las 1 142 notas se agrupan sobre todo por el hecho que cuentan</h2>
+      <p class="mirar"><b>Cómo leerla.</b> Cada punto es una nota; dos notas cercanas usan palabras parecidas. El selector cambia el color; un clic en la leyenda apaga o enciende una categoría. Las cifras de vecinos se calculan en 100 dimensiones, no en el dibujo, y son descriptivas: el azar es una permutación de las etiquetas.</p>
+      <p class="guionl" id="g3"></p>
+      <div class="ctl">
+        <span class="rot">Colorear por</span>
+        <select class="s" id="s3"><option value="bloque">bloque de notas</option><option value="rol">rol de la víctima</option><option value="familia">familia de medio</option><option value="anio">año</option></select>
+      </div>
+      <div class="rot">De los 10 vecinos de cada nota, cuántos comparten</div>
+      <table class="tabla" id="tb3"></table>
+      <div class="lectura">
+        <div class="grande"><b id="l3g"></b><span id="l3gs"></span></div>
+        <div class="tiles">
+          <div class="tile"><b id="l3a"></b><span id="l3as"></span></div>
+          <div class="tile"><b id="l3r"></b><span id="l3rs"></span></div>
+          <div class="tile"><b id="l3o"></b><span id="l3os">sin contar el mismo hecho</span></div>
+        </div>
+        <p class="frase" id="l3frase"></p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================== 4 ============================== -->
+  <section class="pieza" id="p4">
+    <div class="lienzo"><canvas id="c4"></canvas></div>
+    <aside class="lado">
+      <div class="eyebrow">Pieza 4 · palabras distintivas</div>
+      <h2 id="t4"></h2>
+      <p class="mirar"><b>Cómo leerla.</b> Cada barra es la razón de odds logarítmica de un término entre dos grupos de notas, encogida con una previa de Dirichlet; a la derecha, más frecuente en el primer grupo. En tono pleno, los que pasan Bonferroni con el error mayor (método o remuestreo de hechos), que aquí se llama prudente. Describe vocabulario; no dice por qué se usa.</p>
+      <p class="guionl" id="g4"></p>
+      <div class="ctl" id="sel4"></div>
+      <p class="nota" id="n4" style="margin:0"></p>
+      <div class="lectura">
+        <div class="grande"><b id="l4p"></b><span id="l4ps"></span></div>
+        <div class="tiles">
+          <div class="tile"><b id="l4a"></b><span id="l4as"></span></div>
+          <div class="tile"><b id="l4b"></b><span id="l4bs"></span></div>
+          <div class="tile"><b id="l4m"></b><span>pasan con el error del método solo</span></div>
+        </div>
+        <p class="frase" id="l4frase"></p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================== 5 ============================== -->
+  <section class="pieza" id="p5">
+    <div class="lienzo"><canvas id="c5"></canvas></div>
+    <aside class="lado">
+      <div class="eyebrow">Pieza 5 · quién mata en el texto</div>
+      <h2>El texto nombra un grupo armado en cerca de la mitad de las notas; el titular lleva agente en el 4,5 %</h2>
+      <p class="mirar"><b>Cómo leerla.</b> Cada barra es una proporción de notas, medida con reglas sobre el texto; la línea fina es el intervalo del 95&nbsp;% por remuestreo de hechos (se remuestrean hechos completos porque las notas de un mismo hecho se parecen). Es descriptivo: mide que el grupo se nombra, no que se le atribuya el hecho.</p>
+      <p class="guionl" id="g5"></p>
+      <div class="ctl">
+        <span class="rot">Ver</span>
+        <select class="s" id="s5v"><option value="general">titular y cuerpo</option></select>
+      </div>
+      <div class="ctl">
+        <span class="rot">Por</span>
+        <select class="s" id="s5g"><option value="rol">rol de la víctima</option><option value="familia">capa de medios</option><option value="anio">año</option><option value="tramo">días desde el hecho</option><option value="medio">medio</option></select>
+      </div>
+      <div class="lectura">
+        <div class="grande"><b id="l5g"></b><span id="l5gs"></span></div>
+        <div class="tiles">
+          <div class="tile"><b id="l5a"></b><span>nombran un grupo armado con señal de atribución cerca</span></div>
+          <div class="tile"><b id="l5b"></b><span>titulares que nombran un grupo, con o sin verbo</span></div>
+          <div class="tile"><b id="l5c"></b><span>titulares con agente</span></div>
+        </div>
+        <p class="frase" id="l5frase"></p>
+      </div>
+    </aside>
+  </section>
+</main>
+
+<footer>
+  <span id="pie"></span>
+  <span class="der"><kbd>1</kbd> a <kbd>5</kbd> o <kbd>←</kbd> <kbd>→</kbd> pieza · <kbd>N</kbd> para decir · <kbd>G</kbd> en grande · <kbd>P</kbd> presentar · <kbd>T</kbd> tema</span>
+</footer>
+<div id="tip"></div>
+<div id="guion"></div>
+
+<script>
+(function () {
+'use strict';
+var D = /*DATOS*/null;
+var NBSP = ' ';
+function fmt(v, d) {
+  if (v == null || isNaN(v)) return '·';
+  var s = Math.abs(v).toFixed(d == null ? 0 : d).split('.');
+  s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, NBSP);
+  return (v < 0 ? '−' : '') + s.join(',');
+}
+function pct(p, d) { return p == null ? '·' : fmt(100 * p, d == null ? 1 : d) + NBSP + '%'; }
+function $(id) { return document.getElementById(id); }
+function css(n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }
+function oscuro() { return document.documentElement.getAttribute('data-theme') !== 'light'; }
+var CLARO2OSC = { '#33475b': '#7f9dc2', '#0c7466': '#3cb5a3', '#a36a12': '#d99a2b', '#d03b3b': '#e66767', '#8b929b': '#a7aeb6', '#7fbfb5': '#a6ddd4', '#b8bcc2': '#6c737b', '#7b3fb0': '#bc8cf0', '#a3a9b0': '#737b84' };
+function col(hex) { return oscuro() ? (CLARO2OSC[hex] || hex) : hex; }
+function prep(cv) {
+  var r = cv.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+  cv.width = Math.max(1, Math.round(r.width * dpr)); cv.height = Math.max(1, Math.round(r.height * dpr));
+  var g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
+  return { g: g, w: r.width, h: r.height };
+}
+var tip = $('tip');
+function verTip(html, x, y) { tip.innerHTML = html; tip.style.display = 'block'; var w = tip.offsetWidth, h = tip.offsetHeight; tip.style.left = Math.min(x + 14, innerWidth - w - 8) + 'px'; tip.style.top = Math.min(y + 14, innerHeight - h - 8) + 'px'; }
+function ocultarTip() { tip.style.display = 'none'; }
+function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+/* ---------------- pestañas y tema */
+var actual = 1, dibujar = {};
+var GUION = D.guion;
+for (var gi = 1; gi <= 5; gi++) $('g' + gi).innerHTML = '<b>Para decir.</b> ' + esc(GUION[gi - 1]);
+$('pie').textContent = D.pie;
+var verGuion = false;
+function ponerGuion() { var g = $('guion'); g.textContent = GUION[actual - 1]; g.classList.toggle('ver', verGuion); }
+function ir(p) {
+  actual = p;
+  ponerGuion();
+  document.querySelectorAll('.pieza').forEach(function (s) { s.classList.toggle('activa', s.id === 'p' + p); });
+  document.querySelectorAll('#tabs button').forEach(function (b) { b.classList.toggle('activa', +b.dataset.p === p); });
+  ocultarTip();
+  if (dibujar[p]) dibujar[p](true);
+  try { history.replaceState(null, '', '#' + p); } catch (e) {}
+}
+document.querySelectorAll('#tabs button').forEach(function (b) { b.onclick = function () { ir(+b.dataset.p); }; });
+function cambiarTema() {
+  var r = document.documentElement; r.setAttribute('data-theme', oscuro() ? 'light' : 'dark');
+  P1.colores(); if (dibujar[actual]) dibujar[actual](true);
+}
+$('tema').onclick = cambiarTema;
+document.addEventListener('keydown', function (e) {
+  var tg = e.target, ty = (tg.type || '').toLowerCase();
+  if (tg.tagName === 'SELECT' || (tg.tagName === 'INPUT' && (ty === 'text' || ty === 'search'))) return;
+  if (tg.tagName === 'INPUT' && ty === 'range' && /^Arrow|^Page/.test(e.key)) return;
+  if (e.ctrlKey || e.altKey || e.metaKey) return;
+  if (e.key >= '1' && e.key <= '5') ir(+e.key);
+  else if (e.key === 'ArrowRight' || e.key === 'PageDown') ir(actual % 5 + 1);
+  else if (e.key === 'ArrowLeft' || e.key === 'PageUp') ir((actual + 3) % 5 + 1);
+  else if (e.key === 't' || e.key === 'T') cambiarTema();
+  else if (e.key === 'g' || e.key === 'G') { verGuion = !verGuion; ponerGuion(); }
+  else if (e.key === 'n' || e.key === 'N') { document.documentElement.classList.toggle('notas'); if (dibujar[actual]) dibujar[actual](true); }
+  else if (e.key === 'p' || e.key === 'P') { document.documentElement.classList.toggle('presentar'); if (dibujar[actual]) dibujar[actual](true); }
+});
+window.addEventListener('resize', function () { if (dibujar[actual]) dibujar[actual](true); });
+
+/* ================================================================ 1. red de palabras */
+var P1 = (function () {
+  var R = D.red, cv = $('c1'), ctx, W = 0, H = 0;
+  var n = R.N.length, maxN = 0;
+  var nd = R.N.map(function (t, i) { maxN = Math.max(maxN, t[1]); return { i: i, t: t[0], notas: t[1], c: t[2], x: t[3] * 1000, y: t[4] * 1000, vx: 0, vy: 0, fijo: false }; });
+  var ar = R.A.map(function (a) { return { a: a[0], b: a[1], w: a[2], k: a[3], e: a[4] }; });
+  var com = {}; R.com.forEach(function (c) { com[c.id] = c; });
+  var wmin = Infinity, wmax = 0; ar.forEach(function (a) { wmin = Math.min(wmin, a.w); wmax = Math.max(wmax, a.w); });
+  var vecT = nd.map(function () { return []; });
+  ar.forEach(function (a, j) { vecT[a.a].push(j); vecT[a.b].push(j); });
+  // coeficiente de participación con todas las aristas
+  nd.forEach(function (v) {
+    var k = vecT[v.i].length, cnt = {};
+    vecT[v.i].forEach(function (j) { var o = ar[j].a === v.i ? ar[j].b : ar[j].a; cnt[nd[o].c] = (cnt[nd[o].c] || 0) + 1; });
+    var s = 0; for (var c in cnt) s += (cnt[c] / k) * (cnt[c] / k);
+    v.grado = k; v.part = k ? 1 - s : 0; v.ncom = Object.keys(cnt).length;
+  });
+  var on = {}; R.com.forEach(function (c) { on[c.id] = true; });
+  var R0 = Math.max(0, Math.min(100, Math.round((0.8 - wmin) / (wmax - wmin) * 100)));
+  $('r1').value = R0;
+  var umbral = wmin + (wmax - wmin) * R0 / 100, vis = [], visA = [], gradoV = [];
+  var k = 1, tx = 0, ty = 0, alpha = 1, hover = -1, sel = -1, rotMode = 1, colC = {};
+  function colores() { R.com.forEach(function (c) { colC[c.id] = col(c.color); }); leyenda(); chips(); }
+  function radio(v) { return 3 + 10 * Math.sqrt(v.notas / maxN); }
+  function filtrar() {
+    vis = nd.map(function (v) { return on[v.c]; });
+    visA = []; gradoV = nd.map(function () { return 0; });
+    ar.forEach(function (a, j) { if (a.w >= umbral - 1e-9 && vis[a.a] && vis[a.b]) { visA.push(j); gradoV[a.a]++; gradoV[a.b]++; } });
+    var entre = 0; visA.forEach(function (j) { if (nd[ar[j].a].c !== nd[ar[j].b].c) entre++; });
+    $('l1ar').textContent = fmt(visA.length);
+    $('l1ar2').textContent = 'de ' + fmt(ar.length) + ' (' + pct(visA.length / ar.length) + ')';
+    $('l1te').textContent = fmt(gradoV.filter(function (g) { return g > 0; }).length);
+    $('l1en').textContent = visA.length ? pct(entre / visA.length) : '·';
+    $('o1').textContent = fmt(umbral, 2);
+  }
+  function encuadrar() {
+    var x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+    nd.forEach(function (v) { if (!vis[v.i]) return; x0 = Math.min(x0, v.x); x1 = Math.max(x1, v.x); y0 = Math.min(y0, v.y); y1 = Math.max(y1, v.y); });
+    if (!isFinite(x0)) return;
+    var m = 40, sw = (W - 2 * m) / Math.max(1, x1 - x0), sh = (H - 2 * m) / Math.max(1, y1 - y0);
+    k = Math.min(sw, sh); tx = W / 2 - k * (x0 + x1) / 2; ty = H / 2 - k * (y0 + y1) / 2;
+  }
+  function paso() {
+    var i, j, a, b, dx, dy, d2, f, L = 55;
+    for (i = 0; i < n; i++) { if (!vis[i]) continue; a = nd[i];
+      for (j = i + 1; j < n; j++) { if (!vis[j]) continue; b = nd[j];
+        dx = a.x - b.x; dy = a.y - b.y; d2 = dx * dx + dy * dy + 1; if (d2 > 160000) continue;
+        f = 900 / d2; a.vx += dx * f; a.vy += dy * f; b.vx -= dx * f; b.vy -= dy * f; } }
+    visA.forEach(function (j) { var e = ar[j], p = nd[e.a], q = nd[e.b];
+      dx = q.x - p.x; dy = q.y - p.y; var d = Math.sqrt(dx * dx + dy * dy) + .01;
+      f = (d - L) / d * 0.012 * (0.4 + e.w / wmax);
+      p.vx += dx * f; p.vy += dy * f; q.vx -= dx * f; q.vy -= dy * f; });
+    var cx = 0, cy = 0, m = 0; nd.forEach(function (v) { if (vis[v.i]) { cx += v.x; cy += v.y; m++; } }); cx /= m || 1; cy /= m || 1;
+    nd.forEach(function (v) { if (!vis[v.i]) return;
+      v.vx += (500 - v.x) * 0.004 + (500 - cx) * 0.02; v.vy += (500 - v.y) * 0.004 + (500 - cy) * 0.02;
+      if (gradoV[v.i] === 0) { v.vx += (500 - v.x) * 0.002; v.vy += (500 - v.y) * 0.002; }
+      if (v.fijo) { v.vx = v.vy = 0; return; }
+      v.vx *= 0.55; v.vy *= 0.55; var sp = Math.sqrt(v.vx * v.vx + v.vy * v.vy), mx = 30 * alpha + 1;
+      if (sp > mx) { v.vx *= mx / sp; v.vy *= mx / sp; }
+      v.x += v.vx * alpha; v.y += v.vy * alpha; });
+  }
+  function vecinosDe(i) { var s = {}; visA.forEach(function (j) { var e = ar[j]; if (e.a === i) s[e.b] = 1; if (e.b === i) s[e.a] = 1; }); return s; }
+  function draw() {
+    if (actual !== 1) return;
+    var g = ctx; g.clearRect(0, 0, W, H);
+    var foco = hover >= 0 ? hover : sel, vec = foco >= 0 ? vecinosDe(foco) : null;
+    g.save(); g.translate(tx, ty); g.scale(k, k);
+    var lin = css('--line-2');
+    visA.forEach(function (j) { var e = ar[j], p = nd[e.a], q = nd[e.b];
+      var act = foco >= 0 && (e.a === foco || e.b === foco);
+      g.globalAlpha = foco >= 0 ? (act ? .9 : .05) : .16 + .5 * (e.w - wmin) / (wmax - wmin);
+      g.strokeStyle = act ? colC[nd[foco].c] : (p.c === q.c ? colC[p.c] : lin);
+      g.lineWidth = (act ? 1.6 : .5 + 1.6 * (e.w - wmin) / (wmax - wmin)) / k;
+      g.beginPath(); g.moveTo(p.x, p.y); g.lineTo(q.x, q.y); g.stroke(); });
+    g.globalAlpha = 1;
+    nd.forEach(function (v) { if (!vis[v.i]) return;
+      var r = radio(v) / Math.sqrt(k) * 1.0, apag = foco >= 0 && v.i !== foco && !vec[v.i];
+      g.globalAlpha = apag ? .15 : (gradoV[v.i] === 0 ? .45 : 1);
+      g.fillStyle = colC[v.c]; g.beginPath(); g.arc(v.x, v.y, r / k * Math.sqrt(k), 0, 6.2832); g.fill();
+      if (v.i === sel || v.i === foco) { g.lineWidth = 2 / k; g.strokeStyle = css('--ink'); g.stroke(); } });
+    g.globalAlpha = 1; g.restore();
+    // rótulos en pantalla
+    var orden = nd.filter(function (v) { return vis[v.i]; }).sort(function (a, b) { return b.notas - a.notas; });
+    var lim = rotMode === 0 ? 0 : rotMode === 2 ? 999 : Math.round(14 * Math.max(1, k * k / (baseK * baseK)));
+    g.font = '600 12px "Segoe UI", system-ui, sans-serif'; g.textBaseline = 'middle';
+    var ink = css('--ink'), bg = css('--surface'), ocup = [];
+    function rot(v, fuerte) {
+      var sx = tx + k * v.x, sy = ty + k * v.y, r = radio(v), w = g.measureText(v.t).width, x = sx + r + 3;
+      var box = [x - 2, sy - 8, x + w + 2, sy + 8];
+      if (!fuerte) for (var q = 0; q < ocup.length; q++) { var o = ocup[q]; if (box[0] < o[2] && box[2] > o[0] && box[1] < o[3] && box[3] > o[1]) return; }
+      ocup.push(box);
+      g.lineWidth = 3; g.strokeStyle = bg; g.globalAlpha = .85; g.strokeText(v.t, x, sy);
+      g.globalAlpha = 1; g.fillStyle = ink; g.fillText(v.t, x, sy);
+    }
+    if (foco >= 0) { rot(nd[foco], true); Object.keys(vec).forEach(function (i) { rot(nd[i], false); }); }
+    else orden.slice(0, lim).forEach(function (v) { rot(v, false); });
+  }
+  var baseK = 1;
+  function bucle() {
+    if (alpha > 0.02 && actual === 1) { for (var s = 0; s < 2; s++) paso(); alpha *= 0.985; draw(); }
+    requestAnimationFrame(bucle);
+  }
+  function calentar(a) { alpha = Math.max(alpha, a || .6); }
+  function ficha() {
+    var f = $('f1'), i = sel >= 0 ? sel : hover;
+    f.style.display = i < 0 ? 'none' : 'block';
+    if (i < 0) { f.innerHTML = ''; return; }
+    var v = nd[i], c = com[v.c];
+    var vs = vecT[i].map(function (j) { var e = ar[j]; return { o: e.a === i ? e.b : e.a, e: e }; }).sort(function (a, b) { return b.e.w - a.e.w; });
+    var h = '<h3>' + esc(v.t) + '</h3><div class="meta"><span style="color:' + colC[v.c] + '">●</span> ' + esc(c.nombre) + '</div>';
+    h += '<div class="meta">' + fmt(v.notas) + ' notas (' + pct(v.notas / R.notas) + ') · grado ' + fmt(v.grado) + (gradoV[i] !== v.grado ? ' (' + fmt(gradoV[i]) + ' a la vista)' : '') + ' · vecinos en ' + fmt(v.ncom) + (v.ncom === 1 ? ' comunidad' : ' comunidades') + ' · participación ' + fmt(v.part, 2) + '</div>';
+    if (vs.length) {
+      h += '<table><tr><td class="vacia">Vecinos más fuertes</td><td class="n vacia">juntas / esperadas</td></tr>';
+      vs.slice(0, 7).forEach(function (x) { h += '<tr><td><span style="color:' + colC[nd[x.o].c] + '">●</span> ' + esc(nd[x.o].t) + '</td><td class="n">' + fmt(x.e.k) + ' / ' + fmt(x.e.e, 1) + '</td></tr>'; });
+      h += '</table>';
+    } else h += '<div class="vacia">Sin arista: no coocurre con ningún otro término más de lo esperado.</div>';
+    f.innerHTML = h;
+  }
+  function leyenda() {
+    $('ley1').innerHTML = R.com.map(function (c) { return '<span><i style="background:' + colC[c.id] + '"></i>' + esc(c.nombre) + '</span>'; }).join('') + '<span style="color:var(--muted)">' + n1txt + '</span>';
+  }
+  function chips() {
+    $('chips1').innerHTML = R.com.map(function (c) {
+      return '<label class="chip' + (on[c.id] ? '' : ' off') + '"><input type="checkbox" data-c="' + c.id + '"' + (on[c.id] ? ' checked' : '') + '><span class="sw" style="background:' + colC[c.id] + '"></span><span class="nm">' + esc(c.nombre) + '</span><span class="ct">' + c.n + ' · <em>' + pct(c.uso.firmante, 0) + '</em> / ' + pct(c.uso.lider, 0) + '</span></label>';
+    }).join('');
+    document.querySelectorAll('#chips1 input').forEach(function (x) { x.onchange = function () { on[+x.dataset.c] = x.checked; x.parentNode.classList.toggle('off', !x.checked); filtrar(); calentar(.5); draw(); }; });
+  }
+  function aPantalla(e) { var r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
+  function buscarNodo(sx, sy) {
+    var best = -1, bd = 1e9;
+    nd.forEach(function (v) { if (!vis[v.i]) return; var dx = tx + k * v.x - sx, dy = ty + k * v.y - sy, d = Math.sqrt(dx * dx + dy * dy); if (d < radio(v) + 5 && d < bd) { bd = d; best = v.i; } });
+    return best;
+  }
+  var arr = null;
+  cv.addEventListener('pointerdown', function (e) {
+    var p = aPantalla(e), i = buscarNodo(p[0], p[1]);
+    cv.setPointerCapture(e.pointerId);
+    arr = { i: i, x: p[0], y: p[1], tx: tx, ty: ty, mov: false };
+    if (i >= 0) { nd[i].fijo = true; }
+  });
+  cv.addEventListener('pointermove', function (e) {
+    var p = aPantalla(e);
+    if (arr) {
+      if (Math.abs(p[0] - arr.x) + Math.abs(p[1] - arr.y) > 3) arr.mov = true;
+      if (arr.i >= 0) { var v = nd[arr.i]; v.x = (p[0] - tx) / k; v.y = (p[1] - ty) / k; calentar(.3); }
+      else { tx = arr.tx + p[0] - arr.x; ty = arr.ty + p[1] - arr.y; }
+      draw(); return;
+    }
+    var i = buscarNodo(p[0], p[1]);
+    if (i !== hover) { hover = i; cv.style.cursor = i >= 0 ? 'pointer' : 'grab'; draw(); ficha(); }
+    if (i >= 0) { var v2 = nd[i]; verTip('<b>' + esc(v2.t) + '</b><br>' + fmt(v2.notas) + ' notas · grado ' + fmt(gradoV[i]) + '<br>' + esc(com[v2.c].nombre), e.clientX, e.clientY); } else ocultarTip();
+  });
+  cv.addEventListener('pointerup', function (e) {
+    if (!arr) return;
+    if (arr.i >= 0) { nd[arr.i].fijo = false; if (!arr.mov) { sel = sel === arr.i ? -1 : arr.i; } }
+    else if (!arr.mov) sel = -1;
+    arr = null; ficha(); draw();
+  });
+  cv.addEventListener('pointerleave', function () { if (!arr) { hover = -1; ocultarTip(); ficha(); draw(); } });
+  cv.addEventListener('wheel', function (e) {
+    e.preventDefault(); var p = aPantalla(e), f = Math.exp(-e.deltaY * 0.0015), nk = Math.min(baseK * 8, Math.max(baseK * .4, k * f));
+    tx = p[0] - (p[0] - tx) * nk / k; ty = p[1] - (p[1] - ty) * nk / k; k = nk; draw();
+  }, { passive: false });
+  // controles
+  var dl = $('dl1'); dl.innerHTML = nd.slice().sort(function (a, b) { return a.t.localeCompare(b.t, 'es'); }).map(function (v) { return '<option value="' + esc(v.t) + '">'; }).join('');
+  function buscar() {
+    var q = $('q1').value.trim().toLowerCase(); if (!q) return;
+    var m = nd.filter(function (v) { return v.t.toLowerCase() === q; })[0] || nd.filter(function (v) { return v.t.toLowerCase().indexOf(q) === 0; })[0] || nd.filter(function (v) { return v.t.toLowerCase().indexOf(q) >= 0; })[0];
+    if (!m) { $('q1').style.borderColor = 'var(--bad)'; return; }
+    $('q1').style.borderColor = '';
+    if (!on[m.c]) { on[m.c] = true; chips(); filtrar(); }
+    sel = m.i; tx = W / 2 - k * m.x; ty = H / 2 - k * m.y; ficha(); draw();
+  }
+  $('q1').addEventListener('change', buscar);
+  $('q1').addEventListener('keydown', function (e) { if (e.key === 'Enter') buscar(); });
+  $('b1lim').onclick = function () { $('q1').value = ''; sel = -1; hover = -1; ficha(); draw(); };
+  $('r1').oninput = function () { umbral = wmin + (wmax - wmin) * (+this.value / 100); filtrar(); calentar(.35); draw(); ficha(); };
+  $('b1todas').onclick = function () { R.com.forEach(function (c) { on[c.id] = true; }); chips(); filtrar(); calentar(.5); draw(); };
+  $('b1mover').onclick = function () { nd.forEach(function (v) { v.x = R.N[v.i][3] * 1000 + (Math.random() - .5) * 60; v.y = R.N[v.i][4] * 1000 + (Math.random() - .5) * 60; }); calentar(1); };
+  $('b1enc').onclick = function () { encuadrar(); baseK = k; draw(); };
+  var ROT = ['Rótulos: ninguno', 'Rótulos: algunos', 'Rótulos: todos'];
+  $('b1rot').onclick = function () { rotMode = (rotMode + 1) % 3; this.textContent = ROT[rotMode]; draw(); };
+  $('l1mo').textContent = fmt(R.mod, 3);
+  var V = R.voc;
+  $('l1frase').innerHTML = 'Vocabulario del conflicto: una nota de firmante usa en promedio el <b>' + fmt(V.a[0], 1) + NBSP + '%</b> de esos términos y una de líder el <b>' + fmt(V.a[1], 1) + NBSP + '%</b>. Con otras dos definiciones, ' + fmt(V.t[0], 1) + ' frente a ' + fmt(V.t[1], 1) + ' y ' + fmt(V.b[0], 1) + ' frente a ' + fmt(V.b[1], 1) + ': la brecha, de ' + fmt(V.min, 0) + ' a ' + fmt(V.max, 0) + ' puntos, depende de la definición. Con la primera, la diferencia es de ' + fmt(V.dif, 0) + ' puntos (de ' + fmt(V.difLo, 0) + ' a ' + fmt(V.difHi, 0) + ' remuestreando hechos).';
+  $('m1pares').textContent = fmt(R.pares);
+  var n1txt = 'Tamaño: notas que usan el término · ' + fmt(R.sinArista) + ' de ' + fmt(R.nTerm) + ' términos sin arista no se dibujan';
+  var primera = true;
+  function mostrar() {
+    var s = prep(cv); ctx = s.g; W = s.w; H = s.h;
+    if (primera) { primera = false; filtrar(); for (var q = 0; q < 120; q++) paso(); alpha = .5; encuadrar(); baseK = k; ficha(); }
+    draw();
+  }
+  colores(); filtrar();
+  requestAnimationFrame(bucle);
+  // para la prueba automática: posición en pantalla de un término y estado de la vista
+  function pos(t) { var v = nd.filter(function (q) { return q.t === t; })[0], r = cv.getBoundingClientRect(); return v ? [r.left + tx + k * v.x, r.top + ty + k * v.y, v.x, v.y] : null; }
+  function estado() { return { k: k, tx: tx, ty: ty, sel: sel >= 0 ? nd[sel].t : null, hover: hover >= 0 ? nd[hover].t : null, visA: visA.length, alpha: alpha }; }
+  return { mostrar: mostrar, colores: colores, pos: pos, estado: estado };
+})();
+window.LABT = { p1: P1 };
+dibujar[1] = P1.mostrar;
+
+/* ================================================================ 2. frente al azar */
+var P2 = (function () {
+  var R = D.red, cv = $('c2'), sim = { conf: [], er: [] };
+  var n = R.N.length, m = R.A.length;
+  function transit(ed) {
+    var adj = []; for (var i = 0; i < n; i++) adj.push(new Set());
+    ed.forEach(function (e) { adj[e[0]].add(e[1]); adj[e[1]].add(e[0]); });
+    var tri = 0, par = 0;
+    for (i = 0; i < n; i++) { var v = Array.from(adj[i]), d = v.length; par += d * (d - 1) / 2;
+      for (var a = 0; a < d; a++) for (var b = a + 1; b < d; b++) if (adj[v[a]].has(v[b])) tri++; }
+    return par ? tri / par : 0;
+  }
+  function recablear() {
+    var ed = R.A.map(function (a) { return [a[0], a[1]]; }), key = new Set(ed.map(function (e) { return Math.min(e[0], e[1]) * 1000 + Math.max(e[0], e[1]); }));
+    for (var s = 0; s < m * 10; s++) {
+      var i = Math.floor(Math.random() * m), j = Math.floor(Math.random() * m); if (i === j) continue;
+      var a = ed[i][0], b = ed[i][1], c = ed[j][0], d = ed[j][1];
+      if (Math.random() < .5) { var t = c; c = d; d = t; }
+      if (a === d || c === b || a === c || b === d) continue;
+      var k1 = Math.min(a, d) * 1000 + Math.max(a, d), k2 = Math.min(c, b) * 1000 + Math.max(c, b);
+      if (key.has(k1) || key.has(k2)) continue;
+      key.delete(Math.min(a, b) * 1000 + Math.max(a, b)); key.delete(Math.min(c, d) * 1000 + Math.max(c, d));
+      key.add(k1); key.add(k2); ed[i] = [a, d]; ed[j] = [c, b];
+    }
+    return transit(ed);
+  }
+  function azar() {
+    var key = new Set(), ed = [];
+    while (ed.length < m) { var a = Math.floor(Math.random() * n), b = Math.floor(Math.random() * n); if (a === b) continue;
+      var kk = Math.min(a, b) * 1000 + Math.max(a, b); if (key.has(kk)) continue; key.add(kk); ed.push([a, b]); }
+    return transit(ed);
+  }
+  function media(a) { return a.length ? a.reduce(function (s, x) { return s + x; }, 0) / a.length : null; }
+  function lotes(lista, f, total) {
+    var hechas = 0;
+    (function uno() { for (var q = 0; q < 5 && hechas < total; q++, hechas++) lista.push(f()); actualizar(); dibuja(); if (hechas < total) setTimeout(uno, 0); })();
+  }
+  $('b2rec').onclick = function () { lotes(sim.conf, recablear, 50); };
+  $('b2er').onclick = function () { lotes(sim.er, azar, 50); };
+  $('b2bor').onclick = function () { sim.conf = []; sim.er = []; actualizar(); dibuja(); };
+  var MZ = R.matriz;
+  function actualizar() {
+    $('l2z').textContent = '0 de ' + fmt(MZ.B);
+    $('l2zs').textContent = 'matrices nulas con los mismos márgenes alcanzan la modularidad o la transitividad observadas (p de una cola ' + fmt(MZ.p, 3) + ', 1/' + fmt(MZ.B + 1) + ': la resolución de ' + fmt(MZ.B) + ' matrices)';
+    $('l2mo').textContent = fmt(R.mod, 3); $('l2mm').textContent = fmt(MZ.mod.max, 3); $('l2mn').textContent = fmt(R.modMax, 3);
+    $('l2tr').textContent = fmt(R.trans, 3); $('l2tm').textContent = fmt(MZ.tr.max, 3);
+    $('l2trc').textContent = sim.conf.length ? fmt(media(sim.conf), 3) : '·';
+    $('l2trcs').textContent = 'media del recableo aquí (' + sim.conf.length + ' redes)';
+    var u = R.unaNota;
+    $('n2').innerHTML = '<b>Matriz nula:</b> notas por términos con los mismos totales por nota y por término, repitiendo filtro, proyección y comunidades con las mismas ' + fmt(R.A.length) + ' aristas (sin fijarlas, el filtro deja ' + fmt(MZ.aristasMedia) + ' en promedio). <b>Recableo:</b> cada término conserva su grado. <b>Al azar:</b> las mismas aristas, sin conservar grados.';
+    $('l2frase').innerHTML = 'Lo que ningún nulo descarta: todos tratan las notas como intercambiables, y varias notas cuentan el mismo hecho. Con una sola nota por hecho (' + fmt(u.notas) + ' notas, ' + fmt(u.repeticiones) + ' repeticiones) la modularidad media es ' + fmt(u.modularidad_media, 3) + ' y la partición se parece a la completa (información mutua normalizada ' + fmt(u.nmi_con_particion_completa, 2) + '). Acuerdo entre semillas de Leiden: ' + fmt(R.nmi, 2) + '.';
+  }
+  function eje(g, x0, x1, y, lo, hi, paso, dec) {
+    g.strokeStyle = css('--axis'); g.lineWidth = 1; g.beginPath(); g.moveTo(x0, y); g.lineTo(x1, y); g.stroke();
+    g.fillStyle = css('--muted'); g.font = '12px "Segoe UI", system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'top';
+    for (var v = lo; v <= hi + 1e-9; v += paso) { var x = x0 + (v - lo) / (hi - lo) * (x1 - x0); g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + 4); g.stroke(); g.fillText(fmt(v, dec), x, y + 6); }
+  }
+  function marca(g, x, y0, y1, color, texto, arriba) {
+    g.strokeStyle = color; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y0); g.lineTo(x, y1); g.stroke();
+    g.fillStyle = color; g.font = '600 13px "Segoe UI", system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'bottom';
+    texto.split('\n').reverse().forEach(function (t, q) { g.fillText(t, x, y0 - 4 - q * 16); });
+  }
+  function dibuja() {
+    if (actual !== 2) return;
+    var s = prep(cv), g = s.g, W = s.w, H = s.h; g.clearRect(0, 0, W, H);
+    var lab = Math.min(270, W * .34), x0 = lab + 24, x1 = W - 36;
+    var F = '"Segoe UI", system-ui, sans-serif';
+    function cuant(a, q) { var b = a.slice().sort(function (p, r) { return p - r; }); if (!b.length) return null; var i = (b.length - 1) * q, j = Math.floor(i); return b[j] + (b[Math.min(j + 1, b.length - 1)] - b[j]) * (i - j); }
+    function fila(X, y, rot, sub, st, color) {
+      g.fillStyle = css('--ink'); g.font = '600 13px ' + F; g.textAlign = 'right'; g.textBaseline = 'middle'; g.fillText(rot, lab, y - 7);
+      g.fillStyle = css('--muted'); g.font = '12px ' + F; g.fillText(sub, lab, y + 9);
+      g.strokeStyle = css('--grid'); g.lineWidth = 1; g.beginPath(); g.moveTo(x0, y); g.lineTo(x1, y); g.stroke();
+      if (st === 'nota') { g.fillStyle = css('--muted'); g.textAlign = 'left'; g.fillText(color, x0 + 6, y - 10); return; }
+      if (!st) { g.fillStyle = css('--muted'); g.textAlign = 'left'; g.fillText('calculando…', x0 + 6, y - 10); return; }
+      g.strokeStyle = color; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); g.moveTo(X(st.lo), y); g.lineTo(X(st.hi), y); g.stroke(); g.lineCap = 'butt';
+      g.fillStyle = color; g.beginPath(); g.arc(X(st.m), y, 6, 0, 6.2832); g.fill();
+      g.strokeStyle = color; g.lineWidth = 2; g.beginPath(); g.moveTo(X(st.max), y - 11); g.lineTo(X(st.max), y + 11); g.stroke();
+      g.fillStyle = css('--ink-2'); g.font = '12px ' + F; g.textAlign = 'left'; g.textBaseline = 'bottom';
+      g.fillText('media ' + fmt(st.m, 3) + ' · máx. ' + fmt(st.max, 3), X(st.lo), y - 12);
+    }
+    function panel(titulo, yTop, yBot, lo, hi, obs, filas) {
+      var X = function (v) { return x0 + (v - lo) / (hi - lo) * (x1 - x0); };
+      g.fillStyle = css('--ink'); g.font = '600 16px Cambria, Georgia, serif'; g.textAlign = 'left'; g.textBaseline = 'top'; g.fillText(titulo, 18, yTop);
+      var ye = yBot - 22, paso = (ye - yTop - 40) / filas.length;
+      filas.forEach(function (f, i) { fila(X, yTop + 46 + i * paso + paso / 2 - 10, f[0], f[1], f[2], f[3]); });
+      eje(g, x0, x1, ye, lo, hi, .1, 1);
+      g.strokeStyle = css('--accent2'); g.lineWidth = 3; g.beginPath(); g.moveTo(X(obs), yTop + 30); g.lineTo(X(obs), ye); g.stroke();
+      g.fillStyle = css('--accent2'); g.font = '600 13px ' + F; g.textAlign = 'center'; g.textBaseline = 'bottom'; g.fillText('observada ' + fmt(obs, 3), Math.min(X(obs), x1 - 50), yTop + 28);
+    }
+    var mid = H * .52, u = R.unaNota;
+    function stAqui(a) { return a.length ? { lo: cuant(a, .025), hi: cuant(a, .975), m: media(a), max: Math.max.apply(null, a) } : null; }
+    panel('Modularidad', 12, mid, 0, .7, R.mod, [
+      ['Matriz nula, mismos márgenes', fmt(MZ.B) + ' matrices, mismas aristas', { lo: MZ.mod.lo, hi: MZ.mod.hi, m: MZ.mod.m, max: MZ.mod.max }, css('--muted')],
+      ['Recableo, mismos grados', fmt(R.nulas) + ' redes (media ± 2 DE)', { lo: R.modNula - 2 * R.modDe, hi: R.modNula + 2 * R.modDe, m: R.modNula, max: R.modMax }, css('--accent')],
+      ['Al azar, mismas aristas', 'no se calcula aquí', 'nota', 'sin comunidades que comparar: aquí no se rehace la partición']
+    ]);
+    panel('Transitividad', mid + 8, H - 4, 0, .7, R.trans, [
+      ['Matriz nula, mismos márgenes', fmt(MZ.B) + ' matrices, mismas aristas', { lo: MZ.tr.lo, hi: MZ.tr.hi, m: MZ.tr.m, max: MZ.tr.max }, css('--muted')],
+      ['Recableo, mismos grados', 'aquí: ' + sim.conf.length + ' redes', stAqui(sim.conf), css('--accent')],
+      ['Al azar, mismas aristas', 'aquí: ' + sim.er.length + ' redes', stAqui(sim.er), css('--ink-2')]
+    ]);
+  }
+  actualizar();
+  var arrancado = false;
+  function mostrar() { dibuja(); if (!arrancado) { arrancado = true; lotes(sim.conf, recablear, 50); lotes(sim.er, azar, 50); } }
+  return { dibuja: mostrar };
+})();
+dibujar[2] = P2.dibuja;
+
+/* ================================================================ 3. mapa de las notas */
+var P3 = (function () {
+  var M = D.mapa, cv = $('c3'), por = 'bloque', apag = {}, x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity, pts = [], W, H;
+  var IDX = { bloque: 2, rol: 3, familia: 4, anio: 5 };
+  var ROT = { bloque: 'el mismo bloque de notas', rol: 'el mismo rol de la víctima', familia: 'la misma capa de medios', anio: 'el mismo año' };
+  var LEYT = { bloque: 'Bloques de notas (no son las comunidades de la pieza 1)', rol: 'Rol de la víctima', familia: 'Capa de medios', anio: 'Año' };
+  $('t3').textContent = 'Las ' + fmt(M.P.length) + ' notas se agrupan sobre todo por el hecho que cuentan: ' + fmt(M.vecinos.hecho.todos.razon, 0) + ' veces lo esperado al azar; el medio, ' + fmt(M.vecinos.medio.todos.razon, 1) + ' veces';
+  M.P.forEach(function (p) { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); });
+  function tabla() {
+    var orden = ['hecho', 'bloque', 'rol', 'anio', 'medio', 'familia'];
+    var h = '<tr><th></th><th class="n">observado</th><th class="n">al azar</th><th class="n">veces</th></tr>';
+    var ROTT = { bloque: 'El mismo bloque de notas', familia: 'La misma capa de medios' };
+    orden.forEach(function (k) { var v = M.vecinos[k], t = v.todos, rt = ROTT[k] || v.rotulo; h += '<tr' + (k === por ? ' class="sel"' : '') + '><td>' + (k === 'hecho' ? '<b>' + esc(rt) + '</b>' : esc(rt)) + '</td><td class="n">' + pct(t.obs) + '</td><td class="n">' + pct(t.azar) + '</td><td class="n">' + fmt(t.razon, 1) + '</td></tr>'; });
+    $('tb3').innerHTML = h;
+  }
+  function lectura() {
+    var v = M.vecinos[por].todos, o = M.vecinos[por].otros_hechos;
+    var h = M.vecinos.hecho.todos;
+    $('l3g').textContent = pct(h.obs); $('l3gs').textContent = 'de los 10 vecinos de una nota cuentan el mismo hecho (' + pct(h.azar) + ' al azar, 999 permutaciones)';
+    $('l3a').textContent = pct(v.obs); $('l3as').textContent = 'de los vecinos con ' + ROT[por] + ' (' + pct(v.azar) + ' al azar)';
+    $('l3r').textContent = fmt(v.razon, 1); $('l3rs').textContent = 'veces lo esperado al azar, ' + ROT[por];
+    $('l3o').textContent = o ? pct(o.obs) : '·';
+    var fr = 'Lo que más ordena el mapa es el hecho: el <b>' + pct(h.obs) + '</b> de los vecinos de una nota cuenta el mismo hecho, frente al ' + pct(h.azar) + ' al azar. ';
+    if (por === 'rol') fr += 'Por vecinos se acierta el rol del <b>' + pct(M.rolv.firmantes_acertados) + '</b> de las notas de firmantes; tapando las palabras que nombran el rol, el <b>' + pct(M.rolsin.firmantes_acertados) + '</b>. Queda una señal, menor, solo para firmantes.';
+    else if (por === 'familia') fr += 'La capa de medios casi no acerca a las notas: ' + pct(M.vecinos.familia.todos.obs) + ' frente a ' + pct(M.vecinos.familia.todos.azar) + ' al azar.';
+    else if (por === 'anio') fr += 'El año acerca, pero sobre todo por el mismo hecho: sin contarlo, ' + pct(M.vecinos.anio.otros_hechos.obs) + ' frente a ' + pct(M.vecinos.anio.otros_hechos.azar) + ' al azar.';
+    else fr += 'Los bloques de notas salen del coagrupamiento de la red nota por término; no son las comunidades de términos de la pieza 1.';
+    $('l3frase').innerHTML = fr;
+  }
+  function leyenda() {
+    var cats = M.cat[por], cnt = M.conteos[por];
+    $('ley3').innerHTML = '<span class="tit" style="pointer-events:none;color:var(--muted)">' + esc(LEYT[por]) + '</span>' + cats.map(function (c, i) { return '<span data-i="' + i + '" class="' + (apag[i] ? 'apag' : '') + '"><i style="background:' + col(M.col[por][c]) + '"></i>' + (por === 'bloque' ? 'Bloque: ' : '') + esc(c) + ' (' + fmt(cnt[c]) + ')</span>'; }).join('');
+    document.querySelectorAll('#ley3 span[data-i]').forEach(function (s) { s.onclick = function () { var i = +s.dataset.i; apag[i] = !apag[i]; leyenda(); dibuja(); }; });
+  }
+  function dibuja() {
+    if (actual !== 3) return;
+    var s = prep(cv), g = s.g; W = s.w; H = s.h; g.clearRect(0, 0, W, H);
+    var m = 30, sc = Math.min((W - 2 * m) / (x1 - x0), (H - 2 * m - 40) / (y1 - y0)), ox = (W - sc * (x1 - x0)) / 2, oy = (H - sc * (y1 - y0)) / 2 - 10;
+    var cats = M.cat[por], idx = IDX[por];
+    pts = M.P.map(function (p) { return [ox + (p[0] - x0) * sc, oy + (y1 - p[1]) * sc, p]; });
+    // primero las categorías grandes, encima las chicas
+    var orden = pts.slice().sort(function (a, b) { return M.conteos[por][cats[b[2][idx]]] - M.conteos[por][cats[a[2][idx]]]; });
+    orden.forEach(function (q) { var c = q[2][idx]; g.globalAlpha = apag[c] ? .07 : .8; g.fillStyle = col(M.col[por][cats[c]]); g.beginPath(); g.arc(q[0], q[1], 3.2, 0, 6.2832); g.fill(); });
+    g.globalAlpha = 1;
+  }
+  cv.addEventListener('pointermove', function (e) {
+    var r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, b = null, bd = 64;
+    pts.forEach(function (q) { var d = (q[0] - x) * (q[0] - x) + (q[1] - y) * (q[1] - y); if (d < bd) { bd = d; b = q; } });
+    if (!b) { ocultarTip(); return; }
+    var p = b[2];
+    verTip('<b>Una nota</b><br>Bloque de notas: ' + esc(M.cat.bloque[p[2]]) + '<br>Rol: ' + esc(M.cat.rol[p[3]]) + ' · ' + esc(M.cat.familia[p[4]]) + ' · ' + esc(M.cat.anio[p[5]]), e.clientX, e.clientY);
+  });
+  cv.addEventListener('pointerleave', ocultarTip);
+  $('s3').onchange = function () { por = this.value; apag = {}; tabla(); lectura(); leyenda(); dibuja(); };
+  function todo() { tabla(); lectura(); leyenda(); dibuja(); }
+  return { dibuja: todo, colores: leyenda };
+})();
+dibujar[3] = P3.dibuja;
+
+/* ================================================================ 4. palabras distintivas */
+var P4 = (function () {
+  var Q = D.pal, cv = $('c4'), cur = 0;
+  var FUERA = ['las de rol mixto', 'las de medios regionales', 'las de medios independientes'];
+  function fuera4(c) { var f = D.qm.n_notas - c.n_a - c.n_b; return 'Quedan fuera del contraste ' + fmt(f) + ' de las ' + fmt(D.qm.n_notas) + ' notas: ' + FUERA[Q.c.indexOf(c)] + '.'; }
+  $('sel4').innerHTML = Q.c.map(function (c, i) { return '<button class="b' + (i === 0 ? ' sel' : '') + '" data-i="' + i + '">' + esc(c.subtitulo) + '</button>'; }).join('');
+  document.querySelectorAll('#sel4 .b').forEach(function (b) { b.onclick = function () { cur = +b.dataset.i; document.querySelectorAll('#sel4 .b').forEach(function (x) { x.classList.toggle('sel', x === b); }); todo(); }; });
+  function todo() {
+    var c = Q.c[cur];
+    $('t4').textContent = c.subtitulo + ': los términos que más separan a los dos grupos de notas';
+    $('l4p').textContent = fmt(c.pasan_bonferroni_z_robusto);
+    $('l4ps').textContent = 'de ' + fmt(c.terminos_probados) + ' términos pasan la corrección de Bonferroni con el error prudente';
+    $('l4a').textContent = fmt(c.n_a); $('l4as').textContent = c.nombre_a.toLowerCase();
+    $('l4b').textContent = fmt(c.n_b); $('l4bs').textContent = c.nombre_b.toLowerCase();
+    $('l4m').textContent = fmt(c.pasan_bonferroni_z_metodo);
+    $('n4').innerHTML = '<b>Familia de Bonferroni:</b> los ' + fmt(c.terminos_probados) + ' términos probados en este contraste (cada contraste es su propia familia). Pasa el término con |z| de al menos ' + fmt(c.umbral_bonferroni, 2) + ', el valor que deja 0,05 / ' + fmt(c.terminos_probados) + ' en las dos colas. Se dibujan hasta 12 términos por lado, los de mayor z prudente; en tono pleno, los que pasan. ' + fuera4(c) + '';
+    var fa = c.a.filter(function (t) { return t.pasa_bonferroni; }).slice(0, 3).map(function (t) { return '«' + esc(t.termino) + '»'; });
+    var fb = c.b.filter(function (t) { return t.pasa_bonferroni; }).slice(0, 3).map(function (t) { return '«' + esc(t.termino) + '»'; });
+    $('l4frase').innerHTML = (fa.length ? 'Entre los que pasan, del lado de ' + esc(c.nombre_a.toLowerCase()) + ': ' + fa.join(', ') + '. ' : 'Del lado de ' + esc(c.nombre_a.toLowerCase()) + ' ningún término pasa la corrección. ') + (fb.length ? 'Del lado de ' + esc(c.nombre_b.toLowerCase()) + ': ' + fb.join(', ') + '.' : 'Del lado de ' + esc(c.nombre_b.toLowerCase()) + ' ningún término pasa la corrección.') + ' Umbral de Bonferroni: z de ' + fmt(c.umbral_bonferroni, 2) + '.';
+    dibuja();
+  }
+  var barras = [];
+  function dibuja() {
+    if (actual !== 4) return;
+    var s = prep(cv), g = s.g, W = s.w, H = s.h, c = Q.c[cur]; g.clearRect(0, 0, W, H); barras = [];
+    var filas = c.a.map(function (t) { return [t, 1]; }).concat(c.b.slice().reverse().map(function (t) { return [t, -1]; }));
+    filas.sort(function (p, q) { return q[0].delta - p[0].delta; });
+    var mx = 0; filas.forEach(function (f) { mx = Math.max(mx, Math.abs(f[0].delta)); });
+    var top = 56, bot = 40, fh = (H - top - bot) / filas.length, cx = W / 2, half = W / 2 - 170;
+    g.font = '600 14px "Segoe UI", system-ui, sans-serif'; g.textBaseline = 'middle';
+    g.fillStyle = css('--accent2'); g.textAlign = 'left'; g.fillText('Más en ' + c.nombre_a.toLowerCase() + ' (' + fmt(c.n_a) + ' notas) →', cx + 8, 24);
+    g.fillStyle = css('--accent'); g.textAlign = 'right'; g.fillText('← más en ' + c.nombre_b.toLowerCase() + ' (' + fmt(c.n_b) + ' notas)', cx - 8, 24);
+    g.strokeStyle = css('--axis'); g.beginPath(); g.moveTo(cx, top - 6); g.lineTo(cx, H - bot + 4); g.stroke();
+    filas.forEach(function (f, i) {
+      var t = f[0], y = top + i * fh + fh / 2, w = Math.abs(t.delta) / mx * half, lado = t.delta >= 0 ? 1 : -1;
+      g.globalAlpha = t.pasa_bonferroni ? 1 : .45; g.fillStyle = lado > 0 ? css('--accent2') : css('--accent');
+      var bx = lado > 0 ? cx : cx - w; g.fillRect(bx, y - fh * .34, w, fh * .68);
+      g.globalAlpha = 1; g.fillStyle = css('--ink'); g.font = (t.pasa_bonferroni ? '600 ' : '') + '13px "Segoe UI", system-ui, sans-serif';
+      g.textAlign = lado > 0 ? 'left' : 'right'; g.fillText(t.termino + '  ' + fmt(t.delta, 2), lado > 0 ? cx + w + 6 : cx - w - 6, y);
+      barras.push([bx, y - fh / 2, w, fh, t]);
+    });
+    g.fillStyle = css('--muted'); g.font = '12px "Segoe UI", system-ui, sans-serif'; g.textAlign = 'center';
+    g.fillText('razón de odds logarítmica (encogida); tono pleno: pasa Bonferroni con el error prudente', cx, H - 16);
+  }
+  cv.addEventListener('pointermove', function (e) {
+    var r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, c = Q.c[cur];
+    var b = barras.filter(function (q) { return y >= q[1] && y < q[1] + q[3]; })[0];
+    if (!b) { ocultarTip(); return; }
+    var t = b[4];
+    verTip('<b>' + esc(t.termino) + '</b><br>Razón de odds logarítmica: ' + fmt(t.delta, 3) + '<br>z prudente ' + fmt(t.z_robusto, 2) + ' · z del método ' + fmt(t.z_metodo, 2) + '<br>Notas: ' + fmt(t.notas_a) + ' de ' + fmt(c.n_a) + ' y ' + fmt(t.notas_b) + ' de ' + fmt(c.n_b) + (t.z_mismos_hechos != null ? '<br>z solo en hechos cubiertos por los dos tipos de medio: ' + fmt(t.z_mismos_hechos, 2) : '') + '<br>' + (t.pasa_bonferroni ? 'Pasa Bonferroni con el error prudente' : 'No pasa Bonferroni con el error prudente'), e.clientX, e.clientY);
+  });
+  cv.addEventListener('pointerleave', ocultarTip);
+  return { dibuja: todo };
+})();
+dibujar[4] = P4.dibuja;
+
+/* ================================================================ 5. quién mata */
+var P5 = (function () {
+  var Q = D.qm, cv = $('c5'), FS = 13;
+  var sv = $('s5v');
+  Object.keys(Q.variables).forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = Q.variables[k]; sv.appendChild(o); });
+  var ETQ = { rol: 'rol de la víctima', familia: 'capa de medios', anio: 'año', tramo: 'días desde el hecho', medio: 'medio' };
+  function barra(g, x0, x1, y, h, p, lo, hi, color, rot, val) {
+    g.fillStyle = css('--cero'); g.fillRect(x0, y, x1 - x0, h);
+    if (p != null) { g.fillStyle = color; g.fillRect(x0, y, (x1 - x0) * p, h);
+      if (lo != null) { g.strokeStyle = css('--ink'); g.lineWidth = 1.5; var a = x0 + (x1 - x0) * lo, b = x0 + (x1 - x0) * hi, m = y + h / 2; g.beginPath(); g.moveTo(a, m); g.lineTo(b, m); g.moveTo(a, m - 5); g.lineTo(a, m + 5); g.moveTo(b, m - 5); g.lineTo(b, m + 5); g.stroke(); } }
+    g.fillStyle = css('--ink'); g.font = FS + 'px "Segoe UI", system-ui, sans-serif'; g.textBaseline = 'middle'; g.textAlign = 'right'; g.fillText(rot, x0 - 10, y + h / 2);
+    g.textAlign = 'left'; g.font = '600 ' + FS + 'px "Segoe UI", system-ui, sans-serif'; g.fillText(val, x1 + 8, y + h / 2);
+  }
+  function titulo(g, t, x, y) { g.fillStyle = css('--accent2'); g.font = '600 13px "Segoe UI", system-ui, sans-serif'; g.textAlign = 'left'; g.textBaseline = 'alphabetic'; g.fillText(t.toUpperCase(), x, y); }
+  function dibuja() {
+    if (actual !== 5) return;
+    var s = prep(cv), g = s.g, W = s.w, H = s.h; g.clearRect(0, 0, W, H);
+    var v = sv.value, ancho = 0;
+    FS = H >= 520 ? 15 : 13;
+    g.font = FS + 'px "Segoe UI", system-ui, sans-serif';
+    var rotulos = v === 'general' ? Object.keys(Q.titular).map(function (k) { return k + ' (' + Q.titular[k].ejemplo + ')'; }).concat(Object.keys(Q.cuerpo))
+      : Object.keys(Q.por_grupo[$('s5g').value]).map(function (k) { return k + ' (' + fmt(Q.por_grupo[$('s5g').value][k][v].n) + ' notas)'; });
+    rotulos.forEach(function (r) { ancho = Math.max(ancho, g.measureText(r).width); });
+    var x0 = Math.min(ancho + 34, W * .5), x1 = W - 120;
+    if (v === 'general') {
+      var tk = Object.keys(Q.titular), ck = Object.keys(Q.cuerpo), filas = tk.length + ck.length + 3, h = Math.min(44, (H - 80) / filas), y = 34;
+      titulo(g, 'El titular', 20, y); y += 10;
+      tk.forEach(function (k) { var d = Q.titular[k]; barra(g, x0, x1, y, h * .62, d.p, d.ic_inf, d.ic_sup, css('--accent'), k + ' (' + d.ejemplo + ')', pct(d.p)); y += h; });
+      y += h * .8; titulo(g, 'El cuerpo de la nota', 20, y); y += 10;
+      ck.forEach(function (k) { var d = Q.cuerpo[k]; barra(g, x0, x1, y, h * .62, d.p, d.ic_inf, d.ic_sup, css('--accent2'), k, pct(d.p)); y += h; });
+      $('l5gs').innerHTML = 'de las notas nombran un grupo armado en el cuerpo';
+      $('l5g').textContent = pct(Q.embudo[0].p);
+    } else {
+      var gr = $('s5g').value, G = Q.por_grupo[gr], ks = Object.keys(G), hh = Math.min(56, (H - 110) / ks.length), yy = 44;
+      titulo(g, Q.variables[v] + ', por ' + ETQ[gr], 20, 26);
+      ks.forEach(function (k) { var d = G[k][v]; var chico = d.p == null; barra(g, x0, x1, yy, hh * .6, chico ? null : d.p, d.ic_inf, d.ic_sup, css('--accent'), k + ' (' + fmt(d.n) + ' notas)', chico ? '' : pct(d.p));
+        if (chico) { g.fillStyle = css('--muted'); g.font = 'italic ' + FS + 'px "Segoe UI", system-ui, sans-serif'; g.textAlign = 'left'; g.fillText('se omite: una casilla de 1 a 4 notas en uno de los dos lados', x0 + 8, yy + hh * .3); }
+        yy += hh; });
+      $('l5gs').innerHTML = 'de todas las notas: ' + esc(Q.variables[v].toLowerCase());
+      var tot = { nombra: Q.embudo[0], nombra_atr: Q.embudo[1], tit_grupo: Q.embudo[2], tit_agente: Q.embudo[3] }[v];
+      var pt = tot ? tot.p : null;
+      if (pt == null) { var sk = 0, sn = 0, ok = true; Object.keys(Q.por_grupo.familia).forEach(function (f) { var d = Q.por_grupo.familia[f][v]; if (typeof d.k !== 'number') ok = false; sk += +d.k || 0; sn += d.n; }); if (ok && sn === Q.n_notas) pt = sk / sn; }
+      $('l5g').textContent = pt != null ? pct(pt) : '·';
+    }
+    g.fillStyle = css('--muted'); g.font = '12px "Segoe UI", system-ui, sans-serif'; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+    g.fillText('No se muestran las casillas con 1 a 4 notas en uno de los dos lados.', 20, H - 12);
+    g.fillText('Barra: proporción de notas. Línea: intervalo del 95' + NBSP + '% por remuestreo de hechos (' + fmt(Q.remuestras) + ' remuestras).', 20, H - 30);
+    if (v !== 'general' && $('s5g').value === 'medio') g.fillText('Cambio, Las2orillas y Verdad Abierta, con menos de 30 notas, no se muestran.', 20, H - 48);
+  }
+  function lectura() {
+    $('l5a').textContent = pct(Q.embudo[1].p); $('l5b').textContent = pct(Q.embudo[2].p); $('l5c').textContent = pct(Q.embudo[3].p);
+    var r = Q.por_grupo.rol, f = Q.por_grupo.familia, c = Q.contrastes.firmante_menos_lider.nombra;
+    $('l5frase').innerHTML = 'Se nombra un grupo armado en el <b>' + pct(r.Firmante.nombra.p) + '</b> de las notas de firmantes frente al <b>' + pct(r['Líder'].nombra.p) + '</b> de las de líderes (diferencia de ' + fmt(100 * c.dif, 1) + ' puntos, intervalo de ' + fmt(100 * c.ic_inf, 1) + ' a ' + fmt(100 * c.ic_sup, 1) + '), y en el ' + pct(f.Independiente.nombra.p) + ' de las notas de medios independientes frente al ' + pct(f.Comercial.nombra.p) + ' de las de medios comerciales. Son diferencias descriptivas entre grupos de notas, no efectos del rol ni del medio.';
+  }
+  sv.onchange = dibuja; $('s5g').onchange = function () { if (sv.value === 'general') sv.value = 'nombra'; dibuja(); };
+  lectura();
+  return { dibuja: dibuja };
+})();
+dibujar[5] = P5.dibuja;
+
+var h0 = parseInt((location.hash || '#1').slice(1), 10), hx = (location.hash || '').split('-');
+if (h0 === 5 && hx.length === 3) { $('s5v').value = hx[1]; $('s5g').value = hx[2]; }
+if (h0 === 3 && hx.length === 2) { $('s3').value = hx[1]; $('s3').onchange(); }
+ir(h0 >= 1 && h0 <= 5 ? h0 : 1);
+})();
+</script>
+</body>
+</html>

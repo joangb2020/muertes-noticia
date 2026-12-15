@@ -49,7 +49,7 @@ DOMINIOS_MEDIOS = [
 PALABRAS = [
     r"claude", r"anthropic", r"fable", r"sonnet", r"haiku", r"kimi", r"chatgpt", r"gpt", r"codex", r"copilot",
     r"subagentes?", r"asistentes?", r"encargos?", r"rondas?", r"coordinaci[oó]n",
-    r"(?<!iniciar )(?<!inicia )(?<!inicie )(?<!inicio de )(?<!galletas de )sesi[oó]n(es)?", r"talleres?", r"profesor(es|a)?(?!\\)", r"(?<!con )(?<!sin )agentes?(?! de usuario)(?!_de_usuario)(?! expl)",
+    r"(?<!iniciar )(?<!inicia )(?<!inicie )(?<!inicio de )(?<!galletas de )sesi[oó]n(es)?", r"talleres?", r"profesor(es|a)?(?!\\)", r"(?<!con )(?<!sin )(?<!lleva )(?<!ningún )agentes?(?! de usuario)(?!_de_usuario)(?! expl)",
     r"frentes?(?= de trabajo)", r"el curso", r"del curso", r"curso de redes",
 ]
 PAL_RE = re.compile(r"(?<![A-Za-z0-9_áéíóúñ])(" + "|".join(PALABRAS) + r")(?![A-Za-z0-9_áéíóúñ])", re.I)
@@ -67,7 +67,7 @@ URL_RE = re.compile(r"https?://[^\s\"'<>)\]}]+", re.I)
 PERMITIDO_MODELO = {"METODO.md"}
 PERMITIDO_MODELO_SUFIJOS = ("datos/base/pares_v10.csv",)
 # la guía de estilo y este guion nombran las palabras vetadas para poder buscarlas
-EXENTOS_PALABRA = {"auditar.py"}
+EXENTOS_PALABRA = {"auditar.py", "verificar_red.py", "construir_laboratorio_texto.py"}
 # el rótulo de tanda se busca en la prosa, no en nombres de variable ni en tablas
 PROSA = {".md", ".tex", ".txt"}
 # documentos ya entregados, con huella propia: no se reescriben

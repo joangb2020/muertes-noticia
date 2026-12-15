@@ -52,6 +52,9 @@ LOCAL
 **/adjudicacion*/
 **/b_crudo*/
 *.html
+# salvo los laboratorios interactivos, que son páginas propias y no páginas descargadas
+!/laboratorio/*.html
+!/laboratorio/construir/*.html
 *.warc
 *.warc.gz
 *.zip

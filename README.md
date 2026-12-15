@@ -49,6 +49,7 @@ Qué contiene la base: [`DATOS.md`](DATOS.md). Cómo se construyó y se analizó
 | `figuras/` | Guiones de las figuras y sus salidas. |
 | `articulo/` | Artículo corto y documento extendido (los documentos anteriores siguen en el repositorio y no van en el comprimido de la entrega). |
 | `pruebas/` | Pruebas (`python -m pytest pruebas`). |
+| `laboratorio/` | Dos páginas interactivas autocontenidas para exponer el artículo: la red (nueve piezas, con el NODF paso a paso y la escalera de Holm) y el texto de las notas (cinco piezas). Cada una trae su ficha ([red](laboratorio/LEEME_RED.md), [texto](laboratorio/LEEME_TEXTO.md)) y el código que la arma. Material para proyectar: no va en el comprimido de la entrega. |
 | `docs/` | Documentación: [`docs/INDICE.md`](docs/INDICE.md) dice qué leer según la pregunta; panorama del estudio en [`docs/PANORAMA.md`](docs/PANORAMA.md). |
 
 **Figuras del artículo corto**, en el orden del artículo (el número del archivo no siempre coincide con el de la
