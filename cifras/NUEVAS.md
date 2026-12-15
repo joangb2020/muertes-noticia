@@ -23,6 +23,39 @@ Generado por `cifras/escribir_cifras.py`. No editar a mano: las notas viven en e
 
 | Clave | Texto | Guion | Qué es |
 |---|---|---|---|
+| `perfilCaribeN` | `55` | `analisis/a09_cifras/cifras_perfil.py` | víctimas del núcleo: Caribe |
+| `perfilCaribeSin` | `5` | `analisis/a09_cifras/cifras_perfil.py` | sin nota localizada: Caribe |
+| `perfilCaribePct` | `9{,}1` | `analisis/a09_cifras/cifras_perfil.py` | porcentaje sin nota localizada: Caribe |
+| `perfilSuroccidenteN` | `131` | `analisis/a09_cifras/cifras_perfil.py` | víctimas del núcleo: Suroccidente |
+| `perfilSuroccidenteSin` | `17` | `analisis/a09_cifras/cifras_perfil.py` | sin nota localizada: Suroccidente |
+| `perfilSuroccidentePct` | `13{,}0` | `analisis/a09_cifras/cifras_perfil.py` | porcentaje sin nota localizada: Suroccidente |
+| `perfilAntioquiaChocoN` | `73` | `analisis/a09_cifras/cifras_perfil.py` | víctimas del núcleo: Antioquia y Chocó |
+| `perfilAntioquiaChocoSin` | `10` | `analisis/a09_cifras/cifras_perfil.py` | sin nota localizada: Antioquia y Chocó |
+| `perfilAntioquiaChocoPct` | `13{,}7` | `analisis/a09_cifras/cifras_perfil.py` | porcentaje sin nota localizada: Antioquia y Chocó |
+| `perfilCentroSurOrienteN` | `99` | `analisis/a09_cifras/cifras_perfil.py` | víctimas del núcleo: Centro, sur y oriente |
+| `perfilCentroSurOrienteSin` | `19` | `analisis/a09_cifras/cifras_perfil.py` | sin nota localizada: Centro, sur y oriente |
+| `perfilCentroSurOrientePct` | `19{,}2` | `analisis/a09_cifras/cifras_perfil.py` | porcentaje sin nota localizada: Centro, sur y oriente |
+| `perfilNororienteN` | `60` | `analisis/a09_cifras/cifras_perfil.py` | víctimas del núcleo: Nororiente |
+| `perfilNororienteSin` | `13` | `analisis/a09_cifras/cifras_perfil.py` | sin nota localizada: Nororiente |
+| `perfilNororientePct` | `21{,}7` | `analisis/a09_cifras/cifras_perfil.py` | porcentaje sin nota localizada: Nororiente |
+| `perfilLiderN` | `348` | `analisis/a09_cifras/cifras_perfil.py` | víctimas del núcleo: Líder social |
+| `perfilLiderSin` | `55` | `analisis/a09_cifras/cifras_perfil.py` | sin nota localizada: Líder social |
+| `perfilLiderPct` | `15{,}8` | `analisis/a09_cifras/cifras_perfil.py` | porcentaje sin nota localizada: Líder social |
+| `perfilFirmanteN` | `70` | `analisis/a09_cifras/cifras_perfil.py` | víctimas del núcleo: Firmante del Acuerdo |
+| `perfilFirmanteSin` | `9` | `analisis/a09_cifras/cifras_perfil.py` | sin nota localizada: Firmante del Acuerdo |
+| `perfilFirmantePct` | `12{,}9` | `analisis/a09_cifras/cifras_perfil.py` | porcentaje sin nota localizada: Firmante del Acuerdo |
+| `perfilCapitalN` | `57` | `analisis/a09_cifras/cifras_perfil.py` | víctimas del núcleo: Capital de departamento |
+| `perfilCapitalSin` | `5` | `analisis/a09_cifras/cifras_perfil.py` | sin nota localizada: Capital de departamento |
+| `perfilCapitalPct` | `8{,}8` | `analisis/a09_cifras/cifras_perfil.py` | porcentaje sin nota localizada: Capital de departamento |
+| `perfilNoCapitalN` | `361` | `analisis/a09_cifras/cifras_perfil.py` | víctimas del núcleo: Otro municipio |
+| `perfilNoCapitalSin` | `59` | `analisis/a09_cifras/cifras_perfil.py` | sin nota localizada: Otro municipio |
+| `perfilNoCapitalPct` | `16{,}3` | `analisis/a09_cifras/cifras_perfil.py` | porcentaje sin nota localizada: Otro municipio |
+| `perfilHechoUnaN` | `386` | `analisis/a09_cifras/cifras_perfil.py` | víctimas del núcleo: Con una víctima |
+| `perfilHechoUnaSin` | `64` | `analisis/a09_cifras/cifras_perfil.py` | sin nota localizada: Con una víctima |
+| `perfilHechoUnaPct` | `16{,}6` | `analisis/a09_cifras/cifras_perfil.py` | porcentaje sin nota localizada: Con una víctima |
+| `perfilHechoVariasN` | `32` | `analisis/a09_cifras/cifras_perfil.py` | víctimas del núcleo: Con dos o más víctimas |
+| `perfilHechoVariasSin` | `0` | `analisis/a09_cifras/cifras_perfil.py` | sin nota localizada: Con dos o más víctimas |
+| `perfilHechoVariasPct` | `0{,}0` | `analisis/a09_cifras/cifras_perfil.py` | porcentaje sin nota localizada: Con dos o más víctimas |
 | `jugMatrices` | `188` | `analisis/a02_red/20_juguete.py` | enumeración completa |
 | `jugNodfObs` | `60{,}19` | `analisis/a02_red/20_juguete.py` | observado (máximo) |
 | `jugNodfMedia` | `55{,}38` | `analisis/a02_red/20_juguete.py` | media de la distribución exacta |
@@ -256,6 +289,12 @@ Generado por `cifras/escribir_cifras.py`. No editar a mano: las notas viven en e
 | `redNodfNulo` | `56{,}97` | `analisis/a09_cifras/cifras_pedidas.py` | NODF total, media del nulo |
 | `redNodfP` | `0{,}019` | `analisis/a09_cifras/cifras_pedidas.py` | NODF total, p de dos colas |
 | `redNodfMedObs` | `68{,}33` | `analisis/a09_cifras/cifras_pedidas.py` | NODF entre medios observado |
+| `redModularidadP` | `0{,}036` | `analisis/a09_cifras/cifras_pedidas.py` | modularidad de Barber sobre Louvain, p de dos colas |
+| `fueraN` | `12` | `analisis/a09_cifras/cifras_pedidas.py` | estadísticos calculados fuera de la familia F25 |
+| `fueraBonfTodos` | `0{,}00135` | `analisis/a09_cifras/cifras_pedidas.py` | umbral de Bonferroni con todos los estadísticos calculados |
+| `fueraDistObs` | `353` | `analisis/a09_cifras/cifras_pedidas.py` | distancia media a Bogotá de las aristas de los nueve medios nacionales, km, observada |
+| `fueraDistNulo` | `358` | `analisis/a09_cifras/cifras_pedidas.py` | distancia media a Bogotá de las aristas de los nueve medios nacionales, km, media del nulo |
+| `fueraDistP` | `0{,}0008` | `analisis/a09_cifras/cifras_pedidas.py` | distancia a Bogotá, p de dos colas |
 | `cercORSinMedioMin` | `7{,}1` | `analisis/a09_cifras/cifras_pedidas.py` | razón de odds de cercanía retirando cada medio, mínimo |
 | `cercORSinMedioMax` | `16{,}3` | `analisis/a09_cifras/cifras_pedidas.py` | razón de odds de cercanía retirando cada medio, máximo |
 | `cercBoot` | `1\,000` | `analisis/a09_cifras/cifras_pedidas.py` | réplicas por hechos completos |

@@ -90,6 +90,22 @@ def main() -> None:
     pon("redNodfNulo", float(con["nodf_v"]["nulo_media"]), 2, o_con, "NODF total, media del nulo")
     pon("redNodfP", float(con["nodf_v"]["p"]), 3, o_con, "NODF total, p de dos colas")
     pon("redNodfMedObs", float(con["nodf_fil_v"]["observado"]), 2, o_con, "NODF entre medios observado")
+    pon("redModularidadP", float(con["modularidad"]["p"]), 3, o_con, "modularidad de Barber sobre Louvain, p de dos colas")
+
+    # estadísticos calculados contra el mismo nulo que no están en la familia F25
+    en_familia = {r["id"] for r in f25}
+    fuera = [r for r in con.values() if r["id"] not in en_familia]
+    umbral_todos = 0.05 / len(con)
+    pasan = [r for r in fuera if float(r["p"]) <= umbral_todos]
+    assert {r["id"] for r in pasan} == {"z25_v", "nac_dist"}, sorted(r["id"] for r in pasan)
+    pon("fueraN", len(fuera), 0, o_con, "estadísticos calculados fuera de la familia F25")
+    pon("fueraBonfTodos", umbral_todos, 5, o_con, "umbral de Bonferroni con todos los estadísticos calculados")
+    pon("fueraDistObs", float(con["nac_dist"]["observado"]), 0, o_con,
+        "distancia media a Bogotá de las aristas de los nueve medios nacionales, km, observada")
+    pon("fueraDistNulo", float(con["nac_dist"]["nulo_media"]), 0, o_con,
+        "distancia media a Bogotá de las aristas de los nueve medios nacionales, km, media del nulo")
+    pon("fueraDistP", float(con["nac_dist"]["p"]), 4, o_con, "distancia a Bogotá, p de dos colas")
+    assert int(con["z25_v"]["n_mayor_igual"]) == 0   # ninguna red del nulo alcanza la suma de z² de pares de medios
 
     cer = [r for r in leer(RE / "03_cercania_modelos.csv") if r["mascara"] == "simetrica"]
     sin = [float(r["OR"]) for r in cer if r["especificacion"].startswith("sin ")]

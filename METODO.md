@@ -78,8 +78,12 @@ está en [`docs/INSTRUMENTO_DE_LECTURA.md`](docs/INSTRUMENTO_DE_LECTURA.md), sec
 
 ## Etapa de cálculos
 
-Todo se calcula desde `datos/base/` con `reproducir.py`; ver el estado de cada cálculo en el `README.md` y la
-comparación con las cifras de referencia en `resultados/COMPROBACION.md`.
+El repositorio privado reúne el código, la base de análisis seudonimizada, resultados agregados y documentación. Con
+el entorno indicado, `python reproducir.py rapido` recalcula los recuentos principales desde `datos/base/`, reutiliza
+las simulaciones y los resultados guardados y regenera las tablas, las figuras y los documentos. La recolección, la
+adjudicación y algunos análisis requieren insumos locales que no se distribuyen. El alcance de cada etapa se detalla
+en [`docs/REPRODUCIR.md`](docs/REPRODUCIR.md); la comparación con las cifras de referencia está en
+`resultados/COMPARACION_CIFRAS.md` (la tabla anterior, `resultados/COMPROBACION.md`, es histórica).
 
 - **Cifras ancla** (`analisis/a01_base_y_cifra/cifras_ancla.py`): víctimas, hechos, celdas por estado, víctimas sin nota localizada
   (cota alta: ninguna celda en 1; cota inferior: además, las once celdas observadas) y distribución de grados.

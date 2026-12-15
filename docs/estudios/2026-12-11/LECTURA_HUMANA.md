@@ -2,9 +2,9 @@
 
 Este documento responde: ¿cómo se va a medir el error de la lectura automática con una lectura humana, qué estima cada
 parte y cómo se calcula? **No se ha hecho ninguna muestra sistemática de lectura humana** (solo cinco positivos revisados
-a mano como ilustración, ver [../LIMITES_Y_VALIDEZ.md](../LIMITES_Y_VALIDEZ.md)): lo que hay es el diseño, la aplicación de lectura
+a mano como ilustración, ver [../LIMITES_Y_VALIDEZ.md](../../LIMITES_Y_VALIDEZ.md)): lo que hay es el diseño, la aplicación de lectura
 y el guion de cálculo, probados solo con respuestas sintéticas. El informe de entrega no afirma ninguna lectura humana
-([`../ronda_2026-12-12/DECISIONES_DE_ENTREGA.md`](../ronda_2026-12-12/DECISIONES_DE_ENTREGA.md), punto 4).
+([`../2026-12-12/DECISIONES_DE_ENTREGA.md`](../2026-12-12/DECISIONES_DE_ENTREGA.md), punto 4).
 
 Guiones y plantillas sin datos: `analisis/a08_lectura_humana/`. La versión vigente es la 2:
 `app_plantilla_v2.html` (plantilla de la aplicación), `g03_generar_v2.py` (arma la aplicación con los mismos casos y el mismo

@@ -121,7 +121,10 @@ def dibujar():
         xm = a + n / 2
         bx.plot([xm, xm, xt - 15], [-0.02, yv, yv], color=S.TINTA_SUAVE, lw=0.5)
         bx.text(xt, yv, f"{S.num(n)} {lab}", ha="left", va="center", fontsize=S.T_CHICO, color=S.TINTA)
-    bx.text(0, -0.22, "Los {} pares con código 1 caen en estas {} celdas.".format(S.num(p1), S.num(cel["celdasNota"])),
+    fuera = fl["pares_final_1_fuera_ventana"]
+    assert fl["celdas_con_par1_en_ventana"] == cel["celdasNota"], "las celdas con nota no son las de los pares en ventana"
+    bx.text(0, -0.36, "De los {} pares con código 1, {} fuera de la ventana;\nlos otros {} caen en estas {} celdas.".format(
+                S.num(p1), "uno queda" if fuera == 1 else S.num(fuera) + " quedan", S.num(p1 - fuera), S.num(cel["celdasNota"])),
             ha="left", va="center", fontsize=S.T_CHICO, color=S.TINTA_SUAVE)
     bx.set_xlim(0, T * 1.255)
     bx.set_ylim(-1.08, 1.75)
@@ -132,7 +135,8 @@ def dibujar():
     filas = [[cl if ":" in cl else E.k(cl), n, "pares; " + t] for cl, n, t in pares]
     filas += [[E.k("notasCandidatas"), fl["notas_distintas"], "notas distintas"],
               [E.k("paresSinLeer"), fl["pares_candidatos"] - fl["leidos"], "pares sin leer"],
-              [E.k("paresCodigoUno"), p1, "pares en 1"]]
+              [E.k("paresCodigoUno"), p1, "pares en 1"],
+              ["06_flujo_lectura.json:pares_final_1_fuera_ventana", fuera, "pares en 1 fuera de la ventana"]]
     filas += [[E.k(k_), v, "celdas"] for k_, v in cel.items()]
     filas += [[E.k("kappaBinario"), round(k, 3), "punto"], [E.k("kappaBinarioInf"), round(ki, 3), "remuestreo por hechos"],
               [E.k("kappaBinarioSup"), round(ks, 3), "remuestreo por hechos"]]

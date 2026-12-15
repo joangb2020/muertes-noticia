@@ -290,7 +290,7 @@ mapas y qué hay fuera de los once medios.
   celdas del núcleo en que GDELT halla el nombre, 4 son ceros leídos: la dirección de GDELT ya era candidata y la lectura
   automática la codificó 0; ninguna persona las releyó. Sobre los ceros: GDELT observa la ventana de 1 802 celdas en cero
   del núcleo y halla el nombre en un titular en menos de cinco
-  ([ronda_2026-12-11/REVISION_DE_CEROS.md](ronda_2026-12-11/REVISION_DE_CEROS.md)).
+  ([estudios/2026-12-11/REVISION_DE_CEROS.md](estudios/2026-12-11/REVISION_DE_CEROS.md)).
 
 ### 5.2 Media Cloud
 
@@ -336,7 +336,7 @@ Límites: cada escalón cambia a la vez los medios y la búsqueda; son escenario
 tiene cota inferior propia. Los escalones 47 y 43 dependen de cuánto ve cada catálogo (del 3 % al 89 % de cada medio) y
 de qué consultas se hicieron; no son proporciones de un marco definido y no tienen cota inferior con sentido. El orden es
 el cronológico de los cruces. El contraste que separa los medios de la búsqueda está en
-[ronda_2026-12-11/CONTRASTE_DE_MARCO.md](ronda_2026-12-11/CONTRASTE_DE_MARCO.md). Detalle, incertidumbre y atribución por tipo de medio en [ronda_2026-12-11/MARCO_AMPLIADO.md](ronda_2026-12-11/MARCO_AMPLIADO.md).
+[estudios/2026-12-11/CONTRASTE_DE_MARCO.md](estudios/2026-12-11/CONTRASTE_DE_MARCO.md). Detalle, incertidumbre y atribución por tipo de medio en [estudios/2026-12-11/MARCO_AMPLIADO.md](estudios/2026-12-11/MARCO_AMPLIADO.md).
 
 ## 6. Cuántas peticiones, por tarea y por medio
 

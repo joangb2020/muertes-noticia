@@ -76,7 +76,7 @@ CONGELADOS = ("articulo/anteriores/",)
 # presenta a los lectores automáticos son los únicos lugares donde se nombran las herramientas de inteligencia
 # artificial; las demás palabras vetadas siguen vetadas allí
 DECLARACION = {"s5_declaraciones.tex", "p8_declaraciones.tex", "s1_introduccion.tex"}
-PALABRAS_IA = {"claude", "anthropic", "codex", "kimi", "asistentes", "asistente", "chatgpt", "gpt"}
+PALABRAS_IA = {"claude", "anthropic", "fable", "codex", "kimi", "asistentes", "asistente", "chatgpt", "gpt"}
 # correos de autores de terceros dentro de estilos bibliográficos
 TERCEROS = {".bst"}
 

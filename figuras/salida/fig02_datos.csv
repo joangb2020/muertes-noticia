@@ -7,6 +7,7 @@ cifDesacuerdos,769,pares; desacuerdos en cuatro categorías entre los dos lector
 cifNotasCandidatas,6539,notas distintas
 cifParesSinLeer,3938,pares sin leer
 cifParesCodigoUno,1373,pares en 1
+06_flujo_lectura.json:pares_final_1_fuera_ventana,1,pares en 1 fuera de la ventana
 cifCeldas,4598,celdas
 cifCeldasNota,1075,celdas
 cifCeroLeido,2193,celdas

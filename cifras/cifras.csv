@@ -1267,7 +1267,11 @@ pmCuatroMasacres,340,340,,,,,,analisis/a09_cifras/cifras_masacres_p3.py,,cifras_
 pmTamTresPct,13.6,"13{,}6",,,,,,analisis/a09_cifras/cifras_masacres_p3.py,,cifras_masacres_p3
 pmTamCuatroMasPct,5.6,"5{,}6",,,,,,analisis/a09_cifras/cifras_masacres_p3.py,,cifras_masacres_p3
 pmPdetPct,12.3,"12{,}3",,,,,,analisis/a09_cifras/cifras_masacres_p3.py,,cifras_masacres_p3
+pmPdetSin,13,13,,,,,,analisis/a09_cifras/cifras_masacres_p3.py,,cifras_masacres_p3
+pmPdetN,106,106,,,,,,analisis/a09_cifras/cifras_masacres_p3.py,,cifras_masacres_p3
 pmNoPdetPct,11.1,"11{,}1",,,,,,analisis/a09_cifras/cifras_masacres_p3.py,,cifras_masacres_p3
+pmNoPdetSin,26,26,,,,,,analisis/a09_cifras/cifras_masacres_p3.py,,cifras_masacres_p3
+pmNoPdetN,234,234,,,,,,analisis/a09_cifras/cifras_masacres_p3.py,,cifras_masacres_p3
 pmConNota,140,140,,,,,,analisis/a09_cifras/cifras_masacres_p3.py,,cifras_masacres_p3
 pmUnSolo,11,11,,,,,,analisis/a09_cifras/cifras_masacres_p3.py,,cifras_masacres_p3
 pmUnSoloPct,7.9,"7{,}9",,,,,,analisis/a09_cifras/cifras_masacres_p3.py,,cifras_masacres_p3
@@ -1491,6 +1495,39 @@ senDesacuerdosNoAdjudicados,379,379,,,,,,analisis/a10_sensibilidad/,,cifras_sens
 senNoAdjudicadosEnCeldaConNota,340,340,,,,,,analisis/a10_sensibilidad/,,cifras_sensibilidad
 senAcuerdoCrudo,93.3,"93{,}3",,,,,,analisis/a10_sensibilidad/,,cifras_sensibilidad
 senAcuerdoAzar,0.551,"0{,}551",,,,,,analisis/a10_sensibilidad/,,cifras_sensibilidad
+perfilCaribeN,55,55,víctimas,,conteo,víctimas del núcleo: Caribe,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilCaribeSin,5,5,víctimas,55,conteo,sin nota localizada: Caribe,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilCaribePct,9.1,"9{,}1",%,55,conteo,porcentaje sin nota localizada: Caribe,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilSuroccidenteN,131,131,víctimas,,conteo,víctimas del núcleo: Suroccidente,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilSuroccidenteSin,17,17,víctimas,131,conteo,sin nota localizada: Suroccidente,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilSuroccidentePct,13.0,"13{,}0",%,131,conteo,porcentaje sin nota localizada: Suroccidente,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilAntioquiaChocoN,73,73,víctimas,,conteo,víctimas del núcleo: Antioquia y Chocó,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilAntioquiaChocoSin,10,10,víctimas,73,conteo,sin nota localizada: Antioquia y Chocó,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilAntioquiaChocoPct,13.7,"13{,}7",%,73,conteo,porcentaje sin nota localizada: Antioquia y Chocó,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilCentroSurOrienteN,99,99,víctimas,,conteo,"víctimas del núcleo: Centro, sur y oriente",no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilCentroSurOrienteSin,19,19,víctimas,99,conteo,"sin nota localizada: Centro, sur y oriente",no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilCentroSurOrientePct,19.2,"19{,}2",%,99,conteo,"porcentaje sin nota localizada: Centro, sur y oriente",no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilNororienteN,60,60,víctimas,,conteo,víctimas del núcleo: Nororiente,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilNororienteSin,13,13,víctimas,60,conteo,sin nota localizada: Nororiente,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilNororientePct,21.7,"21{,}7",%,60,conteo,porcentaje sin nota localizada: Nororiente,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilLiderN,348,348,víctimas,,conteo,víctimas del núcleo: Líder social,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilLiderSin,55,55,víctimas,348,conteo,sin nota localizada: Líder social,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilLiderPct,15.8,"15{,}8",%,348,conteo,porcentaje sin nota localizada: Líder social,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilFirmanteN,70,70,víctimas,,conteo,víctimas del núcleo: Firmante del Acuerdo,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilFirmanteSin,9,9,víctimas,70,conteo,sin nota localizada: Firmante del Acuerdo,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilFirmantePct,12.9,"12{,}9",%,70,conteo,porcentaje sin nota localizada: Firmante del Acuerdo,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilCapitalN,57,57,víctimas,,conteo,víctimas del núcleo: Capital de departamento,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilCapitalSin,5,5,víctimas,57,conteo,sin nota localizada: Capital de departamento,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilCapitalPct,8.8,"8{,}8",%,57,conteo,porcentaje sin nota localizada: Capital de departamento,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilNoCapitalN,361,361,víctimas,,conteo,víctimas del núcleo: Otro municipio,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilNoCapitalSin,59,59,víctimas,361,conteo,sin nota localizada: Otro municipio,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilNoCapitalPct,16.3,"16{,}3",%,361,conteo,porcentaje sin nota localizada: Otro municipio,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilHechoUnaN,386,386,víctimas,,conteo,víctimas del núcleo: Con una víctima,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilHechoUnaSin,64,64,víctimas,386,conteo,sin nota localizada: Con una víctima,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilHechoUnaPct,16.6,"16{,}6",%,386,conteo,porcentaje sin nota localizada: Con una víctima,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilHechoVariasN,32,32,víctimas,,conteo,víctimas del núcleo: Con dos o más víctimas,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilHechoVariasSin,0,0,víctimas,32,conteo,sin nota localizada: Con dos o más víctimas,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
+perfilHechoVariasPct,0.0,"0{,}0",%,32,conteo,porcentaje sin nota localizada: Con dos o más víctimas,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv,nuevas
 jugMatrices,188,188,matrices,,conteo exacto,enumeración completa,no aplica,analisis/a02_red/20_juguete.py,resultados/para_figuras/juguete_resumen.csv,nuevas
 jugNodfObs,60.18518518518518,"60{,}19",NODF,,conteo exacto,observado (máximo),no aplica,analisis/a02_red/20_juguete.py,resultados/para_figuras/juguete_resumen.csv,nuevas
 jugNodfMedia,55.38481744155503,"55{,}38",NODF,matrices,conteo exacto,media de la distribución exacta,no aplica,analisis/a02_red/20_juguete.py,resultados/para_figuras/juguete_resumen.csv,nuevas
@@ -1724,6 +1761,12 @@ redNodfObs,56.2108711452122,"56{,}21",,,,NODF total observado,no aplica,analisis
 redNodfNulo,56.9700413225521,"56{,}97",,,,"NODF total, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv,nuevas
 redNodfP,0.0186990650467477,"0{,}019",,,,"NODF total, p de dos colas",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv,nuevas
 redNodfMedObs,68.325797988591,"68{,}33",,,,NODF entre medios observado,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv,nuevas
+redModularidadP,0.0363981800909954,"0{,}036",,,,"modularidad de Barber sobre Louvain, p de dos colas",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv,nuevas
+fueraN,12,12,,,,estadísticos calculados fuera de la familia F25,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv,nuevas
+fueraBonfTodos,0.0013513513513513514,"0{,}00135",,,,umbral de Bonferroni con todos los estadísticos calculados,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv,nuevas
+fueraDistObs,353.214898419865,353,,,,"distancia media a Bogotá de las aristas de los nueve medios nacionales, km, observada",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv,nuevas
+fueraDistNulo,357.800271647855,358,,,,"distancia media a Bogotá de las aristas de los nueve medios nacionales, km, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv,nuevas
+fueraDistP,0.0007999600019999,"0{,}0008",,,,"distancia a Bogotá, p de dos colas",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv,nuevas
 cercORSinMedioMin,7.12148869526946,"7{,}1",,,,"razón de odds de cercanía retirando cada medio, mínimo",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/tablas/03_cercania_modelos.csv,nuevas
 cercORSinMedioMax,16.269661999276,"16{,}3",,,,"razón de odds de cercanía retirando cada medio, máximo",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/tablas/03_cercania_modelos.csv,nuevas
 cercBoot,1000,"1\,000",,,,réplicas por hechos completos,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/tablas/03_cercania_modelos.csv,nuevas

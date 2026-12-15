@@ -3,7 +3,7 @@
 Este documento responde: ¿se puede leer la base completa (2022 a 2026) como serie de tiempo, y si se puede, cambió la
 cobertura? **La lectura por año vigente** (sin nota, concentración, red frente al nulo y brechas por año y panel, medios
 locales por año, masacres por año y el panel aparte de 2019 a 2021) **está en
-[`../ronda_2026-12-12/TODOS_LOS_ANIOS.md`](../ronda_2026-12-12/TODOS_LOS_ANIOS.md)**, que es la que usa el informe de entrega;
+[`../2026-12-12/TODOS_LOS_ANIOS.md`](../2026-12-12/TODOS_LOS_ANIOS.md)**, que es la que usa el informe de entrega;
 este documento conserva el modelo de tendencia, la red por semestres y la primera nota recuperada. Solo agregados. Los guiones viven fuera del repositorio, en `ronda_2026-12-11_tarde/F8_serie_de_tiempo/guiones/`
 (`g01_volumen_catalogo.py`, `g02_observabilidad.py`, `g02b_instrumento.py`, `g03_series.py`, `g04_modelos.R`,
 `g05_red_ventanas.R`, `g06_primera_nota.R`, `g07_coyuntura.R`, `g08_figuras.py`). Todo sale de `datos/base/` y de los

@@ -112,7 +112,7 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
     (Horvitz-Thompson), pero en la base del núcleo no hay ningún par de búsqueda ampliada de prioridad 4 o 5: esa muestra
     no se leyó para esta base y la pérdida no está estimada. La revisión de ceros midió algo parecido por otra vía (0 de
     264 ceros falsos por reglas sobre el catálogo, cota superior 1,7 %; 3 de 264 al buscar el nombre en cuerpos ya
-    descargados). → `verdad.py`, `tasa_omitida`; [ronda_2026-12-11/REVISION_DE_CEROS.md](ronda_2026-12-11/REVISION_DE_CEROS.md).
+    descargados). → `verdad.py`, `tasa_omitida`; [estudios/2026-12-11/REVISION_DE_CEROS.md](estudios/2026-12-11/REVISION_DE_CEROS.md).
 55. **¿Qué es el cero sin candidatas?** Una celda observada donde el instrumento no propuso nada: 975. Depende de que el
     titular dé una pista. → [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md), sección 7.
 56. **¿Se probó el instrumento?** 93 pruebas automáticas (75 pasan, 6 fallan por nombres ficticios desalineados, 12 se
@@ -176,7 +176,7 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 90. **¿Y con medios fuera del marco?** La escalera del marco ampliado va 64, 63, 47, 43, 40 y 38 (9,1 %): con los ocho
     medios de la capa regional de la base, dos catálogos externos y mapas de medios locales. Son escenarios acumulados de
     fuentes y búsqueda: cambia el estimando y 38 no tiene cota inferior propia. Con el mismo protocolo en las dos capas,
-    la capa regional quita 13 víctimas (85 a 72); con el de cada capa, 64 baja a 53 (cota 17). → [ronda_2026-12-11/MARCO_AMPLIADO.md](ronda_2026-12-11/MARCO_AMPLIADO.md), [ronda_2026-12-11/CONTRASTE_DE_MARCO.md](ronda_2026-12-11/CONTRASTE_DE_MARCO.md).
+    la capa regional quita 13 víctimas (85 a 72); con el de cada capa, 64 baja a 53 (cota 17). → [estudios/2026-12-11/MARCO_AMPLIADO.md](estudios/2026-12-11/MARCO_AMPLIADO.md), [estudios/2026-12-11/CONTRASTE_DE_MARCO.md](estudios/2026-12-11/CONTRASTE_DE_MARCO.md).
 91. **¿Con el hecho como nodo?** 64 de 398 hechos sin nota (16,1 %). → [DECISIONES.md](DECISIONES.md), D4.
 
 ## I. La red y el nulo
@@ -191,7 +191,7 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
     del NODF muy parecida (56,97 con otra máscara) y muestra que el curveball restringido no es
     irreducible para toda máscara. La referencia del artículo es una cadena de lazos cuyo soporte completo y uniformidad
     se comprobaron en 100 casos pequeños enumerables; con 20 000 redes de cada cadena, medias, colas y valores p
-    coinciden y ninguna decisión cambia. → [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md), sección 7; [ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md); [ronda_2026-12-11/NULO_DE_LA_RED.md](ronda_2026-12-11/NULO_DE_LA_RED.md).
+    coinciden y ninguna decisión cambia. → [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md), sección 7; [estudios/2026-12-11/REANALISIS.md](estudios/2026-12-11/REANALISIS.md); [estudios/2026-12-11/NULO_DE_LA_RED.md](estudios/2026-12-11/NULO_DE_LA_RED.md).
 97. **¿Qué da el anidamiento?** NODF 56,74 frente a 57,41 nulo, p 0,028 (dos colas). → `resultados/red_nulo_victima.txt`.
 98. **¿Y la asortatividad?** −0,274 frente a −0,293, p 0,104. → ídem.
 99. **¿Cómo se calcula el valor p?** (1 + c)/(B + 1) por cola, doblado y con tope 1, salvo la suma de z², que es de una
@@ -202,10 +202,10 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
      registro previo. Corregida con Holm (la de referencia), Bonferroni y Westfall y Young por bloques, con 20 000 redes
      de la cadena de lazos, pasan la homofilia por hecho y por región y la cercanía regional (con cualquier máscara); la
      región sin los dos diarios regionales y la G² de pares quedan al borde; anidamiento, asortatividad y modularidad no.
-     → [ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md), [ronda_2026-12-11/NULO_DE_LA_RED.md](ronda_2026-12-11/NULO_DE_LA_RED.md).
+     → [estudios/2026-12-11/REANALISIS.md](estudios/2026-12-11/REANALISIS.md), [estudios/2026-12-11/NULO_DE_LA_RED.md](estudios/2026-12-11/NULO_DE_LA_RED.md).
 102b. **¿Cuánto vale la cercanía regional y en qué unidad?** En aristas: con la máscara simétrica, 44 de las 156 aristas de
      El Heraldo y Vanguardia (28,2 %) van a víctimas de su región, frente a 13,4 % bajo el nulo; con la actual, 57 de 189.
-     Razón de odds condicional 9,1 (5,0 a 17,6 por remuestreo de hechos). → [ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md).
+     Razón de odds condicional 9,1 (5,0 a 17,6 por remuestreo de hechos). → [estudios/2026-12-11/REANALISIS.md](estudios/2026-12-11/REANALISIS.md).
 101. **¿Qué modularidad?** Louvain (Newman, red de un modo) para la partición y Barber evaluada después: 0,2378 (semilla
      1), nulo 0,2335, p 0,339. La conclusión depende de la definición: con el mejor de cinco semillas en observado y en
      nulo (y la máscara simétrica) da p 0,034 con la bola curva y 0,036 con la cadena de lazos, que tampoco pasa la
@@ -270,6 +270,6 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 
 125. **¿Qué no puede decir la base?** Si el medio publicó, por qué, con qué extensión o audiencia. → [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md).
 126. **¿Qué es exploratorio o complementario?** Capa regional, otros años, marco ampliado, masacres, grupos armados,
-     encuadre. → ídem, 8; [ronda_2026-12-11/MASACRES.md](ronda_2026-12-11/MASACRES.md), [ronda_2026-12-11/GRUPOS_ARMADOS.md](ronda_2026-12-11/GRUPOS_ARMADOS.md).
+     encuadre. → ídem, 8; [estudios/2026-12-11/MASACRES.md](estudios/2026-12-11/MASACRES.md), [estudios/2026-12-11/GRUPOS_ARMADOS.md](estudios/2026-12-11/GRUPOS_ARMADOS.md).
 127. **¿Qué haría falta primero?** Una lectura humana con muestra probabilística, incluidas víctimas sin nota y víctimas de
      un solo medio. → ídem, 2.

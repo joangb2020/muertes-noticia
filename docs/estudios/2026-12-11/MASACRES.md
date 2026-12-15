@@ -198,7 +198,7 @@ líderes la razón es 9,1).
 - **Parte del instrumento** (`masacres_parte3/guiones/p03_instrumento_cobertura.py`, `tablas/p03_instrumento_cobertura.csv`).
   En las 300 celdas víctima por medio de las 40 víctimas que están en las dos listas, el mismo hecho tiene nota en el
   38,7 % de las celdas de la víctima y en el 48,3 % de las de su masacre: razón de 1,48 (1,27 a 1,77, remuestreo de
-  víctimas; 1,23 sin la regla de nombre). Como el hecho es el mismo, esa diferencia es del instrumento: buscar por lugar y
+  víctimas). Como el hecho es el mismo, esa diferencia es del instrumento: buscar por lugar y
   no por nombre. Dividiendo la razón total por esa parte, suponiendo que vale para todas las masacres y que los dos efectos
   se multiplican, queda una prima de cobertura:
 
@@ -217,7 +217,7 @@ líderes la razón es 9,1).
 ## Por año
 
 Cada año con su propio panel de medios, de 2022 a 2026 (2026 hasta el 2 de octubre: 96 masacres, 14 sin nota localizada, 14,6 %); la tabla completa y los
-paneles están en [`../ronda_2026-12-12/TODOS_LOS_ANIOS.md`](../ronda_2026-12-12/TODOS_LOS_ANIOS.md)
+paneles están en [`../2026-12-12/TODOS_LOS_ANIOS.md`](../2026-12-12/TODOS_LOS_ANIOS.md)
 (`masacres_parte3/guiones/p12_por_anio.py`). En todos los años la masacre tiene más odds de nota que el asesinato de un
 líder o un firmante del mismo panel (2,45; 2,63; 2,72 y 2,77 de 2022 a 2025, y 1,97 en 2026; ningún intervalo toca el uno),
 y la proporción de hechos sin nota es menor en las masacres que en la lista. Los niveles no se comparan entre años. Las

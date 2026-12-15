@@ -21,6 +21,21 @@ Convenciones:
   `insumos/01_lista_indepaz/indepaz/`; `verdad.py` y `correr.py` en `insumos/03_candidatas/instrumento_v10/`;
   `c07b_pares.py` en `insumos/04_cuerpos_y_lectura/codificacion_v10/`.
 
+**Esquema de trabajo y esquema de entrega.** Este diccionario describe la copia de `datos/base/`, no la base de
+trabajo. Al copiarla, `herramientas/reducir_base.py` quitó las columnas que ningún cálculo lee (la lista está en
+`datos/base/MANIFIESTO.json` y en `DATOS.md`): `responsable_lista` de víctimas; `fecha`, `departamento`, `municipio`
+y `divipola_mpio` de hechos; y dieciocho salidas del lector B en pares. Esas columnas no se describen aquí.
+
+Tres precisiones que conviene tener a mano:
+
+- **Sexo inferido.** `sexo_inferido` no es un dato de la lista: se deduce del primer nombre con una regla
+  (`M`, `F` o `ND`, donde `ND` no significa hombre); la lista no trae sexo.
+- **Granularidad geográfica.** El lugar de cada víctima llega al municipio (nombre, código DIVIPOLA y coordenadas de la
+  cabecera municipal o, si no la hay, de un punto del municipio; no del sitio del hecho); no hay vereda ni dirección.
+- **Enlace por hecho.** `id_hecho` agrupa a las víctimas con la misma fecha y el mismo municipio dentro de un año;
+  enlaza `victimas_v10.csv` con `hechos_v10.csv`, y por él cualquier tabla de hechos hereda la fecha y el lugar de sus
+  víctimas.
+
 ## Llaves y cardinalidades
 
 | Tabla | Una fila por | Llave | Filas | Filas del núcleo |
@@ -59,7 +74,6 @@ Una fila por víctima de la lista de Indepaz tras quitar duplicados (1 010; 418 
 | `ventana_electoral` | 0/1 | 0 (785), 1 (225) | 0; 0 | La fecha cae en una de tres ventanas fijas: 2017-11-11 a 2018-06-17, 2021-11-13 a 2022-06-19, 2025-11-08 a 2026-06-21 |
 | `figura_publica` | 0/1 | 1 en menos de cinco | 0; 0 | Marca de la lista |
 | `tambien_lider` | 0/1 | 1 en 16 | 0; 0 | Firmante que también estaba en la tabla de líderes (duplicado retirado) |
-| `responsable_lista` | vacía | | 1 010; 418 | La lista HTML no trae presunto responsable |
 | `fuente_lista` | texto | página y tabla de Indepaz (10 valores) | 0; 0 | De qué tabla sale la fila |
 | `fecha_consulta` | fecha | 2026-11-27 | 0; 0 | Día de la descarga |
 | `en_v9` | 0/1 | 1 exactamente en las 418 del núcleo | 0; 0 | El identificador de la víctima estaba en la versión 9 de la base (`06_exportar.py`, línea 39). No es un resumen de celdas |
@@ -74,10 +88,11 @@ Una fila por víctima de la lista de Indepaz tras quitar duplicados (1 010; 418 
 
 ## `hechos_v10.csv`
 
-Una fila por hecho (969; 398 en el núcleo). Columnas: `id_hecho`, `anio`, `fecha`, `departamento`, `municipio`,
-`divipola_mpio` (2 vacíos fuera del núcleo), `victimas_en_lista` y `victimas_hecho_indepaz` (1 a 8), `lideres` (0 a 8),
-`firmantes` (0 a 2), `victimas_con_nota_nac` y `victimas_con_nota_reg` (0 a 8). Se arma agrupando `victimas_v10.csv`
-por `id_hecho` (`f5_base.py`).
+Una fila por hecho (969; 398 en el núcleo). Columnas: `id_hecho`, `anio`, `victimas_en_lista` y
+`victimas_hecho_indepaz` (1 a 8), `lideres` (0 a 8), `firmantes` (0 a 2), `victimas_con_nota_nac` y
+`victimas_con_nota_reg` (0 a 8). Se arma agrupando `victimas_v10.csv` por `id_hecho` (`f5_base.py`). La fecha y el
+lugar del hecho no están en esta tabla (se retiraron de la copia); quien los necesite los toma de `victimas_v10.csv`
+por `id_hecho`, porque todas las víctimas de un hecho comparten fecha y municipio.
 
 ## `medios_v10.csv`
 
@@ -147,10 +162,9 @@ Una fila por nota candidata y víctima (50 553; 21 477 en el núcleo). Sin direc
 | `confirmacion`, `nombre_en_cuerpo` | texto, 0/1 | no, nombre, identifica_sin_nombre | 5 744; 3 938 | Si el nombre de la víctima está en el cuerpo (decide si el par pasa al lector B en la búsqueda ampliada) |
 | `codigo_A` | texto | 0, 1, M, X | 4 101; 3 938 | Código del lector de reglas |
 | `codigo_B` | texto | 0, 1, M, X | 39 901; 17 191 | Código del lector B tras la regla «ningún 1 sin nombre» |
-| `B_codigo_crudo`, `B_regla_sin_nombre` | | | | Código crudo de B y si se pasó de 1 a X por falta de nombre |
-| `B_nombra`, `B_es_otra_victima`, `B_apellido_coincide`, `B_trata_muerte` | | | | Campos de identidad de B |
-| `B_rol_nombrado`, `B_responsable`, `B_atribuye`, `B_voces`, `B_estigma`, `B_quien_estigma`, `B_agencia`, `B_organizacion_social`, `B_hecho_colectivo`, `B_replica_agencia`, `B_formato` | | | | Campos de encuadre de B; **sin validar** |
-| `B_version`, `B_huella`, `B_modelo`, `B_digest` | texto | b_v3, 297fab8f1f, qwen3:8b, una huella | | Versión de la instrucción, su huella, el modelo y la huella del modelo |
+| `B_codigo_crudo` | | | | Código crudo de B, antes de la regla «ningún 1 sin nombre» |
+| `B_nombra` | | | | Campo de identidad de B: si la nota nombra a la víctima |
+| `B_rol_nombrado` | | | | Campo de encuadre de B: el rol con que la nombra; **sin validar** |
 | `codigo_adjudicado`, `adj_gana`, `adj_par`, `adj_cierre` | | adj_gana: A, B, otro | | Decisión del adjudicador, qué lector ganó, identificador del par en el lote y si fue en el cierre |
 | `fuente_codigo` | texto | cuerpo, doble, adjudicado, wayback, pendiente_adjudicacion, pendiente_wayback, pendiente_B, sin_texto_visible | 1 891; 1 728 | De dónde sale el código final |
 | `codigo_final` | texto | 0, 1, M, X | 5 053; 4 313 | Código final del par |

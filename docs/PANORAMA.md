@@ -30,9 +30,11 @@ zona todos los años. En la red de masacres, 14 de las 154 de 2024 y 2025 quedan
 separa, y una masacre tiene más odds de nota que el asesinato de un líder o un firmante en los medios comerciales y
 regionales (2,69 en el núcleo), no en los alternativos; una parte de esa diferencia es del instrumento.
 
-**El documento de entrega es [`articulo/anteriores/informe_15/informe_15.pdf`](../articulo/anteriores/informe_15/informe_15.pdf)** (66 páginas:
-cuerpo y suplemento), con su fuente en `articulo/anteriores/informe_15/fuente/`. Los tres PDF largos de `articulo/` son la versión
-extensa, que se conserva como material complementario. Qué quedó en cada uno y por qué:
+**El documento vigente es el artículo corto, en [`articulo/corto/`](../articulo/corto/)**, con su respaldo en
+[`articulo/extendido/`](../articulo/extendido/). El documento de entrega anterior,
+[`articulo/anteriores/informe_15/informe_15.pdf`](../articulo/anteriores/informe_15/informe_15.pdf) (66 páginas, con su
+fuente en `articulo/anteriores/informe_15/fuente/`), y los PDF largos de `articulo/anteriores/` se conservan como
+material complementario. Qué quedó en cada uno de ellos y por qué:
 [`docs/estudios/2026-12-12/DECISIONES_DE_ENTREGA.md`](estudios/2026-12-12/DECISIONES_DE_ENTREGA.md). Toda la lectura de
 las notas es automática; la validación por lectura humana está diseñada y no se ha aplicado.
 
@@ -42,13 +44,13 @@ El repositorio tiene tres partes separadas:
   candidatas, cuerpos y lectura, adjudicación y cierre, base), con un `LEEME.md` por etapa.
 - `datos/`: la base ampliada completa (`datos/base/`, con `MANIFIESTO.json` de huellas SHA-256) y las covariables
   de municipio (`datos/territorio/`).
-- `analisis/`: el código de los cálculos, que lee solo `datos/` y escribe en `resultados/`; en
-  `analisis/ronda_2026-12-11/`, los guiones, tablas de agregados y figuras de los estudios complementarios y de las
-  verificaciones de diciembre de 2026, y en `analisis/ronda_2026-12-12/`, los modelos con las dos máscaras, todos los
-  años y la lectura profunda de las masacres (con un `LEEME.md` por estudio; la mayoría requiere la base de trabajo y no
-  se repite desde aquí).
-- `articulo/` y `video/`: el texto del estudio y el video, con sus fuentes; el documento de entrega en
-  `articulo/anteriores/informe_15/`.
+- `analisis/`: el código de los cálculos, por tema (`a01` base y cifra a `a10` sensibilidad, más `comun/`), que
+  escribe en `resultados/` y en las carpetas `tablas/` de cada tema. Los estudios complementarios de diciembre de 2026
+  (masacres, grupos armados, todos los años, modelos con las dos máscaras, lectura profunda de las masacres) quedaron
+  repartidos en esas carpetas temáticas, con un `LEEME.md` por estudio; la mayoría requiere la base de trabajo y no se
+  repite desde aquí. Correspondencia con la organización anterior en [`analisis/LEEME.md`](../analisis/LEEME.md).
+- `articulo/` y `video/`: el texto del estudio y el video, con sus fuentes; el artículo vigente en `articulo/corto/`,
+  su respaldo en `articulo/extendido/` y los documentos anteriores en `articulo/anteriores/`.
 
 `METODO.md` describe el procedimiento y el instrumento de lectura; `DATOS.md`, qué datos van y cuáles no;
 `docs/INSUMOS_Y_PROCEDIMIENTO.md`, el detalle de fuentes, permisos y conteos.
@@ -81,20 +83,25 @@ python comprobar.py                      # huellas de datos/base, de las tablas 
                                          # articulo/, y cifras ancla (núcleo, masacres, grupos armados y todos los
                                          # años); falla si algo no coincide
 python comprobar.py --actualizar-tablas  # reescribe analisis/MANIFIESTO_TABLAS.json
-python reproducir.py                # todas las etapas de cálculo, en orden
-python reproducir.py ancla red      # solo esas etapas
-python reproducir.py --listar       # etapas y guiones
+python reproducir.py rapido               # modo por defecto; alcance de cada etapa en docs/REPRODUCIR.md
+python reproducir.py rapido --solo base red  # solo esas etapas
+python reproducir.py --listar              # etapas, guiones y modo de cada uno
 python auditar.py --nombres <lista>      # revisión del contenido antes de compartir (la lista no está aquí)
 ```
+
+El modo rápido recalcula los recuentos principales, reutiliza las simulaciones y los resultados guardados y regenera
+las tablas, las figuras y los documentos; la recolección, la adjudicación y algunos análisis requieren insumos locales
+que no se distribuyen (ver [`REPRODUCIR.md`](REPRODUCIR.md)).
 
 **Antes de repetir.** (1) Trabaje en una copia: `reproducir.py` sobrescribe `resultados/`, que es la única
 referencia distribuida de las cifras que no son ancla. (2) Para una réplica real borre antes las cachés: varios guiones
 leen el ajuste guardado si existe y no reestiman (`resultados/cache/`, `resultados/modelos/cache/`,
 `resultados/bloques/cache/`, `resultados/sensibilidad/*.rds`; en particular `02_sbm.R`, `04_ergm.R`, `05_bayes.R`,
 `05b_bayes_hecho.R` y `funciones.R` con `datos.rds`). Las etapas dependen unas de otras: `modelos` lee el nulo que
-guarda `red`, y `bloques` y `sensibilidad` leen los ajustes de `modelos`; `reproducir.py` las corre en ese orden (etapas `base`, `red`, `modelos`,
-`sensibilidad`). El mando no tiene opción para limpiar cachés, y la corrida de `resultados/COMPROBACION.md` partió
-de cachés previas en algunas etapas. Una réplica independiente desde cachés vacías dio salidas
+guarda `red`, y `sensibilidad` lee los ajustes de `modelos`; `reproducir.py` las corre en ese orden (etapas `base`,
+`cifra`, `red`, `modelos`, `sensibilidad`; las de modelos y sensibilidad, solo en el modo `completo`). El mando no
+tiene opción para limpiar cachés, y la corrida histórica de `resultados/COMPROBACION.md` (del 2026-12-11, con el mando
+anterior) partió de cachés previas en algunas etapas. Una réplica independiente desde cachés vacías dio salidas
 idénticas en las etapas `ancla` y `red` y en nueve tareas rápidas de modelos, sensibilidad y bloques; las tareas
 largas (M0 a M4, ERGM, bayesianos) solo se comprobaron en la corrida de `resultados/COMPROBACION.md`. (3) La etapa de
 bloques usa `mclust` y `blockmodels`, que están en `entorno/paquetes_R.txt`. (4) Los fragmentos de
@@ -103,8 +110,8 @@ el manifiesto ni la verifica `comprobar.py`.
 
 `reproducir.py` corre los guiones uno tras otro, escribe la salida de cada guion en
 `resultados/registros/<etapa>_<guion>.txt` y el tiempo en `resultados/tiempos.csv`. Si `Rscript` no está en la ruta por
-defecto, se indica con la variable `MN_RSCRIPT`. La tabla `resultados/COMPROBACION.md` compara cada cifra con su valor
-de referencia.
+defecto, se indica con la variable `MN_RSCRIPT`. `resultados/COMPARACION_CIFRAS.md` compara el registro de cifras con
+la referencia congelada; `resultados/COMPROBACION.md` es la comparación histórica del 2026-12-11.
 
 ## Estado de cada etapa
 
@@ -124,7 +131,8 @@ de referencia.
 | Texto de las notas | `analisis/a07_texto_y_grupos/texto/` | requiere el corpus local, que no se distribuye |
 | Masacres, grupos armados y verificaciones | `analisis/a05_masacres/masacres/`, `grupos_armados/`, `verificaciones/` | requieren la base de trabajo y la caché local; `comprobar.py` verifica las huellas de sus tablas agregadas (`MANIFIESTO_TABLAS.json`) y sus cifras ancla |
 | Modelos con dos máscaras, todos los años, masacres por año y lectura profunda | `analisis/a03_modelos/modelos_dos_mascaras/`, `todos_los_anios/`, `masacres_parte3/` | requieren la base de trabajo y la caché local (y red para los años anteriores a 2022); `comprobar.py` verifica las huellas de sus tablas y las cifras ancla de todos los años (panel de cinco medios, 1 008 víctimas y 503 sin nota; panel de ocho, 598 y 122; masacres por año de 2022 a 2025, 340; 2026, hasta el 2 de octubre, 96) |
-| Documento de entrega | `articulo/anteriores/informe_15/` | se compila desde su fuente; `comprobar.py` verifica las huellas de los cuatro PDF de `articulo/` (`articulo/anteriores/MANIFIESTO_PDF.json`) |
+| Artículo corto y documento extendido | `articulo/corto/`, `articulo/extendido/` | los compila el modo rápido desde las cifras, tablas y figuras regeneradas |
+| Documento de entrega anterior | `articulo/anteriores/informe_15/` | se compila desde su fuente; `comprobar.py` verifica las huellas de los cuatro PDF de `articulo/` (`articulo/anteriores/MANIFIESTO_PDF.json`) |
 
 La red por año está en `analisis/a06_anios/todos_los_anios/`; los efectos por medio no están en este repositorio.
 
@@ -141,10 +149,11 @@ herramientas/           prensa_web.py (librería de descarga con sus reglas), ma
 insumos/                01 a 06, el código que construye la base, y robots.txt guardados
 datos/base/             base ampliada v12 con MANIFIESTO.json
 datos/territorio/       covariables de municipio
-analisis/               rutas.py y rutas.R, cifras_ancla.py, red/, modelos/, sensibilidad/, bloques/, texto/,
-                        ronda_2026-12-11/ y ronda_2026-12-12/ (estudios complementarios)
-articulo/, video/       texto del estudio y video, con sus fuentes; articulo/anteriores/informe_15/ es el documento de entrega
-resultados/             lo que escriben los cálculos y COMPROBACION.md
+analisis/               a01 a a10 por tema (base y cifra, red, modelos, captura, masacres, años, texto y grupos,
+                        lectura humana, generadores de cifras, sensibilidad), comun/ e historico/
+articulo/, video/       texto del estudio y video, con sus fuentes; articulo/corto/ es el artículo vigente,
+                        articulo/extendido/ su respaldo y articulo/anteriores/ los documentos anteriores
+resultados/             lo que escriben los cálculos, COMPARACION_CIFRAS.md y COMPROBACION.md (histórica)
 docs/                   procedimiento de insumos, libro de códigos y documentación detallada (empezar por INDICE.md)
 ```
 

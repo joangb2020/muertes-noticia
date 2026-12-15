@@ -35,7 +35,8 @@ for v, n in [("3", "Tres"), ("4 o más", "CuatroMas")]:
 for v, n in [("sí", "Pdet"), ("no", "NoPdet")]:
     a = at[("2022-2025", "pdet", v)]
     M[f"pm{n}Pct"] = num(a["pct_sin_nota"], 1)
-u = {r["periodo"]: r for r in lee("p01_un_solo_medio.csv")}["2024-2025"]
+    M[f"pm{n}Sin"], M[f"pm{n}N"] = num(a["sin_nota"]), num(a["masacres"])   # 2022 a 2025; en el núcleo son casillas menores que cinco
+u ={r["periodo"]: r for r in lee("p01_un_solo_medio.csv")}["2024-2025"]
 M["pmConNota"], M["pmUnSolo"], M["pmUnSoloPct"] = u["con_nota"], u["un_solo_medio"], num(u["pct_un_solo_medio"], 1)
 M["pmEnRegional"], M["pmEnAlternativo"], M["pmSoloComercial"] = u["con_nota_en_regional con sede"], u["con_nota_en_alternativo"], u["solo_comercial"]
 g = {r["periodo"]: r for r in lee("p02_regional.csv")}["2024-2025"]

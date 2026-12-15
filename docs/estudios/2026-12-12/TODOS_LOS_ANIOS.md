@@ -2,7 +2,7 @@
 
 Este documento responde: ¿las conclusiones del núcleo (2024 y 2025, once medios) valen para los otros años de la lista,
 cuáles se sostienen todos los años y cuáles son propias del núcleo? Reemplaza, como lectura por año, a
-[`../ronda_2026-12-11/SERIE_DE_TIEMPO.md`](../ronda_2026-12-11/SERIE_DE_TIEMPO.md), que conserva el modelo de tendencia y la
+[`../2026-12-11/SERIE_DE_TIEMPO.md`](../2026-12-11/SERIE_DE_TIEMPO.md), que conserva el modelo de tendencia y la
 primera nota recuperada. Es la versión que usa el informe de entrega (`articulo/anteriores/informe_15/informe_15.pdf`, sección 9 del
 cuerpo y apartado «Todos los años» del suplemento, tablas de años, brechas, medios locales, masacres y panel aparte).
 
@@ -172,7 +172,7 @@ Los niveles no se comparan entre años.
   (los mapas del proyecto empiezan en diciembre de 2021).
 
 El detalle de las masacres de 2022 a 2025 (lectura, red, instrumento y cobertura) está en
-[`../ronda_2026-12-11/MASACRES.md`](../ronda_2026-12-11/MASACRES.md).
+[`../2026-12-11/MASACRES.md`](../2026-12-11/MASACRES.md).
 
 ## Hacia atrás: 2019 a 2021, un panel aparte
 
@@ -241,4 +241,5 @@ que sube el sin nota de 2 a 10 puntos frente a la base completa.
 | Figuras | `todos_los_anios/guiones/g03_figuras.py` | `todos_los_anios/figuras/` |
 | Masacres por año | `masacres_parte3/guiones/p12_por_anio.py` | `masacres_parte3/tablas/p12_por_anio.csv` |
 
-Rutas relativas a `analisis/ronda_2026-12-12/`.
+Rutas relativas a la antigua carpeta `analisis/ronda_2026-12-12/`; hoy `todos_los_anios/` está en `analisis/a06_anios/`
+y `masacres_parte3/` en `analisis/a05_masacres/`.

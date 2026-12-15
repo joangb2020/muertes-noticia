@@ -48,7 +48,18 @@ tiene la misma estructura que el manifiesto que escribe `a9_base_ampliada.py`.
 | Columnas de la base que ningún cálculo lee: `responsable_lista` de `victimas_v10.csv`; `fecha`, `departamento`, `municipio` y `divipola_mpio` de `hechos_v10.csv`; dieciocho salidas del segundo lector en `pares_v10.csv` (`B_regla_sin_nombre`, `B_es_otra_victima`, `B_apellido_coincide`, `B_trata_muerte`, `B_responsable`, `B_atribuye`, `B_voces`, `B_estigma`, `B_quien_estigma`, `B_agencia`, `B_organizacion_social`, `B_hecho_colectivo`, `B_replica_agencia`, `B_formato`, `B_version`, `B_huella`, `B_modelo`, `B_digest`) | Ningún guion de `analisis/`, `figuras/` ni `pruebas/` las usa. Las quita `herramientas/reducir_base.py`, que anota la lista en `datos/base/MANIFIESTO.json`; todas las cifras salen iguales sin ellas. Quitar el lugar y la fecha de `hechos_v10.csv` no protege por sí solo: las mismas columnas siguen en `victimas_v10.csv`, unidas por `id_hecho`, porque algún cálculo las lee (coordenadas para la cercanía a 250 km, fecha y lugar para el orden del núcleo, la máscara de la red, la región y PDET, sexo inferido para los modelos). La protección es que la base no se redistribuye |
 
 Por eso las etapas de insumos no se pueden repetir desde aquí: requieren la red (y los sitios cambian) o la caché
-local de páginas. La etapa de cálculos sí se repite completa desde `datos/`.
+local de páginas. El repositorio privado reúne el código, la base de análisis seudonimizada, resultados agregados y
+documentación. Con el entorno indicado, `python reproducir.py rapido` recalcula los recuentos principales, reutiliza
+las simulaciones y los resultados guardados y regenera las tablas, las figuras y los documentos. La recolección, la
+adjudicación y algunos análisis requieren insumos locales que no se distribuyen. El alcance de cada etapa se detalla
+en [`docs/REPRODUCIR.md`](docs/REPRODUCIR.md).
+
+**Tablas por celda bajo acceso restringido.** `resultados/para_figuras/red_barajada_estados.csv` (estados de cada
+celda en las dos máscaras junto al simulado, con año, posición, grado y medio) y
+`analisis/a05_masacres/masacres/tablas/base_celdas_masacres.csv` (celdas de masacres, enlazables con
+`base_masacres.csv` por un identificador público) no llevan identificadores directos, pero son tablas por celda: con
+ellas se recuperan perfiles completos de víctimas o de hechos. Quedan dentro del acceso restringido de este repositorio
+y no deben distribuirse fuera de él, ni en una copia para terceros que prometa solo información agregada.
 
 ## Licencia de los datos
 
@@ -60,6 +71,11 @@ queda reservado a la auditoría y la reproducción de este trabajo. No se redist
 
 Llaves: `id_victima` (víctima), `id_hecho` (hecho; varias víctimas pueden compartirlo), `medio`, `anio`, `id_nota`.
 
+Este diccionario describe las columnas que trae la copia de `datos/base/`; las retiradas (tabla de arriba) no están.
+Sexo inferido: se deduce del primer nombre con una regla (`M`, `F` o `ND`), no lo trae la lista. Granularidad
+geográfica: municipio, con las coordenadas de su cabecera, nunca el sitio exacto del hecho. Enlace por hecho:
+`id_hecho` agrupa a las víctimas con la misma fecha y municipio, y por él la tabla de hechos hereda su fecha y lugar.
+
 ### `victimas_v10.csv` (una fila por víctima, 1 010)
 
 | Columna | Qué es |
@@ -70,7 +86,7 @@ Llaves: `id_victima` (víctima), `id_hecho` (hecho; varias víctimas pueden comp
 | `fecha`, `ventana_electoral` | Fecha del hecho y si cae en ventana electoral |
 | `dist_bogota_km`, `dist_capital_km`, `capital_dep` | Distancias y si el municipio es capital |
 | `sexo_inferido`, `sexo_lista` | Sexo inferido del nombre de pila (M, F o ND) y el que trae la lista; `sexo_lista` está vacía en toda la base (las listas de 2022 a 2026 no lo traen) |
-| `figura_publica`, `tambien_lider`, `responsable_lista`, `fuente_lista`, `fecha_consulta` | Atributos de la lista; `responsable_lista` está vacía en toda la base |
+| `figura_publica`, `tambien_lider`, `fuente_lista`, `fecha_consulta` | Atributos de la lista (`responsable_lista`, vacía en toda la base de trabajo, se retiró de esta copia) |
 | `unos_nac`, `na_nac`, `sin_nota_nac`, `unos_panel8`, `celdas_reg_en_alcance`, `unos_reg`, `unos_pulzo` | Resúmenes de sus celdas |
 | `sin_nota_nac_dirigida`, `sin_nota_nac_cerrada`, `victima_lectura_dirigida` | La cifra central de la víctima en las dos versiones anteriores de la base y si entró a la lectura dirigida |
 | `en_v9` | El identificador de la víctima estaba en la versión 9 de la base (1 en las 418 del núcleo) |
@@ -96,7 +112,8 @@ Llaves: `id_victima` (víctima), `id_hecho` (hecho; varias víctimas pueden comp
 | `regla`, `prioridad`, `prioridad_ampliada`, `cierta` | Regla del emparejamiento que la volvió candidata |
 | `leida`, `fuente_texto`, `fecha_publicacion`, `fuente_fecha`, `dias_desde_hecho`, `fuera_ventana` | Lectura y fecha |
 | `codigo_A` | Código del lector de reglas |
-| `codigo_B`, `B_*` | Código y campos del modelo de lenguaje local (rol nombrado, responsable, voces, estigma, agencia, formato, versión de instrucción, huella, modelo) |
+| `codigo_B`, `B_codigo_crudo`, `B_nombra`, `B_rol_nombrado` | Código del modelo de lenguaje local, su código antes de normalizar, si nombra a la víctima y con qué rol (las demás salidas del segundo lector se retiraron de esta copia; ver la tabla de arriba) |
+| `tipo`, `confirmacion`, `nombre_en_cuerpo` | Cómo se volvió candidata (instrumento, extra, ampliada o archivo de Internet) y si el nombre de la víctima está en el cuerpo de la nota |
 | `codigo_adjudicado`, `adj_*` | Decisión del adjudicador en los desacuerdos |
 | `codigo_final`, `fuente_codigo` | Código final del par y de dónde sale |
 

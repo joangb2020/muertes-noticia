@@ -9,6 +9,9 @@ Uso:
     python reproducir.py rapido --solo red cifras    solo esas etapas del modo
     python reproducir.py --listar             etapas, guiones y modo de cada uno
 
+Un modo mal escrito, una opción desconocida o una etapa inexistente terminan con código 2; si --solo solo
+selecciona etapas sin guiones en el modo pedido (o de la etapa local), se avisa y el código es 3.
+
 Cada guion escribe su salida de texto en resultados/registros/<etapa>_<nombre>.txt y su tiempo en
 resultados/tiempos.csv. Los guiones corren uno tras otro (un solo proceso pesado a la vez). La raíz del repositorio
 se pasa a cada guion en la variable de entorno MN_REPO.
@@ -136,6 +139,7 @@ ETAPAS: dict[str, list[tuple[str, list[str], str]]] = {
         ("cifras_anios", py(f"{A}/a09_cifras/cifras_anios.py"), "rapido"),
         ("cifras_nuevas", py(f"{A}/a09_cifras/cifras_nuevas.py"), "rapido"),
         ("cifras_pedidas", py(f"{A}/a09_cifras/cifras_pedidas.py"), "rapido"),
+        ("cifras_perfil", py(f"{A}/a09_cifras/cifras_perfil.py"), "rapido"),
         ("escribir_cifras", py("cifras/escribir_cifras.py"), "rapido"),
         ("comparar_cifras", py("cifras/comparar_cifras.py", "resultados/COMPARACION_CIFRAS.md"), "rapido"),
         ("para_figuras", py(f"{A}/comun/para_figuras.py"), "rapido"),
@@ -215,15 +219,39 @@ def main(argumentos: list[str]) -> int:
     if "--listar" in argumentos:
         listar()
         return 0
-    modo = next((a for a in argumentos if a in MODOS), "rapido")
+    # Antes de --solo solo caben un modo y nada más; después, solo nombres de etapa. Lo mal escrito se rechaza.
+    corte = argumentos.index("--solo") if "--solo" in argumentos else len(argumentos)
+    previos = argumentos[:corte]
+    malos = [a for a in previos if a not in MODOS]
+    if malos or len(previos) > 1:
+        print("argumentos no válidos:", " ".join(malos or previos),
+              f"(modos: {', '.join(MODOS)}; opciones: --solo ETAPA ..., --listar)")
+        return 2
+    modo = previos[0] if previos else "rapido"
     solo = []
     if "--solo" in argumentos:
-        solo = [a for a in argumentos[argumentos.index("--solo") + 1:] if not a.startswith("-")]
+        solo = argumentos[corte + 1:]
+        if not solo:
+            print("--solo necesita al menos una etapa (ver python reproducir.py --listar)")
+            return 2
+        if "local" in solo:
+            print("la etapa «local» no corre desde este mando: sus guiones necesitan archivos de trabajo que no se "
+                  "publican (ver python reproducir.py --listar y docs/REPRODUCIR.md)")
+            return 2
         desconocidas = [e for e in solo if e not in ETAPAS]
         if desconocidas:
-            print("etapas desconocidas:", ", ".join(desconocidas))
+            print("etapas desconocidas:", ", ".join(desconocidas), "(etapas:", ", ".join(ETAPAS) + ")")
             return 2
     nivel = MODOS.index(modo)
+    if solo:
+        vacias = [e for e in solo if not any(MODOS.index(m) <= nivel for _, _, m in ETAPAS[e])]
+        for e in vacias:
+            nota = (" Sus guiones piden un modo mayor." if ETAPAS[e] else
+                    " Sus guiones son de la etapa local y no corren aquí." if LOCAL.get(e) else "")
+            print(f"AVISO: la etapa {e} no tiene guiones que correr en el modo {modo}.{nota}")
+        if len(vacias) == len(solo):
+            print("resultado: no se corrió nada")
+            return 3
     RESULTADOS.mkdir(exist_ok=True)
     tiempos = RESULTADOS / "tiempos.csv"
     cabecera = ["fecha", "modo", "etapa", "guion", "codigo_salida", "segundos"]

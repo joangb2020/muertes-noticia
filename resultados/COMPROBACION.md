@@ -1,5 +1,10 @@
 # Comprobación: cifra de referencia frente a cifra obtenida desde este repositorio
 
+> **Documento histórico (corrida del 2026-12-11).** Usa el mando anterior, `correr_calculos.py`, que ya no existe; el
+> mando vigente es `reproducir.py` (ver [`../docs/REPRODUCIR.md`](../docs/REPRODUCIR.md)) y la comparación vigente con
+> las cifras de referencia está en [`COMPARACION_CIFRAS.md`](COMPARACION_CIFRAS.md). Las rutas y los nombres de etapa
+> de este documento son los de entonces.
+
 Corrida del 11 de diciembre de 2026 con `correr_calculos.py`, etapa por etapa, leyendo solo `datos/`, en una máquina
 con Windows 11, Python 3.14.10 y R 4.6.2 (versiones en `entorno/`). Las cifras de referencia son las de los informes de
 cálculo del proyecto, producidas con el mismo código antes de ordenarlo en este repositorio (y, para la red, con un

@@ -123,7 +123,7 @@ def dibujar():
             S.conteo(ax, d["pct_mas"], y, color=COLOR_MAS, s=30, z=5)
             if max(d["pct_lis"], d["pct_mas"]) < 2:
                 # puntos casi superpuestos: los conteos exactos a la derecha
-                ax.text(4.5, y, "{} hechos de la lista; {} {}".format("<5" if d["lis_menor5"] else S.num(d["k_lis"]),
+                ax.text(6.5, y, "con nota: {} hechos y {} {}".format("<5" if d["lis_menor5"] else S.num(d["k_lis"]),
                                                        S.num(d["k_mas"]), "masacre" if d["k_mas"] == 1 else "masacres"),
                         ha="left", va="center", fontsize=S.T_CHICO, color=S.TINTA_SUAVE, zorder=3,
                         bbox=dict(facecolor="white", edgecolor="none", pad=0.4))
@@ -153,7 +153,7 @@ def dibujar():
     ax.set_xlim(-2.5, 92)
     ax.set_xticks(range(0, 81, 20))
     ax.xaxis.set_major_formatter(S.formato_coma(0))
-    ax.set_xlabel("Hechos observados con nota localizada (%)")
+    ax.set_xlabel("Hechos con nota localizada (%)")
     ax.spines["left"].set_visible(False)
     ax.grid(axis="x", color="#eef0f1", lw=0.6, zorder=0)
     ax.set_axisbelow(True)

@@ -47,15 +47,15 @@ Las tres cifras miden cosas distintas y se dan siempre en este orden (informe, s
    archivo de Internet): **es un escenario, sin cota inferior propia** y con otro estimando, porque en un catálogo externo no
    hallar una nota no equivale a un cero. Nunca se presenta como la cifra corregida.
 
-Detalle: [`../ronda_2026-12-11/CONTRASTE_DE_MARCO.md`](../ronda_2026-12-11/CONTRASTE_DE_MARCO.md) y
-[`../ronda_2026-12-11/MARCO_AMPLIADO.md`](../ronda_2026-12-11/MARCO_AMPLIADO.md).
+Detalle: [`../2026-12-11/CONTRASTE_DE_MARCO.md`](../2026-12-11/CONTRASTE_DE_MARCO.md) y
+[`../2026-12-11/MARCO_AMPLIADO.md`](../2026-12-11/MARCO_AMPLIADO.md).
 
 ## 3. Las 22 celdas de la revisión de los ceros y la regla de pago: escenarios, la base no cambia
 
 - **Las 22 celdas.** La búsqueda del nombre en el cuerpo de las notas ya descargadas halló nota dentro de la ventana en 22 de
   las 3 268 celdas en cero (0,7 %). Tres de esas víctimas están entre las 64: si se contaran, la cifra bajaría a **61**. Las
   tres están entre las 26 que ganan nota en el marco ampliado, de modo que el escenario acumulado sigue en 38
-  ([`../ronda_2026-12-11/REVISION_DE_CEROS.md`](../ronda_2026-12-11/REVISION_DE_CEROS.md)).
+  ([`../2026-12-11/REVISION_DE_CEROS.md`](../2026-12-11/REVISION_DE_CEROS.md)).
 - **La regla de pago.** Las notas de pago se leen solo por titular y entradilla. Si las páginas que se declaran gratuitas se
   leyeran con cuerpo, el último paso de los escenarios acumulados quedaría en **35**. El escenario en que los X fueran nota
   también da 35, en parte con otras víctimas.
@@ -78,5 +78,5 @@ como ilustración (informe, sección 10.1), y la herramienta de validación list
 - **plan de 9 h 36 min**: la búsqueda independiente (4 h 08), la tanda de positivos frágiles (2 h 41) y la primera parte de
   la tanda de descartes de las víctimas sin nota (2 h 47).
 
-Detalle en [`../ronda_2026-12-11/LECTURA_HUMANA.md`](../ronda_2026-12-11/LECTURA_HUMANA.md). Mientras no se haga, las cifras
+Detalle en [`../2026-12-11/LECTURA_HUMANA.md`](../2026-12-11/LECTURA_HUMANA.md). Mientras no se haga, las cifras
 del informe son las del instrumento automático.

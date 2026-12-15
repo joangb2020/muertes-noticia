@@ -45,10 +45,17 @@ def main() -> int:
              ["biber", BASE],
              ["pdflatex", "-interaction=nonstopmode", BASE + ".tex"],
              ["pdflatex", "-interaction=nonstopmode", BASE + ".tex"]]
-    for p in pasos:
-        if correr(p) != 0 and p[0] != "pdflatex":
+    import time
+    inicio = time.time()
+    for i, p in enumerate(pasos):
+        # la primera pasada se detiene en el primer error; las siguientes se juzgan por el registro
+        if correr(p) != 0 and (i == 0 or p[0] != "pdflatex"):
             print("Falló:", " ".join(p))
             return 1
+    pdf_nuevo = AQUI / (BASE + ".pdf")
+    if not pdf_nuevo.exists() or pdf_nuevo.stat().st_mtime < inicio:
+        print("Falló: la compilación no dejó un PDF nuevo")
+        return 1
     log = (AQUI / (BASE + ".log")).read_text(encoding="utf-8", errors="replace")
     errores = [l for l in log.splitlines() if l.startswith("!")]
     indefinidas = re.findall(r"(?:Reference|Citation) `([^']+)' .*undefined", log)

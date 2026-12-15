@@ -118,7 +118,7 @@ def dibujar():
     xmax = 215
     bx.add_patch(Rectangle((cota, -0.6), sn - cota, ny + 0.2, facecolor=S.VERDE_CLARO, edgecolor="none", zorder=0, alpha=0.55))
     bx.axvline(sn, color=S.VERDE, lw=1.4, zorder=1)
-    bx.text(sn + 1.5, ny - 0.45, "conteo de la lista: {} (identificación de {} a {})".format(S.num(sn), S.num(cota), S.num(sn)),
+    bx.text(sn + 1.5, ny - 0.45, "recuento de la lista: {} (identificación de {} a {})".format(S.num(sn), S.num(cota), S.num(sn)),
             ha="left", va="center", fontsize=S.T_CHICO, color=S.VERDE, fontweight="bold")
     for i, (cid, lab, macro) in enumerate(CAPTURA):
         r = cap[cid]

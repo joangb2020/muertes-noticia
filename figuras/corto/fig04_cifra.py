@@ -45,7 +45,7 @@ def dibujar():
     assert (N, sn, cota, emin, emax, econ, censo, msin, mcota, mtodo) == (418, 64, 28, 53, 68, 23, 61, 53, 17, 38)
 
     fig, ax = plt.subplots(figsize=(S.ANCHO, 7.4 * S.CM))
-    fig.subplots_adjust(left=0.278, right=0.985, top=0.86, bottom=0.14)
+    fig.subplots_adjust(left=0.30, right=0.985, top=0.86, bottom=0.14)
     filas_y = [6.35, 5.0, 4.0, 3.0, 1.55, 0.55]
     y_raya = 2.28
     # referencia vertical en el conteo
@@ -104,8 +104,8 @@ def dibujar():
             bbox=dict(facecolor="white", edgecolor="none", pad=0.6))
 
     etiquetas = [
-        "Conteo bajo el protocolo; con\narchivo completo, entre 28 y 64",
-        "Escenarios de lectura (todos los\npares de una clase de duda)",
+        "Recuento bajo el protocolo;\nal completar, entre 28 y 64",
+        "Escenarios de recodificación de\nla lectura, simples y acumulados",
         "Envolvente de escenarios: lectura\ny celdas sin observar a la vez",
         "Nombre buscado en el cuerpo\nde las notas descargadas",
         "Marco ampliado: más la capa\nregional, con su cota",

@@ -41,7 +41,7 @@ muestra aleatoria estratificada por código y lector, con pesos), cinco repetido
 un segundo lector y una búsqueda independiente de 15 de las 64 víctimas en los once medios, desde tres días antes del
 hecho y hecha antes de ver sus candidatas, que separa las notas dentro de la ventana de las posteriores (versión 2, con un
 plan de 9 h 36 min). Ninguna respuesta humana existe
-todavía; el diseño completo está en [ronda_2026-12-11/LECTURA_HUMANA.md](ronda_2026-12-11/LECTURA_HUMANA.md). Por eso la cifra central se dice «sin nota localizada bajo un
+todavía; el diseño completo está en [estudios/2026-12-11/LECTURA_HUMANA.md](estudios/2026-12-11/LECTURA_HUMANA.md). Por eso la cifra central se dice «sin nota localizada bajo un
 protocolo de lectura automática».
 
 ## 3. Qué decide solo el lector de reglas
@@ -70,7 +70,7 @@ víctimas sin nota con sus once celdas observadas) y 64; las dos tratan los cero
 
 **La cifra central no tiene intervalo de muestreo.** 64 es un conteo sobre la lista completa bajo el protocolo, no una
 estimación de una muestra; su incertidumbre es de medición. Lo que hay son escenarios explícitos (recontados desde
-`datos/base/`; detalle en [ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md)): sin tocar las celdas sin
+`datos/base/`; detalle en [estudios/2026-12-11/REANALISIS.md](estudios/2026-12-11/REANALISIS.md)): sin tocar las celdas sin
 observar, de 53 (toda X, M y nota de solo titular con el nombre pasan a 1) a 68 (se retiran los unos adjudicados); si
 además de eso todas las celdas sin observar fueran nota, 25 (por debajo de la cota de 28 porque combina los dos
 supuestos). El modelo bayesiano por hecho (B2h, 58,9; 54 a 63) **no** es un intervalo de
@@ -106,7 +106,7 @@ regiones. Además, el intercambio del nulo de márgenes fijos puede mover esos u
 en una celda que solo está observada porque era 1: el nulo genera estados que la regla de observación no permite. Una
 máscara simétrica (las 143 celdas de esas víctimas sin observar) es la alternativa limpia; con ella la red queda con
 1 042 unos y 288 sin observar, y la cifra central sigue en 64. Los resultados de red de `resultados/` usan la máscara
-actual; el reanálisis ([ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md)) corre las dos máscaras con el
+actual; el reanálisis ([estudios/2026-12-11/REANALISIS.md](estudios/2026-12-11/REANALISIS.md)) corre las dos máscaras con el
 mismo muestreador (20 000 redes cada una): la homofilia por hecho, la homofilia por región y la cercanía regional pasan
 todas las correcciones con cualquiera de las dos; la co-cobertura de pares de medios de 2024 sí depende de la máscara.
 
@@ -118,7 +118,7 @@ todas las correcciones con cualquiera de las dos; la co-cobertura de pares de me
   (NODF con el hecho como nodo, 0,040 o 0,058). La familia declarada y corregida está en el reanálisis: por encima de los
   grados quedan solo el hecho y la región (homofilia por hecho, por región y cercanía regional). Esa familia se fijó antes
   del reanálisis, pero se eligió durante la exploración de los mismos datos: no es un registro previo, y la cercanía se
-  añadió después de ver resultados ([ronda_2026-12-11/NULO_DE_LA_RED.md](ronda_2026-12-11/NULO_DE_LA_RED.md), sección 4).
+  añadió después de ver resultados ([estudios/2026-12-11/NULO_DE_LA_RED.md](estudios/2026-12-11/NULO_DE_LA_RED.md), sección 4).
 - **Convergencia de `lme4`.** Las salidas de M0 a M4h (`resultados/modelos_glmm.txt`, `resultados/modelos_hecho.txt`)
   traen avisos de Hessiano degenerado o casi no identificable; por su posición parecen de pliegues de la validación
   cruzada, pero no se puede descartar que alguno sea de un ajuste principal. En el reanálisis, el modelo con efecto de
@@ -126,7 +126,7 @@ todas las correcciones con cualquiera de las dos; la co-cobertura de pares de me
   `analisis/a03_modelos/05_modelos_validacion.R`). Después se escribió el diagnóstico de convergencia con
   las dos máscaras y se corrieron el modelo con cercanía y efecto de hecho: M1 a M3 y M2c convergen sin avisos, y los
   modelos con efecto de hecho quedan en la frontera, donde no separan víctima de hecho
-  ([ronda_2026-12-12/MODELOS_DOS_MASCARAS.md](ronda_2026-12-12/MODELOS_DOS_MASCARAS.md)). La bondad de ajuste con bootstrap
+  ([estudios/2026-12-12/MODELOS_DOS_MASCARAS.md](estudios/2026-12-12/MODELOS_DOS_MASCARAS.md)). La bondad de ajuste con bootstrap
   paramétrico que reajusta el modelo no se corrió.
 - **Covariables de municipio.** `datos/territorio/covariables_municipio.csv` (PDET, ruralidad, pobreza) no tiene guion,
   versión ni fecha de las listas de origen en el repositorio, y no está en el manifiesto.
@@ -156,10 +156,10 @@ todas las correcciones con cualquiera de las dos; la co-cobertura de pares de me
   más, lo que puede subir el grado de víctimas ya cubiertas.
 - **Muestreador del nulo.** En la corrida de este repositorio cada red nula parte de la observada y recibe 400 pasos por
   año; los márgenes se conservan por construcción, pero no hay diagnóstico de mezcla ni comprobación de uniformidad. El
-  reanálisis con cadenas largas está en [ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md); ese
+  reanálisis con cadenas largas está en [estudios/2026-12-11/REANALISIS.md](estudios/2026-12-11/REANALISIS.md); ese
   intercambio (curveball restringido) no es irreducible para toda máscara, y la referencia del artículo es una cadena de
   lazos con soporte y uniformidad comprobados en casos pequeños enumerables, que en estos datos da las mismas medias, colas
-  y valores p ([ronda_2026-12-11/NULO_DE_LA_RED.md](ronda_2026-12-11/NULO_DE_LA_RED.md)).
+  y valores p ([estudios/2026-12-11/NULO_DE_LA_RED.md](estudios/2026-12-11/NULO_DE_LA_RED.md)).
 - **Hechos.** Un hecho es misma fecha y mismo municipio. Dos víctimas de un mismo ataque registradas con fechas distintas
   quedan en hechos distintos.
 - **Sexo.** Inferido del nombre de pila; 124 de las 418 quedan sin determinar. «ND» no quiere decir hombre.
@@ -178,16 +178,16 @@ todas las correcciones con cualquiera de las dos; la co-cobertura de pares de me
 - **Años 2022, 2023 y 2026**: en la base, pero fuera del núcleo; 2026 cortado en la lista. En La Silla Vacía de 2022
   (catálogo con una sola dirección) y de 2023 hasta septiembre, la regla de cobertura da días por cubiertos que no lo
   están, y la base trata esas celdas como ceros sin candidatas cuando son celdas sin observar
-  ([ronda_2026-12-11/SERIE_DE_TIEMPO.md](ronda_2026-12-11/SERIE_DE_TIEMPO.md)). No afecta al núcleo.
+  ([estudios/2026-12-11/SERIE_DE_TIEMPO.md](estudios/2026-12-11/SERIE_DE_TIEMPO.md)). No afecta al núcleo.
 - **Marco ampliado** (capa regional, catálogos externos GDELT y Media Cloud, mapas de medios locales; 64 baja a 38):
   cambia el estimando; cada catálogo ve una
   fracción distinta de cada medio, así que sus escalones no son proporciones de un marco definido. 38 es un escenario
   acumulado de fuentes y búsqueda, sin cota inferior propia; con el mismo protocolo en las dos capas, la capa regional
   quita 13 víctimas y la búsqueda pesa más
-  ([ronda_2026-12-11/CONTRASTE_DE_MARCO.md](ronda_2026-12-11/CONTRASTE_DE_MARCO.md)).
+  ([estudios/2026-12-11/CONTRASTE_DE_MARCO.md](estudios/2026-12-11/CONTRASTE_DE_MARCO.md)).
 - **Masacres y grupos armados**: estudios complementarios leídos solo por lectores automáticos, con dos lectores y
   adjudicador: en las masacres, el lector de reglas, el lector B y el adjudicador del instrumento (kappa binario 0,64); en
   la atribución de grupos armados, un lector de reglas y el modelo local, con adjudicador (kappa 0,41)
-  ([ronda_2026-12-11/MASACRES.md](ronda_2026-12-11/MASACRES.md),
-  [ronda_2026-12-11/GRUPOS_ARMADOS.md](ronda_2026-12-11/GRUPOS_ARMADOS.md)).
+  ([estudios/2026-12-11/MASACRES.md](estudios/2026-12-11/MASACRES.md),
+  [estudios/2026-12-11/GRUPOS_ARMADOS.md](estudios/2026-12-11/GRUPOS_ARMADOS.md)).
 - **Campos de encuadre** del lector B y cálculos sobre el texto (`analisis/a07_texto_y_grupos/texto/`): sin validar.

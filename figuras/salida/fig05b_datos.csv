@@ -63,7 +63,7 @@ v2_03_correcciones:F25:lz_emp:alt_h:p,0.0337983100844958,"rango 16; Solo en inde
 v2_03_contrastes:lz_emp:alt_h:bigote_inf,0.03220705106624708,p ± error por lotes
 v2_03_contrastes:lz_emp:alt_h:bigote_sup,0.03538956910274452,p ± error por lotes
 v2_03_correcciones:F25:lz_emp:alt_h:pasa_holm,0,1 si pasa Holm
-v2_03_correcciones:F25:lz_emp:modularidad:p,0.0363981800909954,rango 17; Modularidad (Louvain)
+v2_03_correcciones:F25:lz_emp:modularidad:p,0.0363981800909954,rango 17; Modularidad (Barber)
 v2_03_contrastes:lz_emp:modularidad:bigote_inf,0.03496713336330196,p ± error por lotes
 v2_03_contrastes:lz_emp:modularidad:bigote_sup,0.03782922681868884,p ± error por lotes
 v2_03_correcciones:F25:lz_emp:modularidad:pasa_holm,0,1 si pasa Holm

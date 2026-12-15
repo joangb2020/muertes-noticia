@@ -1,0 +1,34 @@
+clave,valor,texto,unidad,denominador,clase,metodo,semilla,guion,origen
+perfilCaribeN,55,55,víctimas,,conteo,víctimas del núcleo: Caribe,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilCaribeSin,5,5,víctimas,55,conteo,sin nota localizada: Caribe,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilCaribePct,9.1,"9{,}1",%,55,conteo,porcentaje sin nota localizada: Caribe,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilSuroccidenteN,131,131,víctimas,,conteo,víctimas del núcleo: Suroccidente,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilSuroccidenteSin,17,17,víctimas,131,conteo,sin nota localizada: Suroccidente,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilSuroccidentePct,13.0,"13{,}0",%,131,conteo,porcentaje sin nota localizada: Suroccidente,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilAntioquiaChocoN,73,73,víctimas,,conteo,víctimas del núcleo: Antioquia y Chocó,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilAntioquiaChocoSin,10,10,víctimas,73,conteo,sin nota localizada: Antioquia y Chocó,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilAntioquiaChocoPct,13.7,"13{,}7",%,73,conteo,porcentaje sin nota localizada: Antioquia y Chocó,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilCentroSurOrienteN,99,99,víctimas,,conteo,"víctimas del núcleo: Centro, sur y oriente",no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilCentroSurOrienteSin,19,19,víctimas,99,conteo,"sin nota localizada: Centro, sur y oriente",no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilCentroSurOrientePct,19.2,"19{,}2",%,99,conteo,"porcentaje sin nota localizada: Centro, sur y oriente",no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilNororienteN,60,60,víctimas,,conteo,víctimas del núcleo: Nororiente,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilNororienteSin,13,13,víctimas,60,conteo,sin nota localizada: Nororiente,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilNororientePct,21.7,"21{,}7",%,60,conteo,porcentaje sin nota localizada: Nororiente,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilLiderN,348,348,víctimas,,conteo,víctimas del núcleo: Líder social,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilLiderSin,55,55,víctimas,348,conteo,sin nota localizada: Líder social,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilLiderPct,15.8,"15{,}8",%,348,conteo,porcentaje sin nota localizada: Líder social,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilFirmanteN,70,70,víctimas,,conteo,víctimas del núcleo: Firmante del Acuerdo,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilFirmanteSin,9,9,víctimas,70,conteo,sin nota localizada: Firmante del Acuerdo,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilFirmantePct,12.9,"12{,}9",%,70,conteo,porcentaje sin nota localizada: Firmante del Acuerdo,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilCapitalN,57,57,víctimas,,conteo,víctimas del núcleo: Capital de departamento,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilCapitalSin,5,5,víctimas,57,conteo,sin nota localizada: Capital de departamento,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilCapitalPct,8.8,"8{,}8",%,57,conteo,porcentaje sin nota localizada: Capital de departamento,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilNoCapitalN,361,361,víctimas,,conteo,víctimas del núcleo: Otro municipio,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilNoCapitalSin,59,59,víctimas,361,conteo,sin nota localizada: Otro municipio,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilNoCapitalPct,16.3,"16{,}3",%,361,conteo,porcentaje sin nota localizada: Otro municipio,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilHechoUnaN,386,386,víctimas,,conteo,víctimas del núcleo: Con una víctima,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilHechoUnaSin,64,64,víctimas,386,conteo,sin nota localizada: Con una víctima,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilHechoUnaPct,16.6,"16{,}6",%,386,conteo,porcentaje sin nota localizada: Con una víctima,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilHechoVariasN,32,32,víctimas,,conteo,víctimas del núcleo: Con dos o más víctimas,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilHechoVariasSin,0,0,víctimas,32,conteo,sin nota localizada: Con dos o más víctimas,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv
+perfilHechoVariasPct,0.0,"0{,}0",%,32,conteo,porcentaje sin nota localizada: Con dos o más víctimas,no aplica,analisis/a09_cifras/cifras_perfil.py,datos/base/victimas_v10.csv y celdas_v10.csv

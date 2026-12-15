@@ -14,7 +14,14 @@ from rutas import BASE, ANALISIS  # noqa: E402
 B = str(BASE) + "/"; DIR_RE = str(ANALISIS / "a01_base_y_cifra") + "/"
 M11 = ["espectador", "caracol", "infobae", "blu", "cambio", "heraldo", "vanguardia", "lasilla", "las2orillas", "colombiainforma", "verdadabierta"]
 V = pd.read_csv(B + "victimas_v10.csv", dtype=str, keep_default_na=False); V = V[V.anio.isin(["2024", "2025"])]
-T = pd.read_csv(MN + "articulo_2026-12/datos_nuevos/B_territorio_2026-12-11/victimas_territorio_LOCAL.csv", dtype=str)
+# Guion de la etapa local: la tabla de territorio por víctima vive en la carpeta de trabajo y no se publica.
+MN = pathlib.Path(r"<raiz_de_trabajo>")
+TERR_LOCAL = MN / "articulo_2026-12" / "datos_nuevos" / "B_territorio_2026-12-11" / "victimas_territorio_LOCAL.csv"
+if not TERR_LOCAL.exists():
+    sys.exit("09_brechas_error_diferencial.py es un guion de la etapa local: falta la tabla de territorio por víctima "
+             f"({TERR_LOCAL.relative_to(MN).as_posix()} bajo la carpeta de trabajo), que no se publica. Su salida "
+             "agregada está versionada en analisis/a01_base_y_cifra/tablas/09_brechas_error_diferencial.json.")
+T = pd.read_csv(TERR_LOCAL, dtype=str)
 V = V.merge(T[["id_victima", "pdet", "cod"]], on="id_victima", how="left"); assert V.pdet.notna().all() and len(V) == 418
 C = pd.read_csv(B + "celdas_v10.csv", dtype=str, keep_default_na=False)
 C = C[(C.anio.isin(["2024", "2025"])) & (C.capa == "nacional") & (C.medio.isin(M11))]

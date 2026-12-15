@@ -16,6 +16,12 @@ redNodfObs,56.2108711452122,"56{,}21",,,,NODF total observado,no aplica,analisis
 redNodfNulo,56.9700413225521,"56{,}97",,,,"NODF total, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
 redNodfP,0.0186990650467477,"0{,}019",,,,"NODF total, p de dos colas",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
 redNodfMedObs,68.325797988591,"68{,}33",,,,NODF entre medios observado,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
+redModularidadP,0.0363981800909954,"0{,}036",,,,"modularidad de Barber sobre Louvain, p de dos colas",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
+fueraN,12,12,,,,estadísticos calculados fuera de la familia F25,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
+fueraBonfTodos,0.0013513513513513514,"0{,}00135",,,,umbral de Bonferroni con todos los estadísticos calculados,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
+fueraDistObs,353.214898419865,353,,,,"distancia media a Bogotá de las aristas de los nueve medios nacionales, km, observada",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
+fueraDistNulo,357.800271647855,358,,,,"distancia media a Bogotá de las aristas de los nueve medios nacionales, km, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
+fueraDistP,0.0007999600019999,"0{,}0008",,,,"distancia a Bogotá, p de dos colas",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
 cercORSinMedioMin,7.12148869526946,"7{,}1",,,,"razón de odds de cercanía retirando cada medio, mínimo",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/tablas/03_cercania_modelos.csv
 cercORSinMedioMax,16.269661999276,"16{,}3",,,,"razón de odds de cercanía retirando cada medio, máximo",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/tablas/03_cercania_modelos.csv
 cercBoot,1000,"1\,000",,,,réplicas por hechos completos,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/tablas/03_cercania_modelos.csv

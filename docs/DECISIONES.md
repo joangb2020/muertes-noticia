@@ -49,7 +49,7 @@ sobre `datos/base/` que se puede repetir con el fragmento de la sección final.
   en que se hicieron los cruces. Con el mismo protocolo en las dos capas, sumar la capa regional deja 13 víctimas menos
   sin nota (85 a 72); con el de cada capa, de 64 a 53 (cota 17). La búsqueda pesa más que los medios: en los once solos,
   el protocolo de la base frente al común son 21 víctimas
-  ([ronda_2026-12-11/CONTRASTE_DE_MARCO.md](ronda_2026-12-11/CONTRASTE_DE_MARCO.md)).
+  ([estudios/2026-12-11/CONTRASTE_DE_MARCO.md](estudios/2026-12-11/CONTRASTE_DE_MARCO.md)).
 
 ## D3. Una nota basta
 
@@ -90,7 +90,7 @@ sobre `datos/base/` que se puede repetir con el fragmento de la sección final.
   con 5 y 10 pliegues y tres semillas va de 0,796 a 0,801 (`resultados/sensibilidad/cv_pliegues.csv`). Estas cifras son
   el AUC agrupado (las predicciones de los diez pliegues juntas); el artículo da el promedio por pliegue, M1 y M2 0,807 y
   M4h 0,812. Las diferencias pareadas (M2 − M1 0,0002; M4h − M2 0,010, con 1 000 remuestreos de hechos) se calculan
-  sobre el agrupado ([ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md)). El remuestreo por
+  sobre el agrupado ([estudios/2026-12-11/REANALISIS.md](estudios/2026-12-11/REANALISIS.md)). El remuestreo por
   hecho no resuelve la dependencia entre hechos del mismo municipio o semana.
 
 ## D6. Qué cuenta como sin observar
@@ -112,7 +112,7 @@ sobre `datos/base/` que se puede repetir con el fragmento de la sección final.
   alternativa, una máscara simétrica (las 143 celdas de esas víctimas sin observar), es la principal del reanálisis de la
   red: deja 1 042 unos y 288 sin observar, la cifra central sigue en 64, y la homofilia por hecho y por región y la
   cercanía regional (44 de 156 aristas, frente a 57 de 189 con la máscara actual) pasan las correcciones con las dos
-  máscaras ([ronda_2026-12-11/REANALISIS.md](ronda_2026-12-11/REANALISIS.md)).
+  máscaras ([estudios/2026-12-11/REANALISIS.md](estudios/2026-12-11/REANALISIS.md)).
 
 ## D7. Cortes de lectura
 

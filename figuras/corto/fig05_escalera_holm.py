@@ -33,7 +33,7 @@ CORTOS = {
     "pares_anio_h2": "Pares de medios, 2025, hecho", "hom_hecho": "Homofilia por hecho",
     "hom_region": "Homofilia por región", "hom_rol": "Homofilia por rol", "hom_sector": "Homofilia por sector",
     "hom_region_sin_reg": "Región sin los dos diarios regionales", "hom_region_una": "Región, hechos de una víctima",
-    "modularidad": "Modularidad (Louvain)", "cercania": "Cercanía regional"}
+    "modularidad": "Modularidad (Barber)", "cercania": "Cercanía regional"}
 ESCALERA_EST = [("v_nodf_col", "nodf_col_v", "NODF entre\nvíctimas", 1), ("v_nodf_fil", "nodf_fil_v", "NODF entre\nmedios", 1),
                 ("hom_hecho", "hom_hecho", "Homofilia por\nhecho (por mil)", 4),
                 ("hom_region", "hom_region", "Homofilia\npor región", 3), ("cercania", "cercania", "Cercanía\nregional", 0)]
@@ -69,8 +69,8 @@ def panel_holm(bx, con, cor, B):
     ytop = m - 0.35
     bx.text(pmin, ytop, "valor p mínimo\n2/(B + 1)", ha="center", va="bottom", fontsize=S.T_CHICO, color=S.TINTA_SUAVE,
             linespacing=0.95, bbox=dict(facecolor="white", edgecolor="none", pad=0.3), zorder=5)
-    bx.text(0.05 / m * 1.08, ytop, "Bonferroni\n0,05/25", ha="left", va="bottom", fontsize=S.T_CHICO, color=S.TINTA_SUAVE,
-            linespacing=0.95)
+    bx.text(0.05 / m * 1.15, ytop, "Bonferroni: 0,05/25", ha="left", va="bottom", fontsize=S.T_CHICO, color=S.TINTA_SUAVE,
+            bbox=dict(facecolor="white", edgecolor="none", pad=0.3), zorder=5)
     bx.text(umbral[-1] * 1.2, ys[-1] + 0.9, "Holm", ha="left", va="center", fontsize=S.T_CHICO, color=S.NARANJA,
             fontweight="bold")
     for k, y, r in zip(ks, ys, filas):
@@ -124,7 +124,7 @@ def panel_holm(bx, con, cor, B):
             va="center")
     bx.text(0.0032, ys[0], "0 de {} redes llegan; punteado:".format(S.num(B)), fontsize=S.T_CHICO,
             color=S.AZUL, ha="left", va="center")
-    bx.text(0.0032, ys[1], "cota superior del 95 % del valor p;", fontsize=S.T_CHICO, color=S.AZUL, ha="left",
+    bx.text(0.0032, ys[1], "cota superior aprox. del 95 % del valor p;", fontsize=S.T_CHICO, color=S.AZUL, ha="left",
             va="center")
     bx.text(0.0032, ys[2], "pasan Holm y Bonferroni", fontsize=S.T_CHICO, color=S.AZUL, ha="left", va="center")
     filas_csv += [["calculado:valor_p_minimo", pmin, "2/(B + 1), B = {}".format(B)], ["calculado:umbral_bonferroni", 0.05 / m, "0,05/25"]]
@@ -202,7 +202,7 @@ def dibujar():
         fa = panel_escalera(fig, gsa, con)
         fig.text(0.012, 0.985, "a. Escalera de nulos: las filas indican la restricción y las columnas, el estadístico", fontsize=S.T_TITULO,
                  fontweight="bold", ha="left", va="top")
-        fig.text(0.012, 0.637, "Fila 4: con el hecho como nodo, la homofilia por hecho no se define, y la región y la cercanía "
+        fig.text(0.012, 0.637, "Fila 4: con el hecho como nodo, el observado es propio (raya verde corta); región y cercanía "
                  "no se calcularon.", fontsize=S.T_CHICO, color=S.TINTA_SUAVE, va="top")
         yb = 0.597
     else:
