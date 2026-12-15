@@ -1,0 +1,46 @@
+clave,valor_dibujado,nota
+celdas_base:victimas_con_grado:0,64,víctimas con ese número de medios con nota
+celdas_base:victimas_con_grado:1,91,víctimas con ese número de medios con nota
+celdas_base:victimas_con_grado:2,72,víctimas con ese número de medios con nota
+celdas_base:victimas_con_grado:3,72,víctimas con ese número de medios con nota
+celdas_base:victimas_con_grado:4,48,víctimas con ese número de medios con nota
+celdas_base:victimas_con_grado:5,28,víctimas con ese número de medios con nota
+celdas_base:victimas_con_grado:6,24,víctimas con ese número de medios con nota
+celdas_base:victimas_con_grado:7,8,víctimas con ese número de medios con nota
+celdas_base:victimas_con_grado:8,8,víctimas con ese número de medios con nota
+celdas_base:victimas_con_grado:9,<5,víctimas con ese número de medios con nota
+celdas_base:victimas_con_grado:10,<5,víctimas con ese número de medios con nota
+celdas_base:victimas_con_grado:11,0,víctimas con ese número de medios con nota
+celdas_base:caracol:nota,239,víctimas con nota en el medio
+celdas_base:caracol:cero,151,celdas en cero
+celdas_base:caracol:sin_observar,28,celdas sin observar
+celdas_base:infobae:nota,192,víctimas con nota en el medio
+celdas_base:infobae:cero,223,celdas en cero
+celdas_base:infobae:sin_observar,3,celdas sin observar
+celdas_base:blu:nota,183,víctimas con nota en el medio
+celdas_base:blu:cero,219,celdas en cero
+celdas_base:blu:sin_observar,16,celdas sin observar
+celdas_base:espectador:nota,157,víctimas con nota en el medio
+celdas_base:espectador:cero,253,celdas en cero
+celdas_base:espectador:sin_observar,8,celdas sin observar
+celdas_base:vanguardia:nota,101,víctimas con nota en el medio
+celdas_base:vanguardia:cero,310,celdas en cero
+celdas_base:vanguardia:sin_observar,7,celdas sin observar
+celdas_base:heraldo:nota,88,víctimas con nota en el medio
+celdas_base:heraldo:cero,173,celdas en cero
+celdas_base:heraldo:sin_observar,157,celdas sin observar
+celdas_base:colombiainforma:nota,49,víctimas con nota en el medio
+celdas_base:colombiainforma:cero,368,celdas en cero
+celdas_base:colombiainforma:sin_observar,1,celdas sin observar
+celdas_base:lasilla:nota,37,víctimas con nota en el medio
+celdas_base:lasilla:cero,374,celdas en cero
+celdas_base:lasilla:sin_observar,7,celdas sin observar
+celdas_base:cambio:nota,25,víctimas con nota en el medio
+celdas_base:cambio:cero,367,celdas en cero
+celdas_base:cambio:sin_observar,26,celdas sin observar
+celdas_base:las2orillas:nota,3,víctimas con nota en el medio
+celdas_base:las2orillas:cero,414,celdas en cero
+celdas_base:las2orillas:sin_observar,1,celdas sin observar
+celdas_base:verdadabierta:nota,1,víctimas con nota en el medio
+celdas_base:verdadabierta:cero,416,celdas en cero
+celdas_base:verdadabierta:sin_observar,1,celdas sin observar

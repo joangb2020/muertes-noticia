@@ -1,0 +1,49 @@
+medida,valor,descripcion
+ci_victimas_con_nota,49,víctimas con nota en Colombia Informa
+ci_sin_comerciales,<5,"de ellas, sin nota en ninguno de los cinco comerciales nacionales"
+ci_solo_ci,<5,"de ellas, con nota solo en Colombia Informa"
+solo_independientes_obs,7,víctimas con nota solo en independientes (máscara de la red)
+solo_independientes_nulo_media,2.64,media del nulo de lazos
+solo_independientes_p,0.0260,"p de dos colas, nulo de lazos"
+aristas_verdadabierta,1,aristas de verdadabierta en el núcleo (medio; número exacto)
+aristas_las2orillas,3,aristas de las2orillas en el núcleo (medio; número exacto)
+aristas_lasilla,37,aristas de lasilla en el núcleo (medio; número exacto)
+aristas_colombiainforma,49,aristas de colombiainforma en el núcleo (medio; número exacto)
+efecto_cercania,44 frente a 20.8526; razón 2.110; z 7.74,"cercanía regional: observado, media del nulo de lazos, razón, z"
+efecto_hom_hecho,0.00222865 frente a 0.0018133; razón 1.229; z 6.83,"homofilia por hecho: observado, media del nulo de lazos, razón, z"
+efecto_hom_region,0.232799 frente a 0.223304; razón 1.043; z 7.25,"homofilia por región: observado, media del nulo de lazos, razón, z"
+hechos_colectivos,12,hechos con dos o más víctimas
+victimas_en_colectivos,32,víctimas en esos hechos
+pares_en_colectivos,43,pares de víctimas del mismo hecho
+colectivos_de_2,9,hechos colectivos de 2 víctimas
+colectivos_de_3,2,hechos colectivos de 3 víctimas
+colectivos_de_8,1,hechos colectivos de 8 víctimas
+pares_del_mayor,28,pares que aporta el mayor (8 víctimas)
+coincidencia_todos,42 de 43,"pares con patrón observado idéntico, todos los hechos colectivos"
+coincidencia_sin_mayor,14 de 15,lo mismo sin el hecho más grande
+colectivos_2024,"3 hechos, 5 pares, 4 idénticos",hechos colectivos de 2024
+colectivos_2025,"9 hechos, 38 pares, 38 idénticos",hechos colectivos de 2025
+pdet_sin_dato,0,víctimas sin dato PDET
+pdet_1,43 de 219; cota 20 (con 0_corte sin observar: 17),"PDET: sin nota, víctimas, cota inferior"
+pdet_0,21 de 199; cota 8 (con 0_corte sin observar: 7),"no PDET: sin nota, víctimas, cota inferior"
+pdet_diferencia,9.1 puntos; con las cotas -1.4 a 15.6; con 0_corte sin observar -2.8 a 16.1,diferencia de porcentajes sin nota (PDET menos no PDET) y su intervalo de identificación
+lista_filas_2024_2025,430,filas de la lista de origen (líderes y firmantes) en 2024 y 2025
+lista_por_tipo,lider 360; firmante 70,filas por tipo
+lista_duplicados,12,filas retiradas por duplicado (líder repetido como firmante)
+lista_quedan,418,personas tras unir duplicados
+fecha_consulta,2026-11-27: 418,fecha de consulta registrada en la base (víctimas)
+nodf_con_nota,entre víctimas 56.20; total 56.21; entre medios 68.33,NODF de la convención del repositorio (sin víctimas de grado cero)
+nodf_418,entre víctimas 40.29; total 40.31,NODF si entraran las 418 víctimas (las de grado cero cuentan en el denominador)
+red_modularidad,observado 0.2512; nulo 0.2444 (DE 0.0035); z 1.95; p 0.0364,"modularidad de Barber (Louvain, mejor de cinco)"
+red_asort_v,observado -0.2671; nulo -0.2895 (DE 0.0123); z 1.82; p 0.0651,"asortatividad de grado, víctima"
+macrorregion_Antioquia y Chocó,"Antioquia, Chocó",departamentos con víctimas en Antioquia y Chocó (73 víctimas)
+macrorregion_Caribe,"Atlántico, Bolívar, Cesar, Córdoba, La Guajira, Magdalena, Sucre",departamentos con víctimas en Caribe (55 víctimas)
+"macrorregion_Centro, sur y oriente","Bogotá D.C, Bogotá D.C., Boyacá, Caldas, Caquetá, Casanare, Cundinamarca, Guaviare, Huila, Meta, Putumayo, Quindío, Risaralda, Tolima, Vichada","departamentos con víctimas en Centro, sur y oriente (99 víctimas)"
+macrorregion_Nororiente,"Arauca, Norte de Santander, Santander",departamentos con víctimas en Nororiente (60 víctimas)
+macrorregion_Suroccidente,"Cauca, Nariño, Valle del Cauca, cauca",departamentos con víctimas en Suroccidente (131 víctimas)
+ventana_-3_21,64,"víctimas sin nota con la ventana [t-3, t+21]"
+ventana_0_21,67,"víctimas sin nota con la ventana [t+0, t+21]"
+ventana_-3_14,64,"víctimas sin nota con la ventana [t-3, t+14]"
+ventana_-3_7,65,"víctimas sin nota con la ventana [t-3, t+7]"
+ventana_0_7,68,"víctimas sin nota con la ventana [t+0, t+7]"
+ventana_pares_sin_dias,18,pares con código 1 sin días desde el hecho

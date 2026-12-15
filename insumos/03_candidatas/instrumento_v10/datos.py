@@ -3,10 +3,10 @@
 import pathlib, json, hashlib, glob
 import pandas as pd
 
-RAIZ = pathlib.Path(r"D:\proyecto\MuertesNoticia")
+RAIZ = pathlib.Path(r"<raiz_de_trabajo>")
 DATOS = RAIZ / "02_datos"
 SAL = DATOS / "intermedios" / "instrumento_v10"
-PROP = pathlib.Path(r"D:\proyecto\propuestas")
+PROP = pathlib.Path(r"<carpeta_de_propuestas>")
 PIL = PROP / "pruebas_v6" / "noticia" / "ronda2"
 V9 = PROP / "pruebas_v9" / "A"
 EXT = V9 / "ext2024"

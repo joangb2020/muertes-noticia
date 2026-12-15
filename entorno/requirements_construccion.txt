@@ -1,0 +1,17 @@
+# Python 3.14.10. Construcción de la base (insumos/) y guiones de la etapa local que leen páginas o PDF
+# (herramientas/prensa_web.py, analisis/a05_masacres/, analisis/a07_texto_y_grupos/). Se suma a requirements.txt.
+# Versiones tomadas de la instalación con la que se corrió el cálculo (pip freeze).
+-r requirements.txt
+beautifulsoup4==4.15.0
+datasketch==2.0.0
+extruct==0.18.0
+htmldate==1.11.0
+lxml==6.1.3
+pdfplumber==0.11.11
+requests==2.34.2
+trafilatura==2.4.0
+warcio==1.8.2
+# Solo analisis/a07_texto_y_grupos/texto_tiempo/guiones/v4_02_red_palabras.py (etapa local); no están en la
+# instalación de referencia, por eso van sin versión:
+# python-igraph
+# leidenalg

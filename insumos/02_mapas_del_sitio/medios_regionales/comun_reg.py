@@ -5,13 +5,13 @@
 # La Ultima 10 s): raspador() sube la pausa de la tarea a ese valor.
 import sys, re, html, pathlib, datetime as dt
 
-RAIZ = pathlib.Path(r"D:\proyecto\MuertesNoticia")
+RAIZ = pathlib.Path(r"<raiz_de_trabajo>")
 DATOS = RAIZ / "02_datos"
 MAPAS = DATOS / "crudos" / "mapas_regionales"           # mapas_regionales/<medio>/<anio>.csv
 INTER = DATOS / "intermedios" / "medios_regionales"
 SCRIPTS = DATOS / "scripts" / "medios_regionales"
 INSTR = DATOS / "scripts" / "instrumento_v10"
-PROP = pathlib.Path(r"D:\proyecto\propuestas")   # solo lectura
+PROP = pathlib.Path(r"<carpeta_de_propuestas>")   # solo lectura
 V9DATA = PROP / "pruebas_v9" / "A" / "entrega" / "data"
 sys.path.insert(0, str(RAIZ / "herramientas"))
 

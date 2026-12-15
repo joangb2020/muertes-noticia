@@ -1,0 +1,66 @@
+clave,valor_dibujado,nota
+01_simetrica_bondad_ajuste:M1:sin_nota:q025,10.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M1:sin_nota:q975,25.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M1:sin_nota:media_sim,17.09,media de las simulaciones
+01_simetrica_bondad_ajuste:M2:sin_nota:q025,57.475,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2:sin_nota:q975,86.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2:sin_nota:media_sim,71.656,media de las simulaciones
+01_simetrica_bondad_ajuste:M2c:sin_nota:q025,58.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2c:sin_nota:q975,87.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2c:sin_nota:media_sim,72.608,media de las simulaciones
+01_simetrica_bondad_ajuste:M4h:sin_nota:q025,57.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M4h:sin_nota:q975,88.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M4h:sin_nota:media_sim,72.24,media de las simulaciones
+01_simetrica_bondad_ajuste:sin_nota:observado,64.0,línea: observado (máscara de la red)
+01_simetrica_bondad_ajuste:M1:seis_o_mas:q025,1.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M1:seis_o_mas:q975,8.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M1:seis_o_mas:media_sim,3.856,media de las simulaciones
+01_simetrica_bondad_ajuste:M2:seis_o_mas:q025,27.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2:seis_o_mas:q975,49.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2:seis_o_mas:media_sim,37.736,media de las simulaciones
+01_simetrica_bondad_ajuste:M2c:seis_o_mas:q025,26.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2c:seis_o_mas:q975,50.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2c:seis_o_mas:media_sim,37.782,media de las simulaciones
+01_simetrica_bondad_ajuste:M4h:seis_o_mas:q025,24.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M4h:seis_o_mas:q975,49.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M4h:seis_o_mas:media_sim,35.496,media de las simulaciones
+01_simetrica_bondad_ajuste:seis_o_mas:observado,37.0,línea: observado (máscara de la red)
+01_simetrica_bondad_ajuste:M1:coincidencia_hecho:q025,0.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M1:coincidencia_hecho:q975,0.1628,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M1:coincidencia_hecho:media_sim,0.069,media de las simulaciones
+01_simetrica_bondad_ajuste:M2:coincidencia_hecho:q025,0.0233,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2:coincidencia_hecho:q975,0.2093,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2:coincidencia_hecho:media_sim,0.0991,media de las simulaciones
+01_simetrica_bondad_ajuste:M2c:coincidencia_hecho:q025,0.0233,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2c:coincidencia_hecho:q975,0.2093,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2c:coincidencia_hecho:media_sim,0.1012,media de las simulaciones
+01_simetrica_bondad_ajuste:M4h:coincidencia_hecho:q025,1.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M4h:coincidencia_hecho:q975,1.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M4h:coincidencia_hecho:media_sim,1.0,media de las simulaciones
+01_simetrica_bondad_ajuste:coincidencia_hecho:observado,0.9767,línea: observado (máscara de la red)
+01_simetrica_bondad_ajuste:M1:cercania:q025,16.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M1:cercania:q975,31.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M1:cercania:media_sim,23.066,media de las simulaciones
+01_simetrica_bondad_ajuste:M2:cercania:q025,16.475,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2:cercania:q975,32.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2:cercania:media_sim,23.682,media de las simulaciones
+01_simetrica_bondad_ajuste:M2c:cercania:q025,41.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2c:cercania:q975,58.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2c:cercania:media_sim,49.854,media de las simulaciones
+01_simetrica_bondad_ajuste:M4h:cercania:q025,14.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M4h:cercania:q975,31.0,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M4h:cercania:media_sim,22.82,media de las simulaciones
+01_simetrica_bondad_ajuste:cercania:observado,44.0,línea: observado (máscara de la red)
+01_simetrica_bondad_ajuste:M1:nodf_proy:q025,39.2937,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M1:nodf_proy:q975,44.5238,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M1:nodf_proy:media_sim,41.8509,media de las simulaciones
+01_simetrica_bondad_ajuste:M2:nodf_proy:q025,55.3393,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2:nodf_proy:q975,61.5505,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2:nodf_proy:media_sim,58.5324,media de las simulaciones
+01_simetrica_bondad_ajuste:M2c:nodf_proy:q025,55.3712,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2c:nodf_proy:q975,61.5803,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M2c:nodf_proy:media_sim,58.6101,media de las simulaciones
+01_simetrica_bondad_ajuste:M4h:nodf_proy:q025,54.0116,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M4h:nodf_proy:q975,61.2042,banda 95 % central de 500 redes
+01_simetrica_bondad_ajuste:M4h:nodf_proy:media_sim,57.8124,media de las simulaciones
+01_simetrica_bondad_ajuste:nodf_proy:observado,56.2109,línea: observado (máscara de la red)

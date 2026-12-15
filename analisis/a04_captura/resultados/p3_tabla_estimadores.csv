@@ -1,0 +1,53 @@
+"id","f0","lo","hi","nota","metodo","tratamiento","n_capturadas","verdad","cota","error","N_estimado","ic_cubre_verdad","en_rango"
+"chao",52.2790404040404,30.6570303676423,89.1507766013763,"IC log-normal de Chao","Chao, cota inferior","i",354,64,28,-11.7209595959596,406.27904040404,TRUE,TRUE
+"zelterman",91.5507628617833,43.4467593548794,153.963759167619,"bootstrap de seudopoblación","Zelterman","i",354,64,28,27.5507628617833,445.550762861783,TRUE,FALSE
+"cobertura",68.5151489414487,44.56323093092,94.8269498938225,"bootstrap de seudopoblación","Cobertura de muestra (Lee y Chao)","i",354,64,28,4.51514894144873,422.515148941449,TRUE,FALSE
+"jack1",82.7272727272727,60.9522727272727,107.320454545455,"bootstrap de seudopoblación","Jackknife de orden 1","i",354,64,28,18.7272727272727,436.727272727273,TRUE,FALSE
+"jack2",104.163636363636,66.9304545454546,141.166590909091,"bootstrap de seudopoblación","Jackknife de orden 2","i",354,64,28,40.1636363636364,458.163636363636,FALSE,FALSE
+"M0",12.0115659390558,4.9290442475139,19.7290757469107,"AIC 1924.6; BIC 1932.3; IC de perfil","Log-lineal M0","i",354,64,28,-51.9884340609442,366.011565939056,FALSE,FALSE
+"Mt",6.07919780680578,1.19703699789346,11.4244458357486,"AIC 848.8; BIC 895.2; IC de perfil","Log-lineal Mt","i",354,64,28,-57.9208021931942,360.079197806806,FALSE,FALSE
+"Mh Chao",52.2790403787345,27.5203981037974,84.138102115455,"AIC 1831.4; BIC 1858.5; IC de perfil","Log-lineal Mh Chao (cota inferior)","i",354,64,28,-11.7209596212655,406.279040378734,TRUE,TRUE
+"Mh Poisson",14.5195604808744,6.61345447009052,23.1389140049047,"AIC 1890.4; BIC 1902.0; IC de perfil","Log-lineal Mh Poisson","i",354,64,28,-49.4804395191256,368.519560480874,FALSE,FALSE
+"Mh Darroch",50.8345760960891,30.7997885292933,74.2297145688231,"AIC 1828.1; BIC 1839.7; IC de perfil","Log-lineal Mh Darroch","i",354,64,28,-13.1654239039109,404.834576096089,TRUE,TRUE
+"Mth Chao",44.521556051674,22.8688249411763,72.7172672021309,"AIC 613.9; BIC 683.6; IC de perfil","Log-lineal Mth Chao (= Rasch condicional, cota inferior)","i",354,64,28,-19.478443948326,398.521556051674,TRUE,TRUE
+"Mth Poisson",9.15552159580523,3.00553350339845,15.9247866060711,"AIC 736.5; BIC 786.8; IC de perfil","Log-lineal Mth Poisson","i",354,64,28,-54.8444784041948,363.155521595805,FALSE,FALSE
+"Mth Darroch",66.5244029267606,41.1759467048284,96.8657317731152,"AIC 610.2; BIC 660.5; IC de perfil","Log-lineal Mth Darroch (= Rasch condicional, Darroch y otros 1993)","i",354,64,28,2.52440292676056,420.524402926761,TRUE,FALSE
+"Mt_BIC",48.3440962502641,27.0067577611653,74.9478450045169,"pares: 15","Mt + pares por BIC","i",354,64,28,-15.6559037497359,402.344096250264,TRUE,TRUE
+"Mt_AIC",61.3445871216321,35.0025399155207,94.8300330091237,"pares: 25","Mt + pares por AIC","i",354,64,28,-2.65541287836792,415.344587121632,TRUE,TRUE
+"MthD_BIC",70.3097605495194,43.5742474463769,102.571574229016,"pares: 2","Mth Darroch + pares por BIC","i",354,64,28,6.30976054951938,424.309760549519,TRUE,FALSE
+"MthD_AIC",64.5446230495915,37.6565288131171,98.0661941390131,"pares: 8","Mth Darroch + pares por AIC","i",354,64,28,0.544623049591479,418.544623049591,TRUE,FALSE
+"huggins_mt",6.07920510901238,2.70287432539221,13.6731236115018,"IC delta log-normal","Mt condicional (Huggins)","i",354,64,28,-57.9207948909876,360.079205109012,FALSE,FALSE
+"rasch_ht",96.3473115776108,58.1730334235793,159.572294960823,"sigma 1.57","Rasch con efecto aleatorio normal (verosimilitud truncada)","i",354,64,28,32.3473115776108,450.347311577611,TRUE,FALSE
+"lcmcr",17,8,29,"mediana e intervalo de credibilidad 95 %","Clases latentes bayesianas (LCMCR, K = 10)","i",354,64,28,-47,371,FALSE,FALSE
+"chao",59.866715542522,37.0515343054949,106.288617432122,"suma de estratos; IC por suma de semianchos en cuadratura","Chao, cota inferior","ii",354,64,47,-4.13328445747801,413.866715542522,TRUE,TRUE
+"cobertura",74.9230333480751,47.5907002534648,104.075129792342,"suma de estratos; IC por suma de semianchos en cuadratura","Cobertura de muestra (Lee y Chao)","ii",354,64,47,10.9230333480751,428.923033348075,TRUE,FALSE
+"huggins_mt",7.12438585663855,3.83373944346928,16.3425753355675,"suma de estratos; IC por suma de semianchos en cuadratura","Mt condicional (Huggins)","ii",354,64,47,-56.8756141433614,361.124385856639,FALSE,FALSE
+"jack1",85.8818181818182,60.5481033449054,108.743605483923,"suma de estratos; IC por suma de semianchos en cuadratura","Jackknife de orden 1","ii",354,64,47,21.8818181818182,439.881818181818,TRUE,FALSE
+"jack2",109.673737373737,70.732822731092,148.48576792157,"suma de estratos; IC por suma de semianchos en cuadratura","Jackknife de orden 2","ii",354,64,47,45.6737373737374,463.673737373737,FALSE,FALSE
+"lcmcr",19,10.3976747329574,33.2126704035519,"suma de estratos; IC por suma de semianchos en cuadratura","Clases latentes bayesianas (LCMCR, K = 10)","ii",354,64,47,-45,373,FALSE,FALSE
+"M0",13.8935226680249,6.27130864487481,22.4683129848144,"suma de estratos; IC por suma de semianchos en cuadratura","Log-lineal M0","ii",354,64,47,-50.1064773319751,367.893522668025,FALSE,FALSE
+"Mh Chao",56.9431439119672,31.6146427426603,93.8281173272596,"suma de estratos; IC por suma de semianchos en cuadratura","Log-lineal Mh Chao (cota inferior)","ii",354,64,47,-7.05685608803282,410.943143911967,TRUE,TRUE
+"Mh Darroch",56.2776297896699,34.8501590776906,83.4538257755016,"suma de estratos; IC por suma de semianchos en cuadratura","Log-lineal Mh Darroch","ii",354,64,47,-7.7223702103301,410.27762978967,TRUE,TRUE
+"Mh Poisson",17.9369220033885,9.09249973472408,27.9523386032752,"suma de estratos; IC por suma de semianchos en cuadratura","Log-lineal Mh Poisson","ii",354,64,47,-46.0630779966115,371.936922003389,FALSE,FALSE
+"Mt",7.12438514867955,1.96006432964356,13.0519219176376,"suma de estratos; IC por suma de semianchos en cuadratura","Log-lineal Mt","ii",354,64,47,-56.8756148513204,361.12438514868,FALSE,FALSE
+"Mt_AIC",64.3365937599492,37.9269676348546,102.042226382051,"suma de estratos; IC por suma de semianchos en cuadratura","Mt + pares por AIC","ii",354,64,47,0.336593759949196,418.336593759949,TRUE,FALSE
+"Mt_BIC",45.4896183683438,26.0523777425988,71.560845646176,"suma de estratos; IC por suma de semianchos en cuadratura","Mt + pares por BIC","ii",354,64,47,-18.5103816316562,399.489618368344,TRUE,FALSE
+"Mth Chao",49.4434278741762,26.8450715634453,82.0992157216788,"suma de estratos; IC por suma de semianchos en cuadratura","Log-lineal Mth Chao (= Rasch condicional, cota inferior)","ii",354,64,47,-14.5565721258238,403.443427874176,TRUE,TRUE
+"Mth Darroch",76.8729601652506,48.2860400398709,114.960163726892,"suma de estratos; IC por suma de semianchos en cuadratura","Log-lineal Mth Darroch (= Rasch condicional, Darroch y otros 1993)","ii",354,64,47,12.8729601652506,430.872960165251,TRUE,FALSE
+"Mth Poisson",11.4103910464426,4.42061018565452,19.3350743591259,"suma de estratos; IC por suma de semianchos en cuadratura","Log-lineal Mth Poisson","ii",354,64,47,-52.5896089535574,365.410391046443,FALSE,FALSE
+"MthD_AIC",75.5184698496875,44.7878357696733,119.905971916541,"suma de estratos; IC por suma de semianchos en cuadratura","Mth Darroch + pares por AIC","ii",354,64,47,11.5184698496875,429.518469849688,TRUE,FALSE
+"MthD_BIC",81.4749035051064,50.5124448325014,123.913450033847,"suma de estratos; IC por suma de semianchos en cuadratura","Mth Darroch + pares por BIC","ii",354,64,47,17.4749035051064,435.474903505106,TRUE,FALSE
+"rasch_ht",114.73743390595,69.098744676828,212.556244407116,"suma de estratos; IC por suma de semianchos en cuadratura","Rasch con efecto aleatorio normal (verosimilitud truncada)","ii",354,64,47,50.7374339059499,468.73743390595,FALSE,FALSE
+"zelterman",104.44713031881,51.6514099892963,192.082246400638,"suma de estratos; IC por suma de semianchos en cuadratura","Zelterman","ii",354,64,47,40.4471303188097,458.44713031881,TRUE,FALSE
+"huggins_mt",6.61944830557638,3.00889797178166,14.5625063664929,"IC delta log-normal","Mt condicional (Huggins)","iii",354,64,28,-57.3805516944236,360.619448305576,FALSE,FALSE
+"rasch_ht",110.01233571943,65.6696073744803,184.297036244316,"sigma 1.77","Rasch con efecto aleatorio normal (verosimilitud truncada)","iii",354,64,28,46.0123357194302,464.01233571943,FALSE,FALSE
+"chao",56.5059422750424,32.7696079050708,97.4354506053259,"IC log-normal de Chao","Chao, cota inferior","reg_i",365,53,0,3.50594227504244,421.505942275042,TRUE,FALSE
+"zelterman",113.053652186853,56.176672025613,205.793905758873,"bootstrap de seudopoblación","Zelterman","reg_i",365,53,0,60.053652186853,478.053652186853,FALSE,FALSE
+"cobertura",61.0156725551241,39.7153399101331,89.8749420132688,"bootstrap de seudopoblación","Cobertura de muestra (Lee y Chao)","reg_i",365,53,0,8.01567255512413,426.015672555124,TRUE,FALSE
+"jack1",81.4736842105263,57.9973684210527,108.002631578947,"bootstrap de seudopoblación","Jackknife de orden 1","reg_i",365,53,0,28.4736842105263,446.473684210526,FALSE,FALSE
+"jack2",106.029239766082,69.1476608187135,148.830555555556,"bootstrap de seudopoblación","Jackknife de orden 2","reg_i",365,53,0,53.0292397660818,471.029239766082,FALSE,FALSE
+"huggins_mt",4.39138156676597,1.74259731164336,11.0663731293984,"IC delta log-normal","Mt condicional (Huggins)","reg_i",365,53,0,-48.608618433234,369.391381566766,FALSE,TRUE
+"rasch_ht",60.0133691081271,37.0125625669573,97.3076226536018,"sigma 1.24","Rasch con efecto aleatorio normal (verosimilitud truncada)","reg_i",365,53,0,7.01336910812711,425.013369108127,TRUE,FALSE
+"lcmcr",28,15,47,"mediana e intervalo de credibilidad 95 %","Clases latentes bayesianas (LCMCR, K = 10)","reg_i",365,53,0,-25,393,FALSE,TRUE
+"huggins_mt",4.52285986963932,1.8003775051171,11.3622067273403,"IC delta log-normal","Mt condicional (Huggins)","reg_iii",365,53,0,-48.4771401303607,369.522859869639,FALSE,TRUE
+"rasch_ht",90.6303473237706,55.5362062395856,147.900989502098,"sigma 1.72","Rasch con efecto aleatorio normal (verosimilitud truncada)","reg_iii",365,53,0,37.6303473237706,455.630347323771,FALSE,FALSE

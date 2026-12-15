@@ -1,12 +1,29 @@
-igraph 2.3.4 
-bipartite 2.24 
-lme4 2.1.0 
-sbm 1.0.0 
-ergm 4.12.0 
-network 1.20.0 
-posterior 1.7.0 
-pROC 1.19.1 
-coda 0.19.4.1 
-latentnet 2.12.0 
-vegan 2.7.6 
-R version 4.6.2 (2026-10-29 ucrt) 
+R version 4.6.2 (2026-10-29 ucrt)
+# Paquetes y versiones de la instalación con la que se corrió el cálculo (installed.packages()).
+# En Windows hace falta Rtools 4.5 para compilar analisis/comun/nucleos.cpp con Rcpp::sourceCpp (nulo de la red).
+# Instalación: Rscript entorno/instalar_R.R
+# Red y nulo (modo rápido)
+Rcpp 1.1.2
+igraph 2.3.4
+bipartite 2.24
+vegan 2.7-6
+ggplot2 4.0.3
+survival 3.8-12
+# Modelos (modo completo)
+lme4 2.1-0
+sbm 1.0.0
+blockmodels 1.2.1
+mclust 6.1.3
+ergm 4.12.0
+network 1.20.0
+latentnet 2.12.0
+posterior 1.7.0
+coda 0.19-4.1
+pROC 1.19.1
+# Captura y recaptura (etapa local y sensibilidad)
+Rcapture 1.4-4
+LCMCR 0.4.14
+# Años y texto (etapa local)
+lmtest 0.9-40
+sandwich 3.1-3
+openssl 2.4.2

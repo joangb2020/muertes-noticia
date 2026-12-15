@@ -32,7 +32,7 @@ cota propia.
   víctima. Se regenera desde `datos/base` con `python -I -X utf8 video/codigo/datos_video.py`, que escribe
   `video/datos/red_anonima_LOCAL.json` (sin identificadores; el `.gitignore` la excluye) y comprueba los agregados de
   `agregados.json`. Con los agregados de esta versión, la comprobación pasa.
-- Los agregados del texto de las notas salieron del corpus local (`analisis/texto/`), que no se distribuye.
+- Los agregados del texto de las notas salieron del corpus local (`analisis/a07_texto_y_grupos/texto/`), que no se distribuye.
 
 ## Requisitos y orden para regenerar
 

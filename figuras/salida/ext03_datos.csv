@@ -1,0 +1,158 @@
+clave,valor_dibujado,nota
+p3_tabla_estimadores:i:Mt:error,-57.92,estimación menos conteo
+p3_tabla_estimadores:i:Mt:lo,-62.8,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mt:hi,-52.58,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:huggins_mt:error,-57.92,estimación menos conteo
+p3_tabla_estimadores:i:huggins_mt:lo,-61.3,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:huggins_mt:hi,-50.33,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:iii:huggins_mt:error,-57.38,estimación menos conteo
+p3_tabla_estimadores:iii:huggins_mt:lo,-60.99,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:iii:huggins_mt:hi,-49.44,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mt:error,-56.88,estimación menos conteo
+p3_tabla_estimadores:ii:Mt:lo,-62.04,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mt:hi,-50.95,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:huggins_mt:error,-56.88,estimación menos conteo
+p3_tabla_estimadores:ii:huggins_mt:lo,-60.17,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:huggins_mt:hi,-47.66,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mth Poisson:error,-54.84,estimación menos conteo
+p3_tabla_estimadores:i:Mth Poisson:lo,-60.99,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mth Poisson:hi,-48.08,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mth Poisson:error,-52.59,estimación menos conteo
+p3_tabla_estimadores:ii:Mth Poisson:lo,-59.58,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mth Poisson:hi,-44.66,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:M0:error,-51.99,estimación menos conteo
+p3_tabla_estimadores:i:M0:lo,-59.07,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:M0:hi,-44.27,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:M0:error,-50.11,estimación menos conteo
+p3_tabla_estimadores:ii:M0:lo,-57.73,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:M0:hi,-41.53,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mh Poisson:error,-49.48,estimación menos conteo
+p3_tabla_estimadores:i:Mh Poisson:lo,-57.39,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mh Poisson:hi,-40.86,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:huggins_mt:error,-48.61,estimación menos conteo
+p3_tabla_estimadores:reg_i:huggins_mt:lo,-51.26,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:huggins_mt:hi,-41.93,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_iii:huggins_mt:error,-48.48,estimación menos conteo
+p3_tabla_estimadores:reg_iii:huggins_mt:lo,-51.2,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_iii:huggins_mt:hi,-41.64,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:lcmcr:error,-47.0,estimación menos conteo
+p3_tabla_estimadores:i:lcmcr:lo,-56.0,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:lcmcr:hi,-35.0,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mh Poisson:error,-46.06,estimación menos conteo
+p3_tabla_estimadores:ii:Mh Poisson:lo,-54.91,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mh Poisson:hi,-36.05,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:lcmcr:error,-45.0,estimación menos conteo
+p3_tabla_estimadores:ii:lcmcr:lo,-53.6,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:lcmcr:hi,-30.79,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:lcmcr:error,-25.0,estimación menos conteo
+p3_tabla_estimadores:reg_i:lcmcr:lo,-38.0,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:lcmcr:hi,-6.0,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mth Chao:error,-19.48,estimación menos conteo
+p3_tabla_estimadores:i:Mth Chao:lo,-41.13,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mth Chao:hi,8.72,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mt_BIC:error,-18.51,estimación menos conteo
+p3_tabla_estimadores:ii:Mt_BIC:lo,-37.95,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mt_BIC:hi,7.56,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mt_BIC:error,-15.66,estimación menos conteo
+p3_tabla_estimadores:i:Mt_BIC:lo,-36.99,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mt_BIC:hi,10.95,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mth Chao:error,-14.56,estimación menos conteo
+p3_tabla_estimadores:ii:Mth Chao:lo,-37.15,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mth Chao:hi,18.1,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mh Darroch:error,-13.17,estimación menos conteo
+p3_tabla_estimadores:i:Mh Darroch:lo,-33.2,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mh Darroch:hi,10.23,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mh Chao:error,-11.72,estimación menos conteo
+p3_tabla_estimadores:i:Mh Chao:lo,-36.48,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mh Chao:hi,20.14,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:chao:error,-11.72,estimación menos conteo
+p3_tabla_estimadores:i:chao:lo,-33.34,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:chao:hi,25.15,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mh Darroch:error,-7.72,estimación menos conteo
+p3_tabla_estimadores:ii:Mh Darroch:lo,-29.15,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mh Darroch:hi,19.45,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mh Chao:error,-7.06,estimación menos conteo
+p3_tabla_estimadores:ii:Mh Chao:lo,-32.39,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mh Chao:hi,29.83,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:chao:error,-4.13,estimación menos conteo
+p3_tabla_estimadores:ii:chao:lo,-26.95,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:chao:hi,42.29,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mt_AIC:error,-2.66,estimación menos conteo
+p3_tabla_estimadores:i:Mt_AIC:lo,-29.0,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mt_AIC:hi,30.83,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mt_AIC:error,0.34,estimación menos conteo
+p3_tabla_estimadores:ii:Mt_AIC:lo,-26.07,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mt_AIC:hi,38.04,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:MthD_AIC:error,0.54,estimación menos conteo
+p3_tabla_estimadores:i:MthD_AIC:lo,-26.34,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:MthD_AIC:hi,34.07,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mth Darroch:error,2.52,estimación menos conteo
+p3_tabla_estimadores:i:Mth Darroch:lo,-22.82,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:Mth Darroch:hi,32.87,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:chao:error,3.51,estimación menos conteo
+p3_tabla_estimadores:reg_i:chao:lo,-20.23,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:chao:hi,44.44,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:cobertura:error,4.52,estimación menos conteo
+p3_tabla_estimadores:i:cobertura:lo,-19.44,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:cobertura:hi,30.83,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:MthD_BIC:error,6.31,estimación menos conteo
+p3_tabla_estimadores:i:MthD_BIC:lo,-20.43,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:MthD_BIC:hi,38.57,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:rasch_ht:error,7.01,estimación menos conteo
+p3_tabla_estimadores:reg_i:rasch_ht:lo,-15.99,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:rasch_ht:hi,44.31,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:cobertura:error,8.02,estimación menos conteo
+p3_tabla_estimadores:reg_i:cobertura:lo,-13.28,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:cobertura:hi,36.87,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:cobertura:error,10.92,estimación menos conteo
+p3_tabla_estimadores:ii:cobertura:lo,-16.41,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:cobertura:hi,40.08,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:MthD_AIC:error,11.52,estimación menos conteo
+p3_tabla_estimadores:ii:MthD_AIC:lo,-19.21,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:MthD_AIC:hi,55.91,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mth Darroch:error,12.87,estimación menos conteo
+p3_tabla_estimadores:ii:Mth Darroch:lo,-15.71,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:Mth Darroch:hi,50.96,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:MthD_BIC:error,17.47,estimación menos conteo
+p3_tabla_estimadores:ii:MthD_BIC:lo,-13.49,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:MthD_BIC:hi,59.91,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:jack1:error,18.73,estimación menos conteo
+p3_tabla_estimadores:i:jack1:lo,-3.05,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:jack1:hi,43.32,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:jack1:error,21.88,estimación menos conteo
+p3_tabla_estimadores:ii:jack1:lo,-3.45,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:jack1:hi,44.74,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:zelterman:error,27.55,estimación menos conteo
+p3_tabla_estimadores:i:zelterman:lo,-20.55,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:zelterman:hi,89.96,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:jack1:error,28.47,estimación menos conteo
+p3_tabla_estimadores:reg_i:jack1:lo,5.0,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:jack1:hi,55.0,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:rasch_ht:error,32.35,estimación menos conteo
+p3_tabla_estimadores:i:rasch_ht:lo,-5.83,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:rasch_ht:hi,95.57,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_iii:rasch_ht:error,37.63,estimación menos conteo
+p3_tabla_estimadores:reg_iii:rasch_ht:lo,2.54,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_iii:rasch_ht:hi,94.9,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:jack2:error,40.16,estimación menos conteo
+p3_tabla_estimadores:i:jack2:lo,2.93,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:i:jack2:hi,77.17,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:zelterman:error,40.45,estimación menos conteo
+p3_tabla_estimadores:ii:zelterman:lo,-12.35,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:zelterman:hi,128.08,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:jack2:error,45.67,estimación menos conteo
+p3_tabla_estimadores:ii:jack2:lo,6.73,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:jack2:hi,84.49,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:iii:rasch_ht:error,46.01,estimación menos conteo
+p3_tabla_estimadores:iii:rasch_ht:lo,1.67,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:iii:rasch_ht:hi,120.3,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:rasch_ht:error,50.74,estimación menos conteo
+p3_tabla_estimadores:ii:rasch_ht:lo,5.1,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:ii:rasch_ht:hi,148.56,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:jack2:error,53.03,estimación menos conteo
+p3_tabla_estimadores:reg_i:jack2:lo,16.15,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:jack2:hi,95.83,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:zelterman:error,60.05,estimación menos conteo
+p3_tabla_estimadores:reg_i:zelterman:lo,3.18,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:reg_i:zelterman:hi,152.79,"intervalo del 95 %, menos conteo"
+p3_tabla_estimadores:especificaciones,52,filas dibujadas

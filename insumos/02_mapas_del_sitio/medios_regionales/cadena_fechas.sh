@@ -1,7 +1,7 @@
 #!/bin/bash
 # cadena_fechas.sh <medio>:<n> [...]: corre r03_fechas.py para cada medio, uno tras otro (un proceso por sitio).
 PY=__import__("sys").executable
-D="D:/proyecto/MuertesNoticia/02_datos"
+D="<raiz_de_trabajo>/02_datos"
 cd "$D/scripts/medios_regionales"
 for mn in "$@"; do
   m="${mn%%:*}"; n="${mn##*:}"

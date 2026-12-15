@@ -1,0 +1,73 @@
+clave,valor,texto,unidad,denominador,clase,metodo,semilla,guion,origen
+anioVeinticuatroVictimas,196,196,,,,"2024, victimas, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroHechos,192,192,,,,"2024, hechos, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroCeldasObs,1966,"1\,966",,,,"2024, celdas_observadas, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroAristas,463,463,,,,"2024, aristas, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroDensidad,0.235503560528993,"0{,}236",,,,"2024, densidad, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroGradoMedio,2.36224489795918,"2{,}36",,,,"2024, grado_medio_victima, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroGradoDe,1.89097805685637,"1{,}89",,,,"2024, grado_de_victima, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroSinNota,29,29,,,,"2024, sin_nota, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroAsort,-0.304762630806546,"$-$0{,}30",,,,"2024, asortatividad, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroNodfVic,56.560459116191,"56{,}56",,,,"2024, v_nodf_col, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroNodfVicMedia,57.0804933592368,"57{,}08",,2000 redes,,"2024, v_nodf_col, nulo de lazos (2000 redes), nulo_media",2026121522,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroNodfVicZ,-1.21741664809088,"$-$1{,}2",,2000 redes,,"2024, v_nodf_col, nulo de lazos (2000 redes), z",2026121522,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroNodfMed,67.8482564035195,"67{,}85",,,,"2024, v_nodf_fil, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroNodfMedMedia,62.6820709927837,"62{,}68",,2000 redes,,"2024, v_nodf_fil, nulo de lazos (2000 redes), nulo_media",2026121522,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroNodfMedZ,1.62069868983356,"1{,}6",,2000 redes,,"2024, v_nodf_fil, nulo de lazos (2000 redes), z",2026121522,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroHomHecho,0.000902018265869884,"0{,}0009",,,,"2024, hom_hecho, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroHomHechoMedia,0.000803078137332281,"0{,}0008",,2000 redes,,"2024, hom_hecho, nulo de lazos (2000 redes), nulo_media",2026121522,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroHomHechoZ,1.69226876249061,"1{,}7",,2000 redes,,"2024, hom_hecho, nulo de lazos (2000 redes), z",2026121522,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroHomRegion,0.2383019506145,"0{,}238",,,,"2024, hom_region, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroHomRegionMedia,0.227014911489458,"0{,}227",,2000 redes,,"2024, hom_region, nulo de lazos (2000 redes), nulo_media",2026121522,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroHomRegionZ,5.07595520441962,"5{,}1",,2000 redes,,"2024, hom_region, nulo de lazos (2000 redes), z",2026121522,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroCercania,14,14,,,,"2024, cercania, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroCercaniaMedia,6.7305,"6{,}7",,2000 redes,,"2024, cercania, nulo de lazos (2000 redes), nulo_media",2026121522,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticuatroCercaniaZ,4.49010079137588,"4{,}5",,2000 redes,,"2024, cercania, nulo de lazos (2000 redes), z",2026121522,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoVictimas,222,222,,,,"2025, victimas, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoHechos,206,206,,,,"2025, hechos, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoCeldasObs,2344,"2\,344",,,,"2025, celdas_observadas, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoAristas,579,579,,,,"2025, aristas, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoDensidad,0.247013651877133,"0{,}247",,,,"2025, densidad, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoGradoMedio,2.60810810810811,"2{,}61",,,,"2025, grado_medio_victima, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoGradoDe,2.03243540847359,"2{,}03",,,,"2025, grado_de_victima, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoSinNota,35,35,,,,"2025, sin_nota, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoAsort,-0.244073667537559,"$-$0{,}24",,,,"2025, asortatividad, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoNodfVic,57.0246651935456,"57{,}02",,,,"2025, v_nodf_col, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoNodfVicMedia,58.274302714732,"58{,}27",,2000 redes,,"2025, v_nodf_col, nulo de lazos (2000 redes), nulo_media",2026121523,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoNodfVicZ,-3.15279661442434,"$-$3{,}2",,2000 redes,,"2025, v_nodf_col, nulo de lazos (2000 redes), z",2026121523,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoNodfMed,53.9436553043431,"53{,}94",,,,"2025, v_nodf_fil, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoNodfMedMedia,50.7182419733541,"50{,}72",,2000 redes,,"2025, v_nodf_fil, nulo de lazos (2000 redes), nulo_media",2026121523,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoNodfMedZ,1.31367530209009,"1{,}3",,2000 redes,,"2025, v_nodf_fil, nulo de lazos (2000 redes), z",2026121523,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoHomHecho,0.0067911714770798,"0{,}0068",,,,"2025, hom_hecho, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoHomHechoMedia,0.00547656651004856,"0{,}0055",,2000 redes,,"2025, hom_hecho, nulo de lazos (2000 redes), nulo_media",2026121523,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoHomHechoZ,6.62089133163672,"6{,}6",,2000 redes,,"2025, hom_hecho, nulo de lazos (2000 redes), z",2026121523,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoHomRegion,0.229162553796344,"0{,}229",,,,"2025, hom_region, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoHomRegionMedia,0.218052157776286,"0{,}218",,2000 redes,,"2025, hom_region, nulo de lazos (2000 redes), nulo_media",2026121523,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoHomRegionZ,6.51415698985591,"6{,}5",,2000 redes,,"2025, hom_region, nulo de lazos (2000 redes), z",2026121523,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoCercania,30,30,,,,"2025, cercania, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoCercaniaMedia,14.1975,"14{,}2",,2000 redes,,"2025, cercania, nulo de lazos (2000 redes), nulo_media",2026121523,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioVeinticincoCercaniaZ,6.16665511598539,"6{,}2",,2000 redes,,"2025, cercania, nulo de lazos (2000 redes), z",2026121523,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoVictimas,418,418,,,,"nucleo, victimas, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoHechos,398,398,,,,"nucleo, hechos, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoCeldasObs,4310,"4\,310",,,,"nucleo, celdas_observadas, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoAristas,1042,"1\,042",,,,"nucleo, aristas, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoDensidad,0.241763341067285,"0{,}242",,,,"nucleo, densidad, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoGradoMedio,2.49282296650718,"2{,}49",,,,"nucleo, grado_medio_victima, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoGradoDe,1.96886951513419,"1{,}97",,,,"nucleo, grado_de_victima, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoSinNota,64,64,,,,"nucleo, sin_nota, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoAsort,-0.26712055036265,"$-$0{,}27",,,,"nucleo, asortatividad, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoNodfVic,56.2002067676193,"56{,}20",,,,"nucleo, v_nodf_col, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoNodfVicMedia,56.9656309174179,"56{,}97",,20000 redes,,"nucleo, v_nodf_col, nulo de lazos (20000 redes), nulo_media","20762212, 20763212, 20764212 y 20765212 (caché)",analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoNodfVicZ,-2.6019462923102,"$-$2{,}6",,20000 redes,,"nucleo, v_nodf_col, nulo de lazos (20000 redes), z","20762212, 20763212, 20764212 y 20765212 (caché)",analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoNodfMed,68.325797988591,"68{,}33",,,,"nucleo, v_nodf_fil, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoNodfMedMedia,61.9803417440971,"61{,}98",,20000 redes,,"nucleo, v_nodf_fil, nulo de lazos (20000 redes), nulo_media","20762212, 20763212, 20764212 y 20765212 (caché)",analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoNodfMedZ,1.72138843341471,"1{,}7",,20000 redes,,"nucleo, v_nodf_fil, nulo de lazos (20000 redes), z","20762212, 20763212, 20764212 y 20765212 (caché)",analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoHomHecho,0.00222865000711271,"0{,}0022",,,,"nucleo, hom_hecho, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoHomHechoMedia,0.00181330492199725,"0{,}0018",,20000 redes,,"nucleo, hom_hecho, nulo de lazos (20000 redes), nulo_media","20762212, 20763212, 20764212 y 20765212 (caché)",analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoHomHechoZ,6.83361264498636,"6{,}8",,20000 redes,,"nucleo, hom_hecho, nulo de lazos (20000 redes), z","20762212, 20763212, 20764212 y 20765212 (caché)",analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoHomRegion,0.232799089572763,"0{,}233",,,,"nucleo, hom_region, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoHomRegionMedia,0.223303538574612,"0{,}223",,20000 redes,,"nucleo, hom_region, nulo de lazos (20000 redes), nulo_media","20762212, 20763212, 20764212 y 20765212 (caché)",analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoHomRegionZ,7.25117621574869,"7{,}3",,20000 redes,,"nucleo, hom_region, nulo de lazos (20000 redes), z","20762212, 20763212, 20764212 y 20765212 (caché)",analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoCercania,44,44,,,,"nucleo, cercania, máscara de la red",no aplica,analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoCercaniaMedia,20.8526,"20{,}9",,20000 redes,,"nucleo, cercania, nulo de lazos (20000 redes), nulo_media","20762212, 20763212, 20764212 y 20765212 (caché)",analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv
+anioNucleoCercaniaZ,7.7383511944681,"7{,}7",,20000 redes,,"nucleo, cercania, nulo de lazos (20000 redes), z","20762212, 20763212, 20764212 y 20765212 (caché)",analisis/a02_red/22_tabla_por_anio.R,resultados/para_figuras/tabla_por_anio.csv

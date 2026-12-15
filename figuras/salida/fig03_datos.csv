@@ -1,0 +1,31 @@
+clave,valor_dibujado,nota
+juguete_resumen:matrices,188,matrices enumeradas con esos grados
+juguete_resumen:nodf_observado,60.19,NODF de la matriz de (a)
+juguete_resumen:media_nula,55.38,media de las matrices enumeradas
+juguete_resumen:llegan,24,matrices con NODF igual o mayor
+juguete_resumen:p_exacto,0.128,"proporción exacta, igual o mayor"
+juguete_resumen:par_comunes,2,par de (a)
+juguete_resumen:par_aporte,100.0,aporte del par de (a)
+juguete_enumeracion:nodf=45.0617,2,barras de (b)
+juguete_enumeracion:nodf=45.679,6,barras de (b)
+juguete_enumeracion:nodf=45.9877,6,barras de (b)
+juguete_enumeracion:nodf=47.5309,2,barras de (b)
+juguete_enumeracion:nodf=49.3827,4,barras de (b)
+juguete_enumeracion:nodf=49.6914,12,barras de (b)
+juguete_enumeracion:nodf=50.6173,6,barras de (b)
+juguete_enumeracion:nodf=52.1605,6,barras de (b)
+juguete_enumeracion:nodf=52.4691,6,barras de (b)
+juguete_enumeracion:nodf=54.6296,6,barras de (b)
+juguete_enumeracion:nodf=54.9383,6,barras de (b)
+juguete_enumeracion:nodf=55.8642,18,barras de (b)
+juguete_enumeracion:nodf=56.1728,12,barras de (b)
+juguete_enumeracion:nodf=56.4815,12,barras de (b)
+juguete_enumeracion:nodf=56.7901,12,barras de (b)
+juguete_enumeracion:nodf=58.3333,12,barras de (b)
+juguete_enumeracion:nodf=58.642,36,barras de (b)
+juguete_enumeracion:nodf=60.1852,24,barras de (b)
+cifRedNodfVictimaObs,56.21,"observado, línea verde"
+nulo_lazos_estadisticos:v_nodf:media,56.97,media del nulo (lazos)
+nulo_lazos_estadisticos:v_nodf:q025,56.357,banda 95 % central
+nulo_lazos_estadisticos:v_nodf:q975,57.505,banda 95 % central
+nulo_lazos_estadisticos:n_redes,20000,redes del nulo

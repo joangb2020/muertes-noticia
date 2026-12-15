@@ -53,7 +53,7 @@ cuentan para ninguna celda.
 cero más débil: depende de que el slug o el titular den una pista.
 
 **Cifra central.** Número de víctimas del núcleo sin nota localizada en ninguno de los once medios: 64 de 418 (15,3 %).
-Cota inferior: 28 (6,7 %), las que además tienen sus once celdas observadas. Guion `analisis/cifras_ancla.py`.
+Cota inferior: 28 (6,7 %), las que además tienen sus once celdas observadas. Guion `analisis/a01_base_y_cifra/cifras_ancla.py`.
 
 **Código de par.** Resultado de leer un par: `1` (nota sustantiva de la víctima), `M` (mención), `0` (no trata de ella),
 `X` (identidad dudosa). En el código aparece también `F` (fuera de ventana por la fecha de la propia nota), que cuenta
@@ -76,11 +76,12 @@ medio (grado del medio).
 **Hecho.** Conjunto de víctimas de la lista con la misma fecha y el mismo municipio normalizado (`id_hecho`). Es la unidad
 de remuestreo y de validación cruzada, porque las notas de un mismo hecho suelen nombrar a todas sus víctimas.
 
-**Huella (SHA-256, SHA-1).** Resumen numérico de un archivo o de una cadena; cambia si cambia un byte. `id_nota` es el
-SHA-1 de la dirección canónica; `datos/base/MANIFIESTO.json` guarda el SHA-256 de cada tabla.
+**Huella (SHA-256, SHA-1).** Resumen numérico de un archivo o de una cadena; cambia si cambia un byte. en la base de trabajo,
+`id_nota` es el SHA-1 de la dirección canónica; `datos/base/MANIFIESTO.json` guarda el SHA-256 de cada tabla.
 
-**id_nota.** Identificador estable de una nota: SHA-1 (sobre UTF-8) de su dirección canónica (servidor sin «www.» y ruta, sin esquema; ruta
-decodificada, sin parámetros, fragmento, sufijo AMP ni barra final).
+**id_nota.** Identificador estable de una nota. En la base de trabajo, SHA-1 (sobre UTF-8) de su dirección canónica (servidor sin «www.» y
+ruta, sin esquema; ruta decodificada, sin parámetros, fragmento, sufijo AMP ni barra final). En `datos/base/`, seudónimo con clave de
+ese SHA-1 (HMAC-SHA-256 con sal, 16 hexadecimales; ver `DATOS.md`).
 
 **Indepaz.** Instituto de Estudios para el Desarrollo y la Paz, que publica las listas nominales de líderes sociales y
 firmantes de paz asesinados de las que sale la lista de víctimas.
@@ -110,7 +111,7 @@ catálogos externos.
 (bajo el protocolo)», nunca «el medio no publicó».
 
 **Nulo de márgenes fijos.** Distribución de redes que conservan el grado de cada víctima, el grado de cada medio en cada
-año y las celdas sin observar, generada con intercambios de tipo curveball. Ver `analisis/red/02_nulo_margenes_fijos.R`.
+año y las celdas sin observar, generada con intercambios de tipo curveball. Ver `analisis/a02_red/margenes_fijos/02_nulo_margenes_fijos.R`.
 
 **Núcleo.** Víctimas de 2024 y 2025 en los once medios del marco: 418 víctimas, 398 hechos, 4 598 celdas.
 

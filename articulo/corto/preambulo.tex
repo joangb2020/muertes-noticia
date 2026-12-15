@@ -1,0 +1,58 @@
+% Preámbulo del artículo corto.
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{icomma}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage{subcaption}
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber,uniquename=false]{biblatex}
+\addbibresource{referencias.bib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{setspace}
+\setstretch{1.1}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=4pt}
+\usepackage{xcolor}
+\usepackage{placeins}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.3ex plus .3ex minus .2ex}{0.6ex}
+\titlespacing*{\subsection}{0pt}{0.9ex plus .3ex minus .2ex}{0.4ex}
+\setlength{\bibhang}{1.5em}
+\renewcommand*{\bibfont}{\footnotesize}
+\setlength{\bibitemsep}{0pt}
+
+\graphicspath{{../../figuras/salida/}}
+
+% Notación
+\newcommand{\Y}{\mathbf{Y}}
+\newcommand{\Nor}{\mathsf{N}}
+\newcommand{\NODF}{\mathrm{NODF}}
+\newcommand{\ind}{\stackrel{\text{ind}}{\sim}}
+\newcommand{\Obs}{\mathcal{O}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+% Cifras: registro único del repositorio (incluye las de sensibilidad). Si falta, la compilación falla.
+\input{../../cifras/cifras.tex}
+
+% Figuras: se incluyen directamente; si falta una, la compilación falla.
+\newcommand{\figura}[2]{\includegraphics[width=#2]{#1.pdf}}
+
+% Flotantes: permitir figuras grandes junto al texto
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.85}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}

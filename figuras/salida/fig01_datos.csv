@@ -1,0 +1,54 @@
+clave,valor_dibujado,nota
+cifSinNota,64,"llave sobre las columnas sin nota (a), máscara de la red"
+red_barajada_estados:observado:nota,1042,"celdas con nota (a), máscara de la red"
+red_barajada_estados:observado:cero,3268,celdas en cero (a)
+red_barajada_estados:observado:sin_observar,288,"celdas sin observar (a), máscara de la red"
+cifCeldasNota,1075,régimen de la base (no dibujado): celdas con nota
+cifCeros,3268,régimen de la base (no dibujado): celdas en cero
+cifSinObservar,255,régimen de la base (no dibujado): sin observar
+red_barajada_estados:observado:grado_medio:caracol,239,víctimas con nota en Caracol Radio (a)
+red_barajada_estados:observado:grado_medio:infobae,192,víctimas con nota en Infobae (a)
+red_barajada_estados:observado:grado_medio:blu,183,víctimas con nota en Blu Radio (a)
+red_barajada_estados:observado:grado_medio:espectador,157,víctimas con nota en El Espectador (a)
+red_barajada_estados:observado:grado_medio:vanguardia,101,víctimas con nota en Vanguardia (a)
+red_barajada_estados:observado:grado_medio:heraldo,55,víctimas con nota en El Heraldo (a)
+red_barajada_estados:observado:grado_medio:colombiainforma,49,víctimas con nota en Colombia Informa (a)
+red_barajada_estados:observado:grado_medio:lasilla,37,víctimas con nota en La Silla Vacía (a)
+red_barajada_estados:observado:grado_medio:cambio,25,víctimas con nota en Cambio (a)
+red_barajada_estados:observado:grado_medio:las2orillas,3,víctimas con nota en Las2orillas (a)
+red_barajada_estados:observado:grado_medio:verdadabierta,1,víctimas con nota en Verdad Abierta (a)
+celdas_base:grado_medio:caracol,239,"víctimas con nota en Caracol Radio, régimen de la base (no dibujado)"
+celdas_base:grado_medio:infobae,192,"víctimas con nota en Infobae, régimen de la base (no dibujado)"
+celdas_base:grado_medio:blu,183,"víctimas con nota en Blu Radio, régimen de la base (no dibujado)"
+celdas_base:grado_medio:espectador,157,"víctimas con nota en El Espectador, régimen de la base (no dibujado)"
+celdas_base:grado_medio:vanguardia,101,"víctimas con nota en Vanguardia, régimen de la base (no dibujado)"
+celdas_base:grado_medio:heraldo,88,"víctimas con nota en El Heraldo, régimen de la base (no dibujado)"
+celdas_base:grado_medio:colombiainforma,49,"víctimas con nota en Colombia Informa, régimen de la base (no dibujado)"
+celdas_base:grado_medio:lasilla,37,"víctimas con nota en La Silla Vacía, régimen de la base (no dibujado)"
+celdas_base:grado_medio:cambio,25,"víctimas con nota en Cambio, régimen de la base (no dibujado)"
+celdas_base:grado_medio:las2orillas,3,"víctimas con nota en Las2orillas, régimen de la base (no dibujado)"
+celdas_base:grado_medio:verdadabierta,1,"víctimas con nota en Verdad Abierta, régimen de la base (no dibujado)"
+red_barajada_estados:observado:victimas_con_grado:0,64,columnas de (a) con ese número de medios con nota
+red_barajada_estados:observado:victimas_con_grado:1,93,columnas de (a) con ese número de medios con nota
+red_barajada_estados:observado:victimas_con_grado:2,74,columnas de (a) con ese número de medios con nota
+red_barajada_estados:observado:victimas_con_grado:3,74,columnas de (a) con ese número de medios con nota
+red_barajada_estados:observado:victimas_con_grado:4,50,columnas de (a) con ese número de medios con nota
+red_barajada_estados:observado:victimas_con_grado:5,26,columnas de (a) con ese número de medios con nota
+red_barajada_estados:observado:victimas_con_grado:6,20,columnas de (a) con ese número de medios con nota
+red_barajada_estados:observado:victimas_con_grado:7,10,columnas de (a) con ese número de medios con nota
+red_barajada_estados:observado:victimas_con_grado:8,<5,columnas de (a) con ese número de medios con nota
+red_barajada_estados:observado:victimas_con_grado:9,<5,columnas de (a) con ese número de medios con nota
+red_barajada_estados:barajado:sin_nota,64,llave (b)
+red_barajada_estados:barajado:nota,1042,celdas con nota (b)
+red_barajada_estados:barajado:sin_observar,288,celdas sin observar (b)
+red_barajada_estados:barajado:grado_medio:caracol,239,víctimas con nota en Caracol Radio (b)
+red_barajada_estados:barajado:grado_medio:infobae,192,víctimas con nota en Infobae (b)
+red_barajada_estados:barajado:grado_medio:blu,183,víctimas con nota en Blu Radio (b)
+red_barajada_estados:barajado:grado_medio:espectador,157,víctimas con nota en El Espectador (b)
+red_barajada_estados:barajado:grado_medio:vanguardia,101,víctimas con nota en Vanguardia (b)
+red_barajada_estados:barajado:grado_medio:heraldo,55,víctimas con nota en El Heraldo (b)
+red_barajada_estados:barajado:grado_medio:colombiainforma,49,víctimas con nota en Colombia Informa (b)
+red_barajada_estados:barajado:grado_medio:lasilla,37,víctimas con nota en La Silla Vacía (b)
+red_barajada_estados:barajado:grado_medio:cambio,25,víctimas con nota en Cambio (b)
+red_barajada_estados:barajado:grado_medio:las2orillas,3,víctimas con nota en Las2orillas (b)
+red_barajada_estados:barajado:grado_medio:verdadabierta,1,víctimas con nota en Verdad Abierta (b)

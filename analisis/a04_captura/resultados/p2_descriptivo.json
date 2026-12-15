@@ -1,0 +1,168 @@
+{
+ "frecuencias": [
+  {
+   "medios_con_nota": "0",
+   "victimas": 64,
+   "porcentaje": 15.3
+  },
+  {
+   "medios_con_nota": "1",
+   "victimas": 91,
+   "porcentaje": 21.8
+  },
+  {
+   "medios_con_nota": "2",
+   "victimas": 72,
+   "porcentaje": 17.2
+  },
+  {
+   "medios_con_nota": "3",
+   "victimas": 72,
+   "porcentaje": 17.2
+  },
+  {
+   "medios_con_nota": "4",
+   "victimas": 48,
+   "porcentaje": 11.5
+  },
+  {
+   "medios_con_nota": "5",
+   "victimas": 28,
+   "porcentaje": 6.7
+  },
+  {
+   "medios_con_nota": "6",
+   "victimas": 24,
+   "porcentaje": 5.7
+  },
+  {
+   "medios_con_nota": "7 o más",
+   "victimas": 19,
+   "porcentaje": 4.5
+  }
+ ],
+ "codiciosa": [
+  {
+   "paso": 1,
+   "victimas_con_nota": 239,
+   "fraccion": 0.5717703349282297
+  },
+  {
+   "paso": 2,
+   "victimas_con_nota": 303,
+   "fraccion": 0.7248803827751196
+  },
+  {
+   "paso": 3,
+   "victimas_con_nota": 321,
+   "fraccion": 0.7679425837320574
+  },
+  {
+   "paso": 4,
+   "victimas_con_nota": 336,
+   "fraccion": 0.8038277511961722
+  },
+  {
+   "paso": 5,
+   "victimas_con_nota": 344,
+   "fraccion": 0.8229665071770335
+  }
+ ],
+ "codiciosa_final": {
+  "medios_en_el_ultimo_punto": 11,
+  "victimas_con_nota": 354,
+  "fraccion": 0.84688995215311,
+  "pasos_agrupados": 6
+ },
+ "azar": [
+  {
+   "medios": 1,
+   "media": 0.2441,
+   "p25": 0.0598,
+   "p75": 0.4378,
+   "minimo": NaN,
+   "maximo": NaN
+  },
+  {
+   "medios": 2,
+   "media": 0.404,
+   "p25": 0.244,
+   "p75": 0.5718,
+   "minimo": NaN,
+   "maximo": NaN
+  },
+  {
+   "medios": 3,
+   "media": 0.5122,
+   "p25": 0.4426,
+   "p75": 0.6292,
+   "minimo": 0.0598,
+   "maximo": 0.7679
+  },
+  {
+   "medios": 4,
+   "media": 0.5924,
+   "p25": 0.5215,
+   "p75": 0.6914,
+   "minimo": 0.134,
+   "maximo": 0.8062
+  },
+  {
+   "medios": 5,
+   "media": 0.6555,
+   "p25": 0.5909,
+   "p75": 0.7344,
+   "minimo": 0.2273,
+   "maximo": 0.823
+  },
+  {
+   "medios": 6,
+   "media": 0.7066,
+   "p25": 0.6555,
+   "p75": 0.7781,
+   "minimo": 0.3493,
+   "maximo": 0.8325
+  },
+  {
+   "medios": 7,
+   "media": 0.7454,
+   "p25": 0.701,
+   "p75": 0.8014,
+   "minimo": 0.4402,
+   "maximo": 0.8397
+  },
+  {
+   "medios": 8,
+   "media": 0.7774,
+   "p25": 0.7416,
+   "p75": 0.8206,
+   "minimo": 0.6005,
+   "maximo": 0.8469
+  },
+  {
+   "medios": 9,
+   "media": 0.805,
+   "p25": 0.7871,
+   "p75": 0.8349,
+   "minimo": 0.6842,
+   "maximo": 0.8469
+  },
+  {
+   "medios": 10,
+   "media": 0.8272,
+   "p25": 0.8206,
+   "p75": 0.8469,
+   "minimo": 0.7536,
+   "maximo": 0.8469
+  },
+  {
+   "medios": 11,
+   "media": 0.8469,
+   "p25": 0.8469,
+   "p75": 0.8469,
+   "minimo": 0.8469,
+   "maximo": 0.8469
+  }
+ ],
+ "nota": "orden codicioso por víctimas nuevas; desde el primer medio que agrega menos de cinco, los demás van en un solo punto"
+}

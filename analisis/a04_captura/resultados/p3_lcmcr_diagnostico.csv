@@ -1,0 +1,16 @@
+"variante","K","semilla","mediana","lo","hi","media_primera_mitad","media_segunda_mitad"
+"once listas",2,1,17,8,28,17.4816,17.3232
+"once listas",2,2,17,9,28,17.6248,17.4908
+"once listas",2,3,17,8,29,17.6184,17.5168
+"once listas",5,1,17,8,29,17.5256,17.3592
+"once listas",5,2,17,9,29,17.7136,17.672
+"once listas",5,3,17,8,30,18.0516,17.4828
+"once listas",10,1,17,8,30,17.6476,17.4968
+"once listas",10,2,17,8,34,17.5156,19.2608
+"once listas",10,3,17,8,34,18.644,17.8928
+"once listas",20,1,17,9,38,18.3456,18.8296
+"once listas",20,2,17,8,29,17.3372,17.6952
+"once listas",20,3,17,8,28,17.394,17.4356
+"sin las dos listas pequeñas",10,1,42,19,79,44.1952,43.952
+"sin las dos listas pequeñas",10,2,44,24,81,45.902,46.3664
+"sin las dos listas pequeñas",10,3,39,14,77,37.0764,43.9172

@@ -1,0 +1,5 @@
+marco,sin_nota,pct,cota_inferior,pct_cota,celdas,observadas,con_nota,densidad,grado_medio
+"once medios, protocolo de la base",64,"15,3",28,"6,7",4598,4343,1075,"0,248","2,57"
+once medios + capa regional (mixto: cada capa con su protocolo),53,"12,7",17,"4,1",5386,5061,1250,"0,247","2,99"
+"once medios, protocolo común (sin ampliada, sin archivo, sin confirmación por cuerpo)",85,"20,3",35,"8,4",4598,4338,910,"0,210","2,18"
+"once medios + capa regional, protocolo común",72,"17,2",24,"5,7",5386,5056,1085,"0,215","2,60"

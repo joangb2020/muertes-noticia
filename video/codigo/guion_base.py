@@ -21,7 +21,7 @@ FU_ESC = "escenarios acumulados de fuentes y búsqueda; " + MANI + " (38, escena
 FU_PERFIL = "perfil del escenario acumulado"
 FU_MARCO = "contraste de marco con el protocolo de cada capa (53 = 12,7 %, cota 17 = 4,1 %)"
 FU_RED = "reanálisis de la red (nulo de márgenes fijos); " + MANI
-FU_MAS = "análisis de masacres (base, red y contraste por tipo de medio); " + MANI + " (S11)"
+FU_MAS = "análisis de masacres (base, red y contraste por tipo de medio); " + MANI + " (tabla de masacres del suplemento)"
 
 # (clave, clase, num, rótulo, frases [(subtítulo, locución, fuente)], cola en segundos tras la última frase)
 E = [

@@ -6,6 +6,26 @@
 /resultados/_mando*.log
 *.rds
 
+# Registros de cada guion (los escribe reproducir.py)
+/resultados/registros/
+/resultados/tiempos.csv
+
+# Restos de compilación de LaTeX
+*.log
+*.aux
+*.out
+*.toc
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.bcf
+*.run.xml
+# el PDF que deja la compilación; se versiona solo el de entrega, con su nombre
+/articulo/corto/articulo.pdf
+/articulo/extendido/extendido.pdf
+
 # Python y R
 __pycache__/
 *.pyc
@@ -14,7 +34,12 @@ __pycache__/
 .RData
 
 # Lo que nunca entra: archivos de trabajo locales, cachés de páginas, crudos e intermedios
-*LOCAL*
+# los archivos locales siguen la convención _LOCAL al final del nombre (los patrones no deben atrapar «locales»:
+# git en Windows no distingue mayúsculas)
+LOCAL
+*_LOCAL
+*_LOCAL.*
+*_LOCAL_*
 **/cache_web/
 **/crudos/
 **/intermedios/

@@ -24,7 +24,7 @@ tabla que la sostiene. Las decisiones que producen estos límites, con sus alter
 
 | Qué se comprobó | Con qué | Resultado | Dónde |
 |---|---|---|---|
-| Acuerdo entre el lector de reglas (A) y el modelo local (B) | 4 286 pares del núcleo leídos por los dos | kappa 0,851 binario (1 frente al resto; 0,801 a 0,894 por remuestreo de hechos), 0,670 con cuatro códigos (0,584 a 0,763); 769 desacuerdos; guion `analisis/ronda_2026-12-11/reanalisis/06b_kappa.py` | [INSTRUMENTO_DE_LECTURA.md](INSTRUMENTO_DE_LECTURA.md) |
+| Acuerdo entre el lector de reglas (A) y el modelo local (B) | 4 286 pares del núcleo leídos por los dos | kappa 0,851 binario (1 frente al resto; 0,801 a 0,894 por remuestreo de hechos), 0,670 con cuatro códigos (0,584 a 0,763); 769 desacuerdos; guion `analisis/a01_base_y_cifra/06b_kappa.py` | [INSTRUMENTO_DE_LECTURA.md](INSTRUMENTO_DE_LECTURA.md) |
 | Calibración de B | partición reservada de 474 pares, contra el código final de una versión anterior de la base (también automático) y contra 65 etiquetas de un revisor automático | kappa binario 0,93 y 0,87 | `insumos/04_cuerpos_y_lectura/codificacion_v10/c05*.py` |
 | Lectura humana | cinco pares, revisados a mano como ilustración (cuatro hechos; los cinco eran 1) | ninguna estimación de error | sección 8.4 de [INSUMOS_Y_PROCEDIMIENTO.md](INSUMOS_Y_PROCEDIMIENTO.md) |
 | Estabilidad de la lista | tablas de 2024 y 2025 bajadas el 11 y el 27 de noviembre de 2026 | mismas filas, ningún campo cambió | sección 2.2 de [INSUMOS_Y_PROCEDIMIENTO.md](INSUMOS_Y_PROCEDIMIENTO.md) |
@@ -92,7 +92,7 @@ lista. Por eso la proporción de víctimas de la lista sin nota no es la proporc
 universo: la lista se condiciona en parte en la cobertura, y es de esperar que esa proporción sea menor en la lista que en
 el universo. La base no permite estimar cuánto; haría falta una segunda lista independiente (por ejemplo, la de la
 Oficina de la ONU para los Derechos Humanos o un registro oficial de defunciones) cruzada víctima por víctima, y ese cruce
-no se ha hecho. Por la misma razón, la captura y recaptura entre medios (`analisis/red/04_modelos_simples.R`) no estima el
+no se ha hecho. Por la misma razón, la captura y recaptura entre medios (`analisis/a02_red/margenes_fijos/04_modelos_simples.R`) no estima el
 universo de muertes: sus supuestos de independencia no se cumplen con la lista como marco.
 
 ## 6. El Heraldo en 2024
@@ -123,7 +123,7 @@ todas las correcciones con cualquiera de las dos; la co-cobertura de pares de me
   traen avisos de Hessiano degenerado o casi no identificable; por su posición parecen de pliegues de la validación
   cruzada, pero no se puede descartar que alguno sea de un ajuste principal. En el reanálisis, el modelo con efecto de
   hecho da ajuste singular en los diez pliegues de la validación cruzada (aviso en la salida de
-  `analisis/ronda_2026-12-11/reanalisis/05_modelos_validacion.R`). Después se escribió el diagnóstico de convergencia con
+  `analisis/a03_modelos/05_modelos_validacion.R`). Después se escribió el diagnóstico de convergencia con
   las dos máscaras y se corrieron el modelo con cercanía y efecto de hecho: M1 a M3 y M2c convergen sin avisos, y los
   modelos con efecto de hecho quedan en la frontera, donde no separan víctima de hecho
   ([ronda_2026-12-12/MODELOS_DOS_MASCARAS.md](ronda_2026-12-12/MODELOS_DOS_MASCARAS.md)). La bondad de ajuste con bootstrap
@@ -131,7 +131,7 @@ todas las correcciones con cualquiera de las dos; la co-cobertura de pares de me
 - **Covariables de municipio.** `datos/territorio/covariables_municipio.csv` (PDET, ruralidad, pobreza) no tiene guion,
   versión ni fecha de las listas de origen en el repositorio, y no está en el manifiesto.
 - **Raíces fijas y guiones que faltan.** Los guiones de `insumos/` apuntan a dos raíces fijas de la máquina original
-  (`D:\proyecto\MuertesNoticia` y `D:\proyecto\propuestas`, esta última con los mapas y resultados de las versiones 6 a 9),
+  (`<raiz_de_trabajo>` y `<carpeta_de_propuestas>`, esta última con los mapas y resultados de las versiones 6 a 9),
   sin variable de configuración. Los guiones que bajaron los mapas del núcleo de 2024 y 2025 no están en el repositorio:
   aun con la caché, el catálogo del núcleo no se puede rehacer desde aquí.
 - **Selección de medios.** Por conveniencia (archivo recorrible), sin criterio de audiencia ni de representatividad.
@@ -190,4 +190,4 @@ todas las correcciones con cualquiera de las dos; la co-cobertura de pares de me
   la atribución de grupos armados, un lector de reglas y el modelo local, con adjudicador (kappa 0,41)
   ([ronda_2026-12-11/MASACRES.md](ronda_2026-12-11/MASACRES.md),
   [ronda_2026-12-11/GRUPOS_ARMADOS.md](ronda_2026-12-11/GRUPOS_ARMADOS.md)).
-- **Campos de encuadre** del lector B y cálculos sobre el texto (`analisis/texto/`): sin validar.
+- **Campos de encuadre** del lector B y cálculos sobre el texto (`analisis/a07_texto_y_grupos/texto/`): sin validar.

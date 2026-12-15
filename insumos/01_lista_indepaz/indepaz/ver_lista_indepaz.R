@@ -8,7 +8,7 @@
 # ---------------------------------------------------------------------------------------------
 # 1. Leer
 # ---------------------------------------------------------------------------------------------
-ruta <- "D:/proyecto/MuertesNoticia/02_datos/crudos/indepaz/_trabajo/victimas_todas_filas.csv"
+ruta <- "<raiz_de_trabajo>/02_datos/crudos/indepaz/_trabajo/victimas_todas_filas.csv"
 
 todo <- read.csv(ruta, fileEncoding = "UTF-8-BOM", colClasses = "character",
                  na.strings = "", check.names = FALSE)

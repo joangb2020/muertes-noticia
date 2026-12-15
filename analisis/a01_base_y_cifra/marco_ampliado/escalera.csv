@@ -1,0 +1,7 @@
+paso,escalon,ganan_nota,sin_nota,denominador,porcentaje,cota_si_X_fueran_nota,cota_si_X_titular_y_no_leidas_fueran_nota
+0,"Once medios, base vigente",0,64,418,"15,3",,
+1,"+ celdas de El Heraldo sin archivo, leídas (GDELT)",1,63,418,"15,1",,
+2,+ medios nacionales y regionales del catálogo GDELT,16,47,418,"11,2",,
+3,+ medios del corpus temático de Media Cloud y GDELT locales,4,43,418,"10,3",,
+4,+ capa regional de la base (8 medios del proyecto),3,40,418,"9,6",,
+5,"+ este estudio: archivo de Internet, corpus de violencia y mapas locales",2,38,418,"9,1",35,24

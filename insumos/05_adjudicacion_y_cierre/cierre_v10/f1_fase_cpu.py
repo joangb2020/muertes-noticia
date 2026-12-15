@@ -12,7 +12,7 @@ import sys, subprocess, pathlib, time, csv, datetime as dt
 
 PY = __import__("sys").executable
 CV = pathlib.Path(__file__).resolve().parent.parent / "codificacion_v10"
-LOGS = pathlib.Path(r"D:\proyecto\MuertesNoticia\02_datos\intermedios\codificacion_v10\logs")
+LOGS = pathlib.Path(r"<raiz_de_trabajo>\02_datos\intermedios\codificacion_v10\logs")
 PASOS = [
     ("c07_2022", ["c07_ciclo.py", "2022", "--sin-red"]),
     ("c07_2022_ampl", ["c07_ciclo.py", "2022", "--sin-red", "--ampliadas", "3", "--muestra-p45"]),

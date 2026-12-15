@@ -242,7 +242,7 @@ número de notas por celda no mide intensidad de cobertura.
   dice nada de los 13 253 pares leídos sin B (12 704 decididos por la confirmación por el cuerpo y 549 del archivo de
   Internet con solo el código de A), ni es exactitud frente a una lectura
   humana.
-- **Guion**: el guion `analisis/ronda_2026-12-11/reanalisis/06b_kappa.py` lo calcula sobre los mismos 4 286 pares (binario
+- **Guion**: el guion `analisis/a01_base_y_cifra/06b_kappa.py` lo calcula sobre los mismos 4 286 pares (binario
 0,851, intervalo de 95 % por remuestreo de hechos de 0,801 a 0,894; cuatro códigos 0,670, de 0,584 a 0,763). El mismo valor se repite con este fragmento:
 
 ```python

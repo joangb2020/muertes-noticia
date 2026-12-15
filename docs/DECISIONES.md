@@ -69,14 +69,14 @@ sobre `datos/base/` que se puede repetir con el fragmento de la sección final.
 - **Alternativa.** El hecho como nodo (varias víctimas de un mismo hecho comparten notas).
 - **Por qué.** La lista registra personas y la pregunta es qué muertes son noticia. Pero las notas de un hecho con varias
   víctimas suelen nombrarlas a todas, así que la víctima no es independiente de las otras de su hecho.
-- **Cuidado: dos matrices de hecho.** En el nulo (`analisis/red/02_nulo_margenes_fijos.R`) la celda del hecho es sin
+- **Cuidado: dos matrices de hecho.** En el nulo (`analisis/a02_red/margenes_fijos/02_nulo_margenes_fijos.R`) la celda del hecho es sin
   observar si ninguna víctima tiene 1 y **alguna** está sin observar (218 celdas); en los modelos por hecho
   (`01b_hecho.R`, `05b_bayes_hecho.R`), solo si **todas** están sin observar (217). Las cifras «con el hecho como nodo» de
   los dos grupos de guiones no usan exactamente la misma matriz. El reanálisis de la red usa la regla de los modelos: la
   celda del hecho queda sin observar solo si todas sus víctimas lo están
-  (`analisis/ronda_2026-12-11/reanalisis/comun.R`).
+  (`analisis/comun/red_comun.R`).
 - **Qué cambia.** Con el hecho como nodo: 398 hechos, 64 sin nota (16,1 %) y NODF 56,38 frente a 56,74 con la víctima;
-  el nulo con el hecho como nodo da p de 0,040 a 0,058 según la corrida (`analisis/red/02_nulo_margenes_fijos.R`,
+  el nulo con el hecho como nodo da p de 0,040 a 0,058 según la corrida (`analisis/a02_red/margenes_fijos/02_nulo_margenes_fijos.R`,
   `resultados/red_nulo_hecho.txt`, [`../resultados/COMPROBACION.md`](../resultados/COMPROBACION.md)).
 
 ## D5. El hecho como unidad de remuestreo y de validación cruzada

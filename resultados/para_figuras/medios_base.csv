@@ -1,0 +1,21 @@
+medio,capa,tipo,marco,panel8,obs_2022,obs_2023,obs_2024,obs_2025,obs_2026,nombre,alcance,criterio_alcance
+blu,nacional,comercial,once medios,1,1.0,1.0,1.0,0.896,1.0,Blu Radio,,
+cambio,nacional,comercial,once medios,1,0.944,0.68,0.883,1.0,0.812,Cambio,,
+caracol,nacional,comercial,once medios,0,0.082,0.846,0.959,0.802,0.662,Caracol Radio,,
+choco7dias,regional,"regional (capa regional, dentro de su alcance)",regional,0,0.75,0.167,0.714,1.0,1.0,Chocó 7 Días,choco,sede (choco) y departamentos con 10 % o mas de las notas de violencia con lugar
+colombiainforma,nacional,independiente o alternativo,once medios,1,1.0,1.0,1.0,0.995,1.0,Colombia Informa,,
+espectador,nacional,comercial,once medios,1,1.0,1.0,1.0,1.0,1.0,El Espectador,,
+heraldo,nacional,regional con sede (marco nacional),once medios,0,0.0,0.0,0.265,0.775,1.0,El Heraldo,,
+infobae,nacional,comercial,once medios,0,0.0,0.746,1.0,1.0,1.0,Infobae,,
+lanacion,regional,"regional (capa regional, dentro de su alcance)",regional,0,1.0,1.0,1.0,1.0,1.0,La Nación,huila,sede (huila) y departamentos con 10 % o mas de las notas de violencia con lugar
+laopinion,regional,"regional (capa regional, dentro de su alcance)",regional,0,1.0,1.0,1.0,1.0,1.0,La Opinión,norte de santander,sede (norte de santander) y departamentos con 10 % o mas de las notas de violencia con lugar
+las2orillas,nacional,independiente o alternativo,once medios,1,1.0,1.0,1.0,0.995,1.0,Las2orillas,,
+lasilla,nacional,independiente o alternativo,once medios,1,1.0,1.0,1.0,1.0,0.902,La Silla Vacía,,
+laultima,regional,"regional (capa regional, dentro de su alcance)",regional,0,1.0,0.889,0.897,0.873,1.0,La Última,cauca; valle del cauca,sede (cauca) y departamentos con 10 % o mas de las notas de violencia con lugar
+minuto30,regional,"regional (capa regional, dentro de su alcance)",regional,0,1.0,0.8,0.846,0.829,0.941,Minuto30,antioquia,sede (antioquia) y departamentos con 10 % o mas de las notas de violencia con lugar
+periodicodelmeta,regional,"regional (capa regional, dentro de su alcance)",regional,0,1.0,0.667,1.0,0.429,0.0,Periódico del Meta,meta,sede (meta) y departamentos con 10 % o mas de las notas de violencia con lugar
+proclama,regional,"regional (capa regional, dentro de su alcance)",regional,0,1.0,1.0,0.966,1.0,1.0,Proclama del Cauca (hoy proclamadelpacifico.com),cauca; valle del cauca,sede (cauca) y departamentos con 10 % o mas de las notas de violencia con lugar
+pulzo,nacional,fuera del marco,fuera del marco,0,0.641,0.658,0.0,0.0,0.0,Pulzo,,
+radionacional,regional,"regional (capa regional, dentro de su alcance)",regional,0,1.0,1.0,0.923,0.914,0.414,Radio Nacional,todo el pais,radio publica nacional
+vanguardia,nacional,regional con sede (marco nacional),once medios,1,1.0,0.93,1.0,1.0,1.0,Vanguardia,,
+verdadabierta,nacional,independiente o alternativo,once medios,1,1.0,1.0,1.0,0.995,1.0,Verdad Abierta,,

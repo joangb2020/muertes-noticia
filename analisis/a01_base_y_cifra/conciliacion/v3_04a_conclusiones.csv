@@ -1,0 +1,13 @@
+escenario,celdas_que_cambian,sin_nota,pct_sin_nota,cota_inferior,sin_nota_pdet,pct_pdet,sin_nota_no_pdet,pct_no_pdet,brecha_pdet_puntos,celdas_con_nota,observadas,densidad,grado_medio_victima,victimas_grado_1,grado_max_medio,grado_min_medio,spearman_grados_medios_vs_base,max_cambio_grado_medio
+E0 base,0,64,15.3,28,43,19.6,21,10.6,9.1,1075,4343,0.2475,2.572,91,239,1,1.0,0
+E1 + 22 celdas de la revisión de ceros,22,61,14.6,27,42,19.2,19,9.5,9.6,1097,4343,0.2526,2.624,88,241,1,1.0,5
+"E1a + 22 celdas, sin las que solo sostiene la adjudicación",19,62,14.8,27,43,19.6,19,9.5,10.1,1094,4343,0.2519,2.617,88,241,1,1.0,5
+E2 sin unos adjudicados,52,68,16.3,30,46,21.0,22,11.1,9.9,1023,4343,0.2356,2.447,96,228,1,1.0,13
+E3 X a 1,71,59,14.1,25,39,17.8,20,10.1,7.8,1146,4399,0.2605,2.742,89,246,1,1.0,15
+E4 M a 1,26,61,14.6,27,41,18.7,20,10.1,8.7,1101,4343,0.2535,2.634,89,240,1,1.0,9
+E5 solo titular 1 a 0,34,64,15.3,28,43,19.6,21,10.6,9.1,1041,4343,0.2397,2.49,95,239,1,1.0,21
+E6 solo titular 0 a 1 con indicio,24,59,14.1,25,39,17.8,20,10.1,7.8,1099,4351,0.2526,2.629,94,239,1,0.998,12
+E7 solo titular 0 a 1 sin indicio (tope),513,4,1.0,2,4,1.8,0,0.0,1.8,1588,4378,0.3627,3.799,25,393,1,0.664,273
+EA todo hacia arriba (E2 y E5),83,68,16.3,30,46,21.0,22,11.1,9.9,992,4343,0.2284,2.373,100,228,1,1.0,26
+"EB todo hacia abajo (E1, E3, E4, E6)",134,52,12.4,22,35,16.0,17,8.5,7.4,1209,4400,0.2748,2.892,82,249,1,1.0,24
+EB7 todo hacia abajo con el tope (EB y E7),609,4,1.0,2,4,1.8,0,0.0,1.8,1684,4422,0.3808,4.029,22,394,1,0.664,273

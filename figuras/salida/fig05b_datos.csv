@@ -1,0 +1,103 @@
+clave,valor_dibujado,nota
+v2_03_correcciones:F25:lz_emp:cercania:p,9.99950002499875e-05,rango 1; Cercanía regional
+v2_03_contrastes:lz_emp:cercania:bigote_inf,9.99950002499875e-05,0 de B redes llegan: de 2/(B + 1) a la cota superior del 95 % (no es error por lotes)
+v2_03_contrastes:lz_emp:cercania:bigote_sup,0.000265599807640888,0 de B redes llegan: de 2/(B + 1) a la cota superior del 95 % (no es error por lotes)
+v2_03_correcciones:F25:lz_emp:cercania:pasa_holm,1,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:hom_hecho:p,9.99950002499875e-05,rango 2; Homofilia por hecho
+v2_03_contrastes:lz_emp:hom_hecho:bigote_inf,9.99950002499875e-05,0 de B redes llegan: de 2/(B + 1) a la cota superior del 95 % (no es error por lotes)
+v2_03_contrastes:lz_emp:hom_hecho:bigote_sup,0.000340589179853404,0 de B redes llegan: de 2/(B + 1) a la cota superior del 95 % (no es error por lotes)
+v2_03_correcciones:F25:lz_emp:hom_hecho:pasa_holm,1,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:hom_region:p,9.99950002499875e-05,rango 3; Homofilia por región
+v2_03_contrastes:lz_emp:hom_region:bigote_inf,9.99950002499875e-05,0 de B redes llegan: de 2/(B + 1) a la cota superior del 95 % (no es error por lotes)
+v2_03_contrastes:lz_emp:hom_region:bigote_sup,0.000472188402274942,0 de B redes llegan: de 2/(B + 1) a la cota superior del 95 % (no es error por lotes)
+v2_03_correcciones:F25:lz_emp:hom_region:pasa_holm,1,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:hom_region_sin_reg:p,0.00229988500574971,rango 4; Región sin los dos diarios regionales
+v2_03_contrastes:lz_emp:hom_region_sin_reg:bigote_inf,0.001799358966677342,p ± error por lotes
+v2_03_contrastes:lz_emp:hom_region_sin_reg:bigote_sup,0.002800411044822078,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:hom_region_sin_reg:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:pares_anio_v2:p,0.00369981500924954,"rango 5; Pares de medios, 2025"
+v2_03_contrastes:lz_emp:pares_anio_v2:bigote_inf,0.003041267964213033,p ± error por lotes
+v2_03_contrastes:lz_emp:pares_anio_v2:bigote_sup,0.004358362054286047,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:pares_anio_v2:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:pares_v:p,0.00419979001049947,rango 6; Asociación entre pares de medios
+v2_03_contrastes:lz_emp:pares_v:bigote_inf,0.0035594775867561854,p ± error por lotes
+v2_03_contrastes:lz_emp:pares_v:bigote_sup,0.004840102434242755,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:pares_v:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:nodf_fil_v:p,0.00549972501374931,rango 7; NODF entre medios
+v2_03_contrastes:lz_emp:nodf_fil_v:bigote_inf,0.00448302239718618,p ± error por lotes
+v2_03_contrastes:lz_emp:nodf_fil_v:bigote_sup,0.00651642763031244,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:nodf_fil_v:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:pares_anio_v1:p,0.00699965001749913,"rango 8; Pares de medios, 2024"
+v2_03_contrastes:lz_emp:pares_anio_v1:bigote_inf,0.006123353984846862,p ± error por lotes
+v2_03_contrastes:lz_emp:pares_anio_v1:bigote_sup,0.007875946050151399,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:pares_anio_v1:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:pares_anio_h1:p,0.0111994400279986,"rango 9; Pares de medios, 2024, hecho"
+v2_03_contrastes:lz_emp:pares_anio_h1:bigote_inf,0.01049643894242633,p ± error por lotes
+v2_03_contrastes:lz_emp:pares_anio_h1:bigote_sup,0.01190244111357087,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:pares_anio_h1:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:hom_region_una:p,0.016099195040248,"rango 10; Región, hechos de una víctima"
+v2_03_contrastes:lz_emp:hom_region_una:bigote_inf,0.015158870348284746,p ± error por lotes
+v2_03_contrastes:lz_emp:hom_region_una:bigote_sup,0.017039519732211253,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:hom_region_una:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:nodf_col_v:p,0.0175991200439978,rango 11; NODF entre víctimas
+v2_03_contrastes:lz_emp:nodf_col_v:bigote_inf,0.01631870070479266,p ± error por lotes
+v2_03_contrastes:lz_emp:nodf_col_v:bigote_sup,0.018879539383202942,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:nodf_col_v:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:nodf_v:p,0.0186990650467477,rango 12; NODF total
+v2_03_contrastes:lz_emp:nodf_v:bigote_inf,0.0173763883348447,p ± error por lotes
+v2_03_contrastes:lz_emp:nodf_v:bigote_sup,0.0200217417586507,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:nodf_v:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:alt_v:p,0.0259987000649968,rango 13; Víctimas solo en independientes
+v2_03_contrastes:lz_emp:alt_v:bigote_inf,0.02424866247141563,p ± error por lotes
+v2_03_contrastes:lz_emp:alt_v:bigote_sup,0.02774873765857797,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:alt_v:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:nodf_h:p,0.031898405079746,"rango 14; NODF total, hecho como nodo"
+v2_03_contrastes:lz_emp:nodf_h:bigote_inf,0.030336355144564668,p ± error por lotes
+v2_03_contrastes:lz_emp:nodf_h:bigote_sup,0.03346045501492733,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:nodf_h:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:pares_h:p,0.032198390080496,"rango 15; Pares de medios, hecho como nodo"
+v2_03_contrastes:lz_emp:pares_h:bigote_inf,0.03054739357120708,p ± error por lotes
+v2_03_contrastes:lz_emp:pares_h:bigote_sup,0.03384938658978492,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:pares_h:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:alt_h:p,0.0337983100844958,"rango 16; Solo en independientes, hecho como nodo"
+v2_03_contrastes:lz_emp:alt_h:bigote_inf,0.03220705106624708,p ± error por lotes
+v2_03_contrastes:lz_emp:alt_h:bigote_sup,0.03538956910274452,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:alt_h:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:modularidad:p,0.0363981800909954,rango 17; Modularidad (Louvain)
+v2_03_contrastes:lz_emp:modularidad:bigote_inf,0.03496713336330196,p ± error por lotes
+v2_03_contrastes:lz_emp:modularidad:bigote_sup,0.03782922681868884,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:modularidad:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:c4_v:p,0.0620968951552422,rango 18; Ciclos de cuatro
+v2_03_contrastes:lz_emp:c4_v:bigote_inf,0.05957958665105302,p ± error por lotes
+v2_03_contrastes:lz_emp:c4_v:bigote_sup,0.06461420365943138,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:c4_v:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:asort_v:p,0.0650967451627419,rango 19; Asortatividad de grado
+v2_03_contrastes:lz_emp:asort_v:bigote_inf,0.06301676540575538,p ± error por lotes
+v2_03_contrastes:lz_emp:asort_v:bigote_sup,0.06717672491972843,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:asort_v:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:c4_h:p,0.0965951702414879,"rango 20; Ciclos de cuatro, hecho como nodo"
+v2_03_contrastes:lz_emp:c4_h:bigote_inf,0.09412056235123006,p ± error por lotes
+v2_03_contrastes:lz_emp:c4_h:bigote_sup,0.09906977813174572,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:c4_h:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:asort_h:p,0.106394680265987,"rango 21; Asortatividad, hecho como nodo"
+v2_03_contrastes:lz_emp:asort_h:bigote_inf,0.1036521305495063,p ± error por lotes
+v2_03_contrastes:lz_emp:asort_h:bigote_sup,0.1091372299824677,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:asort_h:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:pares_anio_h2:p,0.142492875356232,"rango 22; Pares de medios, 2025, hecho"
+v2_03_contrastes:lz_emp:pares_anio_h2:bigote_inf,0.138491296720375,p ± error por lotes
+v2_03_contrastes:lz_emp:pares_anio_h2:bigote_sup,0.14649445399208902,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:pares_anio_h2:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:hom_sector:p,0.197690115494225,rango 23; Homofilia por sector
+v2_03_contrastes:lz_emp:hom_sector:bigote_inf,0.1943102992426017,p ± error por lotes
+v2_03_contrastes:lz_emp:hom_sector:bigote_sup,0.20106993174584828,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:hom_sector:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:hom_rol:p,0.293885305734713,rango 24; Homofilia por rol
+v2_03_contrastes:lz_emp:hom_rol:bigote_inf,0.28622282022343626,p ± error por lotes
+v2_03_contrastes:lz_emp:hom_rol:bigote_sup,0.30154779124598974,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:hom_rol:pasa_holm,0,1 si pasa Holm
+v2_03_correcciones:F25:lz_emp:jac_v:p,0.391280435978201,rango 25; Jaccard entre grupos de medios
+v2_03_contrastes:lz_emp:jac_v:bigote_inf,0.38438665540972367,p ± error por lotes
+v2_03_contrastes:lz_emp:jac_v:bigote_sup,0.39817421654667834,p ± error por lotes
+v2_03_correcciones:F25:lz_emp:jac_v:pasa_holm,0,1 si pasa Holm
+calculado:valor_p_minimo,9.99950002499875e-05,"2/(B + 1), B = 20000"
+calculado:umbral_bonferroni,0.002,"0,05/25"

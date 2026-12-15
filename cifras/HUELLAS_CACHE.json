@@ -1,0 +1,95 @@
+{
+ "descripcion": "Huellas SHA-256 de las cachés del nulo que usa el modo rápido (resultados/cache/nulo); las escribe comprobar.py --actualizar-cache",
+ "archivos": [
+  {
+   "archivo": "f9/nulo_actual_c1.rds",
+   "bytes": 2285085,
+   "sha256": "80854686743c53e8cebf672b1e0b878ab0b9c402672efb1803ac87304c80bdea"
+  },
+  {
+   "archivo": "f9/nulo_actual_c2.rds",
+   "bytes": 2286144,
+   "sha256": "d075d3ec0bed8fd7fb075b0cd592810b7645835a447efd4dd3be5422a5d0d8a5"
+  },
+  {
+   "archivo": "f9/nulo_actual_c3.rds",
+   "bytes": 2285385,
+   "sha256": "2d042ab0375812c8fc75a1eeb146c06d139d80740decc230b7394620ddbd0537"
+  },
+  {
+   "archivo": "f9/nulo_actual_c4.rds",
+   "bytes": 2285630,
+   "sha256": "1fe3d105ca11be3a4b879856b67282f28a2d4a3aa7c808c23f0268f00a7eac55"
+  },
+  {
+   "archivo": "f9/nulo_simetrica_c1.rds",
+   "bytes": 2251147,
+   "sha256": "6ed7498cc70ece572e9825f539d3be8cf7dea4776780d63ab2b155fe27664574"
+  },
+  {
+   "archivo": "f9/nulo_simetrica_c2.rds",
+   "bytes": 2251756,
+   "sha256": "e5ad7c44d484e80735fe199d4a7e9678476fc111952651395deba0048f7cfa41"
+  },
+  {
+   "archivo": "f9/nulo_simetrica_c3.rds",
+   "bytes": 2252981,
+   "sha256": "2901a094497d933ceb14312415fea0de305f516885fb1c4bdd90328e44cfb7e5"
+  },
+  {
+   "archivo": "f9/nulo_simetrica_c4.rds",
+   "bytes": 2251843,
+   "sha256": "bed7b2c344661fdb21c5edc326bdb97482c036081443084a0b8810869a2b2c38"
+  },
+  {
+   "archivo": "v2_curveball_c1.rds",
+   "bytes": 3344570,
+   "sha256": "abd037dcce74516a9e37827b8a25a8f9d0d38639631852e1e0e907b15b61a5f1"
+  },
+  {
+   "archivo": "v2_curveball_c2.rds",
+   "bytes": 3345098,
+   "sha256": "fcce3d501bc092bd3898c423238564a7c69b67d69131d6381564cc64d5d5175b"
+  },
+  {
+   "archivo": "v2_curveball_c3.rds",
+   "bytes": 3344072,
+   "sha256": "106b78a3b71ba3e401473651b1610f466cee8093c3b40af70d239131b97c46ee"
+  },
+  {
+   "archivo": "v2_curveball_c4.rds",
+   "bytes": 3347346,
+   "sha256": "df9ef9fe207aee3f18866a1ce8d43a6140d6b7386766301b0559e60d7d82e118"
+  },
+  {
+   "archivo": "v2_inicios.rds",
+   "bytes": 23835,
+   "sha256": "232c57d317e39db92a5b786ed79a0f8aa2014d2802823afb28a8ffba109250a8"
+  },
+  {
+   "archivo": "v2_lazos.rds",
+   "bytes": 5360,
+   "sha256": "294fd5574b5787ee74c7e57e9bc9a412963aae69909871ba2acec6aaf1f56e5a"
+  },
+  {
+   "archivo": "v2_lazos_c1.rds",
+   "bytes": 3354505,
+   "sha256": "1b1b81d701b98285a95c737b8523fd163674c43ed33645fd7a8532fdc1ffe325"
+  },
+  {
+   "archivo": "v2_lazos_c2.rds",
+   "bytes": 3355054,
+   "sha256": "be6ca653fd55dc0c9732445e3fc8a3ebbc6bb96cdf8d923a53747f59bf23299e"
+  },
+  {
+   "archivo": "v2_lazos_c3.rds",
+   "bytes": 3355905,
+   "sha256": "60fdab2749d866a7aeb4b1e51d946347e9bf004b87476eef2ad8533e3d58ae08"
+  },
+  {
+   "archivo": "v2_lazos_c4.rds",
+   "bytes": 3354446,
+   "sha256": "1c63411c606e729fd7c15959fcd9bfcddcb94256857ee31b1c26fbeafdf8f071"
+  }
+ ]
+}

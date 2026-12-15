@@ -1,0 +1,44 @@
+{
+ "pares": 28,
+ "pares_informables": 17,
+ "rasch_cuasi_simetria_desvio": 132.73290418097676,
+ "rasch_gl": 239,
+ "marginal_mayor_1_sig": 16,
+ "marginal_menor_1_sig": 0,
+ "condicional_mayor_1_sig": 0,
+ "condicional_menor_1_sig": 1,
+ "mediana_rm_marginal": 3.8490823600788717,
+ "mediana_rm_condicional": 0.9239619849240535,
+ "rv_total_informables": 39.76040859399734,
+ "rv_top5_fraccion": 0.7562084875052348,
+ "top5_condicional": [
+  "colombiainforma-espectador (-)",
+  "blu-cambio (+)",
+  "cambio-vanguardia (+)",
+  "cambio-espectador (+)",
+  "blu-espectador (+)"
+ ],
+ "pares_con_colombiainforma_entre_top5": 1,
+ "rv_positivo_informables": 15.709290723810938,
+ "rv_negativo_informables": 24.051117870186403,
+ "spearman_marginal_contencion_media": {
+  "rho": -0.6166666666666666,
+  "p": 0.07692880993776312,
+  "pares": 9
+ },
+ "spearman_condicional_contencion_media": {
+  "rho": -0.3666666666666667,
+  "p": 0.3317398014330152,
+  "pares": 9
+ },
+ "spearman_marginal_tasa_texto_compartido": {
+  "rho": -0.13093073414159545,
+  "p": 0.8047261622231062,
+  "pares": 6
+ },
+ "spearman_condicional_tasa_texto_compartido": {
+  "rho": 0.13093073414159545,
+  "p": 0.8047261622231062,
+  "pares": 6
+ }
+}

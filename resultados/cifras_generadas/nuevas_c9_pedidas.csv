@@ -1,0 +1,102 @@
+clave,valor,texto,unidad,denominador,clase,metodo,semilla,guion,origen
+nulB,20000,"20\,000",,,,"redes del nulo de lazos, cuatro cadenas",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/nulo_lazos_parametros.csv
+nulPorCadena,5000,"5\,000",,,,redes por cadena,no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/nulo_lazos_parametros.csv
+nulCalentamiento,60000,"60\,000",,,,pasos de calentamiento,no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/nulo_lazos_parametros.csv
+nulEntre,3000,"3\,000",,,,pasos entre redes guardadas,no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/nulo_lazos_parametros.csv
+nulPMin,9.99950002499875e-05,"0{,}0001",,,,"valor p mínimo de dos colas, 2/(B + 1)",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/nulo_lazos_parametros.csv
+nulLotes,20,20,,,,lotes del error de Monte Carlo,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/v2_03_tablas.R
+famN,25,25,,,,contrastes de la familia F25,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_correcciones.csv
+famNFija,24,24,,,,contrastes de la familia F24 (fijada antes),no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_correcciones.csv
+famBonf,0.002,"0{,}002",,,,"umbral de Bonferroni 0,05/m",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_correcciones.csv
+famHolmDenom,22,22,,,,denominador de Holm en el cuarto paso,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_correcciones.csv
+famHolmCuarto,0.002272727272727273,"0{,}00227",,,,umbral de Holm en el cuarto paso,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_correcciones.csv
+vdPSinRegHolm,0.0505974701264937,"0{,}051",,,,"p de Holm, región sin regionales",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_correcciones.csv
+vdPSinRegEE,0.000500526039072368,"0{,}0005",,,error de Monte Carlo,error de Monte Carlo del p por lotes,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
+redNodfObs,56.2108711452122,"56{,}21",,,,NODF total observado,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
+redNodfNulo,56.9700413225521,"56{,}97",,,,"NODF total, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
+redNodfP,0.0186990650467477,"0{,}019",,,,"NODF total, p de dos colas",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
+redNodfMedObs,68.325797988591,"68{,}33",,,,NODF entre medios observado,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv
+cercORSinMedioMin,7.12148869526946,"7{,}1",,,,"razón de odds de cercanía retirando cada medio, mínimo",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/tablas/03_cercania_modelos.csv
+cercORSinMedioMax,16.269661999276,"16{,}3",,,,"razón de odds de cercanía retirando cada medio, máximo",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/tablas/03_cercania_modelos.csv
+cercBoot,1000,"1\,000",,,,réplicas por hechos completos,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/tablas/03_cercania_modelos.csv
+cercORInfHechos,4.98020234222546,"5{,}0",,,remuestreo por hechos (95 %),"razón de odds de cercanía, límite inferior por hechos",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/tablas/03_cercania_modelos.csv
+gofB,500,500,,,,redes simuladas por modelo,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a03_modelos/modelos_dos_mascaras/tablas/01_simetrica_bondad_ajuste.csv
+gofMdosSinNota,71.656,"71{,}7",,,,"M2, sin nota, media simulada",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a03_modelos/modelos_dos_mascaras/tablas/01_simetrica_bondad_ajuste.csv
+gofMdosSinNotaLo,57.475,"57{,}5",,,banda de simulación,"M2, sin nota, percentil 2,5",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a03_modelos/modelos_dos_mascaras/tablas/01_simetrica_bondad_ajuste.csv
+gofMdosSinNotaHi,86.0,"86{,}0",,,banda de simulación,"M2, sin nota, percentil 97,5",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a03_modelos/modelos_dos_mascaras/tablas/01_simetrica_bondad_ajuste.csv
+gofMunoSinNota,17.09,"17{,}1",,,,"M1, sin nota, media simulada",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a03_modelos/modelos_dos_mascaras/tablas/01_simetrica_bondad_ajuste.csv
+gofMdosCoinc,0.0991162790697674,"0{,}10",,,,"M2, coincidencia dentro del hecho, media simulada",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a03_modelos/modelos_dos_mascaras/tablas/01_simetrica_bondad_ajuste.csv
+gofMdosVar,2.30428901421738,"2{,}30",,,,"M2, varianza de la sociabilidad",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a03_modelos/modelos_dos_mascaras/tablas/01_simetrica_ajuste.csv
+kappaBinInf,0.801,"0{,}80",,,remuestreo por hechos (95 %),"kappa binario, límite inferior",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/tablas/06b_kappa.json
+kappaBinSup,0.894,"0{,}89",,,remuestreo por hechos (95 %),"kappa binario, límite superior",no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/tablas/06b_kappa.json
+kappaBoot,2000,"2\,000",,,,réplicas por hechos del kappa,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/06b_kappa.py
+pdetBoot,5000,"5\,000",,,,réplicas por municipios de la brecha,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/09_brechas_error_diferencial.py
+filaBoot,1000,"1\,000",,,,réplicas por hechos de la ganancia,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a03_modelos/modelos_dos_mascaras/guiones/01_modelos_mascara.R
+jugMediaNula,55.38481744155503,"55{,}38",,,,media de la distribución exacta del NODF,no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/juguete_resumen.csv
+jugMasAltas,24,24,,,,matrices con NODF mayor o igual al observado,no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/juguete_resumen.csv
+tabVicUno,196.0,196,,,,"2024, victimas",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabHecUno,192.0,192,,,,"2024, hechos",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabObsUno,1966.0,"1\,966",,,,"2024, celdas_observadas",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabAriUno,463.0,463,,,,"2024, aristas",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabDenUno,0.235503560528993,"0{,}236",,,,"2024, densidad",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabGmeUno,2.36224489795918,"2{,}36",,,,"2024, grado_medio_victima",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabGdeUno,1.89097805685637,"1{,}89",,,,"2024, grado_de_victima",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabSinUno,29.0,29,,,,"2024, sin_nota",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabAsoUno,-0.304762630806546,"$-$0{,}305",,,,"2024, asortatividad",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfVUno,56.560459116191,"56{,}56",,,,"2024, v_nodf_col",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfVNuloUno,57.0804933592368,"57{,}08",,,,"2024, v_nodf_col, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfVZUno,-1.21741664809088,"$-$1{,}2",,,,"2024, v_nodf_col, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfMUno,67.8482564035195,"67{,}85",,,,"2024, v_nodf_fil",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfMNuloUno,62.6820709927837,"62{,}68",,,,"2024, v_nodf_fil, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfMZUno,1.62069868983356,"1{,}6",,,,"2024, v_nodf_fil, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabHheZUno,1.69226876249061,"1{,}7",,,,"2024, hom_hecho, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabHreZUno,5.07595520441962,"5{,}1",,,,"2024, hom_region, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabCerUno,14.0,14,,,,"2024, cercania",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabCerNuloUno,6.7305,"6{,}7",,,,"2024, cercania, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabCerZUno,4.49010079137588,"4{,}5",,,,"2024, cercania, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabVicDos,222.0,222,,,,"2025, victimas",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabHecDos,206.0,206,,,,"2025, hechos",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabObsDos,2344.0,"2\,344",,,,"2025, celdas_observadas",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabAriDos,579.0,579,,,,"2025, aristas",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabDenDos,0.247013651877133,"0{,}247",,,,"2025, densidad",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabGmeDos,2.60810810810811,"2{,}61",,,,"2025, grado_medio_victima",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabGdeDos,2.03243540847359,"2{,}03",,,,"2025, grado_de_victima",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabSinDos,35.0,35,,,,"2025, sin_nota",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabAsoDos,-0.244073667537559,"$-$0{,}244",,,,"2025, asortatividad",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfVDos,57.0246651935456,"57{,}02",,,,"2025, v_nodf_col",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfVNuloDos,58.274302714732,"58{,}27",,,,"2025, v_nodf_col, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfVZDos,-3.15279661442434,"$-$3{,}2",,,,"2025, v_nodf_col, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfMDos,53.9436553043431,"53{,}94",,,,"2025, v_nodf_fil",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfMNuloDos,50.7182419733541,"50{,}72",,,,"2025, v_nodf_fil, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfMZDos,1.31367530209009,"1{,}3",,,,"2025, v_nodf_fil, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabHheZDos,6.62089133163672,"6{,}6",,,,"2025, hom_hecho, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabHreZDos,6.51415698985591,"6{,}5",,,,"2025, hom_region, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabCerDos,30.0,30,,,,"2025, cercania",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabCerNuloDos,14.1975,"14{,}2",,,,"2025, cercania, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabCerZDos,6.16665511598539,"6{,}2",,,,"2025, cercania, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabVicNuc,418.0,418,,,,"nucleo, victimas",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabHecNuc,398.0,398,,,,"nucleo, hechos",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabObsNuc,4310.0,"4\,310",,,,"nucleo, celdas_observadas",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabAriNuc,1042.0,"1\,042",,,,"nucleo, aristas",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabDenNuc,0.241763341067285,"0{,}242",,,,"nucleo, densidad",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabGmeNuc,2.49282296650718,"2{,}49",,,,"nucleo, grado_medio_victima",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabGdeNuc,1.96886951513419,"1{,}97",,,,"nucleo, grado_de_victima",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabSinNuc,64.0,64,,,,"nucleo, sin_nota",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabAsoNuc,-0.26712055036265,"$-$0{,}267",,,,"nucleo, asortatividad",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfVNuc,56.2002067676193,"56{,}20",,,,"nucleo, v_nodf_col",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfVNuloNuc,56.9656309174179,"56{,}97",,,,"nucleo, v_nodf_col, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfVZNuc,-2.6019462923102,"$-$2{,}6",,,,"nucleo, v_nodf_col, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfMNuc,68.325797988591,"68{,}33",,,,"nucleo, v_nodf_fil",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfMNuloNuc,61.9803417440971,"61{,}98",,,,"nucleo, v_nodf_fil, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabNodfMZNuc,1.72138843341471,"1{,}7",,,,"nucleo, v_nodf_fil, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabHheZNuc,6.83361264498636,"6{,}8",,,,"nucleo, hom_hecho, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabHreZNuc,7.25117621574869,"7{,}3",,,,"nucleo, hom_region, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabCerNuc,44.0,44,,,,"nucleo, cercania",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabCerNuloNuc,20.8526,"20{,}9",,,,"nucleo, cercania, media del nulo",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabCerZNuc,7.7383511944681,"7{,}7",,,,"nucleo, cercania, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+tabRedesAnio,2000,"2\,000",,,,redes del nulo por año,no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+nulRedesAnio,2000,"2\,000",,,,redes del nulo por año (nombre del artículo),no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv
+escNodfDensidad,26.049797220955,"26{,}0",,,,"NODF entre víctimas, peldaño 0, media",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/escalera_peldanos.csv
+escNodfApertura,41.8300623425073,"41{,}8",,,,"NODF entre víctimas, peldaño 1, media",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/escalera_peldanos.csv
+escNodfVictima,32.5258973346945,"32{,}5",,,,"NODF entre víctimas, peldaño 2, media",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/escalera_peldanos.csv
+escHechoVictimaZ,0.78865056089378,"0{,}8",,,,"homofilia por hecho, peldaño 2, z",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/escalera_peldanos.csv

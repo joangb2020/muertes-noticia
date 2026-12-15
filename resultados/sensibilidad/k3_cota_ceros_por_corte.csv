@@ -1,0 +1,29 @@
+mascara,medida,valor,descripcion
+ambas,celdas_0_corte_nucleo,100,celdas 0_corte en el núcleo (418 × 11)
+ambas,victimas_con_0_corte,93,víctimas del núcleo con alguna celda 0_corte
+ambas,sin_nota_con_0_corte,22,víctimas sin nota con alguna celda 0_corte
+ambas,celdas_0_corte_en_sin_nota,24,celdas 0_corte de las víctimas sin nota
+base,cota_publicada,28,sin nota con once celdas observadas (0_corte como observada)
+base,cota_0_corte_sin_observar,24,sin nota con once celdas observadas y resueltas (0_corte como sin observar)
+base,escenario7_publicado,25,escenario 7 de 07_direccion_error (extremo inferior combinado)
+base,escenario7_0_corte,24,escenario 7 con 0_corte como sin observar
+base,escenario10_mas_sin_observar,23,escenario 10 y además toda celda sin observar es nota
+base,escenario10_mas_sin_observar_y_0_corte,22,"escenario 10, toda celda sin observar y todo 0_corte son nota"
+base,celdas_sin_observar_sin_nota,40,celdas sin observar de las 64 víctimas sin nota
+base,victimas_sin_nota_con_sin_observar,36,víctimas sin nota con alguna celda sin observar
+base,tipo_NA_sin_archivo,40,celdas sin observar de las sin nota con código NA_sin_archivo
+base,sin_observar_heraldo,30,"de ellas, de El Heraldo"
+base,sin_observar_heraldo_victimas,30,víctimas sin nota con El Heraldo sin observar
+base,sin_observar_otros_medios,10,"de ellas, de los otros diez medios"
+red,cota_publicada,28,sin nota con once celdas observadas (0_corte como observada)
+red,cota_0_corte_sin_observar,24,sin nota con once celdas observadas y resueltas (0_corte como sin observar)
+red,escenario7_publicado,25,escenario 7 de 07_direccion_error (extremo inferior combinado)
+red,escenario7_0_corte,24,escenario 7 con 0_corte como sin observar
+red,escenario10_mas_sin_observar,23,escenario 10 y además toda celda sin observar es nota
+red,escenario10_mas_sin_observar_y_0_corte,22,"escenario 10, toda celda sin observar y todo 0_corte son nota"
+red,celdas_sin_observar_sin_nota,40,celdas sin observar de las 64 víctimas sin nota
+red,victimas_sin_nota_con_sin_observar,36,víctimas sin nota con alguna celda sin observar
+red,tipo_NA_sin_archivo,40,celdas sin observar de las sin nota con código NA_sin_archivo
+red,sin_observar_heraldo,30,"de ellas, de El Heraldo"
+red,sin_observar_heraldo_victimas,30,víctimas sin nota con El Heraldo sin observar
+red,sin_observar_otros_medios,10,"de ellas, de los otros diez medios"

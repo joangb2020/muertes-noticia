@@ -1,7 +1,7 @@
 # a10d_respaldo_J.ps1: respaldo en J de la base ampliada, guiones, bitácoras, intermedios de la ampliación y adjudicación.
 # robocopy /E sin /MIR: copia lo nuevo o cambiado y no borra nada en J. Uso: powershell -File a10d_respaldo_J.ps1
-$D = "D:\proyecto\MuertesNoticia"
-$J = "J:\proyecto\MuertesNoticia"
+$D = "<raiz_de_trabajo>"
+$J = "<respaldo_de_trabajo>"
 $rutas = @(
   "02_datos\base_v12_ampliada",
   "02_datos\scripts\ampliada_v12",

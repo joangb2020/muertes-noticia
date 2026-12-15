@@ -57,8 +57,8 @@
   },
   {
    "archivo": "hechos_v10.csv",
-   "bytes": 60545,
-   "sha256": "748330e8adb86ae06349b089ee9710e984f5f01b514903878def23f4bb60392a",
+   "bytes": 25312,
+   "sha256": "91a98e24701bb06eb36ef093030cc0e1ed630d00ee19d2947a93ef69dde42e46",
    "filas": 969
   },
   {
@@ -69,15 +69,48 @@
   },
   {
    "archivo": "pares_v10.csv",
-   "bytes": 11391359,
-   "sha256": "e7be3ecefa42367b8314017c8f7a29d42231ad0016e47cfa93911cbdc97c91c7",
+   "bytes": 7826241,
+   "sha256": "9ebd76473d4eb81fbe22b8e55770d8cfecb2aaf96639b4bc41f348673e2ce1d8",
    "filas": 50553
   },
   {
    "archivo": "victimas_v10.csv",
-   "bytes": 211746,
-   "sha256": "c83cb051d03591079d149b2edd9846ab41d798878617ff40dfa59c82ef3c6e4d",
+   "bytes": 210718,
+   "sha256": "226d89b7e6e617d273f871f1656cfba72833630e612a26a238a6345641a8f3ef",
    "filas": 1010
   }
- ]
+ ],
+ "columnas_quitadas": {
+  "victimas_v10.csv": [
+   "responsable_lista"
+  ],
+  "hechos_v10.csv": [
+   "departamento",
+   "divipola_mpio",
+   "fecha",
+   "municipio"
+  ],
+  "pares_v10.csv": [
+   "B_agencia",
+   "B_apellido_coincide",
+   "B_atribuye",
+   "B_digest",
+   "B_es_otra_victima",
+   "B_estigma",
+   "B_formato",
+   "B_hecho_colectivo",
+   "B_huella",
+   "B_modelo",
+   "B_organizacion_social",
+   "B_quien_estigma",
+   "B_regla_sin_nombre",
+   "B_replica_agencia",
+   "B_responsable",
+   "B_trata_muerte",
+   "B_version",
+   "B_voces"
+  ]
+ },
+ "nota_columnas_quitadas": "Copia publicada: se quitaron columnas que ningún cálculo lee (herramientas/reducir_base.py; ver DATOS.md).",
+ "nota_id_nota": "id_nota es HMAC-SHA-256 con sal del SHA-1 de la dirección, truncado a 16 hexadecimales (herramientas/seudonimizar_id_nota.py; la sal no se distribuye; ver DATOS.md)."
 }

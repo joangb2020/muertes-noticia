@@ -132,7 +132,7 @@ Una fila por nota candidata y víctima (50 553; 21 477 en el núcleo). Sin direc
 
 | Columna | Tipo | Valores (toda la tabla) | Vacíos (toda; núcleo) | Qué es |
 |---|---|---|---|---|
-| `id_nota` | texto | 14 577 notas distintas | 0; 0 | SHA-1 de la dirección canónica |
+| `id_nota` | texto | 14 577 notas distintas | 0; 0 | Seudónimo: HMAC-SHA-256 con sal del SHA-1 de la dirección canónica, 16 hexadecimales (ver `DATOS.md`) |
 | `id_victima`, `medio`, `anio`, `capa` | | | 0; 0 | Par |
 | `tipo` | texto | instrumento (8 520), extra (2 768), ampliada (36 373), wayback (2 892) | 0; 0 | Cómo se volvió candidata |
 | `regla` | texto | N, P, R | 41 930; 17 347 | Regla de primera pasada (solo tipo instrumento) |

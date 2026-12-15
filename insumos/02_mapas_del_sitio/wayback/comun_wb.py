@@ -5,12 +5,12 @@
 import sys, re, csv, json, glob, pathlib, urllib.parse
 import pandas as pd, numpy as np
 
-RAIZ = pathlib.Path(r"D:\proyecto\MuertesNoticia")
+RAIZ = pathlib.Path(r"<raiz_de_trabajo>")
 DATOS = RAIZ / "02_datos"
 SAL = DATOS / "intermedios" / "wayback"
 CDX = SAL / "cdx"                      # listados del índice CDX (solo URL y marca de captura), uno por consulta
 INS = DATOS / "intermedios" / "instrumento_v10"
-PROP = pathlib.Path(r"D:\proyecto\propuestas")
+PROP = pathlib.Path(r"<carpeta_de_propuestas>")
 sys.path.insert(0, str(RAIZ / "herramientas"))
 sys.path.insert(0, str(DATOS / "scripts" / "instrumento_v10"))
 

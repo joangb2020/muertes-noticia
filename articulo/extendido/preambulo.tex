@@ -1,0 +1,74 @@
+% Preámbulo del documento extendido: el del artículo corto, con tablas largas e índice.
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,bm}
+\allowdisplaybreaks
+\usepackage{icomma}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage{subcaption}
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber,uniquename=false]{biblatex}
+\addbibresource{referencias.bib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{setspace}
+\setstretch{1.1}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=4pt}
+\usepackage{xcolor}
+\usepackage{placeins}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\Large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\large\bfseries}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\normalfont\normalsize\bfseries}{\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{2.0ex plus .4ex minus .2ex}{1.0ex}
+\titlespacing*{\subsection}{0pt}{1.4ex plus .3ex minus .2ex}{0.6ex}
+\setlength{\bibhang}{1.5em}
+\renewcommand*{\bibfont}{\small}
+\setlength{\bibitemsep}{1pt}
+
+\graphicspath{{../../figuras/salida/}}
+
+% Notación (la del artículo corto)
+\newcommand{\Y}{\mathbf{Y}}
+\newcommand{\Nor}{\mathsf{N}}
+\newcommand{\NODF}{\mathrm{NODF}}
+\newcommand{\ind}{\stackrel{\text{ind}}{\sim}}
+\newcommand{\Obs}{\mathcal{O}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+% Cifras: registro único del repositorio (incluye las de sensibilidad); si falta, la compilación falla.
+\input{../../cifras/cifras.tex}
+% Cifras que el guion de tablas del extendido deriva de salidas versionadas (cuentas del ejemplo y bloques).
+\input{tablas/generadas/cifras_extendido.tex}
+\input{tablas/generadas/n_macros_corto.tex}
+
+% Filas de tabla generadas: entrada expandible, válida dentro de un tabular.
+\makeatletter\newcommand{\filas}[1]{\@@input #1 }\makeatother
+
+% Figuras: se incluyen directamente; si falta una, la compilación falla.
+\newcommand{\figura}[2]{\includegraphics[width=#2]{#1.pdf}}
+
+% Numeración: las figuras y tablas del artículo corto conservan su número; las propias de este documento llevan «E».
+\renewcommand{\thefigure}{E\arabic{figure}}
+\renewcommand{\thetable}{E\arabic{table}}
+\newcommand{\figcorto}[1]{\renewcommand{\thefigure}{#1}\renewcommand{\theHfigure}{corto.#1}\addtocounter{figure}{-1}}
+\newcommand{\tabcorto}[1]{\renewcommand{\thetable}{#1}\renewcommand{\theHtable}{corto.#1}\addtocounter{table}{-1}}
+
+% Flotantes
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\setcounter{tocdepth}{2}

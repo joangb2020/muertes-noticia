@@ -1,0 +1,226 @@
+\section{La red frente a sus grados}\label{sec:red}
+
+\subsection{La matriz y sus estadísticos por año}\label{sec:matriz}
+
+La matriz $\Y$ es una matriz de incidencia de una red de dos modos: una arista une a una víctima con un medio cuando la celda tiene nota localizada. Sus grados son cuántos medios tienen nota de cada víctima y cuántas víctimas tiene cada medio. Los grados ya producen buena parte de cualquier estadístico de red, porque un medio que cubre a muchas víctimas comparte víctimas con todos. La pregunta de esta sección es qué parte de la forma de la red no la producen solos los grados. Todo se calcula con la máscara de la red (Sección~\ref{sec:mascaras}).
+
+\begin{figure}[tbp]
+\centering
+\figcorto{1}
+\figura{fig01}{\textwidth}
+\caption{La matriz de incidencia del núcleo 2024 y 2025: once medios en filas, con su número exacto de víctimas con nota, y \nVic{} víctimas en columnas, sin identificadores. Verde, nota; gris, cero; ámbar, sin observar. Los dos paneles usan la máscara de la red (\celdasSinObservarMascaraRed{} celdas sin observar y \anioNucleoAristas{} aristas; en el régimen de la base, \nNA{} y \nUnos) y comparten una sola ordenación de columnas por grado. (a) La red observada; la llave marca las \nSinNota{} víctimas sin nota localizada. (b) Una red del nulo de márgenes fijos con los mismos grados y las mismas celdas sin observar, celda a celda. \emph{Cómo leerla:} la red barajada conserva la forma triangular de la observada.}\label{fig:matriz}
+\end{figure}
+
+\begin{table}[tbp]
+\centering
+\tabcorto{2}
+\caption{Estadísticos de la red por año, con la máscara de la red. En los estadísticos de red, observado y, entre paréntesis, media del nulo de márgenes fijos y $z$, la distancia al nulo en desviaciones estándar del nulo. Nulo por año con \nulRedesAnio{} redes; nulo del núcleo con \nulB.}\label{tab:anios}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\toprule
+ & 2024 & 2025 & Núcleo \\
+\midrule
+Víctimas & \anioVeinticuatroVictimas & \anioVeinticincoVictimas & \anioNucleoVictimas \\
+Hechos & \anioVeinticuatroHechos & \anioVeinticincoHechos & \anioNucleoHechos \\
+Aristas & \anioVeinticuatroAristas & \anioVeinticincoAristas & \anioNucleoAristas \\
+Víctimas sin nota localizada & \anioVeinticuatroSinNota & \anioVeinticincoSinNota & \anioNucleoSinNota \\
+\midrule
+NODF entre víctimas & \anioVeinticuatroNodfVic{} (\anioVeinticuatroNodfVicMedia; \anioVeinticuatroNodfVicZ) & \anioVeinticincoNodfVic{} (\anioVeinticincoNodfVicMedia; \anioVeinticincoNodfVicZ) & \anioNucleoNodfVic{} (\anioNucleoNodfVicMedia; \anioNucleoNodfVicZ) \\
+NODF entre medios & \anioVeinticuatroNodfMed{} (\anioVeinticuatroNodfMedMedia; \anioVeinticuatroNodfMedZ) & \anioVeinticincoNodfMed{} (\anioVeinticincoNodfMedMedia; \anioVeinticincoNodfMedZ) & \anioNucleoNodfMed{} (\anioNucleoNodfMedMedia; \anioNucleoNodfMedZ) \\
+Homofilia por hecho & \anioVeinticuatroHomHecho{} (\anioVeinticuatroHomHechoMedia; \anioVeinticuatroHomHechoZ) & \anioVeinticincoHomHecho{} (\anioVeinticincoHomHechoMedia; \anioVeinticincoHomHechoZ) & \anioNucleoHomHecho{} (\anioNucleoHomHechoMedia; \anioNucleoHomHechoZ) \\
+Homofilia por región & \anioVeinticuatroHomRegion{} (\anioVeinticuatroHomRegionMedia; \anioVeinticuatroHomRegionZ) & \anioVeinticincoHomRegion{} (\anioVeinticincoHomRegionMedia; \anioVeinticincoHomRegionZ) & \anioNucleoHomRegion{} (\anioNucleoHomRegionMedia; \anioNucleoHomRegionZ) \\
+Cercanía regional (aristas) & \anioVeinticuatroCercania{} (\anioVeinticuatroCercaniaMedia; \anioVeinticuatroCercaniaZ) & \anioVeinticincoCercania{} (\anioVeinticincoCercaniaMedia; \anioVeinticincoCercaniaZ) & \anioNucleoCercania{} (\anioNucleoCercaniaMedia; \anioNucleoCercaniaZ) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La Tabla~\ref{tab:anios} completa la descripción por año. Con la máscara de la red, la densidad sobre las celdas observadas es \anioVeinticuatroDensidad{} en 2024, \anioVeinticincoDensidad{} en 2025 y \anioNucleoDensidad{} en el núcleo; el grado medio de las víctimas, \anioVeinticuatroGradoMedio, \anioVeinticincoGradoMedio{} y \anioNucleoGradoMedio{} (desviaciones \anioVeinticuatroGradoDe, \anioVeinticincoGradoDe{} y \anioNucleoGradoDe); y la asortatividad de grado, \anioVeinticuatroAsort, \anioVeinticincoAsort{} y \anioNucleoAsort. El $z$ de la homofilia por hecho es mayor en 2025 sobre todo porque ese año reúne la mayoría de los hechos con varias víctimas.
+
+\subsection{El NODF, con sus cuentas}\label{sec:nodf}
+
+Una red está \emph{anidada} cuando se ordena como una jerarquía de inclusión: las víctimas que cubre un medio pequeño son un subconjunto de las que cubre uno grande. El NODF \parencite{almeidaneto2008} lo mide así. En cada modo se forman los pares no ordenados de nodos con grado positivo; sea $N_a$ el conjunto de vecinos del nodo $a$ y $k_a=|N_a|$. Cada par aporta $u_{ab}=0$ si los grados empatan y $u_{ab}=|N_a\cap N_b|/\min(k_a,k_b)$ en otro caso, y los empates permanecen en el denominador. El NODF de un modo es 100 veces el promedio de sus aportes; el NODF total suma los aportes de ambos modos y divide por el número conjunto de pares. Con $P_V$ y $P_M$ los pares de víctimas y de medios con grado positivo,
+\begin{equation}\label{eq:nodf}
+\NODF_V=\frac{100}{|P_V|}\sum_{\{a,b\}\in P_V}u_{ab},\qquad
+\NODF_M=\frac{100}{|P_M|}\sum_{\{a,b\}\in P_M}u_{ab},\qquad
+\NODF=\frac{100\big(\sum_{P_V}u_{ab}+\sum_{P_M}u_{ab}\big)}{|P_V|+|P_M|}.
+\end{equation}
+Las víctimas sin nota no forman pares, y con los grados fijos esa convención no cambia ningún contraste. Unos grados desiguales producen por sí solos mucho anidamiento \parencite{ulrich2009}.
+
+\paragraph{El ejemplo, cuenta por cuenta.} En la matriz de la Figura~\ref{fig:juguete}a hay cuatro medios con grado positivo y \extJugVictimasConNota{} víctimas con alguna nota. Los \extJugParesMedios{} pares de medios suman \extJugSumaMedios{} en aportes, y los \extJugParesVictimas{} pares de víctimas, \extJugSumaVictimas. El NODF entre medios es $100\times\extJugSumaMedios/\extJugParesMedios=\extJugNodfMedios$, el NODF entre víctimas es $100\times\extJugSumaVictimas/\extJugParesVictimas=\extJugNodfVictimas$ y el NODF total es $100\times\extJugSumaTotal/\extJugPares=\extJugNodfTotal$. El par de víctimas marcado en la figura comparte sus dos medios y aporta $100\times 2/2=100$\,\%. Con sus mismos grados caben \jugMatrices{} matrices binarias, con un NODF total medio de \jugNodfMedia{} y mínimo de \jugNodfMin. El NODF total de la matriz, \jugNodfObs, es el máximo posible, pero \jugLlegan{} de esas \jugMatrices{} matrices lo alcanzan: la proporción exacta de matrices con un NODF igual o mayor es \jugP.
+
+\begin{figure}[tbp]
+\centering
+\figcorto{2}
+\figura{fig03}{\textwidth}
+\caption{El NODF total en un ejemplo y en la red. (a) Matriz inventada de cuatro medios por ocho víctimas; el recuadro marca un par de víctimas que aporta $100\times 2/2=100$\,\%, y la víctima sin nota queda fuera de los pares. (b) NODF total de las \jugMatrices{} matrices con esos grados, enumeradas; la de (a) es una de las \jugLlegan{} que alcanzan el máximo, y la raya marca la media. (c) NODF total de las \nulB{} redes del nulo, con su 95\,\% central en gris, su media y el observado. \emph{Cómo leerla:} un NODF alto se juzga contra lo que dan los grados.}\label{fig:juguete}
+\end{figure}
+
+\paragraph{En la red.} Con la máscara de la red, el NODF entre víctimas es \anioNucleoNodfVic, el NODF entre medios \redNodfMedObs{} y el NODF total \redNodfObs. El total queda casi igual al de las víctimas porque los pares de víctimas son decenas de miles frente a los pares de medios. Si las \nVic{} víctimas entraran en el denominador, con las víctimas sin nota como pares de aporte cero, el NODF entre víctimas sería \senNodfEntreVictimasTodas{} y el total \senNodfTotalTodas; con los grados fijos esa elección solo reescala el estadístico y no cambia ningún contraste.
+
+\subsection{Los demás estadísticos}\label{sec:estadisticos}
+
+Con $k_i$ el grado de la víctima, $d_j$ el del medio, $E$ el número de aristas y $c_{jl}=\sum_i y_{ij}y_{il}$ las víctimas con nota en los medios $j$ y $l$, los estadísticos de la Tabla~\ref{tab:contrastes} son:
+\begin{align}
+r&=\operatorname{cor}\big(k_i,\,d_j\big)\ \text{sobre las aristas } (i,j),\label{eq:asort}\\
+C_4&=\sum_{j<l}\binom{c_{jl}}{2},\label{eq:ciclos}\\
+J&=\frac{|V_{\mathrm{com}}\cap V_{\mathrm{ind}}|}{|V_{\mathrm{com}}\cup V_{\mathrm{ind}}|},\label{eq:jaccard}\\
+S&=\sum_{j<l}z_{jl}^2,\qquad z_{jl}=\frac{c_{jl}-\bar c^{\,\mathrm{nulo}}_{jl}}{s^{\,\mathrm{nulo}}_{jl}},\label{eq:spares}\\
+G^2&=2\sum_{j<l}\Big[c_{jl}\ln\frac{c_{jl}}{e_{jl}}-(c_{jl}-e_{jl})\Big],\quad e_{jl}=\bar c^{\,\mathrm{nulo}}_{jl},\label{eq:gdos}\\
+H_g&=\frac{\sum_{i<i'}\mathbf 1\{g_i=g_{i'}\}\,c_{ii'}}{\sum_{i<i'}c_{ii'}},\qquad c_{ii'}=\sum_j y_{ij}y_{i'j},\label{eq:homofilia}\\
+C&=\sum_{ij}r_{ij}y_{ij},\label{eq:cercania}\\
+Q&=\frac{1}{E}\sum_{i,j}\Big(y_{ij}-\frac{k_i\,d_j}{E}\Big)\,\mathbf 1\{g_i=h_j\}.\label{eq:modularidad}
+\end{align}
+$V_{\mathrm{com}}$ y $V_{\mathrm{ind}}$ son las víctimas con nota en algún medio comercial o independiente. La homofilia $H_g$ es la fracción de la cobertura conjunta (el número de medios que cubren a la vez a dos víctimas) que cae en pares con el mismo valor del atributo $g$: el hecho, la región, el rol o el sector. En la cercanía regional, $r_{ij}=1$ si el medio $j$ es uno de los dos diarios regionales y la víctima $i$ es de su región: une una víctima con un medio, no dos víctimas. La modularidad bipartita de \textcite{barber2007} se evalúa en la mejor de cinco particiones que encuentra el algoritmo de Louvain \parencite{blondel2008} sobre la red tratada como de un modo, y el mismo procedimiento, con el mismo esfuerzo, se aplica a cada red del nulo. Los conteos de víctimas con nota solo en independientes, solo en comerciales o solo en regionales cuentan víctimas sin nota en los otros dos tipos de medio. Con el hecho como nodo, la matriz es la de hechos por medios, y un hecho tiene nota en un medio si alguna de sus víctimas la tiene.
+
+\subsection{El nulo de márgenes fijos}\label{sec:nulo}
+
+El nulo de la red real es la distribución uniforme sobre las matrices binarias con los mismos grados de víctima, los mismos grados de medio dentro de cada año y las mismas celdas sin observar. Si las celdas observadas son Bernoulli independientes con $\operatorname{logit}\Pr(y_{ij}=1)=\theta_i+\gamma_{j,t(i)}$, con $t(i)$ el año de la víctima, todas esas matrices son igual de probables, y comparar un estadístico con su distribución en ese conjunto es la prueba condicional del modelo de Rasch \parencite{chen2005rasch}. En lenguaje de redes, ese conjunto es un modelo de configuración bipartito con celdas prohibidas \parencite{fosdick2018}. Este nulo es el Modelo 1 del artículo: pregunta qué parte de la forma de la red producen los grados.
+
+\subsection{La cadena con celdas prohibidas}\label{sec:cadena}
+
+Sea $\Omega$ el conjunto de matrices binarias con los márgenes de la red observada y ceros fijos en las celdas sin observar. El algoritmo Curveball \parencite{strona2014,carstens2015} toma dos medios, junta las víctimas que uno cubre y el otro no entre las celdas observadas para los dos, y las reparte de nuevo al azar conservando cuántas tiene cada medio. Conserva los márgenes y la máscara, pero con celdas prohibidas puede quedar atrapado en un ciclo de tres medios y tres víctimas \parencite{rao1996}: un movimiento que solo intercambia celdas entre dos filas no alcanza a voltear un ciclo que pasa por tres. El nulo se muestrea por eso con una cadena que voltea ciclos alternados sin cuerdas de cualquier longitud \parencite{aoki2005}. El argumento de que muestrea la uniforme sobre $\Omega$ tiene cuatro partes.
+
+\paragraph{Movimientos.} Cada paso hace tres propuestas de intercambio de dos por dos y una de lazo. En la de dos por dos se elige un par ordenado de medios $(a,b)$ con probabilidad $1/[m(m-1)]$, una víctima con nota en $a$ entre sus $d_a$ y una con nota en $b$ entre sus $d_b$; si las dos celdas cruzadas están observadas y en cero, se intercambian. Un \emph{lazo} es un ciclo que alterna celdas con uno y con cero entre $g$ medios y $g$ víctimas, todas observadas, sin otra celda observada entre esos medios y esas víctimas (sin cuerdas); el de $g=2$ es el intercambio de dos por dos, y los de $g\ge3$ solo existen cuando hay celdas sin observar. La propuesta de lazo elige uno de la lista de lazos de la máscara y un nodo por tramo, sin mirar la matriz, y lo voltea si sus celdas alternan en uno de los dos sentidos.
+
+\paragraph{Simetría.} El movimiento inverso de un intercambio de dos por dos elige el mismo par de medios y las mismas víctimas con la misma probabilidad, $1/[m(m-1)d_ad_b]$, porque el intercambio conserva los grados de $a$ y de $b$. La propuesta de lazo no depende de la matriz y se acepta en los dos sentidos, de modo que su inversa también tiene la misma probabilidad. Una propuesta inválida deja la matriz igual y no hay razón de aceptación. Con propuestas simétricas, $P(x\to x')=P(x'\to x)$ para todo par de matrices de $\Omega$, y la uniforme cumple el balance detallado: es estacionaria.
+
+\paragraph{Conexión.} La diferencia entre dos matrices de $\Omega$ tiene, en cada fila y en cada columna, tantos $+1$ como $-1$, y por eso se descompone en ciclos que alternan los dos signos sobre celdas observadas. Un ciclo con cuerda equivale a dos ciclos más cortos sin ella, y el proceso termina en ciclos alternados sin cuerdas. Voltear esos ciclos uno por uno lleva de una matriz a la otra sin salir de $\Omega$: los lazos conectan el conjunto \parencite{rao1996,aoki2005}.
+
+\paragraph{Aperiodicidad.} Con propuestas simétricas e irreducibilidad, la uniforme es la distribución límite si la cadena es aperiódica, y lo es en cuanto alguna propuesta puede rechazarse, porque entonces la matriz se queda donde está con probabilidad positiva. No es automático: con un único lazo y un solo nodo por tramo, la propuesta de lazo es válida en todos los pasos, el lazo se voltea siempre y la cadena tiene periodo dos. En los datos reales hay muchos lazos y las propuestas se rechazan a menudo.
+
+\paragraph{Prueba contra la enumeración.} En tres casos pequeños con celdas prohibidas se enumeró el conjunto completo por fuerza bruta, se corrió la misma función de la cadena del análisis y se compararon las frecuencias de visita con la uniforme (Tabla~\ref{tab:cadena}). En los tres casos la cadena visita todas las matrices, ninguna fuera del conjunto, con frecuencias compatibles con la uniforme. En el primero, los intercambios de dos por dos solos alcanzan \senCadenaDosPorDosA{} de las \senCadenaMatricesA{} matrices, y los lazos completan el conjunto.
+
+\begin{table}[tbp]
+\centering
+\caption{La cadena frente a la enumeración completa en tres casos con celdas prohibidas: tamaño, celdas prohibidas, matrices del conjunto, alcanzables solo con dos por dos y con lazos, no visitadas, ji cuadrado de las frecuencias frente a la uniforme (grados de libertad), su valor $p$ y la tasa de aceptación de cada propuesta.}\label{tab:cadena}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+ & & & & \multicolumn{3}{c}{Matrices alcanzadas} & & & \multicolumn{2}{c}{Aceptación} \\
+\cmidrule(lr){5-7}\cmidrule(lr){10-11}
+Caso & Tamaño & Prohib. & Matrices & 2$\times$2 & Lazos & No vis. & $\chi^2$ (gl) & $p$ & 2$\times$2 & Lazo \\
+\midrule
+\filas{tablas/generadas/tab_cadena.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Cómputo.} Son cuatro cadenas de \nulPorCadena{} redes ($B=\nulB$), con \nulCalentamiento{} pasos de calentamiento y \nulEntre{} entre redes guardadas; la primera empieza en la red observada y las otras tres en redes alejadas de ella. Al final de cada cadena se comprobó que los márgenes de cada año y las celdas sin observar quedaron intactos. Entre cadenas, el $\hat R$ máximo de los \senEstadisticosNulo{} estadísticos es \senRhatMax{} y el tamaño efectivo mínimo, \senEssMin. Los estadísticos con el hecho como nodo o sin los dos diarios regionales usan el mismo nulo sobre su propia matriz. Con réplicas de cadenas que arrancan en lo observado o cerca, la intercambiabilidad con lo observado que supone el valor $p$ de Monte Carlo no está garantizada; el método en paralelo de \textcite{besag1989} la garantiza. Con cuatro cadenas que coinciden, los valores $p$ se leen como aproximaciones de Monte Carlo al nulo condicional.
+
+\subsection{Valor $p$, error de Monte Carlo y cota}\label{sec:valorp}
+
+El valor $p$ es de Monte Carlo y de dos colas,
+\begin{equation}\label{eq:pmc}
+p=\min\Big\{1,\ \frac{2\,[1+\min(c_{\ge},c_{\le})]}{B+1}\Big\},
+\end{equation}
+con $c_{\ge}$ y $c_{\le}$ el número de redes del nulo con un valor mayor o igual, o menor o igual, que el observado \parencite{phipson2010}. Su menor valor, $2/(B+1)\approx\nulPMin$, es la resolución del cálculo: cuando ninguna red llega se informa «0 de \nulB» con la cota superior del 95\,\% de la probabilidad de cola.
+
+Cada valor $p$ tiene un error de Monte Carlo. Las \nulB{} redes se concatenan en el orden de las cuatro cadenas y se parten en \nulLotes{} lotes de redes seguidas, cinco por cadena, sin que ningún lote cruce dos cadenas. Si $\bar q_\ell$ es la proporción de redes del lote $\ell$ en la cola menor, el error estándar del valor $p$ es $2\,\mathrm{DE}(\bar q_\ell)/\sqrt{\nulLotes}$, y el tamaño efectivo del estadístico es la varianza de la serie dividida por $[\mathrm{DE}(\bar q_\ell)/\sqrt{\nulLotes}]^2$. Sin ninguna red en la cola, ese error es cero y no informa; entonces se da la cota superior del 95\,\% por la regla de tres sobre el tamaño efectivo, $2\times3/\mathrm{ESS}$. Un contraste se declara \emph{al borde} cuando su umbral de Holm queda a menos de dos errores estándar de su valor $p$: su decisión depende del ruido de la simulación y no se usa como hallazgo. El $z$, la distancia del observado a la media del nulo en desviaciones del nulo, mide distancia al nulo, no tamaño del efecto: con un nulo muy concentrado, un exceso pequeño da un $z$ grande.
+
+\subsection{Familia de contrastes y comparaciones múltiples}\label{sec:familia}
+
+Se eligieron \famNFija{} estadísticos (anidamiento, asortatividad, ciclos, cobertura conjunta entre pares de medios, homofilia por hecho, región, rol y sector, y modularidad, con la víctima o el hecho como nodo) al explorar los datos de 2024 y 2025, y se añadió la cercanía regional al conocer los resultados; los ajustes de esos \famN{} contrastes son una referencia exploratoria. Contra el mismo nulo se calcularon \senEstadisticosNulo{} estadísticos, y los que pasan Holm en la familia pasan también Bonferroni con los \senEstadisticosNulo. La corrección de Bonferroni rechaza un contraste si $p\le 0{,}05/\famN=\famBonf$. La de \textcite{holm1979}, que es la de referencia, ordena los valores $p$ de menor a mayor y compara el de rango $k$ con $0{,}05/(\famN-k+1)$ hasta el primero que supera su umbral; con la familia fija, limita al nivel nominal la probabilidad de algún falso rechazo con cualquier dependencia entre contrastes.
+
+La Tabla~\ref{tab:contrastes} da los \senEstadisticosNulo, con su ecuación, el nodo, el observado, la media y la desviación del nulo, el $z$, el valor $p$, su error de Monte Carlo (o la cota cuando ninguna red llega) y el ajuste. Los doce que quedan fuera de la familia son variantes calculadas después: otra semilla de la modularidad, la distancia de las aristas de los nacionales a Bogotá, la $G^2$ de pares de medios (seis, con la víctima y el hecho como nodo, por año y juntos), la suma de $z^2$ restringida a pares con media nula de cinco o más (dos) y las víctimas con nota solo en comerciales o solo en regionales. Con Bonferroni para los \senEstadisticosNulo, pasan \senPasanBonferroniTreintaYSiete: la homofilia por hecho, la homofilia por región, la cercanía regional, la distancia de las aristas de los nacionales (con $p=\senNacDistP$) y la suma de $z^2$ restringida con la víctima como nodo; las dos últimas no están en la familia.
+
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{3.6cm}lcrrrrrrl}
+\caption{Los \senEstadisticosNulo{} estadísticos contra el nulo de márgenes fijos (cadena de lazos, \nulB{} redes, máscara de la red). Ec.: definición. Error: error estándar por lotes del valor $p$, o cota superior del 95\,\% cuando ninguna red llega ($\le$). Ajuste: decisión de Holm en la familia de \famN, con el valor $p$ ajustado; fuera de la familia, Bonferroni para \senEstadisticosNulo.}\label{tab:contrastes}\\
+\toprule
+Estadístico & Nodo & Ec. & Obs. & Nulo & DE & $z$ & $p$ & Error & Ajuste \\
+\midrule
+\endfirsthead
+\toprule
+Estadístico & Nodo & Ec. & Obs. & Nulo & DE & $z$ & $p$ & Error & Ajuste \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\filas{tablas/generadas/tab_contrastes37.tex}
+\end{longtable}
+\end{center}
+
+\subsection{La escalera de nulos}\label{sec:escalera}
+
+Fijar ambos márgenes acerca el NODF simulado al observado, y la escalera muestra por qué hacen falta los dos. Cada peldaño fija una restricción distinta: el 0 solo la densidad (permutación exacta de las aristas entre celdas observadas); el 1, el efecto del medio por año (los grados de los medios); el 2, la heterogeneidad entre víctimas (los grados de las víctimas); el 3, ambos grados (el nulo de márgenes fijos); y el 4, ambos grados con el hecho como nodo. Los peldaños 0 a 2 usan \nulRedesAnio{} redes por permutación exacta y los 3 y 4, las \nulB{} de la cadena de lazos.
+
+\begin{figure}[tbp]
+\centering
+\figcorto{5}
+\figura{fig05}{\textwidth}
+\caption{(a) Escalera de nulos con la máscara de la red: las filas indican la restricción (de arriba abajo: solo la densidad; el efecto del medio por año; la heterogeneidad entre víctimas; ambos grados; ambos grados con el hecho como nodo) y las columnas, el estadístico. Banda gris: 95\,\% central del nulo; raya: su media; línea verde: observado; borde: el observado cae en la banda. Con el hecho como nodo, la homofilia por hecho no se define, y la región y la cercanía no se calcularon. (b) Los \famN{} contrastes de la familia, ordenados por su valor $p$ de dos colas ($B=\nulB$), en escala logarítmica. Bigote corto: error estándar por lotes. En los tres contrastes que ninguna red alcanza, el punto está en el valor $p$ mínimo y la línea punteada llega a su cota superior del 95\,\%. Escalera: umbrales de Holm; raya: Bonferroni; cuadrado: el contraste al borde. \emph{Cómo leerla:} el anidamiento queda cerca de lo que dan ambos grados, y la región y la cercanía no.}\label{fig:escalera}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\figura{ext02}{\textwidth}
+\caption{La escalera completa en $z$: distancia del observado a cada peldaño de la escalera de nulos con la máscara de la red. En gris, $|z|$ menor que dos. \emph{Cómo leerla:} fijar ambos grados lleva el NODF a valores comunes; la homofilia por región y la cercanía siguen altas en todos los peldaños; la homofilia por hecho baja cuando solo se fijan los grados de las víctimas y vuelve a subir con ambos grados.}\label{fig:escaleraz}
+\end{figure}
+
+Con los nulos que fijan solo la densidad, solo el efecto del medio o solo la heterogeneidad entre víctimas, el NODF entre víctimas simulado queda muy por debajo del observado (medias de \escNodfDensidad, \escNodfApertura{} y \escNodfVictima{} frente a \anioNucleoNodfVic). Con ambos grados, el NODF entre víctimas, \anioNucleoNodfVic, queda algo por debajo de la banda del nulo (de \escTresNodfVicInf{} a \escTresNodfVicSup), y el NODF entre medios, \escTresNodfMedObs, algo por encima (de \escTresNodfMedInf{} a \escTresNodfMedSup); ninguno pasa la corrección de Holm, lo que no demuestra que los grados produzcan toda la estructura. Con el hecho como nodo, el NODF entre víctimas es \escHechoNodfVicObs{} frente a una media de \escHechoNodfVicMedia{} ($z=\escHechoNodfVicZ$). La región y la cercanía quedan fuera de la banda en los cuatro peldaños en que se evalúan; la homofilia por hecho queda dentro con el nulo que fija solo la cobertura de cada víctima ($z=\escDosHomHechoZ$) y su exceso aparece solo con los dos grados fijos ($z=\escTresHomHechoZ$).
+
+\subsection{Lo que queda por encima de los grados}\label{sec:encima}
+
+\paragraph{El hecho, la región y la cercanía.} Con los dos márgenes fijos, la homofilia por hecho está a \vdZHecho{} desviaciones estándar del nulo; la homofilia por región, a \vdZRegion; y la cercanía regional, a \vdZCercania. Ninguna de las \nulB{} redes del nulo llega a esos valores: los tres quedan en 0 de \nulB, con cotas superiores del 95\,\% de \senCotaPHomHecho, \senCotaPHomRegion{} y \senCotaPCercania, y pasan Bonferroni y Holm. En tamaño el exceso es muy distinto, y el $z$ no lo dice: la cercanía es \senRazonCercania{} veces lo que producen los grados (\anioNucleoCercania{} aristas frente a \senCercaniaNulo), la homofilia por hecho \senRazonHomHecho{} veces (\anioNucleoHomHecho{} frente a \anioNucleoHomHechoMedia) y la de región \senRazonHomRegion{} veces (\anioNucleoHomRegion{} frente a \anioNucleoHomRegionMedia): la homofilia por región, lejos del nulo en $z$, es un exceso pequeño.
+
+\paragraph{La homofilia por hecho descansa en pocos hechos.} Los \senColectivos{} hechos con varias víctimas reúnen a \senColectivosVictimas{} víctimas y \senColectivosPares{} pares, y el mayor aporta \senParesMayor{} de esos pares. En \cifCoincidenciaFilaIgual{} de los \cifParesVictimasMismoHecho{} pares la fila de medios es idéntica en las celdas observadas por las dos víctimas; sin el hecho mayor, en \senCoincidenciaSinMayor{} de \senCoincidenciaSinMayorDe. La lectura es directa: una misma nota suele nombrar a todas las víctimas de un ataque. La conclusión vale para estos datos y sus hechos colectivos; por año, la homofilia por hecho es débil en 2024 ($z=\anioVeinticuatroHomHechoZ$) y fuerte en 2025 ($z=\anioVeinticincoHomHechoZ$), el año con más hechos colectivos.
+
+\paragraph{La región sin los diarios regionales.} La homofilia por región calculada sin los dos diarios regionales tiene $p$ entre \vdPSinRegMin{} y \vdPSinRegMax{} según la corrida del nulo, frente a un umbral de Holm de $0{,}05/\famHolmDenom\approx\famHolmCuarto$: pasa con una corrida y no con otra, y no se usa como hallazgo. Aunque la agrupación territorial de la cobertura conjunta asome sin los dos diarios, eso no mostraría que los demás medios prefieran la región de su sede. El rol y el sector no agrupan la cobertura conjunta por encima de los grados.
+
+\paragraph{Sin comunidades por encima de los grados.} La modularidad de Louvain observada es \cifRedModularidadObs{} frente a \cifRedModularidadNulo{} del nulo ($z=\cifRedModularidadZ$) y no pasa la corrección; la asortatividad de grado, \cifRedAsortVictimaObs{} frente a \cifRedAsortVictimaNulo{} ($z=\cifRedAsortVictimaZ$), es la disasortatividad que dan los grados: los medios que más cubren llegan sobre todo a víctimas con pocos medios. Los modelos de bloques, de espacio latente y exponenciales de grafos de la Sección~\ref{sec:otrosmodelos} llegan a lo mismo: no aparecen comunidades por encima de los grados.
+
+\paragraph{Pares de medios y medios independientes.} La suma de $z^2$ de los pares de medios, $S$, vale \vdSObs{} frente a \vdSNulo{} del nulo ($p$ entre \vdPSMin{} y \vdPSMax) y no pasa la corrección. Su cola nula la producen pares casi vacíos: estandarizar conteos con media nula muy pequeña da valores de $z^2$ muy grandes en las redes raras. Con la desviación de Poisson por par, $G^2$, elegida después de ver esa inestabilidad, el valor $p$ va de \vdPGdosMin{} a \vdPGdosMax{} en tres corridas, al borde; con $S$ restringida a los pares con media nula de cinco o más, \cifRedZdosCincoVictimaObs{} frente a \cifRedZdosCincoVictimaNulo{} ($p=\vdPZveinticinco$). Son sensibilidades posteriores fuera de la familia. Colombia Informa tiene nota de \senColombiaInforma{} víctimas, y de ellas \senColombiaInformaSinComerciales{} no tienen nota en ninguno de los cinco comerciales nacionales: casi todas sus víctimas tienen también nota comercial, de modo que no cubre a un grupo de víctimas que los comerciales dejan fuera. Las víctimas con nota solo en los cuatro independientes son \senSoloIndependientes{} frente a \senSoloIndependientesNulo{} en el nulo ($p=\senSoloIndependientesP$), un exceso que no pasa la corrección.
+
+\paragraph{Los medios nacionales.} Con los grados fijos, cada arista de un diario regional hacia una víctima de su región deja una arista nacional menos hacia ella. La distancia media a Bogotá de las aristas de los nueve medios nacionales queda a \vdNacZ{} desviaciones del nulo (media nula de \vdNacNulo{} km; $p=\senNacDistP$): es la contraparte mecánica de la cercanía, fuera de la familia.
+
+\subsection{Cercanía regional}\label{sec:cercania}
+
+En los dos diarios regionales, \cifCercAristasSuRegion{} de \cifCercAristas{} aristas corresponden a víctimas de la región del diario: el \cifCercPctAristas\,\%, frente al \cifCercPctAristasNulo\,\% que producen los grados. Las \cifCercAristas{} aristas son de \cifCercVictimas{} víctimas distintas, y una víctima con nota en los dos diarios cuenta dos veces. Como el grado de cada medio está fijo en el nulo, la cercanía en aristas equivale a la proporción. Es la descomposición, para los dos diarios con sede, de la homofilia por región.
+
+La misma señal sale de un modelo. Con $r_{ij}=1$ si el medio $j$ tiene sede en la región de la víctima $i$, la forma condicional del predictor de la logística mixta (Ecuación~\eqref{eq:mixta}) es
+\begin{equation}\label{eq:clogit}
+\operatorname{logit}\Pr(y_{ij}=1\mid\theta_i)=\gamma_j+\theta_i+\beta\,r_{ij}.
+\end{equation}
+Condicionando en el grado de cada víctima, los $\theta_i$ salen de la verosimilitud \parencite{gail1981} y $\beta$ se estima comparando medios dentro de cada víctima; solo informan las víctimas con nota en algunos medios y no en todos. La coincidencia regional multiplica por \cifCercOR{} la razón de odds basal entre medios (de \cercORInfHechos{} a \cifCercORsupHechos{} remuestreando hechos): para una misma víctima, que el medio tenga sede en su región multiplica por unas nueve las odds de nota frente a lo que predicen el efecto de ese medio y la heterogeneidad de la víctima. Se mantiene entre \cercORSinMedioMin{} y \cercORSinMedioMax{} al retirar cualquier medio; con la máscara de la base es \cifCercActualOR{} (de \cifCercActualORinfHechos{} a \cifCercActualORsupHechos).
+
+La razón de odds y la razón de proporciones de aristas (\cifCercPctAristas\,\% frente a \cifCercPctAristasNulo\,\%) son cantidades distintas. La primera compara, para una misma víctima y descontado el efecto de cada medio, las odds de tener nota en un diario de su región con las de tenerla en otro medio; la segunda compara proporciones de aristas agregadas sobre víctimas distintas. Con el efecto de víctima aleatorio, en la variante $L_{\sigma c}$, la razón es \gCercOR{} (de \gCercORLo{} a \gCercORHi), algo menor.
+
+La señal tiene un alcance limitado. Son dos diarios cuya región es más amplia que su plaza: Vanguardia tiene sede en Bucaramanga y su región, el Nororiente, incluye Arauca y Norte de Santander. Se lee como cercanía geográfica, un valor noticioso conocido \parencite{galtung1965}, y también como una comprobación de que el instrumento recupera un patrón esperado. Se repite en el tiempo: la cercanía está por encima del nulo en los \anCercTot{} años y paneles medidos de 2022 a 2026 (Sección~\ref{sec:anios}).
+
+\subsection{Tres corridas del nulo y la máscara de la base}\label{sec:corridas}
+
+La Figura~\ref{fig:corridas} pone todos los contrastes calculados con tres corridas independientes: dos de Curveball y la cadena de lazos. Coinciden contraste por contraste, y ninguna conclusión depende del muestreador. Las diferencias de valor $p$ entre corridas son del tamaño de su error de Monte Carlo; por eso el cuarto contraste de la familia, la homofilia por región sin los regionales, pasa Holm con una corrida y no con otra ($p$ de \vdPSinRegMin{} a \vdPSinRegMax).
+
+\begin{figure}[tbp]
+\centering
+\figura{ext06}{\textwidth}
+\caption{Todos los contrastes calculados sobre el nulo de márgenes fijos con tres corridas: Curveball (cuadrado), Curveball con otra caché (triángulo) y cadena de lazos (círculo, la del documento). $z$ del observado; banda gris, $|z|$ menor que dos; en negrita, los \famN{} de la familia. \emph{Cómo leerla:} los tres muestreadores dan el mismo $z$ en cada contraste.}\label{fig:corridas}
+\end{figure}
+
+Con la máscara de la base, que deja dentro las \cifHeraldoAntesNota{} aristas de El Heraldo observadas por su resultado, la lectura no cambia (Tabla~\ref{tab:mascarasred}). Cambian los niveles que dependen de esas aristas: la cercanía pasa a \cifRedActualCercaniaObs{} aristas de \cifCercActualAristas. Con la máscara de la red, la corrida de Curveball rechaza \cifRedFamiliaVeinticincoHolm{} contrastes, uno más que la cadena de lazos, porque el cuarto queda del lado que pasa; con la máscara de la base rechaza \cifRedActualFamiliaVeinticincoHolm: pasan además la homofilia por región sin los regionales y la suma de $z^2$ de pares de medios con la víctima como nodo, las dos con un valor $p$ cerca de su umbral.
+
+\begin{table}[tbp]
+\centering
+\caption{La red con las dos máscaras: $z$ de cada estadístico frente al nulo de márgenes fijos (Curveball, \nulB{} redes) y número de contrastes de la familia de \famN{} que pasan Holm en esa corrida.}\label{tab:mascarasred}
+\footnotesize
+\begin{tabular}{lrr}
+\toprule
+Estadístico & Máscara de la red & Máscara de la base \\
+\midrule
+NODF total & \cifRedNodfVictimaZ & \cifRedActualNodfVictimaZ \\
+NODF entre víctimas & \cifRedNodfEntreVictimasZ & \cifRedActualNodfEntreVictimasZ \\
+NODF entre medios & \cifRedNodfEntreMediosZ & \cifRedActualNodfEntreMediosZ \\
+Homofilia por hecho & \cifRedHomHechoZ & \cifRedActualHomHechoZ \\
+Homofilia por región & \cifRedHomRegionZ & \cifRedActualHomRegionZ \\
+Homofilia por región sin los regionales & \cifRedHomRegionSinRegZ & \cifRedActualHomRegionSinRegZ \\
+Cercanía regional & \cifRedCercaniaZ & \cifRedActualCercaniaZ \\
+Modularidad & \cifRedModularidadZ & \cifRedActualModularidadZ \\
+\midrule
+Contrastes que pasan Holm & \cifRedFamiliaVeinticincoHolm & \cifRedActualFamiliaVeinticincoHolm \\
+\bottomrule
+\end{tabular}
+\end{table}

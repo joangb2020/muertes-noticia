@@ -1,0 +1,18 @@
+"pliegue","medio","modelo","variante","intercepto_medio","convergencia","logp_celda_retenida","logver_fila_retenida","victimas_retenidas_con_arista"
+6,"verdadabierta","M1","publicado_lme4",-17.5660684863594,"glm converged = TRUE ; iteraciones 16",-17.5660685098641,-29.151388109416,1
+6,"verdadabierta","M1","pen_s2.5",-5.96788807842377,"BFGS código 0 ; gradiente máximo 4.28e-07",-5.97044444959767,-17.5200492268455,1
+6,"verdadabierta","M1","pen_s5",-7.17215772101321,"BFGS código 0 ; gradiente máximo 2.35e-07",-7.1729250910465,-18.7492486359968,1
+6,"verdadabierta","M1","pen_s10",-8.40086656027129,"BFGS código 0 ; gradiente máximo 1.49e-06",-8.40109120758368,-19.9841577144331,1
+6,"verdadabierta","M1","otro_criterio_lme4",-31.56606852314,"glm epsilon 1e-14 converged = TRUE ; iteraciones 30",-31.56606852314,-43.151388122692,1
+6,"verdadabierta","M2","publicado_lme4",-19.1333378926353,"glmer; gradiente relativo máximo 0.0015 ; avisos: ",-19.1333378975387,-20.5793916832831,1
+6,"verdadabierta","M2","pen_s2.5",-6.88290574565143,"BFGS código 0 ; gradiente máximo 5.78e-07",-6.88393038138927,-8.53292438085105,1
+6,"verdadabierta","M2","pen_s5",-8.16268182899817,"BFGS código 0 ; gradiente máximo 3.74e-06",-8.16296688515362,-9.67051841231412,1
+6,"verdadabierta","M2","pen_s10",-9.42472550532377,"BFGS código 0 ; gradiente máximo 2.68e-06",-9.4248062058182,-10.8881328722864,1
+6,"verdadabierta","M2","otro_criterio_lme4",-21.727043871674,"glmer Nelder_Mead; avisos: unable to evaluate scaled gradient | Model failed to converge: degenerate  Hessian with 1 negative eigenvalues
+  See ?lme4::convergence and ?lme4::troubleshooting.",-21.7270438720405,-23.173716345108,1
+6,"verdadabierta","M2c","publicado_lme4",-19.1157461523722,"glmer; gradiente relativo máximo 0.0165 ; avisos: ",-19.1157461573626,-20.2317190701745,1
+6,"verdadabierta","M2c","pen_s2.5",-6.95581721907986,"BFGS código 0 ; gradiente máximo 5.41e-06",-6.95676983994419,-8.28739083702551,1
+6,"verdadabierta","M2c","pen_s5",-8.24535328178717,"BFGS código 0 ; gradiente máximo 1.1e-06",-8.24561572272365,-9.42696397988088,1
+6,"verdadabierta","M2c","pen_s10",-9.511343751542,"BFGS código 0 ; gradiente máximo 2.28e-06",-9.51141775633074,-10.645782235532,1
+6,"verdadabierta","M2c","otro_criterio_lme4",-10.3538074210839,"glmer Nelder_Mead; avisos: Model failed to converge with max|grad| = 0.319029 (tol = 0.002, component 1)
+  See ?lme4::convergence and ?lme4::troubleshooting.",-10.3538392917873,-11.4004339785188,1

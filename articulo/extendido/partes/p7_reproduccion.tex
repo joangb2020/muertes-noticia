@@ -1,0 +1,20 @@
+\section{Reproducción}\label{sec:repro}
+
+Todo número de este documento y del artículo sale de un guion del repositorio. El mando único es \texttt{python reproducir.py}: el modo \texttt{verificar} comprueba las huellas de la base y de las cachés del nulo y la identidad de las cifras; el modo \texttt{rapido} (el de omisión) añade los cálculos que tardan poco, recalcula las tablas del nulo desde la caché con huella y rehace cifras, figuras, documentos y pruebas en minutos; y el modo \texttt{completo} rehace también las cadenas del nulo y los modelos, en horas. Los guiones corren uno tras otro, un solo proceso pesado a la vez.
+
+Las cifras viven en un registro único, \texttt{cifras/cifras.csv}, con una fila por cifra: su clave, su valor, su unidad, su denominador, su método, su semilla y el guion que la produce. De ese registro sale el archivo de macros que cargan los dos documentos, de modo que ningún número se escribe a mano. El artículo corto usa \extMacrosCorto{} macros de cifras. Las tablas largas de este documento (los \senEstadisticosNulo{} contrastes, las 52 especificaciones de captura, las bandas de los modelos, la cadena frente a la enumeración y las series de masacres) las escribe un guion propio del documento desde las salidas versionadas de los cálculos, y las cuentas del ejemplo del NODF salen de la matriz del ejemplo. La Tabla~\ref{tab:cifraguion} da, para las cifras principales, su clave en el registro y la etapa de \texttt{reproducir.py} que la produce; la columna del guion del registro da la ruta exacta.
+
+\begin{table}[tbp]
+\centering
+\caption{Cifras principales: valor, clave en el registro único y etapa que la produce.}\label{tab:cifraguion}
+\small
+\begin{tabular}{lrll}
+\toprule
+Cifra & Valor & Clave & Etapa \\
+\midrule
+\filas{tablas/generadas/tab_cifra_guion.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+Algunos pasos no se pueden repetir desde el repositorio público porque necesitan archivos que llevan nombres o texto de notas: la unión de las filas repetidas de la lista, la descarga de las páginas y la lectura de cada par. Sus salidas agregadas están versionadas y las etapas siguientes las leen; el lector de reglas es determinista, el segundo lector repite su resultado con el mismo modelo y el mismo servidor, y la adjudicación no se puede repetir byte a byte, aunque sus respuestas quedaron guardadas.

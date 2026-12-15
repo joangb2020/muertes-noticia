@@ -11,7 +11,7 @@ con validación cruzada, por celdas y por hechos) tardaron 8,5 minutos cada uno.
 Coincide: «sí» si la cifra es la misma con los decimales del informe; «sí, idéntica» si además el archivo de salida es
 igual byte a byte o celda a celda al de referencia; «no» si difiere, con las dos cifras.
 
-## 1. Cifras ancla del núcleo (`comprobar.py`, `analisis/cifras_ancla.py`)
+## 1. Cifras ancla del núcleo (`comprobar.py`, `analisis/a01_base_y_cifra/cifras_ancla.py`)
 
 | Cálculo | Referencia | Obtenida | Coincide | Tiempo |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ igual byte a byte o celda a celda al de referencia; «no» si difiere, con las d
 | Víctimas con un solo medio; con seis o más | 91; 43 | 91; 43 | sí | |
 | Huellas SHA-256 de los 12 archivos de `datos/base` | manifiesto | 12 de 12 iguales | sí | |
 
-## 2. Red y nulo de márgenes fijos (`analisis/red/`)
+## 2. Red y nulo de márgenes fijos (`analisis/a02_red/margenes_fijos/`)
 
 | Cálculo | Referencia | Obtenida | Coincide | Tiempo |
 |---|---|---|---|---|
@@ -48,7 +48,7 @@ igual byte a byte o celda a celda al de referencia; «no» si difiere, con las d
 | Captura y recaptura: Chao; Darroch; independencia | 52,3; 66,5; 6,1 | 52,3; 66,5; 6,1 | sí | |
 | Razón de momios mediana entre medios (418 víctimas) | 3,5 | 3,5 | sí | |
 
-## 3. Familia de modelos y bondad de ajuste (`analisis/modelos/`)
+## 3. Familia de modelos y bondad de ajuste (`analisis/a03_modelos/modelos/`)
 
 500 redes simuladas por modelo con la máscara de las 255 celdas sin observar.
 
@@ -75,7 +75,7 @@ La validación cruzada del ERGM (modo `cv` de `04_ergm.R`) no corre con la versi
 `predict` ya no acepta el argumento `newdata`. La corrida de referencia tampoco la usaba (el cuadro no tiene fila de
 predicción para el ERGM), y el mando corre ese guion en modo `ajuste`.
 
-## 4. Sensibilidad de los valores de ajuste de la red (`analisis/sensibilidad/`)
+## 4. Sensibilidad de los valores de ajuste de la red (`analisis/a03_modelos/sensibilidad/`)
 
 | Cálculo | Referencia | Obtenida | Coincide | Tiempo |
 |---|---|---|---|---|
@@ -88,11 +88,11 @@ predicción para el ERGM), y el mando corre ese guion en modo `ajuste`.
 | Validación cruzada por hechos, 5 y 10 pliegues, semillas 2026, 7 y 99: AUC de M1 y M2 | 0,796 a 0,801 | 0,796 a 0,801 (las doce filas de la tabla) | sí, idéntica | 379 s |
 
 El decaimiento 0,25 del ERGM (que en la referencia se cortó a los 5 minutos sin converger) y 0,5 (que se lee del ajuste
-de `analisis/modelos/04_ergm.R`) no los corre el mando. Los guiones de sensibilidad del umbral de víctimas muy
+de `analisis/a03_modelos/modelos/04_ergm.R`) no los corre el mando. Los guiones de sensibilidad del umbral de víctimas muy
 cubiertas en la prueba sin ellas y del umbral de la proyección víctima a víctima dependen de un nulo que no está en
 este repositorio y no se incluyeron.
 
-## 5. Bloques estocásticos (`analisis/bloques/`)
+## 5. Bloques estocásticos (`analisis/a03_modelos/bloques/`)
 
 | Cálculo | Referencia | Obtenida | Coincide | Tiempo |
 |---|---|---|---|---|

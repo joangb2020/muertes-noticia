@@ -1,0 +1,24 @@
+clave,valor_dibujado,nota
+capMt,6.1,Efecto por medio: estimación
+p3_tabla_estimadores:i:Mt:lo,1.2,Efecto por medio: extremo inferior del intervalo del 95 %
+p3_tabla_estimadores:i:Mt:hi,11.4,Efecto por medio: extremo superior del intervalo del 95 %
+capMcero,12.0,Sin heterogeneidad: estimación
+p3_tabla_estimadores:i:M0:lo,4.9,Sin heterogeneidad: extremo inferior del intervalo del 95 %
+p3_tabla_estimadores:i:M0:hi,19.7,Sin heterogeneidad: extremo superior del intervalo del 95 %
+capLC,17,Clases latentes bayesianas: estimación
+p3_tabla_estimadores:i:lcmcr:lo,8.0,Clases latentes bayesianas: extremo inferior del intervalo del 95 %
+p3_tabla_estimadores:i:lcmcr:hi,29.0,Clases latentes bayesianas: extremo superior del intervalo del 95 %
+capChao,52.3,Cota inferior de Chao: estimación
+p3_tabla_estimadores:i:chao:lo,30.7,Cota inferior de Chao: extremo inferior del intervalo del 95 %
+p3_tabla_estimadores:i:chao:hi,89.2,Cota inferior de Chao: extremo superior del intervalo del 95 %
+capDarroch,66.5,Cuasisimetría de Darroch: estimación
+p3_tabla_estimadores:i:Mth Darroch:lo,41.2,Cuasisimetría de Darroch: extremo inferior del intervalo del 95 %
+p3_tabla_estimadores:i:Mth Darroch:hi,96.9,Cuasisimetría de Darroch: extremo superior del intervalo del 95 %
+capCob,68.5,Cobertura de muestra: estimación
+p3_tabla_estimadores:i:cobertura:lo,44.6,Cobertura de muestra: extremo inferior del intervalo del 95 %
+p3_tabla_estimadores:i:cobertura:hi,94.8,Cobertura de muestra: extremo superior del intervalo del 95 %
+capRasch,96.3,Rasch con efecto normal: estimación
+p3_tabla_estimadores:i:rasch_ht:lo,58.2,Rasch con efecto normal: extremo inferior del intervalo del 95 %
+p3_tabla_estimadores:i:rasch_ht:hi,159.6,Rasch con efecto normal: extremo superior del intervalo del 95 %
+cifSinNota,64.0,línea: conteo
+cifCotaInferior,28.0,banda de identificación

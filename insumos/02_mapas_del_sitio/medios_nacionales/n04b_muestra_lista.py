@@ -4,7 +4,7 @@
 # la muestra vieja.
 import sys, pathlib
 import pandas as pd
-f = pathlib.Path(r"D:\proyecto\MuertesNoticia\02_datos\intermedios\instrumento_v10") / f"muestra_ampliadas_p45_{sys.argv[1]}.csv"
+f = pathlib.Path(r"<raiz_de_trabajo>\02_datos\intermedios\instrumento_v10") / f"muestra_ampliadas_p45_{sys.argv[1]}.csv"
 if not f.exists():
     sys.exit(1)
 n = pd.read_csv(f, usecols=["url"]).url.nunique()

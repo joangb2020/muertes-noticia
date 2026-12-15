@@ -1,0 +1,64 @@
+{
+ "victimas": 418,
+ "con_nota": 354,
+ "sin_nota": 64,
+ "fragilidad_de_las_354": {
+  "una_sola_nota": 86,
+  "un_solo_medio": 91,
+  "un_solo_par": 86,
+  "ningun_1_con_doble_lectura (todos adjudicados o solo lector de reglas)": 4,
+  "ningun_1_con_doble_lectura_sobre_cuerpo (adjudicado, solo reglas o solo titular)": 4,
+  "todos_sus_1_de_solo_titular": 0,
+  "una_sola_nota_y_sin_doble_lectura_sobre_cuerpo": 2
+ },
+ "pares_1_por_fuente": {
+  "doble": 1276,
+  "adjudicado": 56,
+  "wayback": 40
+ },
+ "pares_1_solo_titular": 49,
+ "las_64": {
+  "con_par_pendiente_con_voto_1": 0,
+  "pares_pendientes_con_voto_1_en_las_64": 0,
+  "con_par_en_X": 5,
+  "con_par_en_M": 3,
+  "con_celda_sin_observar": 36,
+  "con_cero_por_corte": 22,
+  "con_alguno_de_los_anteriores": 40,
+  "con_par_de_solo_titular_no_1": 60,
+  "con_par_de_solo_titular_con_nombre_detectado": 5
+ },
+ "pares_pendientes_con_voto_1": 123,
+ "sus_celdas_por_estado": {
+  "1": 93
+ },
+ "pares_leidos_sin_codigo_final": 375,
+ "celdas_de_esos_pares_por_estado": {
+  "1": 193,
+  "NA_sin_archivo": 17,
+  "NA_pendiente": 5
+ },
+ "victimas_sin_nota_con_esos_pares": 1,
+ "escenarios_sin_nota": {
+  "escenario 0 base": 64,
+  "escenario 1 arriba: solo cuentan unos con doble lectura sobre cuerpo": 68,
+  "escenario 2 arriba: se retiran los unos adjudicados": 68,
+  "escenario 3 arriba: se retiran los unos del archivo de Internet (solo lector de reglas)": 64,
+  "escenario 4 arriba: se retiran los unos de solo titular": 64,
+  "escenario 5 abajo: todo par pendiente con un voto de 1 pasa a 1": 64,
+  "escenario 6 abajo: además todo X pasa a 1": 59,
+  "escenario 7 abajo: escenario 6 y además toda celda sin observar es nota (cota inferior ampliada)": 25,
+  "Cota inferior del protocolo (toda celda sin observar es nota)": 28,
+  "escenario 8 tope sin sentido sustantivo: todo par de solo titular leído como no 1 pasa a 1": 4,
+  "escenario 9 abajo: escenario 6 y además todo par de solo titular con el nombre detectado (A o B en M o X) pasa a 1": 55,
+  "escenario 10 abajo: escenario 9 y además todo M pasa a 1": 53
+ },
+ "rango_escenarios_errores_de_lectura (sin tocar celdas sin observar)": {
+  "minimo": 53,
+  "maximo": 68
+ },
+ "rango_con_celdas_sin_observar": {
+  "minimo": 25,
+  "maximo": 68
+ }
+}

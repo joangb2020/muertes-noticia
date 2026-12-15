@@ -719,7 +719,7 @@ cada librería estaba instalada el día de cada descarga.
 
 # Anexo A. Etapa por etapa: guiones, entradas y salidas
 
-MN = `D:\proyecto\MuertesNoticia`; P = `D:\proyecto\propuestas`.
+MN = `<raiz_de_trabajo>`; P = `<carpeta_de_propuestas>`.
 
 | Etapa | Guion | Entradas | Salidas |
 |---|---|---|---|

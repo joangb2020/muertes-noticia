@@ -17,7 +17,7 @@
 import importlib.util, pathlib
 import numpy as np, pandas as pd
 
-RAIZ = pathlib.Path(r"D:\proyecto\MuertesNoticia")
+RAIZ = pathlib.Path(r"<raiz_de_trabajo>")
 INT = RAIZ / "02_datos" / "intermedios"
 COD = INT / "codificacion_v10"; INST = INT / "instrumento_v10"; REGD = INT / "medios_regionales"
 MED11 = ["espectador", "caracol", "infobae", "blu", "cambio", "heraldo", "vanguardia", "lasilla", "las2orillas", "colombiainforma", "verdadabierta"]

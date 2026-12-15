@@ -13,7 +13,7 @@ cuenta, por tipo de hallazgo:
                  ni índices de mapas del sitio)
   correo         direcciones de correo electrónico
   clave          cadenas con forma de clave, token o contraseña
-  ruta_usuario   rutas con la carpeta de usuario de Windows
+  ruta_usuario   rutas con la carpeta de usuario de Windows o rutas de máquina con letra de unidad
   local          archivos con LOCAL en el nombre
   palabra        palabras vetadas por la guía de estilo del repositorio
   modelo_id      identificadores de modelos de lenguaje fuera de los lugares permitidos
@@ -27,6 +27,7 @@ import csv
 import itertools
 import pathlib
 import re
+import subprocess
 import sys
 import unicodedata
 
@@ -58,7 +59,8 @@ CORREO_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 CLAVE_RE = re.compile(
     r"(api[_-]?key|secret|token|password|contrase[nñ]a|bearer)\s*[:=]\s*['\"][A-Za-z0-9_\-./+]{12,}['\"]"
     r"|sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|xox[bp]-[A-Za-z0-9-]{10,}", re.I)
-USUARIO_RE = re.compile(r"Users[/\\]+[A-Za-z]", re.I)
+# carpeta de usuario de Windows o ruta de máquina: letra de unidad seguida de Maestria, proyecto o escritorio
+USUARIO_RE = re.compile(r"Users[/\\]+[A-Za-z]|(?<![A-Za-z])[A-Za-z]:[/\\]{1,2}(Maestria|proyecto|escritorio)", re.I)
 URL_RE = re.compile(r"https?://[^\s\"'<>)\]}]+", re.I)
 
 # lugares donde los identificadores de modelo están permitidos (ver METODO.md, sección del instrumento)
@@ -66,6 +68,16 @@ PERMITIDO_MODELO = {"METODO.md"}
 PERMITIDO_MODELO_SUFIJOS = ("datos/base/pares_v10.csv",)
 # la guía de estilo y este guion nombran las palabras vetadas para poder buscarlas
 EXENTOS_PALABRA = {"auditar.py"}
+# el rótulo de tanda se busca en la prosa, no en nombres de variable ni en tablas
+PROSA = {".md", ".tex", ".txt"}
+# documentos ya entregados, con huella propia: no se reescriben
+CONGELADOS = ("articulo/anteriores/",)
+# la declaración de cada documento (artículo y documento extendido) es el único lugar donde se nombran las
+# herramientas de inteligencia artificial; las demás palabras vetadas siguen vetadas allí
+DECLARACION = {"s5_declaraciones.tex", "p8_declaraciones.tex"}
+PALABRAS_IA = {"claude", "anthropic", "codex", "kimi", "asistentes", "asistente", "chatgpt", "gpt"}
+# correos de autores de terceros dentro de estilos bibliográficos
+TERCEROS = {".bst"}
 
 
 VACIAS = {"de", "del", "la", "las", "los", "el", "y", "san", "santa"}
@@ -114,8 +126,19 @@ def url_de_nota(u):
     return ult.count("-") >= 3 or bool(re.search(r"\d{5,}", ult)) or len(seg) >= 3
 
 
+def versionables():
+    """Archivos que git versionaría (seguidos o nuevos no ignorados); None si git no está disponible."""
+    try:
+        r = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"], cwd=RAIZ,
+                           capture_output=True, check=True)
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    return sorted({RAIZ / x for x in r.stdout.decode("utf-8").split("\0") if x})
+
+
 def archivos():
-    for p in sorted(RAIZ.rglob("*")):
+    lista = versionables()
+    for p in lista if lista is not None else sorted(RAIZ.rglob("*")):
         if not p.is_file():
             continue
         rel = p.relative_to(RAIZ)
@@ -170,7 +193,7 @@ def main():
                     detalle.append((srel, i, "url_nota"))
             for c in CORREO_RE.findall(linea):
                 if not re.search(r"@(example|ejemplo)\.", c, re.I):
-                    k = "robots_terceros" if robots else "correo"
+                    k = "robots_terceros" if (robots or p.suffix.lower() in TERCEROS) else "correo"
                     cuenta[k] += 1
                     detalle.append((srel, i, k))
             if CLAVE_RE.search(linea):
@@ -187,12 +210,14 @@ def main():
                 k = "modelo_id_permitido" if permitido else "modelo_id"
                 cuenta[k] += len(mids)
                 detalle.append((srel, i, k))
-            if p.name not in EXENTOS_PALABRA:
+            if p.name not in EXENTOS_PALABRA and not srel.startswith(CONGELADOS):
                 for m in PAL_RE.finditer(lin_sin_id):
+                    if p.name in DECLARACION and m.group(1).lower() in PALABRAS_IA:
+                        continue
                     k = "robots_terceros" if robots else "palabra"
                     cuenta[k] += 1
                     detalle.append((srel, i, k + ":" + m.group(1).lower()))
-                if TANDA_RE.search(lin_sin_id) and not p.suffix.lower() == ".csv":
+                if TANDA_RE.search(lin_sin_id) and p.suffix.lower() in PROSA:
                     cuenta["palabra"] += 1
                     detalle.append((srel, i, "palabra:rotulo_de_tanda"))
     print(f"archivos revisados: {n_arch}; combinaciones de nombres cargadas: {len(combos)}")

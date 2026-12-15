@@ -72,38 +72,38 @@ repositorio) y sus salidas; la huella SHA-256 de cada lote, respuesta y clave es
 de Internet), kappa de 0,85 (nota frente a no nota) y 0,67 con los cuatro códigos. Es acuerdo entre lectores
 automáticos, no validez frente a una lectura humana. El lector B no lee las candidatas de la búsqueda ampliada sin el
 nombre de la víctima en el cuerpo: esas reciben 0 o X por la confirmación del cuerpo del instrumento
-(`confirmar_por_cuerpo`), no por el lector A. Lo calcula `analisis/ronda_2026-12-11/reanalisis/06b_kappa.py` (intervalos por remuestreo de hechos: 0,801 a 0,894 y
+(`confirmar_por_cuerpo`), no por el lector A. Lo calcula `analisis/a01_base_y_cifra/06b_kappa.py` (intervalos por remuestreo de hechos: 0,801 a 0,894 y
 0,584 a 0,763); un fragmento corto que lo repite
 está en [`docs/INSTRUMENTO_DE_LECTURA.md`](docs/INSTRUMENTO_DE_LECTURA.md), sección 9.
 
 ## Etapa de cálculos
 
-Todo se calcula desde `datos/base/` con `correr_calculos.py`; ver el estado de cada cálculo en el `README.md` y la
+Todo se calcula desde `datos/base/` con `reproducir.py`; ver el estado de cada cálculo en el `README.md` y la
 comparación con las cifras de referencia en `resultados/COMPROBACION.md`.
 
-- **Cifras ancla** (`analisis/cifras_ancla.py`): víctimas, hechos, celdas por estado, víctimas sin nota localizada
+- **Cifras ancla** (`analisis/a01_base_y_cifra/cifras_ancla.py`): víctimas, hechos, celdas por estado, víctimas sin nota localizada
   (cota alta: ninguna celda en 1; cota inferior: además, las once celdas observadas) y distribución de grados.
-- **Red y nulo de márgenes fijos** (`analisis/red/`): grados, componente, puntos de articulación, suma de medios;
+- **Red y nulo de márgenes fijos** (`analisis/a02_red/margenes_fijos/`): grados, componente, puntos de articulación, suma de medios;
   anidamiento NODF (total, entre medios y entre víctimas), asortatividad, víctimas cubiertas solo por medios
   alternativos y coocurrencia de cada par de medios frente a un nulo que conserva el grado de cada víctima, el grado
   de cada medio en cada año y las celdas sin observar (intercambios de tipo curveball entre filas de medios, solo en
   columnas observadas en las dos filas y del mismo año; 2 000 redes). El muestreador no es una cadena con
   calentamiento: cada red nula parte de la matriz observada y recibe 400 pasos por año, y las redes son reinicios
   independientes. Lo mismo con el hecho como nodo. Esta etapa es exploratoria: el nulo de referencia del artículo es
-  la cadena de lazos del reanálisis, con la bola curva como comprobación (`docs/ronda_2026-12-11/NULO_DE_LA_RED.md`). Modularidad: la partición sale de Louvain (`igraph`) sobre la red
+  la cadena de lazos del reanálisis, con la bola curva como comprobación (`docs/estudios/2026-12-11/NULO_DE_LA_RED.md`). Modularidad: la partición sale de Louvain (`igraph`) sobre la red
   bipartita tratada como red de un modo, que optimiza la modularidad de Newman; sobre esa partición se evalúa la
   modularidad bipartita de Barber (observado con 20 semillas, se informa la semilla 1; nulo de 300 redes con una
   semilla). Modelos sencillos (una probabilidad, una por medio) y captura y recaptura.
-- **Familia de modelos** (`analisis/modelos/`): M0 a M4 (logísticos con efecto de medio, sociabilidad de víctima,
+- **Familia de modelos** (`analisis/a03_modelos/modelos/`): M0 a M4 (logísticos con efecto de medio, sociabilidad de víctima,
   covariables y efecto de hecho, `lme4`), M4h (cobertura decidida por hecho), M5 (bloques estocásticos bipartitos,
   `sbm`, ICL), M6 (espacio latente con estimador propio de máximo a posteriori), M7 (ERGM bipartito, `ergm`) y el
   modelo bayesiano por hecho con detección imperfecta (muestreador de Gibbs propio). Cada modelo se juzga por
   bondad de ajuste con 500 redes simuladas con la máscara de celdas sin observar, y por predicción fuera de muestra.
-- **Sensibilidad** (`analisis/sensibilidad/`): número de bloques del SBM, dimensión del espacio latente, decaimiento
+- **Sensibilidad** (`analisis/a03_modelos/sensibilidad/`): número de bloques del SBM, dimensión del espacio latente, decaimiento
   del término de grado del ERGM y partición de la validación cruzada.
-- **Bloques** (`analisis/bloques/`): estabilidad de la partición de M5 al remuestrear hechos completos (200
+- **Bloques** (`analisis/a03_modelos/bloques/`): estabilidad de la partición de M5 al remuestrear hechos completos (200
   réplicas), bloques condicionados a los grados de víctima y medio, y razón de Pearson sobre grados de libertad.
-- **Texto** (`analisis/texto/`): los cálculos sobre el texto de las notas requieren el corpus local, que no se
+- **Texto** (`analisis/a07_texto_y_grupos/texto/`): los cálculos sobre el texto de las notas requieren el corpus local, que no se
   distribuye.
 
 Covariables de municipio (PDET, ruralidad): `datos/territorio/covariables_municipio.csv`, unidas por código DIVIPOLA.

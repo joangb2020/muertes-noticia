@@ -1,0 +1,153 @@
+\section{Modelos}\label{sec:modelos}
+
+Los tres enfoques parten de la misma matriz y condicionan de manera distinta: en los grados, en un efecto normal por víctima integrado, o en las víctimas con alguna nota ($s_i\ge1$). El Modelo 1, el nulo condicional, es el de la Sección~\ref{sec:nulo}; su sensibilidad es la misma familia con Curveball (Sección~\ref{sec:corridas}). Esta sección da el Modelo 2, los demás modelos ajustados, el Modelo 3 y la extensión que lleva el mecanismo de observación dentro del Modelo 2.
+
+\subsection{Modelo 2: logística mixta}\label{sec:mixta}
+
+En las celdas observadas,
+\begin{equation}\label{eq:mixta}
+\operatorname{logit}\Pr(y_{ij}=1\mid\theta_i)=\gamma_j+\theta_i+\beta\,r_{ij},\qquad \theta_i\ind\Nor(0,\sigma^2),
+\end{equation}
+con $\gamma_j$ el efecto del medio y $\sigma^2$ la varianza de la heterogeneidad entre víctimas en la probabilidad de localizar una nota. Se ajusta por máxima verosimilitud marginal con cuadratura de Gauss y Hermite. Sus variantes son $L_0$ (sin heterogeneidad, $\sigma^2=\beta=0$), $L_\sigma$ ($\beta=0$), $L_{\sigma c}$ ($\beta$ libre) y $L_h$, con la misma forma sobre la red de hechos por medios. Es un modelo de la familia de los modelos de sociabilidad, de dos modos: un efecto aditivo por nodo de cada modo y una varianza que mide la heterogeneidad, con enlace logit y ajuste por máxima verosimilitud. Las celdas sin observar de la máscara de la red quedan fuera de la verosimilitud.
+
+Con la máscara de la red, $L_\sigma$ estima $\hat\sigma^2=\gofMdosVar$, y el criterio de Akaike baja de \gAicMunoSim{} en $L_0$ a \gAicMdosSim{} con un parámetro más. El efecto $\theta_i$ mezcla cobertura y facilidad de hallazgo: un nombre único, el nombre en el titular o un archivo completo suben la probabilidad de localizar la nota tanto como el interés de los medios por la muerte.
+
+\paragraph{Bondad de ajuste.} Cada observado se compara con los percentiles 2,5 y 97,5 de \gofB{} redes simuladas por variante con la misma máscara y los parámetros estimados; las bandas son diagnósticos descriptivos. La simulación saca efectos aleatorios nuevos y no reajusta el modelo en cada red, así que omite la incertidumbre de los parámetros, y los mismos datos sirven para estimar y para comparar; por eso las bandas no se leen como valores $p$. La variante $L_h$ se ajusta sobre la matriz de hechos por medio; cada red simulada se proyecta a las víctimas, que heredan la fila de su hecho, y los estadísticos se calculan sobre víctimas, como los observados. Su coincidencia dentro del hecho es 1 por construcción.
+
+\begin{table}[tbp]
+\centering
+\caption{Bondad de ajuste de las cuatro variantes de la logística mixta con la máscara de la red: media de \gofB{} redes simuladas y, entre paréntesis, su 95\,\% central. $^{\dagger}$: la banda no contiene lo observado; $^{*}$: coincidencia impuesta por construcción. Coincidencia en el hecho: proporción de los \cifParesVictimasMismoHecho{} pares de víctimas de un mismo hecho con la misma fila de medios en las celdas observadas por las dos. NODF total: el de las víctimas con al menos una nota, recalculado en cada red; la última fila lo da con las \nVic{} víctimas en el denominador.}\label{tab:gofmixta}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lrllll}
+\toprule
+Estadístico & Obs. & $L_0$ & $L_\sigma$ & $L_{\sigma c}$ & $L_h$ \\
+\midrule
+\filas{tablas/generadas/tab_gof_mixta.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[tbp]
+\centering
+\figcorto{6}
+\figura{fig06}{\textwidth}
+\caption{(a) Bondad de ajuste de las cuatro variantes de la logística mixta con la máscara de la red: 95\,\% central de \gofB{} redes simuladas por variante con los parámetros estimados y efectos aleatorios nuevos, sin reajuste (banda gris si contiene lo observado, naranja si no), su media (raya) y el observado (línea verde). $L_h$ se simula por hechos y se proyecta a víctimas. El asterisco marca una coincidencia impuesta por construcción. (b) Estimadores de captura y recaptura con las \nConNota{} víctimas con alguna nota y los once medios como listas, con la celda sin observar como cero: estimación e intervalo del 95\,\% de cada método, frente al recuento de \nSinNota{} y su intervalo de identificación.}\label{fig:modelos}
+\end{figure}
+
+La heterogeneidad entre víctimas reproduce las colas de los grados (Tabla~\ref{tab:gofmixta} y Figura~\ref{fig:modelos}a). Sin heterogeneidad, $L_0$ simula en promedio \gofMunoSinNota{} víctimas sin nota frente a las \nSinNota{} observadas y no reproduce el NODF total. Con ella, $L_\sigma$ simula \gofMdosSinNota{} víctimas sin nota (de \gofMdosSinNotaLo{} a \gofMdosSinNotaHi), y su banda contiene las víctimas muy cubiertas y el NODF total. Ninguna variante por víctima reproduce la coincidencia dentro del hecho: en \cifCoincidenciaFilaIgual{} de los \cifParesVictimasMismoHecho{} pares de víctimas de un mismo hecho la fila de medios es idéntica (\gCoincObs; \senCoincidenciaSinMayor{} de \senCoincidenciaSinMayorDe{} sin el hecho mayor, que aporta \senParesMayor{} pares), y $L_\sigma$ simula \gofMdosCoinc; $L_h$ la impone por construcción, de modo que no cuenta como acierto. En $L_{\sigma c}$ la cercanía observada queda dentro de la banda, con media simulada \gCercMdosc{} frente a \gCercMdos{} en $L_\sigma$. Con las \nVic{} víctimas en el denominador del NODF, todas las variantes caen cerca del observado, porque las víctimas sin nota pesan como pares de aporte cero.
+
+\paragraph{Validación por hechos completos.} La validación predice hechos completos en diez pliegues: en cada pliegue se retiran todas las víctimas de un décimo de los hechos, se reajusta el modelo con el resto y se predice la fila completa de cada víctima retenida. Se comparan, de forma pareada sobre los mismos hechos, el área bajo la curva ROC y la suma, sobre las víctimas retenidas, del logaritmo de la verosimilitud predictiva de su fila, que integra su efecto con cuadratura de Gauss y Hermite. En el pliegue \senPliegueSinPositivos, Verdad Abierta, con \senAristasVerdadAbierta{} arista en el núcleo, queda sin positivos en entrenamiento: su efecto de medio no tiene máximo finito, y el valor al que se detiene el optimizador cambia la puntuación de la fila retenida (el intercepto de ese medio queda en \senInterceptoSeparadoPublicado{} sin penalizar). Para que todas las estimaciones sean finitas, los efectos de medio llevan una penalización cuadrática débil fijada de antemano, normal de media cero y desviación \senPenalizacionDe{} en escala logit; con ella el intercepto queda en \senInterceptoSeparadoPenalizado. La penalización no toca la cercanía ni la varianza entre víctimas.
+
+En la predicción de hechos completos, las áreas bajo la curva ROC de $L_0$ y $L_\sigma$ son muy próximas (\senAucMediaMdos; diferencia pareada de \senDifAucMdos, de \senDifAucMdosLi{} a \senDifAucMdosLs): dentro de cada víctima las dos variantes ordenan los medios igual por construcción, y para una víctima nueva el efecto es desconocido. La heterogeneidad se ve en la fila: sumado sobre las víctimas retenidas, el logaritmo de la verosimilitud predictiva de su fila es \senGananciaMdos{} unidades de logaritmo natural mayor con $L_\sigma$ (\senGananciaMdosPorVictima{} por víctima; de \senGananciaMdosLi{} a \senGananciaMdosLs{} remuestreando hechos), y añadir la cercanía suma \senGananciaCerc{} (\senGananciaCercPorVictima{} por víctima; de \senGananciaCercLi{} a \senGananciaCercLs). Con desviaciones de 5 y 10 en la penalización, las ganancias son \senGananciaMdosSCinco{} y \senGananciaMdosSDiez{} para la heterogeneidad y \senGananciaCercSCinco{} y \senGananciaCercSDiez{} para la cercanía; sin penalizar, \senGananciaMdosSinPenalizar{} y \senGananciaCercSinPenalizar. Ningún signo cambia.
+
+\paragraph{El efecto del hecho.} Un efecto aleatorio del hecho añadido a la variante con cercanía no mejora la predicción puntuando víctimas sueltas (\gHechoFila), pero sí puntuando el bloque completo de cada hecho (\gHechoBloque, de \gHechoBloqueLo{} a \gHechoBloqueHi), porque predice juntas las filas de las víctimas de un mismo ataque. Ni así reproduce la coincidencia dentro del hecho (\gCoincMdosch{} simulado frente a \gCoincObs). Estos dos cálculos son del ajuste sin penalizar. Los modelos con efecto de víctima y de hecho quedan en la frontera del espacio de parámetros en el ajuste completo y en los pliegues: con \cifHechosUnaVictima{} hechos de una sola víctima y \cifHechosVariasVictimas{} colectivos, la varianza se va entera a uno de los dos efectos y no se separan. Son otra parametrización de la misma heterogeneidad, salvo en los hechos colectivos.
+
+\subsection{Otros modelos ajustados}\label{sec:otrosmodelos}
+
+Antes de fijar la máscara de la red se ajustó una familia más amplia con la máscara de la base (\nNA{} celdas sin observar). La Tabla~\ref{tab:familiamodelos} da su bondad de ajuste y su predicción. Los modelos son:
+\begin{description}[style=nextline,leftmargin=1.2em]
+\item[Una probabilidad.] $\operatorname{logit}p_{ij}=\mu$: la red bipartita de Erdős y Rényi.
+\item[Efecto del medio.] $\operatorname{logit}p_{ij}=\gamma_j$, que es $L_0$.
+\item[Medio y heterogeneidad entre víctimas.] $\operatorname{logit}p_{ij}=\gamma_j+\theta_i$, $\theta_i\ind\Nor(0,\sigma^2)$, que es $L_\sigma$; con covariables de la víctima en la media de $\theta_i$ (PDET, ruralidad, firmante, año, hecho colectivo y sexo inferido); con un efecto aleatorio del hecho; y con la misma forma sobre la red de hechos.
+\item[Bloques estocásticos bipartitos.] $p_{ij}=\pi_{g_ih_j}$, con bloques de víctimas $g_i$ y de medios $h_j$ \parencite{nowicki2001}, elegidos por el criterio ICL \parencite{biernacki2000}.
+\item[Espacio latente con sociabilidad.] $\operatorname{logit}p_{ij}=\theta_i+\gamma_j-\lVert\mathbf{u}_i-\mathbf{v}_j\rVert$, con posiciones en una o dos dimensiones \parencite{hoff2002}, estimado por máximo a posteriori con gradiente analítico. La configuración solo está identificada salvo rotaciones, reflexiones y traslaciones.
+\item[Modelo exponencial de grafos (ERGM).] $\Pr(\Y=\mathbf{y})\propto\exp\{\sum_j\gamma_j\,s_j(\mathbf{y})+\bm\beta^\top\mathbf{c}(\mathbf{y})+\lambda\,g(\mathbf{y};\delta)\}$, con $s_j$ el grado del medio, $\mathbf c$ la suma de las covariables de la víctima sobre las aristas y, en la segunda forma, el grado de las víctimas ponderado geométricamente con decaimiento $\delta$ \parencite{hunter2008ergm}. La primera forma es diádicamente independiente: un logit con efectos de medio y covariables. Se ajusta por máxima verosimilitud de Monte Carlo con celdas faltantes.
+\end{description}
+
+\begin{table}[tbp]
+\centering
+\caption{La familia de modelos con la máscara de la base: media de \gofB{} redes simuladas por modelo, sin reajuste, frente a lo observado, y área bajo la curva ROC de la predicción de hechos completos (predicciones de los diez pliegues juntas). $^{\dagger}$: valor $p$ de Monte Carlo de dos colas menor o igual que 0,05; $^{\ddagger}$: ajustado por construcción. Suma de $z^2$: asociación entre pares de medios frente a la independencia dentro de las víctimas con las dos celdas observadas, que no es la $S$ medida frente al nulo de márgenes fijos.}\label{tab:familiamodelos}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Modelo & Sin nota & Seis o más & NODF & Coincidencia & Suma de $z^2$ & AUC \\
+\midrule
+\filas{tablas/generadas/tab_familia_modelos.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Lectura.} Los modelos que tratan igual a todas las víctimas tienen a la vez menos víctimas sin nota y menos víctimas muy cubiertas que la red: la red es más heterogénea de lo que permite cualquier modelo sin efecto de víctima. Con la heterogeneidad entre víctimas se reproducen las dos colas, el NODF y la asociación bruta entre pares de medios; las covariables y el efecto del hecho casi no cambian nada. Ningún modelo que trate a las víctimas por separado reproduce la coincidencia dentro del hecho. Juntando las predicciones de los diez pliegues en una sola curva, el modelo de una probabilidad queda por debajo de la diagonal: dentro de cada pliegue predice una constante, la prevalencia de los otros nueve, que se mueve en sentido contrario a la del pliegue retenido.
+
+\paragraph{Bloques.} El criterio ICL elige dos bloques de víctimas y cuatro de medios. Rol, año y PDET se reparten casi igual entre los dos bloques de víctimas; los separa el número de medios con nota, y las probabilidades de nota de cada bloque de medios bajan en escalones. Son escalones de cobertura, no comunidades. Al remuestrear hechos completos \extAriReplicas{} veces, el criterio vuelve a elegir dos por cuatro en \extBloquesDosPorCuatro{} réplicas; el índice de Rand ajustado \parencite{hubert1985} mediano frente a la partición original es \extAriVictimas{} en víctimas y \extAriMedios{} en medios. Con el grado esperado como covariable de celda, el criterio elige un solo bloque de víctimas. Con tres bloques de víctimas el modelo de bloques reproduce las colas y el NODF.
+
+\paragraph{Espacio latente y modelo exponencial.} Ninguna dimensión del espacio latente reproduce la red: quedan cortos en el anidamiento y en las víctimas muy cubiertas, y una tercera dimensión tampoco lo logra. El modelo exponencial con término de grado y decaimiento de 0,5 tampoco; con decaimiento 2, el mejor de los modelos exponenciales por el criterio de Akaike, reproduce las víctimas sin nota, las muy cubiertas y el NODF. Su término de grado hace el trabajo que en la logística mixta hace la heterogeneidad entre víctimas.
+
+En conjunto, ninguno de estos modelos muestra comunidades por encima de los grados: los bloques son escalones de cobertura, la modularidad no se aparta del nulo (Sección~\ref{sec:encima}), y lo que reproduce la red es la heterogeneidad entre víctimas, con el hecho y la cercanía regional por encima de ella.
+
+\subsection{Modelo 3: captura y recaptura}\label{sec:captura}
+
+Las \nConNota{} víctimas con alguna nota se ven como capturas en las once listas de hallazgos de la base, con la celda sin observar como ausencia de captura, y se estima cuántas no aparecen en ninguna con siete estimadores: capturabilidad igual, efecto por medio, clases latentes, cobertura de muestra, la cota inferior de \textcite{chao1987}, la cuasisimetría de \textcite{darroch1993} y el de Rasch con efecto normal por víctima \parencite{lum2013}. Como las oportunidades no son comparables entre víctimas, es una ilustración y no una estimación; su referencia es el recuento conocido, $n_0^{\mathrm{obs}}=\nSinNota$.
+
+\paragraph{La matriz.} Los estimadores usan la matriz de la base con las once columnas como once ocasiones para todas las víctimas; la falta de registro se codificó como ausencia de captura, incluso donde el medio no tenía archivo para la fecha. Es como la trataría un analista que solo tuviera la prensa: para una víctima que ninguna nota registró no sabría la fecha ni qué archivos la cubrían. Ese analista está construido desde la lista, porque las notas se buscaron a partir de ella. Con la máscara de la red, la cota de Chao pasa de \capChao{} a \senCapturaChaoRed{} (de \senCapturaChaoRedLi{} a \senCapturaChaoRedLs), la capturabilidad igual de \capMcero{} a \senCapturaMceroRed{} y el efecto por medio de \capMt{} a \senCapturaMtRed; las conclusiones no cambian.
+
+\paragraph{Ficha de los siete estimadores.} La cota de Chao es $\hat f_0=\frac{t-1}{t}\,\frac{f_1^2}{2f_2}$, con $f_1=\cifChaoFuno$ y $f_2=\cifChaoFdos$ las víctimas capturadas por exactamente uno y dos medios y $t=\cifMedios$. El modelo de Darroch es un log-lineal de cuasisimetría sobre la tabla de historias de captura, con un término cuadrático en el número de capturas que aproxima una heterogeneidad normal. El de Rasch con efecto normal se ajusta por verosimilitud truncada en cero con cuadratura de Gauss y Hermite. Las clases latentes son el modelo bayesiano de clases latentes con un máximo de diez clases. La cobertura de muestra es la de Lee y Chao. La Tabla~\ref{tab:captura7} da cada estimación con su intervalo y el método de ese intervalo.
+
+\begin{table}[tbp]
+\centering
+\caption{Los siete estimadores de captura y recaptura de la Figura~\ref{fig:modelos}b: víctimas sin nota estimadas desde las \nConNota{} víctimas con alguna nota (matriz de la base, celda sin observar como no captura), con su intervalo del 95\,\%, si contiene el recuento de \nSinNota{} y cómo se construye ese intervalo.}\label{tab:captura7}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}p{3.2cm}cL}
+\toprule
+Estimador & Estimación (95\,\%) & Contiene \nSinNota & Método del intervalo \\
+\midrule
+\filas{tablas/generadas/tab_captura7.tex}
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Los siete estimadores van de \capMt{} a \capRasch{} víctimas sin nota frente al recuento de \nSinNota. Los que suponen víctimas homogéneas o pocas clases dan entre \capMt{} y \capLC, y sus intervalos excluyen el recuento; los \senCapturaContienenSesentaYCuatro{} restantes dan entre \capChao{} y \capRasch, y sus intervalos del 95\,\% lo contienen. La respuesta depende del supuesto de heterogeneidad, que la prensa sola no permite contrastar. Sin El Heraldo, con diez medios, la cota de Chao da \cifChaoDiezSinHeraldo{} frente a un recuento de \cifSinNotaDiezSinHeraldo: lo que la separa del recuento no lo producen las celdas sin observar de ese diario.
+
+\paragraph{Las 52 especificaciones.} La Tabla~\ref{tab:captura52} y la Figura~\ref{fig:curva} dan todas las especificaciones calculadas: los estimadores anteriores y otros (jackknife de orden uno y dos, Zelterman, los log-lineales de heterogeneidad de Chao, Poisson y Darroch, y los log-lineales con interacciones entre pares de medios elegidas por los criterios de Akaike o bayesiano) con tres tratamientos de la celda sin observar: (i) como no captura; (ii) sin El Heraldo en 2024, con diez listas ese año y once en 2025, estimados por separado y sumados; y (iii) omitida de la verosimilitud, que solo admiten los modelos condicionales con covariable individual. Una variante con diecinueve listas suma la capa regional de la base, cada medio regional dentro de su alcance; su recuento de referencia es \exMarcoMixSin. El error va de unas sesenta víctimas de menos a unas sesenta de más según el estimador, en todos los tratamientos.
+
+\begin{figure}[tbp]
+\centering
+\figura{ext03}{\textwidth}
+\caption{Las 52 especificaciones de captura y recaptura, ordenadas por su error: estimación menos el recuento de referencia (\nSinNota; \exMarcoMixSin{} con las diecinueve listas), con el intervalo del 95\,\% de cada método. \emph{Cómo leerla:} la prensa sola no fija la cifra; el error depende sobre todo de la forma que el estimador da a la heterogeneidad entre víctimas.}\label{fig:curva}
+\end{figure}
+
+\begin{center}
+\footnotesize
+\begin{longtable}{>{\raggedright\arraybackslash}p{6.4cm}lrlr}
+\caption{Las 52 especificaciones de captura y recaptura, ordenadas por el error (estimación menos referencia). Tratamiento de la celda sin observar: i, como no captura; ii, sin El Heraldo en 2024; iii, omitida de la verosimilitud.}\label{tab:captura52}\\
+\toprule
+Estimador & Trat. & Ref. & Estimación (95\,\%) & Error \\
+\midrule
+\endfirsthead
+\toprule
+Estimador & Trat. & Ref. & Estimación (95\,\%) & Error \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\filas{tablas/generadas/tab_captura52.tex}
+\end{longtable}
+\end{center}
+
+\subsection{Extensión: un modelo jerárquico con detección imperfecta}\label{sec:jerarquico}
+
+La extensión natural lleva el mecanismo de observación dentro de la logística mixta de la Ecuación~\eqref{eq:mixta}, con el efecto definido en el hecho: la cobertura de cada díada sería latente y el registro la seguiría con una sensibilidad $Se$ del instrumento. La pregunta de método es la identificabilidad: con la red sola, $Se$ y la cola baja de los efectos se compensan. Identificarlos exige información externa sobre la detección, como una submuestra de celdas leídas con un segundo instrumento independiente \parencite{mackenzie2002}; con ella, un ajuste bayesiano estimaría cuántas víctimas carecen de nota publicada en el marco de medios, y sin ella dependería de las previas sobre $Se$.
+
+\paragraph{El modelo.} La unidad es el hecho por medio: un hecho tiene nota en un medio si alguna de sus víctimas la tiene, y las víctimas heredan la fila de su hecho. Sea $z_{hj}$ la cobertura (el medio $j$ publicó una nota sobre el hecho $h$) y $y_{hj}$ lo que registra el instrumento:
+\begin{align}
+z_{hj}\mid\eta_{hj}&\ind\mathrm{Ber}\big(\Phi(\eta_{hj})\big),\qquad \eta_{hj}=a_j+\mathbf x_h^\top\bm\beta+\theta_h,\qquad \theta_h\ind\Nor(0,\sigma^2),\label{eq:bayes1}\\
+\Pr(y_{hj}=1\mid z_{hj}=1)&=Se,\qquad \Pr(y_{hj}=1\mid z_{hj}=0)=0 .\label{eq:bayes2}
+\end{align}
+$a_j$ es el efecto del medio, $\mathbf x_h$ las covariables del hecho y $\theta_h$ su heterogeneidad. El modelo supone que el instrumento no registra notas que no existen. Las celdas sin observar se imputan desde el modelo y no cuentan como fallos de detección. El enlace es probit porque, con variables normales latentes \parencite{albert1993}, todas las condicionales son cerradas, y se ajusta por muestreo de Gibbs con aumento de datos: la cobertura de una celda en cero se sortea con probabilidad $\Phi(\eta)(1-Se)/[\Phi(\eta)(1-Se)+1-\Phi(\eta)]$, la de una celda sin observar con $\Phi(\eta)$, y $Se$ de una beta que suma a la previa las coberturas halladas y no halladas.
+
+\begin{table}[tbp]
+\centering
+\caption{El modelo por hecho con detección imperfecta según el supuesto sobre $Se$: sensibilidad a posteriori, víctimas sin cobertura en los once medios y desviación de la heterogeneidad del hecho, con su intervalo de credibilidad del 95\,\%.}\label{tab:bayes}
+\small
+\begin{tabular}{llll}
+\toprule
+Supuesto sobre $Se$ & $Se$ a posteriori & Víctimas sin cobertura & $\sigma$ \\
+\midrule
+\filas{tablas/generadas/tab_bayes.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Lo que el modelo no identifica.} La Tabla~\ref{tab:bayes} da tres versiones: con $Se$ fija en uno, con una previa concentrada cerca de uno y con una previa sin información. Que las víctimas sin cobertura queden por debajo de \nSinNota{} es automático: con el supuesto de que no hay notas inventadas, el modelo solo puede convertir ceros en coberturas, nunca al revés. La sensibilidad se identifica solo por la forma funcional: el enlace probit con un efecto normal del hecho hace improbables ciertos patrones de ceros, y eso mueve la posterior de $Se$ aunque no haya datos sobre notas perdidas. En una recuperación con datos simulados con el mismo diseño, sin información externa, el modelo no recuperó la sensibilidad con la que se generaron los datos. Para identificar $Se$ con datos hace falta medir la misma celda con dos instrumentos, como en la estimación de errores de dos pruebas sin patrón de oro \parencite{hui1980} o en los modelos de ocupación con detección repetida \parencite{mackenzie2002}: una submuestra estratificada de celdas leídas por personas, a ciegas del código del instrumento. Sin ella, el ajuste bayesiano solo propaga las previas sobre $Se$, y el objetivo sigue siendo el número de víctimas sin nota publicada en el marco de medios.

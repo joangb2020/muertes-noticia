@@ -8,7 +8,7 @@ exactas ver [CONSULTAS.md](CONSULTAS.md); para la lectura, [INSTRUMENTO_DE_LECTU
 las columnas, [DICCIONARIO_DE_DATOS.md](DICCIONARIO_DE_DATOS.md).
 
 **Advertencia de repetición.** Las copias de los guiones de `insumos/` apuntan a la raíz de trabajo original
-(`RAIZ = D:\proyecto\MuertesNoticia`) y necesitan la caché local de páginas, que no se distribuye: no corren tal cual
+(`RAIZ = <raiz_de_trabajo>`) y necesitan la caché local de páginas, que no se distribuye: no corren tal cual
 desde este repositorio. Su lógica de cálculo es la de los guiones que produjeron la base (se compararon byte a byte;
 solo cambian la raíz, comentarios y rótulos, y el nombre de una función interna del ciclo de lectura). Lo que sí corre
 desde aquí es la etapa de cálculos, que lee `datos/`.
@@ -58,7 +58,7 @@ La misma información en tabla, con su comprobación:
 | Desacuerdos | 4 286 | 769 (A ≠ B) | `codigo_A != codigo_B` |
 | Adjudicación | 769 | 390 vigentes (+4 del archivo) | `fuente_codigo == "adjudicado"` |
 | Celdas | 4 598 | 1 075 / 2 193 / 975 / 100 / 209 / 46 | `codigo_celda`; `python comprobar.py` |
-| Cifra central | 418 víctimas | 64 sin ningún 1; 28 de ellas con sus once celdas observadas | `analisis/cifras_ancla.py` |
+| Cifra central | 418 víctimas | 64 sin ningún 1; 28 de ellas con sus once celdas observadas | `analisis/a01_base_y_cifra/cifras_ancla.py` |
 
 ## Etapa 1. La lista de Indepaz (`insumos/01_lista_indepaz/indepaz/`)
 
@@ -222,8 +222,8 @@ resto. `z_corte` es la variable de la red.
 
 ## Etapa 11. La red y la cifra central (`analisis/`)
 
-- `analisis/red/01_base_red.R` arma la matriz 11 × 418 con `z_corte` y la guarda; las celdas sin observar son NA.
-- Cifra central (`analisis/cifras_ancla.py`): víctimas sin ninguna celda en 1 = 64 (15,3 %); de ellas, sin ninguna celda
+- `analisis/a02_red/margenes_fijos/01_base_red.R` arma la matriz 11 × 418 con `z_corte` y la guarda; las celdas sin observar son NA.
+- Cifra central (`analisis/a01_base_y_cifra/cifras_ancla.py`): víctimas sin ninguna celda en 1 = 64 (15,3 %); de ellas, sin ninguna celda
   sin observar = 28 (6,7 %). 91 víctimas tienen nota en un solo medio y 43 en seis o más.
 - Comprobación: `python comprobar.py` verifica las huellas de `datos/base/` y las cifras ancla.
 
@@ -262,14 +262,14 @@ corregidas en ese documento el 11 de diciembre de 2026; se conservan aquí como 
 | `insumos/05_adjudicacion_y_cierre/cierre_v10/f4_unir.py` | Texto fijo con que registra al adjudicador | Los registros guardados llevan otro texto: el guion se limpió al copiarlo |
 | `insumos/04_cuerpos_y_lectura/codificacion_v10/c12_prioridad.py` | Solo las ampliadas con el nombre en el cuerpo van a B | 15 ampliadas del núcleo sin el nombre en el cuerpo tienen código B |
 | `resultados/COMPROBACION.md` | Tiempo del nulo por víctima 70 s; «semilla por defecto del guion» | `tiempos.csv` registra 78,9 s; el mando pasa la semilla 20261210 de forma explícita |
-| `analisis/red/02_nulo_margenes_fijos.R`, cabecera | Comprueba los grados de cada medio por año | Lo garantiza la construcción, pero el control solo verifica los grados de 2024 |
-| `analisis/bloques/04_bloques_grados.R` y `resultados/COMPROBACION.md` | Celdas sin observar fuera | En los bloques con covariable entran como ceros (rellenarlas con 0 da la misma partición y el mismo β) |
-| `analisis/modelos/02_sbm.R` frente a `analisis/sensibilidad/02_sbm_K.R` | M5 elegido por ICL: 2 × 4 | Con el ICL del ajuste propio, 2 × 5 (−1 810,0) supera a 2 × 4 (−1 831,0); el paquete solo exploró dos bloques de víctimas |
-| `analisis/red/03_modularidad.R` y `04_modelos_simples.R` | Razón de odds mediana entre medios 3,5 | Dos definiciones: 3,5 sin corrección y sin pares de odds infinita (4,07 con ellos); 3,87 con +0,5 |
+| `analisis/a02_red/margenes_fijos/02_nulo_margenes_fijos.R`, cabecera | Comprueba los grados de cada medio por año | Lo garantiza la construcción, pero el control solo verifica los grados de 2024 |
+| `analisis/a03_modelos/bloques/04_bloques_grados.R` y `resultados/COMPROBACION.md` | Celdas sin observar fuera | En los bloques con covariable entran como ceros (rellenarlas con 0 da la misma partición y el mismo β) |
+| `analisis/a03_modelos/modelos/02_sbm.R` frente a `analisis/a03_modelos/sensibilidad/02_sbm_K.R` | M5 elegido por ICL: 2 × 4 | Con el ICL del ajuste propio, 2 × 5 (−1 810,0) supera a 2 × 4 (−1 831,0); el paquete solo exploró dos bloques de víctimas |
+| `analisis/a02_red/margenes_fijos/03_modularidad.R` y `04_modelos_simples.R` | Razón de odds mediana entre medios 3,5 | Dos definiciones: 3,5 sin corrección y sin pares de odds infinita (4,07 con ellos); 3,87 con +0,5 |
 | `resultados/COMPROBACION.md` | «Una probabilidad por medio: 15,7 (9 a 23)», coincide | Es la de `03_modularidad.R` (probabilidad sobre celdas observadas); `04_modelos_simples.R` calcula otra (p = notas / 418) y da 15,1 (8 a 23) |
-| `analisis/red/02_nulo_margenes_fijos.R` frente a `01b_hecho.R` y `05b_bayes_hecho.R` | El hecho como nodo | La celda del hecho es sin observar si alguna víctima lo está (218) en el nulo, y solo si todas lo están (217) en los modelos |
-| `analisis/red/02_nulo_margenes_fijos.R` frente a `analisis/modelos/funciones.R` | NODF | El del nulo quita las víctimas de grado cero; `nodf` de `funciones.R` las conserva y `nodf_proy` las quita |
-| `analisis/modelos/06_cuadro.R` | «(c)» = lo que el modelo reproduce por construcción | En M4h y los bayesianos por hecho la coincidencia dentro del hecho simulada es 1,000 frente a 0,977 observada: la sobrepasa; en todos los modelos esa estadística da p ≤ 0,004 |
-| `analisis/modelos/01b_hecho.R` | Covariables del hecho | `mujer` y `firmante` son el máximo del hecho; `sexo_nd`, `pdet` y `rural` se toman de la primera víctima |
-| `insumos/*/LEEME.md` | Los guiones usan la raíz del proyecto | La raíz es una ruta fija (`D:\proyecto\MuertesNoticia` y `D:\proyecto\propuestas`), sin variable de entorno |
+| `analisis/a02_red/margenes_fijos/02_nulo_margenes_fijos.R` frente a `01b_hecho.R` y `05b_bayes_hecho.R` | El hecho como nodo | La celda del hecho es sin observar si alguna víctima lo está (218) en el nulo, y solo si todas lo están (217) en los modelos |
+| `analisis/a02_red/margenes_fijos/02_nulo_margenes_fijos.R` frente a `analisis/a03_modelos/modelos/funciones.R` | NODF | El del nulo quita las víctimas de grado cero; `nodf` de `funciones.R` las conserva y `nodf_proy` las quita |
+| `analisis/a03_modelos/modelos/06_cuadro.R` | «(c)» = lo que el modelo reproduce por construcción | En M4h y los bayesianos por hecho la coincidencia dentro del hecho simulada es 1,000 frente a 0,977 observada: la sobrepasa; en todos los modelos esa estadística da p ≤ 0,004 |
+| `analisis/a03_modelos/modelos/01b_hecho.R` | Covariables del hecho | `mujer` y `firmante` son el máximo del hecho; `sexo_nd`, `pdet` y `rural` se toman de la primera víctima |
+| `insumos/*/LEEME.md` | Los guiones usan la raíz del proyecto | La raíz es una ruta fija (`<raiz_de_trabajo>` y `<carpeta_de_propuestas>`), sin variable de entorno |
 | `datos/base/victimas_v10.csv`, columna `departamento` | | Un departamento y el distrito capital aparecen con dos grafías cada uno; `region` sale bien, pero una tabla por departamento se parte |

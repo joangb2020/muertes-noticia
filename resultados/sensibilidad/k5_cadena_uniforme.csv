@@ -1,0 +1,4 @@
+"caso","medios","nodos","celdas_prohibidas","matrices","alcanzables_solo_2x2","alcanzables_con_lazos","lazos_grado3_o_mas","muestras","pasos_entre_muestras","no_visitadas","fuera_del_conjunto","ji2","gl","p","frec_min","frec_max","esperada","aceptacion_2x2","aceptacion_lazo","semilla"
+"a: lazo de grado 3 ampliado",5,10,30,60,48,60,8,12000,40,0,0,65.11,59,0.272569970181621,169,231,200,0.159983333333333,0.39978125,2026121511
+"b: máscara al azar, intento 26",4,7,8,31,31,31,3,6200,40,0,0,44.12,30,0.0465114708082435,165,233,200,0.210263440860215,0.0856653225806452,2026121512
+"c: máscara al azar, intento 33",4,7,7,119,119,119,3,23800,40,0,0,125.64,118,0.298000088578576,169,238,200,0.31799824929972,0.118126050420168,2026121513

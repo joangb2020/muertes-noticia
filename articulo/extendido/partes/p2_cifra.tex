@@ -1,0 +1,132 @@
+\section{La cifra y su sensibilidad}\label{sec:cifra}
+
+\subsection{Estimando y régimen de observación}\label{sec:estimando}
+
+Sea $i=1,\dots, \nVic$ una víctima de la lista y $j=1,\dots, \cifMedios$ un medio. Cada díada víctima y medio es una celda con uno de tres estados: con nota localizada, en cero o sin observar. Sea $o_{ij}=1$ si la celda está observada, $O_i=\{j:o_{ij}=1\}$ el conjunto de medios observados para la víctima $i$ y, en esas celdas, $y_{ij}=1$ si el protocolo localizó al menos una nota sobre la muerte y $y_{ij}=0$ si no. Con $s_i=\sum_{j\in O_i}y_{ij}$, el estimando es
+\begin{equation}\label{eq:estimando}
+n_0^{\mathrm{obs}}=\sum_i \mathbf 1\{s_i=0\},
+\end{equation}
+el número de víctimas de la lista sin nota localizada bajo el protocolo en ninguno de los once medios. Con la lista, el marco de medios y el protocolo fijos, es un recuento sin error de muestreo.
+
+Lo que $n_0^{\mathrm{obs}}$ no fija es qué habría dado el mismo instrumento en las celdas sin observar. Si $c_{ij}$, uno o cero, completa la celda $j\notin O_i$, el recuento completado es $n_0(c)=\sum_i\mathbf 1\{s_i+\sum_{j\notin O_i}c_{ij}=0\}$, y sus valores posibles son
+\begin{equation}\label{eq:cotas}
+\sum_i\mathbf 1\{s_i=0,\ |O_i|=\cifMedios\}\ \le\ n_0(c)\ \le\ n_0^{\mathrm{obs}} .
+\end{equation}
+El extremo inferior resulta de contar como nota toda celda sin observar, y el superior, de contarla como cero; se alcanzan todos los enteros intermedios. Es un intervalo de identificación sin modelo \parencite{manski2003}: no tiene nivel de confianza y no incorpora errores de lectura ni medios fuera del marco.
+
+Tres cantidades quedan fuera de lo que se mide. La \emph{cobertura} de una víctima en un medio, si el medio publicó alguna nota sobre su muerte, es lo que $y_{ij}$ mide con error en las dos direcciones. La cobertura en un \emph{marco ampliado} de medios es otra cantidad, que depende de los medios añadidos y de cuánto de ellos se observa (Sección~\ref{sec:marco}). Y el \emph{universo} de asesinatos con este perfil no se observa. La lista se elabora en parte con revisión de prensa \parencite{indepaz2025}, así que una víctima que ningún medio cubrió tiene menos probabilidad de figurar en ella. Ese sesgo de selección hace esperar una proporción sin nota menor en la lista que en el universo: $n_0^{\mathrm{obs}}$ es un recuento sobre la lista, no una estimación del universo.
+
+\subsection{Dos máscaras}\label{sec:mascaras}
+
+Una celda sin observar queda fuera de la verosimilitud de los modelos y es una celda prohibida en el nulo, que nunca recibe una arista. Excluirla es correcto si la probabilidad de que falte no depende del valor que tendría, dados el medio y el periodo \parencite{little2019,handcock2010}. Los mapas del sitio de El Heraldo no listan notas anteriores a septiembre de 2024, y en ese tramo una celda queda observada solo si la copia del archivo de Internet trae una nota: está observada porque vale uno. De las \cifHeraldoAntesVictimas{} celdas de El Heraldo de víctimas con hecho anterior al 6 de septiembre de 2024, \cifHeraldoAntesNota{} quedan observadas, todas con nota, y \cifHeraldoAntesSinObservar{} sin observar.
+
+Por eso hay dos máscaras. El recuento y su intervalo usan el régimen de observación de la base (\nNA{} celdas sin observar). La red y los modelos usan una máscara que excluye todo ese tramo con independencia del hallazgo (\cifSimetricaSinObservar{} celdas sin observar y \cifSimetricaCeldasNota{} aristas); con ella las víctimas sin nota siguen siendo \nSinNota{} y el extremo inferior sigue en \cotaInferiorMascaraRed, porque ninguna de esas aristas es de una víctima sin nota. El ejercicio de captura y recaptura es la excepción y usa la base. Las cifras de la red con la máscara de la base quedan como sensibilidad en la Sección~\ref{sec:corridas}.
+
+El supuesto de que la falta no depende del valor se sostiene mejor en unas celdas que en otras. Las \senSinObservarSinNota{} celdas sin observar de las víctimas sin nota faltan todas por el archivo del medio (\senSinObservarHeraldo{} de El Heraldo); ninguna quedó sin decidir. Las \nSinDecidir{} celdas sin decidir del núcleo, en cambio, son celdas cuya lectura no se cerró, y para ellas el supuesto no está asegurado: el intervalo de identificación las cubre, porque las recorre como nota y como cero.
+
+\subsection{El intervalo de identificación}\label{sec:identificacion}
+
+De las \nSinNota{} víctimas sin nota, \cifCotaInferior{} tienen sus once celdas observadas; a las otras \cifSinNotaConSinObservar{} les falta al menos un medio. Las celdas que deciden la distancia entre los dos extremos de \eqref{eq:cotas} son \senSinObservarSinNota{}, en \senSinObservarSinNotaVictimas{} víctimas: \cifCeldasPivoteHeraldo{} de El Heraldo y \cifCeldasPivoteOtros{} de Blu Radio, Cambio y Caracol Radio. El intervalo va de \nCotaInf{} a \nSinNota{} víctimas, del \pCotaInf\,\% al \pSinNota\,\% de la lista.
+
+Una regla del protocolo mueve el extremo inferior. Las \cifCeroPorCorte{} celdas en cero por corte, con candidatas de la búsqueda ampliada sin resolver, cuentan como cero por regla del protocolo; tratarlas como sin observar baja el extremo inferior a \senCotaCorteSinObservar{} (\senSinNotaConCorte{} de las \nSinNota{} víctimas sin nota tienen alguna). Los dos años dan casi lo mismo: \cifSinNotaDosMilVeinticuatro{} víctimas sin nota en 2024 (\cifSinNotaPctDosMilVeinticuatro\,\%) y \cifSinNotaDosMilVeinticinco{} en 2025 (\cifSinNotaPctDosMilVeinticinco\,\%). Sin El Heraldo en 2024, el recuento del núcleo sigue en \cifSinNotaSinHeraldoDosMilVeinticuatro{} y su extremo inferior sube a \cifCotaSinHeraldoDosMilVeinticuatro.
+
+\begin{figure}[tbp]
+\centering
+\figcorto{4}
+\figura{fig04}{\textwidth}
+\caption{La cifra en víctimas de la lista. Punto verde: el recuento bajo el protocolo; barra clara: con archivo completo, entre \nCotaInf{} y \nSinNota; barras rayadas: escenarios de lectura, solos o con las celdas sin observar; punto gris: la búsqueda en el cuerpo de las notas, con su flecha desde \nSinNota. Bajo la raya, rombos: otros estimandos.}\label{fig:cifra}
+\end{figure}
+
+\subsection{Escenarios de lectura, uno por uno}\label{sec:escenarios}
+
+El error de lectura puede mover la cifra en las dos direcciones. Un falso positivo saca a una víctima de las \nSinNota; un falso negativo deja sin nota a una víctima cubierta. La fragilidad de las víctimas con nota es desigual: \cifConNotaUnaNota{} tienen una sola nota localizada, \cifConNotaUnMedio{} la tienen en un solo medio y menos de cinco no tienen ningún 1 con las dos lecturas. Un escenario voltea una clase entera de códigos y recuenta (Tabla~\ref{tab:escenarios}). Los escenarios hacia arriba retiran unos de una procedencia; los escenarios hacia abajo convierten en nota una clase de dudas. Un escenario que convertiría en nota todo par de solo titular leído como no nota no tiene sentido sustantivo y no se informa.
+
+\begin{table}[tbp]
+\centering
+\caption{Víctimas sin nota localizada en cada escenario de lectura y en sus combinaciones con las celdas sin observar. Los escenarios 7 y 8 del guion son, respectivamente, la fila «6 y cota» y el escenario sin sentido sustantivo que no se informa.}\label{tab:escenarios}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.4cm}Lr}
+\toprule
+Escenario & Qué se voltea & Sin nota \\
+\midrule
+\filas{tablas/generadas/tab_escenarios.tex}
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Sin tocar las celdas sin observar, los escenarios van de \escAbajo{} a \escArriba. Combinados con las celdas sin observar, la envolvente va de \senEscenarioMinimo{} a \escArriba: el escenario que parte del 6 y completa las celdas sin observar como nota da \cifEscenarioAbajoConSinObservar, y el mínimo sobre todas las combinaciones parte del escenario 10 y da \senEscenarioMinimo; si además los ceros por corte contaran como nota, \senEscenarioMinimoCorte. Ninguno de estos números tiene nivel de confianza: dicen cuánto cambiaría la cifra si una clase de códigos estuviera mal, no cuál lo está.
+
+Llevados a las demás conclusiones, con \exEscRedes{} redes del nulo por escenario, los escenarios dejan las víctimas sin nota entre \exEscSinMin{} y \exEscSinMax, la brecha PDET entre \exEscBrechaMin{} y \exEscBrechaMax{} puntos, la densidad entre \exEscDensMin{} y \exEscDensMax{} y la razón de odds de la cercanía regional entre \exEscORMin{} y \exEscORMax; la homofilia por hecho, la homofilia por región y la cercanía siguen por debajo del umbral de Bonferroni en todos. Lo que más se mueve es la cifra misma.
+
+\subsection{Búsqueda del nombre en el cuerpo de las notas}\label{sec:cuerpo}
+
+El instrumento propone candidatas por la dirección y el titular, y una nota que nombra a la víctima solo en el cuerpo queda fuera si su titular no da pista. Una búsqueda del nombre de cada víctima en el cuerpo de todas las notas ya descargadas, dentro de la ventana, halló nota en \cerosFalsosCenso{} de las \nCeros{} celdas en cero: son notas de balance, de contexto o sobre otra muerte que también nombran a esta víctima. Con esas celdas, algunas víctimas antes sin nota la ganan y el recuento pasa de \nSinNota{} a \escFtres. La búsqueda no ve las notas que el catálogo no tiene ni las que nunca se descargaron. Una muestra aleatoria estratificada de celdas en cero, revisada con anclas más débiles y una ventana más ancha sobre el mismo catálogo (tamaño efectivo de Kish de \exKish), no halló notas adicionales por esa vía; sus únicos ceros falsos fueron notas ya descargadas que nombran a la víctima en el cuerpo, el mismo punto ciego.
+
+\subsection{La ventana de búsqueda}\label{sec:ventana}
+
+Una nota cuenta si su fecha cae entre tres días antes y veintiún días después del hecho. La ventana se fijó antes de leer. En el panel de ocho medios de 2022 a 2026, de las \exPnVicConNota{} víctimas con nota fechada, el \exPnCero\,\% la tiene el mismo día del hecho y el \exPnTres\,\% en los tres primeros días; como la ventana misma limita qué se recupera, estos datos no bastan para justificarla. Rehecho el recuento desde los días de cada par con nota, la cifra queda en \nSinNota{} con la ventana de tres días antes a catorce después, en \senVentanaSieteDias{} con la de tres días antes a siete después y en \senVentanaDiaDelHecho{} si la ventana empieza el día del hecho: va de \nSinNota{} a \senVentanaDiaDelHecho{} con las ventanas más cortas. Solo se pueden probar ventanas más cortas, porque no hay candidatas fuera de la ventana declarada.
+
+\subsection{El marco de medios y la búsqueda}\label{sec:marco}
+
+La cifra cambia al cambiar de medios y al cambiar de búsqueda, y cada variante define otro estimando: \nSinNota{} es «sin nota localizada en once medios»; la cifra con más medios es «sin nota localizada en once medios más los añadidos». Ampliar el marco y ampliar la búsqueda se separan con un contraste. La capa regional de la base son ocho medios (tres diarios regionales, cuatro periódicos locales y Radio Nacional), recorridos por mapas del sitio como los once, con un protocolo más corto: primera pasada y extra, sin búsqueda ampliada, sin archivo de Internet ni confirmación por el cuerpo, y solo en las celdas dentro del alcance de cada medio. Con el protocolo propio de cada capa, la cifra pasa de \exMarcoBaseSin{} a \exMarcoMixSin{} (\exMarcoMixPct\,\%), con un extremo inferior de \exMarcoMixCota. Con el protocolo corto en las dos capas, pasa de \exMarcoComOnceSin{} a \exMarcoComMixSin: sumar medios quita \exEfectoMarco{} víctimas. En los once medios solos, pasar del protocolo corto al de la base quita \exEfectoProtocolo. Con estos datos la búsqueda pesa más que el marco.
+
+Más allá de ese contraste, la Tabla~\ref{tab:marcos} acumula fuentes y búsquedas en el orden en que se cruzaron. Los catálogos externos (GDELT y Media Cloud) solo dejan ver una parte de cada medio, se emparejan por titular y una parte de sus notas son de pago. En ellos no hallar una nota no equivale a un cero, y por eso esos pasos no tienen extremo inferior propio.
+
+\begin{table}[tbp]
+\centering
+\caption{Escenarios acumulados de fuentes y búsqueda: víctimas de la lista sin nota localizada en el núcleo. Cada paso contiene al anterior. La capa regional solo tiene extremo inferior frente al paso 1 (\exMarcoMixCota), no apilada sobre los pasos 2 a 4.}\label{tab:marcos}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.5cm}>{\raggedright\arraybackslash}p{3.4cm}L>{\raggedright\arraybackslash}p{1.9cm}r}
+\toprule
+ & Medios & Búsqueda & ¿No hallar es un cero? & Sin nota \\
+\midrule
+1 & Once medios & Instrumento completo sobre los mapas del sitio & Sí, en celdas observadas & \nSinNota \\
+2 & Los mismos once: celdas de El Heraldo sin archivo & Titulares de GDELT con las reglas N, P y R & No & \mRelee \\
+3 & Más medios nacionales y regionales de GDELT & Igual que el paso 2 & No & \mGdelt \\
+4 & Más el corpus temático de Media Cloud y medios locales de GDELT & Titulares del corpus con las mismas reglas & No & \mMC \\
+5 & Más la capa regional de la base & Primera pasada y extra en las celdas de su alcance & Sí, en su alcance & \mRegional \\
+6 & Más el archivo de Internet, mapas de medios locales y el corpus de violencia de Media Cloud & El instrumento sobre esas direcciones & No & \mTodo \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+En el paso 6 quedan \mTodo{} víctimas sin nota localizada, un escenario acumulado de fuentes y búsqueda sin cota propia. De las víctimas que ganan nota entre el paso 1 y el 6, atribuidas por una prioridad declarada al tipo de medio más cercano al marco, \exGananRegional{} la ganan en diarios regionales, \exGananNacional{} en medios nacionales que no estaban en el marco y \exGananLocal{} solo en medios locales pequeños; \exGananTitular{} dependen de una nota de pago leída por titular. El orden de la tabla es el orden de los cruces: \exSepRegional{} de esas víctimas tienen nota en la capa regional de la base, y las otras \exSepSoloOtras{} la ganan solo por catálogos externos, mapas locales o el archivo de Internet.
+
+\subsection{Territorio: la brecha PDET}\label{sec:pdet}
+
+En municipios PDET queda sin nota localizada el \pdetP\,\% de las víctimas (\pdetSin{} de \pdetN), frente al \nopdetP\,\% en los demás (\nopdetSin{} de \nopdetN). La diferencia, \pdetDif{} puntos, tiene un intervalo del 95\,\% de \pdetDifICmun{} remuestreando municipios, que es la unidad a la que se asigna la marca (\pdetDifIC{} remuestreando hechos; \pdetBoot{} réplicas). Con controles por ruralidad, distancia a la capital del departamento, rol, año, hecho colectivo y sexo inferido, la razón de odds es \pdetOR{} (\pdetORIC). Completando las celdas sin observar de forma distinta en los dos grupos, la diferencia va de \senPdetBrechaLi{} a \senPdetBrechaLs{} puntos: es una asociación del núcleo, sin signo identificado.
+
+La brecha es además del núcleo. Año por año, de 2022 a 2026 y estratificada por año, es de \anPdetPcinco{} puntos en el panel de cinco medios (\anPdetPcincoLo{} a \anPdetPcincoHi) y de \anPdetOnce{} con los once medios observados cada año (\anPdetOnceLo{} a \anPdetOnceHi); su signo es positivo casi siempre, pero ningún intervalo anual excluye el cero (Sección~\ref{sec:anios}). La marca PDET también puede asociarse con un error de medición diferencial: la celda en cero depende de que el titular dé una pista y de que el nombre de la prensa coincida con el de la lista, y las dos cosas pueden fallar más en municipios rurales. Entre firmantes y líderes no hay brecha que defender.
+
+\subsection{Anatomía de los intervalos}\label{sec:intervalos}
+
+La lista de 2024 y 2025 es un conjunto finito y el marco de medios es de conveniencia, de modo que ningún intervalo de este trabajo es variación muestral de un conteo completo. Se usan cuatro clases de cantidades, que la Tabla~\ref{tab:intervalos} separa. Las \emph{cotas} del recuento son un intervalo de identificación: recorren lo no observado y no tienen nivel. Los \emph{escenarios} de lectura recorren clases de códigos. Los \emph{intervalos por remuestreo} describen cuánto cambiaría un estadístico si los hechos o los municipios fueran una muestra de una superpoblación con la misma estructura: miden estabilidad frente a la composición de hechos. Y los \emph{valores $p$ contra redes del nulo} contrastan un modelo condicional sobre la red observada, con un error de Monte Carlo propio.
+
+\begin{table}[tbp]
+\centering
+\tabcorto{1}
+\caption{Anatomía de los intervalos del artículo.}\label{tab:intervalos}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{1.75cm}LL}
+\toprule
+Cantidad & Clase & Cómo se construye & Cómo se lee \\
+\midrule
+Víctimas sin nota completando lo no observado: \nCotaInf{} a \nSinNota{} (\senCotaCorteSinObservar{} con el corte como sin observar) & Identificación & Se mantienen las celdas observadas y se completan las faltantes todas con unos o todas con ceros & Valores enteros compatibles con los datos; el recuento observado es \nSinNota; sin nivel de confianza \\
+Víctimas sin nota: \escAbajo{} a \escArriba{} (\senEscenarioMinimo{} a \escArriba{} con lo anterior) & Medición, por escenarios & Se voltea una clase entera de códigos de lectura y se recuenta; el segundo rango es la envolvente con las celdas sin observar & Cuánto cambiaría la cifra si esa clase estuviera mal; no dice cuál lo está \\
+Kappa \kappaBin: \kappaBinInf{} a \kappaBinSup & Remuestreo & \kappaBoot{} réplicas de los \cifKappaHechos{} hechos con doble lectura; percentiles 2,5 y 97,5 & Acuerdo entre los dos lectores en hechos comparables; no mide exactitud \\
+Razón de odds de cercanía \cifCercOR: \cercORInfHechos{} a \cifCercORsupHechos & Remuestreo & \cercBoot{} réplicas de hechos con reajuste del modelo condicional; percentiles & Intervalo del 95\,\% con los medios fijos; la referencia es uno \\
+Ganancia predictiva de $L_\sigma$ sobre $L_0$, \senGananciaMdos: \senGananciaMdosLi{} a \senGananciaMdosLs & Remuestreo & \filaBoot{} réplicas de los hechos retenidos, sumando sus diferencias fuera de muestra & Excluye el cero; condiciona en las predicciones y los pliegues \\
+Captura y recaptura (Figura~\ref{fig:modelos}b) & Modelo & Intervalo del 95\,\% propio de cada estimador & Incertidumbre dentro de cada supuesto, no entre supuestos \\
+Valor $p$ de la región sin los diarios regionales: \vdPSinReg{} $\pm$ \vdPSinRegEE & Monte Carlo & Un error estándar de simulación entre \nulLotes{} lotes & Precisión numérica del valor $p$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Por qué se remuestrean hechos.} Las víctimas de un mismo hecho comparten la nota: en \cifCoincidenciaFilaIgual{} de los \cifParesVictimasMismoHecho{} pares de víctimas de un mismo hecho la fila de medios es idéntica. Si se remuestrearan víctimas, celdas o notas sueltas, cada réplica trataría como independientes observaciones que no lo son, y los intervalos saldrían más estrechos de lo que los datos permiten \parencite{davison1997}. El remuestreo de hechos no resuelve toda la dependencia: hay notas que reúnen víctimas de varios hechos, y en un diseño cruzado víctima por medio el remuestreo por un solo factor no recoge la dependencia por el otro; los intervalos de este trabajo condicionan en los once medios. Cuando el regresor de interés se asigna por municipio, como la marca PDET, el intervalo principal remuestrea municipios.
+
+\paragraph{El remuestreo por conglomerados, paso a paso.} Sea $\hat\theta$ el estadístico. El procedimiento \parencite{efron1993,davison1997} es: se sortean con reemplazo tantos conglomerados (hechos o municipios) como hay en el análisis; cada conglomerado sorteado arrastra a todas sus víctimas y celdas, incluidas las sin observar, y uno sorteado dos veces entra dos veces; en la muestra así armada se recalcula $\hat\theta^{*}_b$; se repite $B$ veces con semilla fija; y el intervalo del 95\,\% es el de percentiles, entre los cuantiles 2,5 y 97,5 de las réplicas.
+
+\paragraph{Intervalos de modelos.} En la logística condicional de la cercanía, el intervalo es de percentiles con \cercBoot{} réplicas que remuestrean hechos completos y reajustan el modelo; remuestreando víctimas va de \exCerVicInf{} a \exCerVicSup, y el de Wald, de \cifCercORinfWald{} a \exCerWaldSup. En la predicción fuera de muestra, las diferencias pareadas llevan un intervalo por \filaBoot{} remuestreos de hechos de las predicciones ya obtenidas, sin reajustar el modelo en cada réplica. En captura y recaptura cada estimador lleva su propio intervalo (Tabla~\ref{tab:captura7}). En el modelo jerárquico de la Sección~\ref{sec:jerarquico} los intervalos son de credibilidad.

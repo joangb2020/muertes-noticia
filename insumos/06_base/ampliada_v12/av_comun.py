@@ -9,7 +9,7 @@
 # codificacion_v10, de instrumento_v10 y de dirigida_v12 no se editan: aquí hay envoltorios y copias parametrizadas.
 import sys, csv, json, hashlib, pathlib, datetime as dt
 
-RAIZ = pathlib.Path(r"D:\proyecto\MuertesNoticia")
+RAIZ = pathlib.Path(r"<raiz_de_trabajo>")
 DATOS = RAIZ / "02_datos"
 CERRADA = DATOS / "base_v10_cerrada"
 BASE_DIRIGIDA = DATOS / "base_v12_dirigida"

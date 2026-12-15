@@ -1,0 +1,67 @@
+clave,texto,valor,origen,estado
+nVic,418,418,resultados/cifras_ancla.json victimas,guion
+nHechos,398,398,resultados/cifras_ancla.json hechos,guion
+nCeldas,"4\,598",4598,"datos/base/celdas_v10.csv, núcleo",guion
+nObs,"4\,343",4343,"datos/base/celdas_v10.csv, núcleo, observadas",guion
+nUnos,"1\,075",1075,datos/base/celdas_v10.csv codigo_celda = 1,guion
+nCeros,"3\,268",3268,datos/base/celdas_v10.csv codigo_celda 0_*,guion
+nNA,255,255,datos/base/celdas_v10.csv codigo_celda NA_*,guion
+nSinNota,64,64,resultados/cifras_ancla.json sin_nota,guion
+pSinNota,"15,3",15.3,resultados/cifras_ancla.json pct_sin_nota,guion
+nCotaInf,28,28,resultados/cifras_ancla.json cota_inferior,guion
+pCotaInf,"6,7",6.7,resultados/cifras_ancla.json pct_cota_inferior,guion
+nConNota,354,354,resultados/cifras_ancla.json victimas menos sin_nota,guion
+nNotasUno,"1\,195",,"referencia congelada: el comentario dice «notas distintas con código 1 (T1)»; la tabla del flujo da 1 196 (notas_distintas_final_1), no 1 195",sin guion
+nCand,\cifParesCandidatos,,alias de \cifParesCandidatos,alias
+nNotasCand,"6\,539",6539,a01_base_y_cifra/tablas/06_flujo_lectura.json notas_distintas,guion
+nLeidos,\cifParesLeidos,,alias de \cifParesLeidos,alias
+nLeidosB,\cifParesLectorB,,alias de \cifParesLectorB,alias
+nSoloA,\cifParesSoloLectorA,,alias de \cifParesSoloLectorA,alias
+nDesac,\cifDesacuerdos,,alias de \cifDesacuerdos,alias
+nAdjud,\cifAdjudicadosConCodigoFinal,,alias de \cifAdjudicadosConCodigoFinal,alias
+nAdjA,232,232,datos/base/pares_v10.csv adj_gana = A en los desacuerdos,guion
+nAdjB,113,113,datos/base/pares_v10.csv adj_gana = B en los desacuerdos,guion
+nAdjOtro,45,45,datos/base/pares_v10.csv adj_gana = otro en los desacuerdos,guion
+nSinCodigo,\cifLeidosSinCodigoFinal,,alias de \cifLeidosSinCodigoFinal,alias
+acuerdoBin,"93,3",93.30000000000001,a01_base_y_cifra/tablas/06b_kappa.json acuerdo_binario,guion
+pEsperado,"0,551",0.551,a01_base_y_cifra/tablas/06b_kappa.json azar_binario,guion
+kappaBin,"0,85",0.851,a01_base_y_cifra/tablas/06b_kappa.json kappa_binario,guion
+kappaCuatro,"0,67",0.67,a01_base_y_cifra/tablas/06b_kappa.json kappa_4,guion
+escArriba,\cifEscenarioArribaMax,,alias de \cifEscenarioArribaMax,alias
+escAbajo,\cifEscenarioAbajoMin,,alias de \cifEscenarioAbajoMin,alias
+escFtres,\cifEscenarioFtresSinNota,,alias de \cifEscenarioFtresSinNota,alias
+cerosFalsosCenso,\cifEscenarioFtresCerosFalsos,,alias de \cifEscenarioFtresCerosFalsos,alias
+nCeroSinCand,975,975,datos/base/celdas_v10.csv codigo_celda = 0_sin_candidatas,guion
+nCeroLeido,"2\,193",2193,datos/base/celdas_v10.csv codigo_celda = 0_leido,guion
+nCeroCorte,100,100,datos/base/celdas_v10.csv codigo_celda = 0_corte,guion
+nSinArchivo,209,209,datos/base/celdas_v10.csv codigo_celda = NA_sin_archivo,guion
+nSinDecidir,46,46,datos/base/celdas_v10.csv codigo_celda = NA_pendiente,guion
+cerAristas,57,57,a01_base_y_cifra/tablas/03_cercania_unidad.csv actual aristas_en_su_region,guion
+cerTotal,189,189,a01_base_y_cifra/tablas/03_cercania_unidad.csv actual aristas_total,guion
+cerObs,"30,2",30.1587301587302,a01_base_y_cifra/tablas/03_cercania_unidad.csv actual pct_aristas_en_su_region,guion
+cerNulo,"16,2",16.2,a01_base_y_cifra/cifras_canonicas.csv cercActualPctAristasNulo,guion
+pdetSin,43,43,a01_base_y_cifra/tablas/09_brechas_error_diferencial.json PDET 1 sin_nota,guion
+pdetN,219,219,a01_base_y_cifra/tablas/09_brechas_error_diferencial.json PDET 1 victimas,guion
+pdetP,"19,6",19.6,a01_base_y_cifra/tablas/09_brechas_error_diferencial.json PDET 1 pct_sin_nota,guion
+nopdetSin,21,21,a01_base_y_cifra/tablas/09_brechas_error_diferencial.json PDET 0 sin_nota,guion
+nopdetN,199,199,a01_base_y_cifra/tablas/09_brechas_error_diferencial.json PDET 0 victimas,guion
+nopdetP,"10,6",10.6,a01_base_y_cifra/tablas/09_brechas_error_diferencial.json PDET 0 pct_sin_nota,guion
+pdetDif,"9,1",9.1,a01_base_y_cifra/tablas/09_brechas_error_diferencial.json PDET brecha_puntos,guion
+pdetDifIC,"2,3 a 16,2",,referencia congelada: intervalo por remuestreo de hechos del estudio de territorio; su tabla vive fuera del repositorio,sin guion
+pdetDifICmun,"1,2 a 17,0",1.2;17.0,a01_base_y_cifra/tablas/09_brechas_error_diferencial.json PDET brecha_ic95_municipios,guion
+pdetOR,"1,87",,referencia congelada: razón de odds del estudio de territorio; su tabla vive fuera del repositorio,sin guion
+pdetORIC,"0,99 a 3,55",,referencia congelada: intervalo de la razón de odds del estudio de territorio; su tabla vive fuera del repositorio,sin guion
+mRelee,63,63,a01_base_y_cifra/marco_ampliado/escalera.csv paso 1 sin_nota,guion
+mGdelt,47,47,a01_base_y_cifra/marco_ampliado/escalera.csv paso 2 sin_nota,guion
+mMC,43,43,a01_base_y_cifra/marco_ampliado/escalera.csv paso 3 sin_nota,guion
+mRegional,40,40,a01_base_y_cifra/marco_ampliado/escalera.csv paso 4 sin_nota,guion
+mTodo,38,38,a01_base_y_cifra/marco_ampliado/escalera.csv paso 5 sin_nota,guion
+gofMdosSin,71,70.86,a03_modelos/modelos_dos_mascaras/tablas/01_actual_bondad_ajuste.csv actual M2 sin_nota,guion
+gofMdosSeis,42,41.828,a03_modelos/modelos_dos_mascaras/tablas/01_actual_bondad_ajuste.csv actual M2 seis_o_mas,guion
+capMcero,"12,0",12.0115659390558,a04_captura/resultados/p3_tabla_estimadores.csv tratamiento i M0 f0,guion
+capMt,"6,1",6.07919780680578,a04_captura/resultados/p3_tabla_estimadores.csv tratamiento i Mt f0,guion
+capLC,17,17.0,a04_captura/resultados/p3_tabla_estimadores.csv tratamiento i lcmcr f0,guion
+capChao,"52,3",52.2790404040404,a04_captura/resultados/p3_tabla_estimadores.csv tratamiento i chao f0,guion
+capCob,"68,5",68.5151489414487,a04_captura/resultados/p3_tabla_estimadores.csv tratamiento i cobertura f0,guion
+capDarroch,"66,5",66.5244029267606,a04_captura/resultados/p3_tabla_estimadores.csv tratamiento i Mth Darroch f0,guion
+capRasch,"96,3",96.3473115776108,a04_captura/resultados/p3_tabla_estimadores.csv tratamiento i rasch_ht f0,guion

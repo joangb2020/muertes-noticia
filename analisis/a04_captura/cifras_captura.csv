@@ -1,0 +1,1688 @@
+clave,valor,fuente
+p1.victimas,418,datos/control_paso1.json
+p1.medios,11,datos/control_paso1.json
+p1.celdas_con_nota,1075,datos/control_paso1.json
+p1.ceros,3268,datos/control_paso1.json
+p1.sin_observar,255,datos/control_paso1.json
+p1.sin_nota,64,datos/control_paso1.json
+p1.sin_nota_once_observados,28,datos/control_paso1.json
+p1.celdas_na_en_sin_nota,40,datos/control_paso1.json
+p1.victimas_2024,196,datos/control_paso1.json
+p1.victimas_2025,222,datos/control_paso1.json
+p1.sin_nota_trat_ii,64,datos/control_paso1.json
+p1.sin_nota_trat_ii_todo_observado,47,datos/control_paso1.json
+p1.heraldo_2024_na,114,datos/control_paso1.json
+p1.heraldo_2024_unos,38,datos/control_paso1.json
+p1.via.doble,988,datos/control_paso1.json
+p1.via.adjudicado,52,datos/control_paso1.json
+p1.via.wayback,33,datos/control_paso1.json
+p1.via.adjudicado+doble,2,datos/control_paso1.json
+p1.regionales.celdas_dentro_alcance,788,datos/control_paso1.json
+p1.regionales.celdas_fuera_alcance,2556,datos/control_paso1.json
+p1.regionales.unos,175,datos/control_paso1.json
+p1.regionales.ceros,543,datos/control_paso1.json
+p1.regionales.na_dentro,70,datos/control_paso1.json
+p1.regionales.victimas_con_algun_regional_en_alcance,418,datos/control_paso1.json
+p1.regionales.victimas_con_nota_regional,152,datos/control_paso1.json
+p1.regionales.sin_nota_19_listas,53,datos/control_paso1.json
+p1.regionales.sin_nota_nac_con_regional_en_alcance,64,datos/control_paso1.json
+p1.regionales.sin_nota_19_listas_todo_observado,17,datos/matriz_*.csv
+p2.frecuencia.0,64,resultados/p2_frecuencias.csv
+p2.frecuencia.1,91,resultados/p2_frecuencias.csv
+p2.frecuencia.2,72,resultados/p2_frecuencias.csv
+p2.frecuencia.3,72,resultados/p2_frecuencias.csv
+p2.frecuencia.4,48,resultados/p2_frecuencias.csv
+p2.frecuencia.5,28,resultados/p2_frecuencias.csv
+p2.frecuencia.6,24,resultados/p2_frecuencias.csv
+p2.frecuencia.7 o más,19,resultados/p2_frecuencias.csv
+p2.codiciosa.paso1,239,resultados/p2_curva_codiciosa.csv
+p2.codiciosa.paso2,303,resultados/p2_curva_codiciosa.csv
+p2.codiciosa.paso3,321,resultados/p2_curva_codiciosa.csv
+p2.codiciosa.paso4,336,resultados/p2_curva_codiciosa.csv
+p2.codiciosa.paso5,344,resultados/p2_curva_codiciosa.csv
+p2.codiciosa.once_medios,354,resultados/p2_descriptivo.json
+p2.azar.media.k1,0.244,resultados/p2_curva_azar.csv
+p2.azar.media.k2,0.404,resultados/p2_curva_azar.csv
+p2.azar.media.k3,0.512,resultados/p2_curva_azar.csv
+p2.azar.media.k4,0.592,resultados/p2_curva_azar.csv
+p2.azar.media.k5,0.655,resultados/p2_curva_azar.csv
+p2.azar.media.k6,0.707,resultados/p2_curva_azar.csv
+p2.azar.media.k7,0.745,resultados/p2_curva_azar.csv
+p2.azar.media.k8,0.777,resultados/p2_curva_azar.csv
+p2.azar.media.k9,0.805,resultados/p2_curva_azar.csv
+p2.azar.media.k10,0.827,resultados/p2_curva_azar.csv
+p2.azar.media.k11,0.847,resultados/p2_curva_azar.csv
+p3.i.chao.f0,52.279,resultados/p3_tabla_estimadores.csv
+p3.i.chao.lo,30.657,resultados/p3_tabla_estimadores.csv
+p3.i.chao.hi,89.151,resultados/p3_tabla_estimadores.csv
+p3.i.chao.error,-11.721,resultados/p3_tabla_estimadores.csv
+p3.i.chao.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.chao.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.zelterman.f0,91.551,resultados/p3_tabla_estimadores.csv
+p3.i.zelterman.lo,43.447,resultados/p3_tabla_estimadores.csv
+p3.i.zelterman.hi,153.964,resultados/p3_tabla_estimadores.csv
+p3.i.zelterman.error,27.551,resultados/p3_tabla_estimadores.csv
+p3.i.zelterman.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.zelterman.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.cobertura.f0,68.515,resultados/p3_tabla_estimadores.csv
+p3.i.cobertura.lo,44.563,resultados/p3_tabla_estimadores.csv
+p3.i.cobertura.hi,94.827,resultados/p3_tabla_estimadores.csv
+p3.i.cobertura.error,4.515,resultados/p3_tabla_estimadores.csv
+p3.i.cobertura.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.cobertura.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.jack1.f0,82.727,resultados/p3_tabla_estimadores.csv
+p3.i.jack1.lo,60.952,resultados/p3_tabla_estimadores.csv
+p3.i.jack1.hi,107.32,resultados/p3_tabla_estimadores.csv
+p3.i.jack1.error,18.727,resultados/p3_tabla_estimadores.csv
+p3.i.jack1.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.jack1.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.jack2.f0,104.164,resultados/p3_tabla_estimadores.csv
+p3.i.jack2.lo,66.93,resultados/p3_tabla_estimadores.csv
+p3.i.jack2.hi,141.167,resultados/p3_tabla_estimadores.csv
+p3.i.jack2.error,40.164,resultados/p3_tabla_estimadores.csv
+p3.i.jack2.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.jack2.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.i.M0.f0,12.012,resultados/p3_tabla_estimadores.csv
+p3.i.M0.lo,4.929,resultados/p3_tabla_estimadores.csv
+p3.i.M0.hi,19.729,resultados/p3_tabla_estimadores.csv
+p3.i.M0.error,-51.988,resultados/p3_tabla_estimadores.csv
+p3.i.M0.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.M0.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.i.Mt.f0,6.079,resultados/p3_tabla_estimadores.csv
+p3.i.Mt.lo,1.197,resultados/p3_tabla_estimadores.csv
+p3.i.Mt.hi,11.424,resultados/p3_tabla_estimadores.csv
+p3.i.Mt.error,-57.921,resultados/p3_tabla_estimadores.csv
+p3.i.Mt.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.Mt.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Chao.f0,52.279,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Chao.lo,27.52,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Chao.hi,84.138,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Chao.error,-11.721,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Chao.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Chao.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Poisson.f0,14.52,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Poisson.lo,6.613,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Poisson.hi,23.139,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Poisson.error,-49.48,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Poisson.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Poisson.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Darroch.f0,50.835,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Darroch.lo,30.8,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Darroch.hi,74.23,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Darroch.error,-13.165,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Darroch.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.Mh Darroch.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Chao.f0,44.522,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Chao.lo,22.869,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Chao.hi,72.717,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Chao.error,-19.478,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Chao.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Chao.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Poisson.f0,9.156,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Poisson.lo,3.006,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Poisson.hi,15.925,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Poisson.error,-54.844,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Poisson.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Poisson.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Darroch.f0,66.524,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Darroch.lo,41.176,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Darroch.hi,96.866,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Darroch.error,2.524,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Darroch.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.Mth Darroch.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.Mt_BIC.f0,48.344,resultados/p3_tabla_estimadores.csv
+p3.i.Mt_BIC.lo,27.007,resultados/p3_tabla_estimadores.csv
+p3.i.Mt_BIC.hi,74.948,resultados/p3_tabla_estimadores.csv
+p3.i.Mt_BIC.error,-15.656,resultados/p3_tabla_estimadores.csv
+p3.i.Mt_BIC.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.Mt_BIC.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.Mt_AIC.f0,61.345,resultados/p3_tabla_estimadores.csv
+p3.i.Mt_AIC.lo,35.003,resultados/p3_tabla_estimadores.csv
+p3.i.Mt_AIC.hi,94.83,resultados/p3_tabla_estimadores.csv
+p3.i.Mt_AIC.error,-2.655,resultados/p3_tabla_estimadores.csv
+p3.i.Mt_AIC.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.Mt_AIC.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.MthD_BIC.f0,70.31,resultados/p3_tabla_estimadores.csv
+p3.i.MthD_BIC.lo,43.574,resultados/p3_tabla_estimadores.csv
+p3.i.MthD_BIC.hi,102.572,resultados/p3_tabla_estimadores.csv
+p3.i.MthD_BIC.error,6.31,resultados/p3_tabla_estimadores.csv
+p3.i.MthD_BIC.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.MthD_BIC.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.MthD_AIC.f0,64.545,resultados/p3_tabla_estimadores.csv
+p3.i.MthD_AIC.lo,37.657,resultados/p3_tabla_estimadores.csv
+p3.i.MthD_AIC.hi,98.066,resultados/p3_tabla_estimadores.csv
+p3.i.MthD_AIC.error,0.545,resultados/p3_tabla_estimadores.csv
+p3.i.MthD_AIC.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.MthD_AIC.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.huggins_mt.f0,6.079,resultados/p3_tabla_estimadores.csv
+p3.i.huggins_mt.lo,2.703,resultados/p3_tabla_estimadores.csv
+p3.i.huggins_mt.hi,13.673,resultados/p3_tabla_estimadores.csv
+p3.i.huggins_mt.error,-57.921,resultados/p3_tabla_estimadores.csv
+p3.i.huggins_mt.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.huggins_mt.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.i.rasch_ht.f0,96.347,resultados/p3_tabla_estimadores.csv
+p3.i.rasch_ht.lo,58.173,resultados/p3_tabla_estimadores.csv
+p3.i.rasch_ht.hi,159.572,resultados/p3_tabla_estimadores.csv
+p3.i.rasch_ht.error,32.347,resultados/p3_tabla_estimadores.csv
+p3.i.rasch_ht.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.rasch_ht.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.i.lcmcr.f0,17.0,resultados/p3_tabla_estimadores.csv
+p3.i.lcmcr.lo,8.0,resultados/p3_tabla_estimadores.csv
+p3.i.lcmcr.hi,29.0,resultados/p3_tabla_estimadores.csv
+p3.i.lcmcr.error,-47.0,resultados/p3_tabla_estimadores.csv
+p3.i.lcmcr.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.i.lcmcr.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.ii.chao.f0,59.867,resultados/p3_tabla_estimadores.csv
+p3.ii.chao.lo,37.052,resultados/p3_tabla_estimadores.csv
+p3.ii.chao.hi,106.289,resultados/p3_tabla_estimadores.csv
+p3.ii.chao.error,-4.133,resultados/p3_tabla_estimadores.csv
+p3.ii.chao.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.chao.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.ii.cobertura.f0,74.923,resultados/p3_tabla_estimadores.csv
+p3.ii.cobertura.lo,47.591,resultados/p3_tabla_estimadores.csv
+p3.ii.cobertura.hi,104.075,resultados/p3_tabla_estimadores.csv
+p3.ii.cobertura.error,10.923,resultados/p3_tabla_estimadores.csv
+p3.ii.cobertura.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.cobertura.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.ii.huggins_mt.f0,7.124,resultados/p3_tabla_estimadores.csv
+p3.ii.huggins_mt.lo,3.834,resultados/p3_tabla_estimadores.csv
+p3.ii.huggins_mt.hi,16.343,resultados/p3_tabla_estimadores.csv
+p3.ii.huggins_mt.error,-56.876,resultados/p3_tabla_estimadores.csv
+p3.ii.huggins_mt.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.huggins_mt.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.ii.jack1.f0,85.882,resultados/p3_tabla_estimadores.csv
+p3.ii.jack1.lo,60.548,resultados/p3_tabla_estimadores.csv
+p3.ii.jack1.hi,108.744,resultados/p3_tabla_estimadores.csv
+p3.ii.jack1.error,21.882,resultados/p3_tabla_estimadores.csv
+p3.ii.jack1.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.jack1.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.ii.jack2.f0,109.674,resultados/p3_tabla_estimadores.csv
+p3.ii.jack2.lo,70.733,resultados/p3_tabla_estimadores.csv
+p3.ii.jack2.hi,148.486,resultados/p3_tabla_estimadores.csv
+p3.ii.jack2.error,45.674,resultados/p3_tabla_estimadores.csv
+p3.ii.jack2.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.jack2.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.ii.lcmcr.f0,19.0,resultados/p3_tabla_estimadores.csv
+p3.ii.lcmcr.lo,10.398,resultados/p3_tabla_estimadores.csv
+p3.ii.lcmcr.hi,33.213,resultados/p3_tabla_estimadores.csv
+p3.ii.lcmcr.error,-45.0,resultados/p3_tabla_estimadores.csv
+p3.ii.lcmcr.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.lcmcr.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.ii.M0.f0,13.894,resultados/p3_tabla_estimadores.csv
+p3.ii.M0.lo,6.271,resultados/p3_tabla_estimadores.csv
+p3.ii.M0.hi,22.468,resultados/p3_tabla_estimadores.csv
+p3.ii.M0.error,-50.106,resultados/p3_tabla_estimadores.csv
+p3.ii.M0.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.M0.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Chao.f0,56.943,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Chao.lo,31.615,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Chao.hi,93.828,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Chao.error,-7.057,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Chao.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Chao.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Darroch.f0,56.278,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Darroch.lo,34.85,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Darroch.hi,83.454,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Darroch.error,-7.722,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Darroch.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Darroch.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Poisson.f0,17.937,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Poisson.lo,9.092,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Poisson.hi,27.952,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Poisson.error,-46.063,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Poisson.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.Mh Poisson.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt.f0,7.124,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt.lo,1.96,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt.hi,13.052,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt.error,-56.876,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt_AIC.f0,64.337,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt_AIC.lo,37.927,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt_AIC.hi,102.042,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt_AIC.error,0.337,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt_AIC.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt_AIC.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt_BIC.f0,45.49,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt_BIC.lo,26.052,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt_BIC.hi,71.561,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt_BIC.error,-18.51,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt_BIC.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.Mt_BIC.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Chao.f0,49.443,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Chao.lo,26.845,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Chao.hi,82.099,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Chao.error,-14.557,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Chao.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Chao.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Darroch.f0,76.873,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Darroch.lo,48.286,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Darroch.hi,114.96,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Darroch.error,12.873,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Darroch.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Darroch.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Poisson.f0,11.41,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Poisson.lo,4.421,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Poisson.hi,19.335,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Poisson.error,-52.59,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Poisson.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.Mth Poisson.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.ii.MthD_AIC.f0,75.518,resultados/p3_tabla_estimadores.csv
+p3.ii.MthD_AIC.lo,44.788,resultados/p3_tabla_estimadores.csv
+p3.ii.MthD_AIC.hi,119.906,resultados/p3_tabla_estimadores.csv
+p3.ii.MthD_AIC.error,11.518,resultados/p3_tabla_estimadores.csv
+p3.ii.MthD_AIC.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.MthD_AIC.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.ii.MthD_BIC.f0,81.475,resultados/p3_tabla_estimadores.csv
+p3.ii.MthD_BIC.lo,50.512,resultados/p3_tabla_estimadores.csv
+p3.ii.MthD_BIC.hi,123.913,resultados/p3_tabla_estimadores.csv
+p3.ii.MthD_BIC.error,17.475,resultados/p3_tabla_estimadores.csv
+p3.ii.MthD_BIC.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.MthD_BIC.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.ii.rasch_ht.f0,114.737,resultados/p3_tabla_estimadores.csv
+p3.ii.rasch_ht.lo,69.099,resultados/p3_tabla_estimadores.csv
+p3.ii.rasch_ht.hi,212.556,resultados/p3_tabla_estimadores.csv
+p3.ii.rasch_ht.error,50.737,resultados/p3_tabla_estimadores.csv
+p3.ii.rasch_ht.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.rasch_ht.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.ii.zelterman.f0,104.447,resultados/p3_tabla_estimadores.csv
+p3.ii.zelterman.lo,51.651,resultados/p3_tabla_estimadores.csv
+p3.ii.zelterman.hi,192.082,resultados/p3_tabla_estimadores.csv
+p3.ii.zelterman.error,40.447,resultados/p3_tabla_estimadores.csv
+p3.ii.zelterman.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.ii.zelterman.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.iii.huggins_mt.f0,6.619,resultados/p3_tabla_estimadores.csv
+p3.iii.huggins_mt.lo,3.009,resultados/p3_tabla_estimadores.csv
+p3.iii.huggins_mt.hi,14.563,resultados/p3_tabla_estimadores.csv
+p3.iii.huggins_mt.error,-57.381,resultados/p3_tabla_estimadores.csv
+p3.iii.huggins_mt.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.iii.huggins_mt.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.iii.rasch_ht.f0,110.012,resultados/p3_tabla_estimadores.csv
+p3.iii.rasch_ht.lo,65.67,resultados/p3_tabla_estimadores.csv
+p3.iii.rasch_ht.hi,184.297,resultados/p3_tabla_estimadores.csv
+p3.iii.rasch_ht.error,46.012,resultados/p3_tabla_estimadores.csv
+p3.iii.rasch_ht.verdad,64,resultados/p3_tabla_estimadores.csv
+p3.iii.rasch_ht.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.reg_i.chao.f0,56.506,resultados/p3_tabla_estimadores.csv
+p3.reg_i.chao.lo,32.77,resultados/p3_tabla_estimadores.csv
+p3.reg_i.chao.hi,97.435,resultados/p3_tabla_estimadores.csv
+p3.reg_i.chao.error,3.506,resultados/p3_tabla_estimadores.csv
+p3.reg_i.chao.verdad,53,resultados/p3_tabla_estimadores.csv
+p3.reg_i.chao.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.reg_i.zelterman.f0,113.054,resultados/p3_tabla_estimadores.csv
+p3.reg_i.zelterman.lo,56.177,resultados/p3_tabla_estimadores.csv
+p3.reg_i.zelterman.hi,205.794,resultados/p3_tabla_estimadores.csv
+p3.reg_i.zelterman.error,60.054,resultados/p3_tabla_estimadores.csv
+p3.reg_i.zelterman.verdad,53,resultados/p3_tabla_estimadores.csv
+p3.reg_i.zelterman.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.reg_i.cobertura.f0,61.016,resultados/p3_tabla_estimadores.csv
+p3.reg_i.cobertura.lo,39.715,resultados/p3_tabla_estimadores.csv
+p3.reg_i.cobertura.hi,89.875,resultados/p3_tabla_estimadores.csv
+p3.reg_i.cobertura.error,8.016,resultados/p3_tabla_estimadores.csv
+p3.reg_i.cobertura.verdad,53,resultados/p3_tabla_estimadores.csv
+p3.reg_i.cobertura.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.reg_i.jack1.f0,81.474,resultados/p3_tabla_estimadores.csv
+p3.reg_i.jack1.lo,57.997,resultados/p3_tabla_estimadores.csv
+p3.reg_i.jack1.hi,108.003,resultados/p3_tabla_estimadores.csv
+p3.reg_i.jack1.error,28.474,resultados/p3_tabla_estimadores.csv
+p3.reg_i.jack1.verdad,53,resultados/p3_tabla_estimadores.csv
+p3.reg_i.jack1.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.reg_i.jack2.f0,106.029,resultados/p3_tabla_estimadores.csv
+p3.reg_i.jack2.lo,69.148,resultados/p3_tabla_estimadores.csv
+p3.reg_i.jack2.hi,148.831,resultados/p3_tabla_estimadores.csv
+p3.reg_i.jack2.error,53.029,resultados/p3_tabla_estimadores.csv
+p3.reg_i.jack2.verdad,53,resultados/p3_tabla_estimadores.csv
+p3.reg_i.jack2.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.reg_i.huggins_mt.f0,4.391,resultados/p3_tabla_estimadores.csv
+p3.reg_i.huggins_mt.lo,1.743,resultados/p3_tabla_estimadores.csv
+p3.reg_i.huggins_mt.hi,11.066,resultados/p3_tabla_estimadores.csv
+p3.reg_i.huggins_mt.error,-48.609,resultados/p3_tabla_estimadores.csv
+p3.reg_i.huggins_mt.verdad,53,resultados/p3_tabla_estimadores.csv
+p3.reg_i.huggins_mt.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.reg_i.rasch_ht.f0,60.013,resultados/p3_tabla_estimadores.csv
+p3.reg_i.rasch_ht.lo,37.013,resultados/p3_tabla_estimadores.csv
+p3.reg_i.rasch_ht.hi,97.308,resultados/p3_tabla_estimadores.csv
+p3.reg_i.rasch_ht.error,7.013,resultados/p3_tabla_estimadores.csv
+p3.reg_i.rasch_ht.verdad,53,resultados/p3_tabla_estimadores.csv
+p3.reg_i.rasch_ht.ic_cubre,True,resultados/p3_tabla_estimadores.csv
+p3.reg_i.lcmcr.f0,28.0,resultados/p3_tabla_estimadores.csv
+p3.reg_i.lcmcr.lo,15.0,resultados/p3_tabla_estimadores.csv
+p3.reg_i.lcmcr.hi,47.0,resultados/p3_tabla_estimadores.csv
+p3.reg_i.lcmcr.error,-25.0,resultados/p3_tabla_estimadores.csv
+p3.reg_i.lcmcr.verdad,53,resultados/p3_tabla_estimadores.csv
+p3.reg_i.lcmcr.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.reg_iii.huggins_mt.f0,4.523,resultados/p3_tabla_estimadores.csv
+p3.reg_iii.huggins_mt.lo,1.8,resultados/p3_tabla_estimadores.csv
+p3.reg_iii.huggins_mt.hi,11.362,resultados/p3_tabla_estimadores.csv
+p3.reg_iii.huggins_mt.error,-48.477,resultados/p3_tabla_estimadores.csv
+p3.reg_iii.huggins_mt.verdad,53,resultados/p3_tabla_estimadores.csv
+p3.reg_iii.huggins_mt.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.reg_iii.rasch_ht.f0,90.63,resultados/p3_tabla_estimadores.csv
+p3.reg_iii.rasch_ht.lo,55.536,resultados/p3_tabla_estimadores.csv
+p3.reg_iii.rasch_ht.hi,147.901,resultados/p3_tabla_estimadores.csv
+p3.reg_iii.rasch_ht.error,37.63,resultados/p3_tabla_estimadores.csv
+p3.reg_iii.rasch_ht.verdad,53,resultados/p3_tabla_estimadores.csv
+p3.reg_iii.rasch_ht.ic_cubre,False,resultados/p3_tabla_estimadores.csv
+p3.verificacion.n,354,resultados/p3_verificacion_python.json
+p3.verificacion.f1,91,resultados/p3_verificacion_python.json
+p3.verificacion.f2,72,resultados/p3_verificacion_python.json
+p3.verificacion.chao_py,52.279,resultados/p3_verificacion_python.json
+p3.verificacion.Mt_py,6.079,resultados/p3_verificacion_python.json
+p3.verificacion.Mth Darroch_py,66.524,resultados/p3_verificacion_python.json
+p3.verificacion.chao_R,52.279,resultados/p3_verificacion_python.json
+p3.verificacion.Mt_R,6.079,resultados/p3_verificacion_python.json
+p3.verificacion.Mth Darroch_R,66.524,resultados/p3_verificacion_python.json
+p3.verificacion.coinciden,True,resultados/p3_verificacion_python.json
+p3.lcmcr_diag.once listas.mediana_min,17,resultados/p3_lcmcr_diagnostico.csv
+p3.lcmcr_diag.once listas.mediana_max,17,resultados/p3_lcmcr_diagnostico.csv
+p3.lcmcr_diag.sin las dos listas pequeñas.mediana_min,39,resultados/p3_lcmcr_diagnostico.csv
+p3.lcmcr_diag.sin las dos listas pequeñas.mediana_max,44,resultados/p3_lcmcr_diagnostico.csv
+p4.k2.chao.rel_mediana,0.819,resultados/p4_resumen_por_k.csv
+p4.k2.chao.rel_p25,0.391,resultados/p4_resumen_por_k.csv
+p4.k2.chao.rel_p75,1.941,resultados/p4_resumen_por_k.csv
+p4.k2.loglin.rel_mediana,0.232,resultados/p4_resumen_por_k.csv
+p4.k2.loglin.rel_p25,0.0,resultados/p4_resumen_por_k.csv
+p4.k2.loglin.rel_p75,0.318,resultados/p4_resumen_por_k.csv
+p4.k2.lcmcr.rel_mediana,0.249,resultados/p4_resumen_por_k.csv
+p4.k2.lcmcr.rel_p25,0.124,resultados/p4_resumen_por_k.csv
+p4.k2.lcmcr.rel_p75,0.299,resultados/p4_resumen_por_k.csv
+p4.k3.chao.rel_mediana,0.598,resultados/p4_resumen_por_k.csv
+p4.k3.chao.rel_p25,0.461,resultados/p4_resumen_por_k.csv
+p4.k3.chao.rel_p75,1.096,resultados/p4_resumen_por_k.csv
+p4.k3.loglin.rel_mediana,0.328,resultados/p4_resumen_por_k.csv
+p4.k3.loglin.rel_p25,0.252,resultados/p4_resumen_por_k.csv
+p4.k3.loglin.rel_p75,0.447,resultados/p4_resumen_por_k.csv
+p4.k3.lcmcr.rel_mediana,0.306,resultados/p4_resumen_por_k.csv
+p4.k3.lcmcr.rel_p25,0.245,resultados/p4_resumen_por_k.csv
+p4.k3.lcmcr.rel_p75,0.351,resultados/p4_resumen_por_k.csv
+p4.k4.chao.rel_mediana,0.621,resultados/p4_resumen_por_k.csv
+p4.k4.chao.rel_p25,0.466,resultados/p4_resumen_por_k.csv
+p4.k4.chao.rel_p75,0.88,resultados/p4_resumen_por_k.csv
+p4.k4.loglin.rel_mediana,0.556,resultados/p4_resumen_por_k.csv
+p4.k4.loglin.rel_p25,0.371,resultados/p4_resumen_por_k.csv
+p4.k4.loglin.rel_p75,0.842,resultados/p4_resumen_por_k.csv
+p4.k4.lcmcr.rel_mediana,0.424,resultados/p4_resumen_por_k.csv
+p4.k4.lcmcr.rel_p25,0.298,resultados/p4_resumen_por_k.csv
+p4.k4.lcmcr.rel_p75,0.579,resultados/p4_resumen_por_k.csv
+p4.k5.chao.rel_mediana,0.596,resultados/p4_resumen_por_k.csv
+p4.k5.chao.rel_p25,0.477,resultados/p4_resumen_por_k.csv
+p4.k5.chao.rel_p75,0.832,resultados/p4_resumen_por_k.csv
+p4.k5.loglin.rel_mediana,0.628,resultados/p4_resumen_por_k.csv
+p4.k5.loglin.rel_p25,0.436,resultados/p4_resumen_por_k.csv
+p4.k5.loglin.rel_p75,1.001,resultados/p4_resumen_por_k.csv
+p4.k5.lcmcr.rel_mediana,0.393,resultados/p4_resumen_por_k.csv
+p4.k5.lcmcr.rel_p25,0.283,resultados/p4_resumen_por_k.csv
+p4.k5.lcmcr.rel_p75,0.605,resultados/p4_resumen_por_k.csv
+p4.k6.chao.rel_mediana,0.589,resultados/p4_resumen_por_k.csv
+p4.k6.chao.rel_p25,0.507,resultados/p4_resumen_por_k.csv
+p4.k6.chao.rel_p75,0.73,resultados/p4_resumen_por_k.csv
+p4.k6.loglin.rel_mediana,0.745,resultados/p4_resumen_por_k.csv
+p4.k6.loglin.rel_p25,0.46,resultados/p4_resumen_por_k.csv
+p4.k6.loglin.rel_p75,1.108,resultados/p4_resumen_por_k.csv
+p4.k6.lcmcr.rel_mediana,0.384,resultados/p4_resumen_por_k.csv
+p4.k6.lcmcr.rel_p25,0.268,resultados/p4_resumen_por_k.csv
+p4.k6.lcmcr.rel_p75,0.5,resultados/p4_resumen_por_k.csv
+p4.k7.chao.rel_mediana,0.641,resultados/p4_resumen_por_k.csv
+p4.k7.chao.rel_p25,0.546,resultados/p4_resumen_por_k.csv
+p4.k7.chao.rel_p75,0.739,resultados/p4_resumen_por_k.csv
+p4.k7.loglin.rel_mediana,0.876,resultados/p4_resumen_por_k.csv
+p4.k7.loglin.rel_p25,0.581,resultados/p4_resumen_por_k.csv
+p4.k7.loglin.rel_p75,1.207,resultados/p4_resumen_por_k.csv
+p4.k7.lcmcr.rel_mediana,0.375,resultados/p4_resumen_por_k.csv
+p4.k7.lcmcr.rel_p25,0.295,resultados/p4_resumen_por_k.csv
+p4.k7.lcmcr.rel_p75,0.5,resultados/p4_resumen_por_k.csv
+p4.k8.chao.rel_mediana,0.678,resultados/p4_resumen_por_k.csv
+p4.k8.chao.rel_p25,0.594,resultados/p4_resumen_por_k.csv
+p4.k8.chao.rel_p75,0.755,resultados/p4_resumen_por_k.csv
+p4.k8.loglin.rel_mediana,0.942,resultados/p4_resumen_por_k.csv
+p4.k8.loglin.rel_p25,0.691,resultados/p4_resumen_por_k.csv
+p4.k8.loglin.rel_p75,1.153,resultados/p4_resumen_por_k.csv
+p4.k8.lcmcr.rel_mediana,0.307,resultados/p4_resumen_por_k.csv
+p4.k8.lcmcr.rel_p25,0.281,resultados/p4_resumen_por_k.csv
+p4.k8.lcmcr.rel_p75,0.337,resultados/p4_resumen_por_k.csv
+p4.k9.chao.rel_mediana,0.726,resultados/p4_resumen_por_k.csv
+p4.k9.chao.rel_p25,0.66,resultados/p4_resumen_por_k.csv
+p4.k9.chao.rel_p75,0.771,resultados/p4_resumen_por_k.csv
+p4.k9.loglin.rel_mediana,1.003,resultados/p4_resumen_por_k.csv
+p4.k9.loglin.rel_p25,0.784,resultados/p4_resumen_por_k.csv
+p4.k9.loglin.rel_p75,1.136,resultados/p4_resumen_por_k.csv
+p4.k9.lcmcr.rel_mediana,0.346,resultados/p4_resumen_por_k.csv
+p4.k9.lcmcr.rel_p25,0.296,resultados/p4_resumen_por_k.csv
+p4.k9.lcmcr.rel_p75,0.478,resultados/p4_resumen_por_k.csv
+p4.k10.chao.rel_mediana,0.767,resultados/p4_resumen_por_k.csv
+p4.k10.chao.rel_p25,0.748,resultados/p4_resumen_por_k.csv
+p4.k10.chao.rel_p75,0.796,resultados/p4_resumen_por_k.csv
+p4.k10.loglin.rel_mediana,1.023,resultados/p4_resumen_por_k.csv
+p4.k10.loglin.rel_p25,0.971,resultados/p4_resumen_por_k.csv
+p4.k10.loglin.rel_p75,1.056,resultados/p4_resumen_por_k.csv
+p4.k10.lcmcr.rel_mediana,0.299,resultados/p4_resumen_por_k.csv
+p4.k10.lcmcr.rel_p25,0.285,resultados/p4_resumen_por_k.csv
+p4.k10.lcmcr.rel_p75,0.345,resultados/p4_resumen_por_k.csv
+p5.dep.pares,55,resultados/p5_dependencia.json
+p5.dep.pares_informables,31,resultados/p5_dependencia.json
+p5.dep.rasch_cuasi_simetria_desvio,286.259,resultados/p5_dependencia.json
+p5.dep.rasch_gl,2025,resultados/p5_dependencia.json
+p5.dep.marginal_mayor_1_sig,28,resultados/p5_dependencia.json
+p5.dep.marginal_menor_1_sig,0,resultados/p5_dependencia.json
+p5.dep.condicional_mayor_1_sig,0,resultados/p5_dependencia.json
+p5.dep.condicional_menor_1_sig,4,resultados/p5_dependencia.json
+p5.dep.mediana_rm_marginal,3.541,resultados/p5_dependencia.json
+p5.dep.mediana_rm_condicional,0.992,resultados/p5_dependencia.json
+p5.dep.rv_total_informables,65.756,resultados/p5_dependencia.json
+p5.dep.rv_top5_fraccion,0.649,resultados/p5_dependencia.json
+p5.dep.top5_condicional,colombiainforma-espectador (-); colombiainforma-lasilla (-); cambio-colombiainforma (-); colombiainforma-heraldo (-); blu-caracol (+),resultados/p5_dependencia.json
+p5.dep.pares_con_colombiainforma_entre_top5,4,resultados/p5_dependencia.json
+p5.dep.rv_positivo_informables,11.558,resultados/p5_dependencia.json
+p5.dep.rv_negativo_informables,54.198,resultados/p5_dependencia.json
+p5.dep.spearman_marginal_contencion_media.rho,-0.036,resultados/p5_dependencia.json
+p5.dep.spearman_marginal_contencion_media.p,0.86,resultados/p5_dependencia.json
+p5.dep.spearman_marginal_contencion_media.pares,26,resultados/p5_dependencia.json
+p5.dep.spearman_condicional_contencion_media.rho,0.119,resultados/p5_dependencia.json
+p5.dep.spearman_condicional_contencion_media.p,0.563,resultados/p5_dependencia.json
+p5.dep.spearman_condicional_contencion_media.pares,26,resultados/p5_dependencia.json
+p5.dep.spearman_marginal_tasa_texto_compartido.rho,0.032,resultados/p5_dependencia.json
+p5.dep.spearman_marginal_tasa_texto_compartido.p,0.889,resultados/p5_dependencia.json
+p5.dep.spearman_marginal_tasa_texto_compartido.pares,21,resultados/p5_dependencia.json
+p5.dep.spearman_condicional_tasa_texto_compartido.rho,0.346,resultados/p5_dependencia.json
+p5.dep.spearman_condicional_tasa_texto_compartido.p,0.124,resultados/p5_dependencia.json
+p5.dep.spearman_condicional_tasa_texto_compartido.pares,21,resultados/p5_dependencia.json
+m8.dep.pares,28,resultados/m8_dependencia.json
+m8.dep.pares_informables,17,resultados/m8_dependencia.json
+m8.dep.rasch_cuasi_simetria_desvio,132.733,resultados/m8_dependencia.json
+m8.dep.rasch_gl,239,resultados/m8_dependencia.json
+m8.dep.marginal_mayor_1_sig,16,resultados/m8_dependencia.json
+m8.dep.marginal_menor_1_sig,0,resultados/m8_dependencia.json
+m8.dep.condicional_mayor_1_sig,0,resultados/m8_dependencia.json
+m8.dep.condicional_menor_1_sig,1,resultados/m8_dependencia.json
+m8.dep.mediana_rm_marginal,3.849,resultados/m8_dependencia.json
+m8.dep.mediana_rm_condicional,0.924,resultados/m8_dependencia.json
+m8.dep.rv_total_informables,39.76,resultados/m8_dependencia.json
+m8.dep.rv_top5_fraccion,0.756,resultados/m8_dependencia.json
+m8.dep.top5_condicional,colombiainforma-espectador (-); blu-cambio (+); cambio-vanguardia (+); cambio-espectador (+); blu-espectador (+),resultados/m8_dependencia.json
+m8.dep.pares_con_colombiainforma_entre_top5,1,resultados/m8_dependencia.json
+m8.dep.rv_positivo_informables,15.709,resultados/m8_dependencia.json
+m8.dep.rv_negativo_informables,24.051,resultados/m8_dependencia.json
+m8.dep.spearman_marginal_contencion_media.rho,-0.617,resultados/m8_dependencia.json
+m8.dep.spearman_marginal_contencion_media.p,0.077,resultados/m8_dependencia.json
+m8.dep.spearman_marginal_contencion_media.pares,9,resultados/m8_dependencia.json
+m8.dep.spearman_condicional_contencion_media.rho,-0.367,resultados/m8_dependencia.json
+m8.dep.spearman_condicional_contencion_media.p,0.332,resultados/m8_dependencia.json
+m8.dep.spearman_condicional_contencion_media.pares,9,resultados/m8_dependencia.json
+m8.dep.spearman_marginal_tasa_texto_compartido.rho,-0.131,resultados/m8_dependencia.json
+m8.dep.spearman_marginal_tasa_texto_compartido.p,0.805,resultados/m8_dependencia.json
+m8.dep.spearman_marginal_tasa_texto_compartido.pares,6,resultados/m8_dependencia.json
+m8.dep.spearman_condicional_tasa_texto_compartido.rho,0.131,resultados/m8_dependencia.json
+m8.dep.spearman_condicional_tasa_texto_compartido.p,0.805,resultados/m8_dependencia.json
+m8.dep.spearman_condicional_tasa_texto_compartido.pares,6,resultados/m8_dependencia.json
+p6.anio.chao.f0,55.47,resultados/p6_suma_estratos.csv
+p6.anio.chao.error,-8.53,resultados/p6_suma_estratos.csv
+p6.ninguna.chao.f0,52.279,resultados/p6_suma_estratos.csv
+p6.ninguna.chao.error,-11.721,resultados/p6_suma_estratos.csv
+p6.rol.chao.f0,54.301,resultados/p6_suma_estratos.csv
+p6.rol.chao.error,-9.699,resultados/p6_suma_estratos.csv
+p6.tamano.chao.f0,52.413,resultados/p6_suma_estratos.csv
+p6.tamano.chao.error,-11.587,resultados/p6_suma_estratos.csv
+p6.anio.jack1.f0,82.727,resultados/p6_suma_estratos.csv
+p6.anio.jack1.error,18.727,resultados/p6_suma_estratos.csv
+p6.ninguna.jack1.f0,82.727,resultados/p6_suma_estratos.csv
+p6.ninguna.jack1.error,18.727,resultados/p6_suma_estratos.csv
+p6.rol.jack1.f0,82.727,resultados/p6_suma_estratos.csv
+p6.rol.jack1.error,18.727,resultados/p6_suma_estratos.csv
+p6.tamano.jack1.f0,82.727,resultados/p6_suma_estratos.csv
+p6.tamano.jack1.error,18.727,resultados/p6_suma_estratos.csv
+p6.anio.lcmcr.f0,18.0,resultados/p6_suma_estratos.csv
+p6.anio.lcmcr.error,-46.0,resultados/p6_suma_estratos.csv
+p6.ninguna.lcmcr.f0,17.0,resultados/p6_suma_estratos.csv
+p6.ninguna.lcmcr.error,-47.0,resultados/p6_suma_estratos.csv
+p6.rol.lcmcr.f0,16.0,resultados/p6_suma_estratos.csv
+p6.rol.lcmcr.error,-48.0,resultados/p6_suma_estratos.csv
+p6.tamano.lcmcr.f0,16.0,resultados/p6_suma_estratos.csv
+p6.tamano.lcmcr.error,-48.0,resultados/p6_suma_estratos.csv
+p6.anio.Mth Darroch.f0,68.544,resultados/p6_suma_estratos.csv
+p6.anio.Mth Darroch.error,4.544,resultados/p6_suma_estratos.csv
+p6.ninguna.Mth Darroch.f0,66.524,resultados/p6_suma_estratos.csv
+p6.ninguna.Mth Darroch.error,2.524,resultados/p6_suma_estratos.csv
+p6.rol.Mth Darroch.f0,65.772,resultados/p6_suma_estratos.csv
+p6.rol.Mth Darroch.error,1.772,resultados/p6_suma_estratos.csv
+p6.tamano.Mth Darroch.f0,72.42,resultados/p6_suma_estratos.csv
+p6.tamano.Mth Darroch.error,8.42,resultados/p6_suma_estratos.csv
+p6.anio.MthD_BIC.f0,68.636,resultados/p6_suma_estratos.csv
+p6.anio.MthD_BIC.error,4.636,resultados/p6_suma_estratos.csv
+p6.ninguna.MthD_BIC.f0,70.31,resultados/p6_suma_estratos.csv
+p6.ninguna.MthD_BIC.error,6.31,resultados/p6_suma_estratos.csv
+p6.rol.MthD_BIC.f0,70.098,resultados/p6_suma_estratos.csv
+p6.rol.MthD_BIC.error,6.098,resultados/p6_suma_estratos.csv
+p6.tamano.MthD_BIC.f0,72.696,resultados/p6_suma_estratos.csv
+p6.tamano.MthD_BIC.error,8.696,resultados/p6_suma_estratos.csv
+p6.anio.rasch_ht.f0,104.913,resultados/p6_suma_estratos.csv
+p6.anio.rasch_ht.error,40.913,resultados/p6_suma_estratos.csv
+p6.ninguna.rasch_ht.f0,96.347,resultados/p6_suma_estratos.csv
+p6.ninguna.rasch_ht.error,32.347,resultados/p6_suma_estratos.csv
+p6.rol.rasch_ht.f0,95.353,resultados/p6_suma_estratos.csv
+p6.rol.rasch_ht.error,31.353,resultados/p6_suma_estratos.csv
+p6.tamano.rasch_ht.f0,109.933,resultados/p6_suma_estratos.csv
+p6.tamano.rasch_ht.error,45.933,resultados/p6_suma_estratos.csv
+p6.estrato.rol.firmante.chao.f0,5.682,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.firmante.verdad,9,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.firmante.jack1.f0,13.636,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.firmante.Mth Darroch.f0,10.216,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.firmante.MthD_BIC.f0,10.216,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.firmante.rasch_ht.f0,12.812,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.firmante.lcmcr.f0,3.0,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.lider.chao.f0,48.62,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.lider.verdad,55,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.lider.jack1.f0,69.091,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.lider.Mth Darroch.f0,55.556,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.lider.MthD_BIC.f0,59.882,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.lider.rasch_ht.f0,82.541,resultados/p6_estratos_LOCAL.csv
+p6.estrato.rol.lider.lcmcr.f0,13.0,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2024.chao.f0,36.379,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2024.verdad,29,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2024.jack1.f0,44.545,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2024.Mth Darroch.f0,39.988,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2024.MthD_BIC.f0,41.346,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2024.rasch_ht.f0,67.281,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2024.lcmcr.f0,10.0,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2025.chao.f0,19.091,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2025.verdad,35,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2025.jack1.f0,38.182,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2025.Mth Darroch.f0,28.556,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2025.MthD_BIC.f0,27.29,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2025.rasch_ht.f0,37.632,resultados/p6_estratos_LOCAL.csv
+p6.estrato.anio.2025.lcmcr.f0,8.0,resultados/p6_estratos_LOCAL.csv
+p7.sigma,1.54,resultados/p7_info.csv
+p7.f0_esperado_rasch,71.575,resultados/p7_info.csv
+p7.verdad_sim_mediana,71.0,resultados/p7_info.csv
+p7.verdad_sim_p2_5,57.0,resultados/p7_info.csv
+p7.verdad_sim_p97_5,86.0,resultados/p7_info.csv
+p7.simulaciones,500.0,resultados/p7_info.csv
+p7.prob_verdad_sim_ge_64,0.826,resultados/p7_info.csv
+p7.chao.error_sim_mediana,-31.216,resultados/p7_resumen.csv
+p7.chao.error_sim_p2_5,-54.77,resultados/p7_resumen.csv
+p7.chao.error_sim_p97_5,-0.135,resultados/p7_resumen.csv
+p7.chao.error_observado,-11.721,resultados/p7_resumen.csv
+p7.chao.percentil_observado,0.916,resultados/p7_resumen.csv
+p7.chao.simulaciones,500,resultados/p7_resumen.csv
+p7.cobertura.error_sim_mediana,-16.731,resultados/p7_resumen.csv
+p7.cobertura.error_sim_p2_5,-40.95,resultados/p7_resumen.csv
+p7.cobertura.error_sim_p97_5,12.683,resultados/p7_resumen.csv
+p7.cobertura.error_observado,4.515,resultados/p7_resumen.csv
+p7.cobertura.percentil_observado,0.936,resultados/p7_resumen.csv
+p7.cobertura.simulaciones,500,resultados/p7_resumen.csv
+p7.huggins_mt.error_sim_mediana,-66.019,resultados/p7_resumen.csv
+p7.huggins_mt.error_sim_p2_5,-81.967,resultados/p7_resumen.csv
+p7.huggins_mt.error_sim_p97_5,-51.425,resultados/p7_resumen.csv
+p7.huggins_mt.error_observado,-57.921,resultados/p7_resumen.csv
+p7.huggins_mt.percentil_observado,0.84,resultados/p7_resumen.csv
+p7.huggins_mt.simulaciones,500,resultados/p7_resumen.csv
+p7.jack1.error_sim_mediana,1.318,resultados/p7_resumen.csv
+p7.jack1.error_sim_p2_5,-21.434,resultados/p7_resumen.csv
+p7.jack1.error_sim_p97_5,27.507,resultados/p7_resumen.csv
+p7.jack1.error_observado,18.727,resultados/p7_resumen.csv
+p7.jack1.percentil_observado,0.916,resultados/p7_resumen.csv
+p7.jack1.simulaciones,500,resultados/p7_resumen.csv
+p7.jack2.error_sim_mediana,12.186,resultados/p7_resumen.csv
+p7.jack2.error_sim_p2_5,-25.227,resultados/p7_resumen.csv
+p7.jack2.error_sim_p97_5,53.775,resultados/p7_resumen.csv
+p7.jack2.error_observado,40.164,resultados/p7_resumen.csv
+p7.jack2.percentil_observado,0.928,resultados/p7_resumen.csv
+p7.jack2.simulaciones,500,resultados/p7_resumen.csv
+p7.lcmcr.error_sim_mediana,-51.0,resultados/p7_resumen.csv
+p7.lcmcr.error_sim_p2_5,-69.0,resultados/p7_resumen.csv
+p7.lcmcr.error_sim_p97_5,-29.475,resultados/p7_resumen.csv
+p7.lcmcr.error_observado,-47.0,resultados/p7_resumen.csv
+p7.lcmcr.percentil_observado,0.62,resultados/p7_resumen.csv
+p7.lcmcr.simulaciones,100,resultados/p7_resumen.csv
+p7.M0.error_sim_mediana,-61.045,resultados/p7_resumen.csv
+p7.M0.error_sim_p2_5,-78.035,resultados/p7_resumen.csv
+p7.M0.error_sim_p97_5,-45.138,resultados/p7_resumen.csv
+p7.M0.error_observado,-51.988,resultados/p7_resumen.csv
+p7.M0.percentil_observado,0.856,resultados/p7_resumen.csv
+p7.M0.simulaciones,500,resultados/p7_resumen.csv
+p7.Mh Chao.error_sim_mediana,-31.545,resultados/p7_resumen.csv
+p7.Mh Chao.error_sim_p2_5,-54.35,resultados/p7_resumen.csv
+p7.Mh Chao.error_sim_p97_5,-0.436,resultados/p7_resumen.csv
+p7.Mh Chao.error_observado,-11.721,resultados/p7_resumen.csv
+p7.Mh Chao.percentil_observado,0.92,resultados/p7_resumen.csv
+p7.Mh Chao.simulaciones,500,resultados/p7_resumen.csv
+p7.Mh Darroch.error_sim_mediana,-31.416,resultados/p7_resumen.csv
+p7.Mh Darroch.error_sim_p2_5,-53.196,resultados/p7_resumen.csv
+p7.Mh Darroch.error_sim_p97_5,-6.123,resultados/p7_resumen.csv
+p7.Mh Darroch.error_observado,-13.165,resultados/p7_resumen.csv
+p7.Mh Darroch.percentil_observado,0.926,resultados/p7_resumen.csv
+p7.Mh Darroch.simulaciones,500,resultados/p7_resumen.csv
+p7.Mh Poisson.error_sim_mediana,-58.751,resultados/p7_resumen.csv
+p7.Mh Poisson.error_sim_p2_5,-76.026,resultados/p7_resumen.csv
+p7.Mh Poisson.error_sim_p97_5,-42.738,resultados/p7_resumen.csv
+p7.Mh Poisson.error_observado,-49.48,resultados/p7_resumen.csv
+p7.Mh Poisson.percentil_observado,0.86,resultados/p7_resumen.csv
+p7.Mh Poisson.simulaciones,500,resultados/p7_resumen.csv
+p7.Mt.error_sim_mediana,-66.019,resultados/p7_resumen.csv
+p7.Mt.error_sim_p2_5,-81.967,resultados/p7_resumen.csv
+p7.Mt.error_sim_p97_5,-51.425,resultados/p7_resumen.csv
+p7.Mt.error_observado,-57.921,resultados/p7_resumen.csv
+p7.Mt.percentil_observado,0.84,resultados/p7_resumen.csv
+p7.Mt.simulaciones,500,resultados/p7_resumen.csv
+p7.Mt_AIC.error_sim_mediana,-24.447,resultados/p7_resumen.csv
+p7.Mt_AIC.error_sim_p2_5,-50.897,resultados/p7_resumen.csv
+p7.Mt_AIC.error_sim_p97_5,16.769,resultados/p7_resumen.csv
+p7.Mt_AIC.error_observado,-2.655,resultados/p7_resumen.csv
+p7.Mt_AIC.percentil_observado,0.89,resultados/p7_resumen.csv
+p7.Mt_AIC.simulaciones,100,resultados/p7_resumen.csv
+p7.Mt_BIC.error_sim_mediana,-37.276,resultados/p7_resumen.csv
+p7.Mt_BIC.error_sim_p2_5,-65.042,resultados/p7_resumen.csv
+p7.Mt_BIC.error_sim_p97_5,-5.058,resultados/p7_resumen.csv
+p7.Mt_BIC.error_observado,-15.656,resultados/p7_resumen.csv
+p7.Mt_BIC.percentil_observado,0.94,resultados/p7_resumen.csv
+p7.Mt_BIC.simulaciones,100,resultados/p7_resumen.csv
+p7.Mth Chao.error_sim_mediana,-37.14,resultados/p7_resumen.csv
+p7.Mth Chao.error_sim_p2_5,-58.643,resultados/p7_resumen.csv
+p7.Mth Chao.error_sim_p97_5,-9.479,resultados/p7_resumen.csv
+p7.Mth Chao.error_observado,-19.478,resultados/p7_resumen.csv
+p7.Mth Chao.percentil_observado,0.916,resultados/p7_resumen.csv
+p7.Mth Chao.simulaciones,500,resultados/p7_resumen.csv
+p7.Mth Darroch.error_sim_mediana,-21.686,resultados/p7_resumen.csv
+p7.Mth Darroch.error_sim_p2_5,-46.382,resultados/p7_resumen.csv
+p7.Mth Darroch.error_sim_p97_5,6.275,resultados/p7_resumen.csv
+p7.Mth Darroch.error_observado,2.524,resultados/p7_resumen.csv
+p7.Mth Darroch.percentil_observado,0.95,resultados/p7_resumen.csv
+p7.Mth Darroch.simulaciones,500,resultados/p7_resumen.csv
+p7.Mth Poisson.error_sim_mediana,-63.894,resultados/p7_resumen.csv
+p7.Mth Poisson.error_sim_p2_5,-80.406,resultados/p7_resumen.csv
+p7.Mth Poisson.error_sim_p97_5,-48.369,resultados/p7_resumen.csv
+p7.Mth Poisson.error_observado,-54.844,resultados/p7_resumen.csv
+p7.Mth Poisson.percentil_observado,0.87,resultados/p7_resumen.csv
+p7.Mth Poisson.simulaciones,500,resultados/p7_resumen.csv
+p7.MthD_AIC.error_sim_mediana,-18.327,resultados/p7_resumen.csv
+p7.MthD_AIC.error_sim_p2_5,-45.454,resultados/p7_resumen.csv
+p7.MthD_AIC.error_sim_p97_5,19.092,resultados/p7_resumen.csv
+p7.MthD_AIC.error_observado,0.545,resultados/p7_resumen.csv
+p7.MthD_AIC.percentil_observado,0.86,resultados/p7_resumen.csv
+p7.MthD_AIC.simulaciones,100,resultados/p7_resumen.csv
+p7.MthD_BIC.error_sim_mediana,-19.832,resultados/p7_resumen.csv
+p7.MthD_BIC.error_sim_p2_5,-45.965,resultados/p7_resumen.csv
+p7.MthD_BIC.error_sim_p97_5,15.702,resultados/p7_resumen.csv
+p7.MthD_BIC.error_observado,6.31,resultados/p7_resumen.csv
+p7.MthD_BIC.percentil_observado,0.94,resultados/p7_resumen.csv
+p7.MthD_BIC.simulaciones,100,resultados/p7_resumen.csv
+p7.rasch_ht.error_sim_mediana,-5.652,resultados/p7_resumen.csv
+p7.rasch_ht.error_sim_p2_5,-38.214,resultados/p7_resumen.csv
+p7.rasch_ht.error_sim_p97_5,37.007,resultados/p7_resumen.csv
+p7.rasch_ht.error_observado,32.347,resultados/p7_resumen.csv
+p7.rasch_ht.percentil_observado,0.956,resultados/p7_resumen.csv
+p7.rasch_ht.simulaciones,500,resultados/p7_resumen.csv
+p7.zelterman.error_sim_mediana,-3.861,resultados/p7_resumen.csv
+p7.zelterman.error_sim_p2_5,-48.011,resultados/p7_resumen.csv
+p7.zelterman.error_sim_p97_5,58.395,resultados/p7_resumen.csv
+p7.zelterman.error_observado,27.551,resultados/p7_resumen.csv
+p7.zelterman.percentil_observado,0.882,resultados/p7_resumen.csv
+p7.zelterman.simulaciones,500,resultados/p7_resumen.csv
+p7.esperado_k0,71.57,resultados/p7_ajuste_rasch_LOCAL.csv
+p7.esperado_k1,80.07,resultados/p7_ajuste_rasch_LOCAL.csv
+p7.esperado_k2,73.79,resultados/p7_ajuste_rasch_LOCAL.csv
+p7.esperado_k7_o_mas,18.91,resultados/p7_ajuste_rasch_LOCAL.csv
+p8.base.chao.error,-11.721,resultados/p8_enlace_LOCAL.csv
+p8.base.zelterman.error,27.551,resultados/p8_enlace_LOCAL.csv
+p8.base.cobertura.error,4.515,resultados/p8_enlace_LOCAL.csv
+p8.base.jack1.error,18.727,resultados/p8_enlace_LOCAL.csv
+p8.base.jack2.error,40.164,resultados/p8_enlace_LOCAL.csv
+p8.base.M0.error,-51.988,resultados/p8_enlace_LOCAL.csv
+p8.base.Mt.error,-57.921,resultados/p8_enlace_LOCAL.csv
+p8.base.Mh Chao.error,-11.721,resultados/p8_enlace_LOCAL.csv
+p8.base.Mh Poisson.error,-49.48,resultados/p8_enlace_LOCAL.csv
+p8.base.Mh Darroch.error,-13.165,resultados/p8_enlace_LOCAL.csv
+p8.base.Mth Chao.error,-19.478,resultados/p8_enlace_LOCAL.csv
+p8.base.Mth Poisson.error,-54.844,resultados/p8_enlace_LOCAL.csv
+p8.base.Mth Darroch.error,2.524,resultados/p8_enlace_LOCAL.csv
+p8.base.Mt_BIC.error,-15.656,resultados/p8_enlace_LOCAL.csv
+p8.base.Mt_AIC.error,-2.655,resultados/p8_enlace_LOCAL.csv
+p8.base.MthD_BIC.error,6.31,resultados/p8_enlace_LOCAL.csv
+p8.base.MthD_AIC.error,0.545,resultados/p8_enlace_LOCAL.csv
+p8.base.huggins_mt.error,-57.921,resultados/p8_enlace_LOCAL.csv
+p8.base.rasch_ht.error,32.347,resultados/p8_enlace_LOCAL.csv
+p8.base.lcmcr.error,-47.0,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.chao.error,-14.303,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.zelterman.error,21.653,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.cobertura.error,5.512,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.jack1.error,17.364,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.jack2.error,39.864,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.M0.error,-54.88,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.Mt.error,-61.337,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.Mh Chao.error,-14.303,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.Mh Poisson.error,-52.121,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.Mh Darroch.error,-12.216,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.Mth Chao.error,-21.937,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.Mth Poisson.error,-57.938,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.Mth Darroch.error,4.117,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.Mt_BIC.error,-15.82,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.Mt_AIC.error,-8.974,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.MthD_BIC.error,5.894,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.MthD_AIC.error,1.815,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.huggins_mt.error,-61.337,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.rasch_ht.error,36.717,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.lcmcr.error,-51.0,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.chao.error,-10.873,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.zelterman.error,26.523,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.cobertura.error,6.02,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.jack1.error,20.545,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.jack2.error,42.145,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.M0.error,-50.08,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.Mt.error,-57.073,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.Mh Chao.error,-10.873,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.Mh Poisson.error,-47.675,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.Mh Darroch.error,-13.049,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.Mth Chao.error,-19.115,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.Mth Poisson.error,-54.646,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.Mth Darroch.error,-0.023,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.Mt_BIC.error,-13.887,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.Mt_AIC.error,1.425,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.MthD_BIC.error,2.642,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.MthD_AIC.error,11.586,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.huggins_mt.error,-57.073,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.rasch_ht.error,24.975,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.lcmcr.error,-46.0,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.chao.error,-13.457,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.zelterman.error,20.668,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.cobertura.error,7.146,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.jack1.error,19.182,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.jack2.error,41.845,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.M0.error,-52.589,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.Mt.error,-60.237,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.Mh Chao.error,-13.351,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.Mh Poisson.error,-49.954,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.Mh Darroch.error,-11.647,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.Mth Chao.error,-21.616,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.Mth Poisson.error,-57.545,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.Mth Darroch.error,1.95,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.Mt_BIC.error,-14.166,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.Mt_AIC.error,-6.986,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.MthD_BIC.error,2.785,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.MthD_AIC.error,4.291,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.huggins_mt.error,-60.237,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.rasch_ht.error,28.862,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.lcmcr.error,-49.0,resultados/p8_enlace_LOCAL.csv
+p8.base.celdas_quitadas,0,resultados/p8_enlace_LOCAL.csv
+p8.base.verdad,64,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.celdas_quitadas,54,resultados/p8_enlace_LOCAL.csv
+p8.sin_adjudicadas.verdad,69,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.celdas_quitadas,87,resultados/p8_enlace_LOCAL.csv
+p8.sin_ambas.verdad,69,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.celdas_quitadas,33,resultados/p8_enlace_LOCAL.csv
+p8.sin_wayback.verdad,64,resultados/p8_enlace_LOCAL.csv
+m8.control.2022.victimas,231,datos/marco8/control_marco8.json
+m8.control.2022.todo_observado,210,datos/marco8/control_marco8.json
+m8.control.2022.con_nota,150,datos/marco8/control_marco8.json
+m8.control.2022.sin_nota,81,datos/marco8/control_marco8.json
+m8.control.2022.sin_nota_todo_observado,72,datos/marco8/control_marco8.json
+m8.control.2022.celdas_con_nota,272,datos/marco8/control_marco8.json
+m8.control.2022.celdas_cero,1553,datos/marco8/control_marco8.json
+m8.control.2022.celdas_sin_observar,23,datos/marco8/control_marco8.json
+m8.control.2022.coincide,True,datos/marco8/control_marco8.json
+m8.control.2023.victimas,228,datos/marco8/control_marco8.json
+m8.control.2023.todo_observado,141,datos/marco8/control_marco8.json
+m8.control.2023.con_nota,118,datos/marco8/control_marco8.json
+m8.control.2023.sin_nota,110,datos/marco8/control_marco8.json
+m8.control.2023.sin_nota_todo_observado,65,datos/marco8/control_marco8.json
+m8.control.2023.celdas_con_nota,187,datos/marco8/control_marco8.json
+m8.control.2023.celdas_cero,1550,datos/marco8/control_marco8.json
+m8.control.2023.celdas_sin_observar,87,datos/marco8/control_marco8.json
+m8.control.2023.coincide,True,datos/marco8/control_marco8.json
+m8.control.2024.victimas,196,datos/marco8/control_marco8.json
+m8.control.2024.todo_observado,170,datos/marco8/control_marco8.json
+m8.control.2024.con_nota,121,datos/marco8/control_marco8.json
+m8.control.2024.sin_nota,75,datos/marco8/control_marco8.json
+m8.control.2024.sin_nota_todo_observado,67,datos/marco8/control_marco8.json
+m8.control.2024.celdas_con_nota,251,datos/marco8/control_marco8.json
+m8.control.2024.celdas_cero,1284,datos/marco8/control_marco8.json
+m8.control.2024.celdas_sin_observar,33,datos/marco8/control_marco8.json
+m8.control.2024.coincide,True,datos/marco8/control_marco8.json
+m8.control.2025.victimas,222,datos/marco8/control_marco8.json
+m8.control.2025.todo_observado,197,datos/marco8/control_marco8.json
+m8.control.2025.con_nota,157,datos/marco8/control_marco8.json
+m8.control.2025.sin_nota,65,datos/marco8/control_marco8.json
+m8.control.2025.sin_nota_todo_observado,60,datos/marco8/control_marco8.json
+m8.control.2025.celdas_con_nota,305,datos/marco8/control_marco8.json
+m8.control.2025.celdas_cero,1437,datos/marco8/control_marco8.json
+m8.control.2025.celdas_sin_observar,34,datos/marco8/control_marco8.json
+m8.control.2025.coincide,True,datos/marco8/control_marco8.json
+m8.2022.i.chao.f0,70.046,resultados/m8_tabla_estimadores.csv
+m8.2022.i.chao.lo,39.176,resultados/m8_tabla_estimadores.csv
+m8.2022.i.chao.hi,125.241,resultados/m8_tabla_estimadores.csv
+m8.2022.i.chao.error,-10.954,resultados/m8_tabla_estimadores.csv
+m8.2022.i.chao.verdad,81,resultados/m8_tabla_estimadores.csv
+m8.2022.i.chao.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.i.chao.universo,231,resultados/m8_tabla_estimadores.csv
+m8.2022.i.chao.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2022.i.cobertura.f0,122.77,resultados/m8_tabla_estimadores.csv
+m8.2022.i.cobertura.lo,73.181,resultados/m8_tabla_estimadores.csv
+m8.2022.i.cobertura.hi,194.145,resultados/m8_tabla_estimadores.csv
+m8.2022.i.cobertura.error,41.77,resultados/m8_tabla_estimadores.csv
+m8.2022.i.cobertura.verdad,81,resultados/m8_tabla_estimadores.csv
+m8.2022.i.cobertura.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.i.cobertura.universo,231,resultados/m8_tabla_estimadores.csv
+m8.2022.i.cobertura.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mt.f0,17.248,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mt.lo,7.259,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mt.hi,29.329,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mt.error,-63.752,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mt.verdad,81,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mt.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mt.universo,231,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mth Darroch.f0,112.286,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mth Darroch.lo,55.05,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mth Darroch.hi,202.063,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mth Darroch.error,31.286,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mth Darroch.verdad,81,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mth Darroch.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mth Darroch.universo,231,resultados/m8_tabla_estimadores.csv
+m8.2022.i.Mth Darroch.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_BIC.f0,112.286,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_BIC.lo,55.05,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_BIC.hi,202.063,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_BIC.error,31.286,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_BIC.verdad,81,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_BIC.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_BIC.universo,231,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_BIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_AIC.f0,112.286,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_AIC.lo,55.05,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_AIC.hi,202.063,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_AIC.error,31.286,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_AIC.verdad,81,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_AIC.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_AIC.universo,231,resultados/m8_tabla_estimadores.csv
+m8.2022.i.MthD_AIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2022.i.huggins_mt.f0,17.248,resultados/m8_tabla_estimadores.csv
+m8.2022.i.huggins_mt.lo,9.246,resultados/m8_tabla_estimadores.csv
+m8.2022.i.huggins_mt.hi,32.172,resultados/m8_tabla_estimadores.csv
+m8.2022.i.huggins_mt.error,-63.752,resultados/m8_tabla_estimadores.csv
+m8.2022.i.huggins_mt.verdad,81,resultados/m8_tabla_estimadores.csv
+m8.2022.i.huggins_mt.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.i.huggins_mt.universo,231,resultados/m8_tabla_estimadores.csv
+m8.2022.i.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2022.i.rasch_ht.f0,224.189,resultados/m8_tabla_estimadores.csv
+m8.2022.i.rasch_ht.lo,69.995,resultados/m8_tabla_estimadores.csv
+m8.2022.i.rasch_ht.hi,718.063,resultados/m8_tabla_estimadores.csv
+m8.2022.i.rasch_ht.error,143.189,resultados/m8_tabla_estimadores.csv
+m8.2022.i.rasch_ht.verdad,81,resultados/m8_tabla_estimadores.csv
+m8.2022.i.rasch_ht.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.i.rasch_ht.universo,231,resultados/m8_tabla_estimadores.csv
+m8.2022.i.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2022.i.lcmcr.f0,21.0,resultados/m8_tabla_estimadores.csv
+m8.2022.i.lcmcr.lo,10.0,resultados/m8_tabla_estimadores.csv
+m8.2022.i.lcmcr.hi,43.025,resultados/m8_tabla_estimadores.csv
+m8.2022.i.lcmcr.error,-60.0,resultados/m8_tabla_estimadores.csv
+m8.2022.i.lcmcr.verdad,81,resultados/m8_tabla_estimadores.csv
+m8.2022.i.lcmcr.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.i.lcmcr.universo,231,resultados/m8_tabla_estimadores.csv
+m8.2022.i.lcmcr.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.chao.f0,63.051,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.chao.lo,34.19,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.chao.hi,116.276,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.chao.error,-8.949,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.chao.verdad,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.chao.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.chao.universo,210,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.chao.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.cobertura.f0,106.577,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.cobertura.lo,63.128,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.cobertura.hi,170.154,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.cobertura.error,34.577,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.cobertura.verdad,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.cobertura.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.cobertura.universo,210,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.cobertura.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mt.f0,13.681,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mt.lo,5.031,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mt.hi,24.182,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mt.error,-58.319,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mt.verdad,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mt.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mt.universo,210,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mth Darroch.f0,91.632,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mth Darroch.lo,43.076,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mth Darroch.hi,168.512,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mth Darroch.error,19.632,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mth Darroch.verdad,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mth Darroch.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mth Darroch.universo,210,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.Mth Darroch.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_BIC.f0,91.632,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_BIC.lo,43.076,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_BIC.hi,168.512,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_BIC.error,19.632,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_BIC.verdad,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_BIC.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_BIC.universo,210,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_BIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_AIC.f0,101.329,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_AIC.lo,46.877,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_AIC.hi,190.739,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_AIC.error,29.329,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_AIC.verdad,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_AIC.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_AIC.universo,210,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.MthD_AIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.huggins_mt.f0,13.681,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.huggins_mt.lo,6.935,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.huggins_mt.hi,26.99,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.huggins_mt.error,-58.319,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.huggins_mt.verdad,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.huggins_mt.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.huggins_mt.universo,210,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.rasch_ht.f0,182.612,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.rasch_ht.lo,56.557,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.rasch_ht.hi,589.619,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.rasch_ht.error,110.612,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.rasch_ht.verdad,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.rasch_ht.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.rasch_ht.universo,210,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.lcmcr.f0,17.0,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.lcmcr.lo,7.0,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.lcmcr.hi,44.0,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.lcmcr.error,-55.0,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.lcmcr.verdad,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.lcmcr.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.lcmcr.universo,210,resultados/m8_tabla_estimadores.csv
+m8.2022.ii.lcmcr.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.huggins_mt.f0,17.513,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.huggins_mt.lo,9.411,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.huggins_mt.hi,32.589,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.huggins_mt.error,-63.487,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.huggins_mt.verdad,81,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.huggins_mt.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.huggins_mt.universo,231,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.rasch_ht.f0,217.983,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.rasch_ht.lo,68.626,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.rasch_ht.hi,692.403,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.rasch_ht.error,136.983,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.rasch_ht.verdad,81,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.rasch_ht.cota,72,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.rasch_ht.universo,231,resultados/m8_tabla_estimadores.csv
+m8.2022.iii.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.i.chao.f0,129.697,resultados/m8_tabla_estimadores.csv
+m8.2023.i.chao.lo,68.921,resultados/m8_tabla_estimadores.csv
+m8.2023.i.chao.hi,244.066,resultados/m8_tabla_estimadores.csv
+m8.2023.i.chao.error,19.697,resultados/m8_tabla_estimadores.csv
+m8.2023.i.chao.verdad,110,resultados/m8_tabla_estimadores.csv
+m8.2023.i.chao.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.i.chao.universo,228,resultados/m8_tabla_estimadores.csv
+m8.2023.i.chao.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.i.cobertura.f0,178.048,resultados/m8_tabla_estimadores.csv
+m8.2023.i.cobertura.lo,103.385,resultados/m8_tabla_estimadores.csv
+m8.2023.i.cobertura.hi,298.83,resultados/m8_tabla_estimadores.csv
+m8.2023.i.cobertura.error,68.048,resultados/m8_tabla_estimadores.csv
+m8.2023.i.cobertura.verdad,110,resultados/m8_tabla_estimadores.csv
+m8.2023.i.cobertura.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.i.cobertura.universo,228,resultados/m8_tabla_estimadores.csv
+m8.2023.i.cobertura.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mt.f0,25.796,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mt.lo,11.661,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mt.hi,44.134,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mt.error,-84.204,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mt.verdad,110,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mt.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mt.universo,228,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mth Darroch.f0,115.229,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mth Darroch.lo,49.771,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mth Darroch.hi,226.049,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mth Darroch.error,5.229,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mth Darroch.verdad,110,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mth Darroch.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mth Darroch.universo,228,resultados/m8_tabla_estimadores.csv
+m8.2023.i.Mth Darroch.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_BIC.f0,115.229,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_BIC.lo,49.771,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_BIC.hi,226.049,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_BIC.error,5.229,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_BIC.verdad,110,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_BIC.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_BIC.universo,228,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_BIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_AIC.f0,163.123,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_AIC.lo,59.21,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_AIC.hi,387.093,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_AIC.error,53.123,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_AIC.verdad,110,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_AIC.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_AIC.universo,228,resultados/m8_tabla_estimadores.csv
+m8.2023.i.MthD_AIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.i.huggins_mt.f0,25.796,resultados/m8_tabla_estimadores.csv
+m8.2023.i.huggins_mt.lo,14.018,resultados/m8_tabla_estimadores.csv
+m8.2023.i.huggins_mt.hi,47.47,resultados/m8_tabla_estimadores.csv
+m8.2023.i.huggins_mt.error,-84.204,resultados/m8_tabla_estimadores.csv
+m8.2023.i.huggins_mt.verdad,110,resultados/m8_tabla_estimadores.csv
+m8.2023.i.huggins_mt.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.i.huggins_mt.universo,228,resultados/m8_tabla_estimadores.csv
+m8.2023.i.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2023.i.rasch_ht.f0,277.105,resultados/m8_tabla_estimadores.csv
+m8.2023.i.rasch_ht.lo,62.855,resultados/m8_tabla_estimadores.csv
+m8.2023.i.rasch_ht.hi,1221.655,resultados/m8_tabla_estimadores.csv
+m8.2023.i.rasch_ht.error,167.105,resultados/m8_tabla_estimadores.csv
+m8.2023.i.rasch_ht.verdad,110,resultados/m8_tabla_estimadores.csv
+m8.2023.i.rasch_ht.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.i.rasch_ht.universo,228,resultados/m8_tabla_estimadores.csv
+m8.2023.i.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.i.lcmcr.f0,24.0,resultados/m8_tabla_estimadores.csv
+m8.2023.i.lcmcr.lo,11.0,resultados/m8_tabla_estimadores.csv
+m8.2023.i.lcmcr.hi,48.0,resultados/m8_tabla_estimadores.csv
+m8.2023.i.lcmcr.error,-86.0,resultados/m8_tabla_estimadores.csv
+m8.2023.i.lcmcr.verdad,110,resultados/m8_tabla_estimadores.csv
+m8.2023.i.lcmcr.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.i.lcmcr.universo,228,resultados/m8_tabla_estimadores.csv
+m8.2023.i.lcmcr.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.chao.f0,77.538,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.chao.lo,35.429,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.chao.hi,169.699,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.chao.error,12.538,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.chao.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.chao.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.chao.universo,141,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.chao.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.cobertura.f0,100.081,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.cobertura.lo,49.69,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.cobertura.hi,192.058,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.cobertura.error,35.081,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.cobertura.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.cobertura.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.cobertura.universo,141,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.cobertura.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mt.f0,16.023,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mt.lo,5.593,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mt.hi,30.15,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mt.error,-48.977,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mt.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mt.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mt.universo,141,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mth Darroch.f0,76.566,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mth Darroch.lo,27.878,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mth Darroch.hi,166.832,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mth Darroch.error,11.566,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mth Darroch.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mth Darroch.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mth Darroch.universo,141,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.Mth Darroch.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_BIC.f0,76.566,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_BIC.lo,27.878,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_BIC.hi,166.832,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_BIC.error,11.566,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_BIC.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_BIC.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_BIC.universo,141,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_BIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_AIC.f0,144.586,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_AIC.lo,43.839,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_AIC.hi,413.116,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_AIC.error,79.586,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_AIC.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_AIC.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_AIC.universo,141,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.MthD_AIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.huggins_mt.f0,16.023,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.huggins_mt.lo,7.702,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.huggins_mt.hi,33.336,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.huggins_mt.error,-48.977,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.huggins_mt.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.huggins_mt.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.huggins_mt.universo,141,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.rasch_ht.f0,209.32,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.rasch_ht.lo,35.609,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.rasch_ht.hi,1230.457,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.rasch_ht.error,144.32,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.rasch_ht.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.rasch_ht.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.rasch_ht.universo,141,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.lcmcr.f0,14.0,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.lcmcr.lo,5.0,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.lcmcr.hi,32.0,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.lcmcr.error,-51.0,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.lcmcr.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.lcmcr.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.lcmcr.universo,141,resultados/m8_tabla_estimadores.csv
+m8.2023.ii.lcmcr.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.huggins_mt.f0,25.737,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.huggins_mt.lo,13.982,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.huggins_mt.hi,47.377,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.huggins_mt.error,-84.263,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.huggins_mt.verdad,110,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.huggins_mt.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.huggins_mt.universo,228,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.rasch_ht.f0,303.461,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.rasch_ht.lo,64.811,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.rasch_ht.hi,1420.881,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.rasch_ht.error,193.461,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.rasch_ht.verdad,110,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.rasch_ht.cota,65,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.rasch_ht.universo,228,resultados/m8_tabla_estimadores.csv
+m8.2023.iii.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2024.i.chao.f0,27.643,resultados/m8_tabla_estimadores.csv
+m8.2024.i.chao.lo,13.466,resultados/m8_tabla_estimadores.csv
+m8.2024.i.chao.hi,56.745,resultados/m8_tabla_estimadores.csv
+m8.2024.i.chao.error,-47.357,resultados/m8_tabla_estimadores.csv
+m8.2024.i.chao.verdad,75,resultados/m8_tabla_estimadores.csv
+m8.2024.i.chao.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.i.chao.universo,196,resultados/m8_tabla_estimadores.csv
+m8.2024.i.chao.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2024.i.cobertura.f0,53.235,resultados/m8_tabla_estimadores.csv
+m8.2024.i.cobertura.lo,24.694,resultados/m8_tabla_estimadores.csv
+m8.2024.i.cobertura.hi,89.381,resultados/m8_tabla_estimadores.csv
+m8.2024.i.cobertura.error,-21.765,resultados/m8_tabla_estimadores.csv
+m8.2024.i.cobertura.verdad,75,resultados/m8_tabla_estimadores.csv
+m8.2024.i.cobertura.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.i.cobertura.universo,196,resultados/m8_tabla_estimadores.csv
+m8.2024.i.cobertura.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mt.f0,9.51,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mt.lo,2.696,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mt.hi,17.697,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mt.error,-65.49,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mt.verdad,75,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mt.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mt.universo,196,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mth Darroch.f0,54.103,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mth Darroch.lo,22.583,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mth Darroch.hi,104.139,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mth Darroch.error,-20.897,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mth Darroch.verdad,75,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mth Darroch.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mth Darroch.universo,196,resultados/m8_tabla_estimadores.csv
+m8.2024.i.Mth Darroch.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_BIC.f0,68.609,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_BIC.lo,28.757,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_BIC.hi,137.451,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_BIC.error,-6.391,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_BIC.verdad,75,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_BIC.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_BIC.universo,196,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_BIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_AIC.f0,60.588,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_AIC.lo,25.175,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_AIC.hi,120.991,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_AIC.error,-14.412,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_AIC.verdad,75,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_AIC.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_AIC.universo,196,resultados/m8_tabla_estimadores.csv
+m8.2024.i.MthD_AIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2024.i.huggins_mt.f0,9.51,resultados/m8_tabla_estimadores.csv
+m8.2024.i.huggins_mt.lo,4.442,resultados/m8_tabla_estimadores.csv
+m8.2024.i.huggins_mt.hi,20.362,resultados/m8_tabla_estimadores.csv
+m8.2024.i.huggins_mt.error,-65.49,resultados/m8_tabla_estimadores.csv
+m8.2024.i.huggins_mt.verdad,75,resultados/m8_tabla_estimadores.csv
+m8.2024.i.huggins_mt.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.i.huggins_mt.universo,196,resultados/m8_tabla_estimadores.csv
+m8.2024.i.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2024.i.rasch_ht.f0,70.441,resultados/m8_tabla_estimadores.csv
+m8.2024.i.rasch_ht.lo,27.435,resultados/m8_tabla_estimadores.csv
+m8.2024.i.rasch_ht.hi,180.862,resultados/m8_tabla_estimadores.csv
+m8.2024.i.rasch_ht.error,-4.559,resultados/m8_tabla_estimadores.csv
+m8.2024.i.rasch_ht.verdad,75,resultados/m8_tabla_estimadores.csv
+m8.2024.i.rasch_ht.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.i.rasch_ht.universo,196,resultados/m8_tabla_estimadores.csv
+m8.2024.i.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2024.i.lcmcr.f0,14.0,resultados/m8_tabla_estimadores.csv
+m8.2024.i.lcmcr.lo,5.0,resultados/m8_tabla_estimadores.csv
+m8.2024.i.lcmcr.hi,28.0,resultados/m8_tabla_estimadores.csv
+m8.2024.i.lcmcr.error,-61.0,resultados/m8_tabla_estimadores.csv
+m8.2024.i.lcmcr.verdad,75,resultados/m8_tabla_estimadores.csv
+m8.2024.i.lcmcr.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.i.lcmcr.universo,196,resultados/m8_tabla_estimadores.csv
+m8.2024.i.lcmcr.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.chao.f0,29.863,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.chao.lo,14.264,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.chao.hi,62.52,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.chao.error,-37.137,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.chao.verdad,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.chao.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.chao.universo,170,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.chao.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.cobertura.f0,58.179,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.cobertura.lo,28.25,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.cobertura.hi,97.918,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.cobertura.error,-8.821,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.cobertura.verdad,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.cobertura.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.cobertura.universo,170,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.cobertura.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mt.f0,9.311,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mt.lo,2.496,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mt.hi,17.646,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mt.error,-57.689,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mt.verdad,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mt.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mt.universo,170,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mth Darroch.f0,65.533,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mth Darroch.lo,27.477,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mth Darroch.hi,128.84,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mth Darroch.error,-1.467,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mth Darroch.verdad,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mth Darroch.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mth Darroch.universo,170,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.Mth Darroch.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_BIC.f0,64.738,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_BIC.lo,27.233,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_BIC.hi,127.827,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_BIC.error,-2.262,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_BIC.verdad,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_BIC.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_BIC.universo,170,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_BIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_AIC.f0,66.319,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_AIC.lo,28.038,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_AIC.hi,130.388,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_AIC.error,-0.681,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_AIC.verdad,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_AIC.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_AIC.universo,170,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.MthD_AIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.huggins_mt.f0,9.311,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.huggins_mt.lo,4.256,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.huggins_mt.hi,20.369,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.huggins_mt.error,-57.689,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.huggins_mt.verdad,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.huggins_mt.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.huggins_mt.universo,170,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.rasch_ht.f0,106.747,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.rasch_ht.lo,33.976,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.rasch_ht.hi,335.381,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.rasch_ht.error,39.747,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.rasch_ht.verdad,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.rasch_ht.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.rasch_ht.universo,170,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.lcmcr.f0,18.0,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.lcmcr.lo,7.0,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.lcmcr.hi,37.0,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.lcmcr.error,-49.0,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.lcmcr.verdad,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.lcmcr.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.lcmcr.universo,170,resultados/m8_tabla_estimadores.csv
+m8.2024.ii.lcmcr.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.huggins_mt.f0,9.592,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.huggins_mt.lo,4.489,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.huggins_mt.hi,20.495,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.huggins_mt.error,-65.408,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.huggins_mt.verdad,75,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.huggins_mt.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.huggins_mt.universo,196,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.rasch_ht.f0,85.633,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.rasch_ht.lo,31.782,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.rasch_ht.hi,230.732,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.rasch_ht.error,10.633,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.rasch_ht.verdad,75,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.rasch_ht.cota,67,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.rasch_ht.universo,196,resultados/m8_tabla_estimadores.csv
+m8.2024.iii.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.i.chao.f0,42.034,resultados/m8_tabla_estimadores.csv
+m8.2025.i.chao.lo,22.916,resultados/m8_tabla_estimadores.csv
+m8.2025.i.chao.hi,77.103,resultados/m8_tabla_estimadores.csv
+m8.2025.i.chao.error,-22.966,resultados/m8_tabla_estimadores.csv
+m8.2025.i.chao.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2025.i.chao.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.i.chao.universo,222,resultados/m8_tabla_estimadores.csv
+m8.2025.i.chao.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.i.cobertura.f0,84.521,resultados/m8_tabla_estimadores.csv
+m8.2025.i.cobertura.lo,46.714,resultados/m8_tabla_estimadores.csv
+m8.2025.i.cobertura.hi,130.32,resultados/m8_tabla_estimadores.csv
+m8.2025.i.cobertura.error,19.521,resultados/m8_tabla_estimadores.csv
+m8.2025.i.cobertura.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2025.i.cobertura.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.i.cobertura.universo,222,resultados/m8_tabla_estimadores.csv
+m8.2025.i.cobertura.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mt.f0,15.999,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mt.lo,6.682,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mt.hi,27.061,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mt.error,-49.001,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mt.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mt.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mt.universo,222,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mth Darroch.f0,78.716,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mth Darroch.lo,37.891,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mth Darroch.hi,139.954,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mth Darroch.error,13.716,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mth Darroch.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mth Darroch.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mth Darroch.universo,222,resultados/m8_tabla_estimadores.csv
+m8.2025.i.Mth Darroch.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_BIC.f0,77.773,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_BIC.lo,37.293,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_BIC.hi,138.521,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_BIC.error,12.773,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_BIC.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_BIC.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_BIC.universo,222,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_BIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_AIC.f0,76.853,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_AIC.lo,36.476,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_AIC.hi,137.962,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_AIC.error,11.853,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_AIC.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_AIC.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_AIC.universo,222,resultados/m8_tabla_estimadores.csv
+m8.2025.i.MthD_AIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.i.huggins_mt.f0,15.999,resultados/m8_tabla_estimadores.csv
+m8.2025.i.huggins_mt.lo,8.594,resultados/m8_tabla_estimadores.csv
+m8.2025.i.huggins_mt.hi,29.781,resultados/m8_tabla_estimadores.csv
+m8.2025.i.huggins_mt.error,-49.001,resultados/m8_tabla_estimadores.csv
+m8.2025.i.huggins_mt.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2025.i.huggins_mt.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.i.huggins_mt.universo,222,resultados/m8_tabla_estimadores.csv
+m8.2025.i.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2025.i.rasch_ht.f0,103.928,resultados/m8_tabla_estimadores.csv
+m8.2025.i.rasch_ht.lo,44.381,resultados/m8_tabla_estimadores.csv
+m8.2025.i.rasch_ht.hi,243.37,resultados/m8_tabla_estimadores.csv
+m8.2025.i.rasch_ht.error,38.928,resultados/m8_tabla_estimadores.csv
+m8.2025.i.rasch_ht.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2025.i.rasch_ht.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.i.rasch_ht.universo,222,resultados/m8_tabla_estimadores.csv
+m8.2025.i.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.i.lcmcr.f0,28.0,resultados/m8_tabla_estimadores.csv
+m8.2025.i.lcmcr.lo,14.0,resultados/m8_tabla_estimadores.csv
+m8.2025.i.lcmcr.hi,51.0,resultados/m8_tabla_estimadores.csv
+m8.2025.i.lcmcr.error,-37.0,resultados/m8_tabla_estimadores.csv
+m8.2025.i.lcmcr.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2025.i.lcmcr.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.i.lcmcr.universo,222,resultados/m8_tabla_estimadores.csv
+m8.2025.i.lcmcr.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.chao.f0,35.0,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.chao.lo,18.214,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.chao.hi,67.257,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.chao.error,-25.0,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.chao.verdad,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.chao.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.chao.universo,197,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.chao.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.cobertura.f0,72.464,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.cobertura.lo,37.292,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.cobertura.hi,114.904,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.cobertura.error,12.464,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.cobertura.verdad,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.cobertura.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.cobertura.universo,197,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.cobertura.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mt.f0,12.534,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mt.lo,4.474,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mt.hi,22.187,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mt.error,-47.466,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mt.verdad,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mt.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mt.universo,197,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mth Darroch.f0,70.43,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mth Darroch.lo,32.33,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mth Darroch.hi,129.061,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mth Darroch.error,10.43,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mth Darroch.verdad,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mth Darroch.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mth Darroch.universo,197,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.Mth Darroch.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_BIC.f0,74.48,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_BIC.lo,34.222,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_BIC.hi,137.303,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_BIC.error,14.48,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_BIC.verdad,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_BIC.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_BIC.universo,197,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_BIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_AIC.f0,80.631,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_AIC.lo,36.851,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_AIC.hi,150.552,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_AIC.error,20.631,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_AIC.verdad,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_AIC.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_AIC.universo,197,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.MthD_AIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.huggins_mt.f0,12.534,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.huggins_mt.lo,6.312,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.huggins_mt.hi,24.891,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.huggins_mt.error,-47.466,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.huggins_mt.verdad,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.huggins_mt.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.huggins_mt.universo,197,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.rasch_ht.f0,98.634,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.rasch_ht.lo,38.977,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.rasch_ht.hi,249.596,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.rasch_ht.error,38.634,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.rasch_ht.verdad,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.rasch_ht.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.rasch_ht.universo,197,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.lcmcr.f0,23.0,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.lcmcr.lo,10.0,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.lcmcr.hi,44.0,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.lcmcr.error,-37.0,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.lcmcr.verdad,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.lcmcr.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.lcmcr.universo,197,resultados/m8_tabla_estimadores.csv
+m8.2025.ii.lcmcr.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.huggins_mt.f0,16.367,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.huggins_mt.lo,8.827,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.huggins_mt.hi,30.346,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.huggins_mt.error,-48.633,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.huggins_mt.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.huggins_mt.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.huggins_mt.universo,222,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.rasch_ht.f0,96.637,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.rasch_ht.lo,41.838,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.rasch_ht.hi,223.212,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.rasch_ht.error,31.637,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.rasch_ht.verdad,65,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.rasch_ht.cota,60,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.rasch_ht.universo,222,resultados/m8_tabla_estimadores.csv
+m8.2025.iii.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.todos.i.chao.f0,223.44,resultados/m8_tabla_estimadores.csv
+m8.todos.i.chao.lo,163.345,resultados/m8_tabla_estimadores.csv
+m8.todos.i.chao.hi,305.645,resultados/m8_tabla_estimadores.csv
+m8.todos.i.chao.error,-107.56,resultados/m8_tabla_estimadores.csv
+m8.todos.i.chao.verdad,331,resultados/m8_tabla_estimadores.csv
+m8.todos.i.chao.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.i.chao.universo,877,resultados/m8_tabla_estimadores.csv
+m8.todos.i.chao.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.todos.i.cobertura.f0,387.675,resultados/m8_tabla_estimadores.csv
+m8.todos.i.cobertura.lo,296.282,resultados/m8_tabla_estimadores.csv
+m8.todos.i.cobertura.hi,499.902,resultados/m8_tabla_estimadores.csv
+m8.todos.i.cobertura.error,56.675,resultados/m8_tabla_estimadores.csv
+m8.todos.i.cobertura.verdad,331,resultados/m8_tabla_estimadores.csv
+m8.todos.i.cobertura.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.i.cobertura.universo,877,resultados/m8_tabla_estimadores.csv
+m8.todos.i.cobertura.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mt.f0,67.788,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mt.lo,46.981,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mt.hi,90.722,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mt.error,-263.212,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mt.verdad,331,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mt.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mt.universo,877,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mth Darroch.f0,314.035,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mth Darroch.lo,223.018,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mth Darroch.hi,425.479,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mth Darroch.error,-16.965,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mth Darroch.verdad,331,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mth Darroch.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mth Darroch.universo,877,resultados/m8_tabla_estimadores.csv
+m8.todos.i.Mth Darroch.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_BIC.f0,324.721,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_BIC.lo,231.501,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_BIC.hi,438.818,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_BIC.error,-6.279,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_BIC.verdad,331,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_BIC.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_BIC.universo,877,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_BIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_AIC.f0,380.985,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_AIC.lo,264.038,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_AIC.hi,531.909,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_AIC.error,49.985,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_AIC.verdad,331,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_AIC.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_AIC.universo,877,resultados/m8_tabla_estimadores.csv
+m8.todos.i.MthD_AIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.todos.i.huggins_mt.f0,67.789,resultados/m8_tabla_estimadores.csv
+m8.todos.i.huggins_mt.lo,49.204,resultados/m8_tabla_estimadores.csv
+m8.todos.i.huggins_mt.hi,93.394,resultados/m8_tabla_estimadores.csv
+m8.todos.i.huggins_mt.error,-263.211,resultados/m8_tabla_estimadores.csv
+m8.todos.i.huggins_mt.verdad,331,resultados/m8_tabla_estimadores.csv
+m8.todos.i.huggins_mt.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.i.huggins_mt.universo,877,resultados/m8_tabla_estimadores.csv
+m8.todos.i.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.todos.i.rasch_ht.f0,484.001,resultados/m8_tabla_estimadores.csv
+m8.todos.i.rasch_ht.lo,292.127,resultados/m8_tabla_estimadores.csv
+m8.todos.i.rasch_ht.hi,801.901,resultados/m8_tabla_estimadores.csv
+m8.todos.i.rasch_ht.error,153.001,resultados/m8_tabla_estimadores.csv
+m8.todos.i.rasch_ht.verdad,331,resultados/m8_tabla_estimadores.csv
+m8.todos.i.rasch_ht.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.i.rasch_ht.universo,877,resultados/m8_tabla_estimadores.csv
+m8.todos.i.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.todos.i.lcmcr.f0,147.0,resultados/m8_tabla_estimadores.csv
+m8.todos.i.lcmcr.lo,99.0,resultados/m8_tabla_estimadores.csv
+m8.todos.i.lcmcr.hi,221.0,resultados/m8_tabla_estimadores.csv
+m8.todos.i.lcmcr.error,-184.0,resultados/m8_tabla_estimadores.csv
+m8.todos.i.lcmcr.verdad,331,resultados/m8_tabla_estimadores.csv
+m8.todos.i.lcmcr.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.i.lcmcr.universo,877,resultados/m8_tabla_estimadores.csv
+m8.todos.i.lcmcr.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.chao.f0,178.472,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.chao.lo,126.314,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.chao.hi,252.166,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.chao.error,-85.528,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.chao.verdad,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.chao.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.chao.universo,718,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.chao.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.cobertura.f0,314.734,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.cobertura.lo,238.155,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.cobertura.hi,406.199,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.cobertura.error,50.734,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.cobertura.verdad,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.cobertura.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.cobertura.universo,718,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.cobertura.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mt.f0,51.534,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mt.lo,33.813,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mt.hi,71.201,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mt.error,-212.466,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mt.verdad,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mt.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mt.universo,718,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mth Darroch.f0,259.98,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mth Darroch.lo,179.832,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mth Darroch.hi,359.527,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mth Darroch.error,-4.02,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mth Darroch.verdad,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mth Darroch.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mth Darroch.universo,718,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.Mth Darroch.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_BIC.f0,265.345,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_BIC.lo,184.148,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_BIC.hi,366.228,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_BIC.error,1.345,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_BIC.verdad,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_BIC.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_BIC.universo,718,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_BIC.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_AIC.f0,469.961,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_AIC.lo,281.469,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_AIC.hi,755.163,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_AIC.error,205.961,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_AIC.verdad,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_AIC.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_AIC.universo,718,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.MthD_AIC.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.huggins_mt.f0,51.534,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.huggins_mt.lo,35.964,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.huggins_mt.hi,73.844,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.huggins_mt.error,-212.466,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.huggins_mt.verdad,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.huggins_mt.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.huggins_mt.universo,718,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.rasch_ht.f0,433.133,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.rasch_ht.lo,246.545,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.rasch_ht.hi,760.932,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.rasch_ht.error,169.133,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.rasch_ht.verdad,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.rasch_ht.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.rasch_ht.universo,718,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.lcmcr.f0,126.0,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.lcmcr.lo,85.0,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.lcmcr.hi,189.0,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.lcmcr.error,-138.0,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.lcmcr.verdad,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.lcmcr.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.lcmcr.universo,718,resultados/m8_tabla_estimadores.csv
+m8.todos.ii.lcmcr.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.huggins_mt.f0,68.4,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.huggins_mt.lo,49.685,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.huggins_mt.hi,94.163,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.huggins_mt.error,-262.6,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.huggins_mt.verdad,331,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.huggins_mt.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.huggins_mt.universo,877,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.huggins_mt.ic_cubre,False,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.rasch_ht.f0,501.288,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.rasch_ht.lo,300.21,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.rasch_ht.hi,837.047,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.rasch_ht.error,170.288,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.rasch_ht.verdad,331,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.rasch_ht.cota,264,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.rasch_ht.universo,877,resultados/m8_tabla_estimadores.csv
+m8.todos.iii.rasch_ht.ic_cubre,True,resultados/m8_tabla_estimadores.csv
+lcmcr_previa.nucleo.a0.25_b0.25.K10.s1.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a0.25_b0.25.K10.s2.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a0.25_b0.25.K30.s1.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a0.25_b0.25.K30.s2.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a1.0_b1.0.K10.s1.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a1.0_b1.0.K10.s2.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a1.0_b1.0.K30.s1.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a1.0_b1.0.K30.s2.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a1.0_b10.0.K10.s1.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a1.0_b10.0.K10.s2.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a1.0_b10.0.K30.s1.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a1.0_b10.0.K30.s2.mediana,18.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a1.0_b0.1.K10.s1.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a1.0_b0.1.K10.s2.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a1.0_b0.1.K30.s1.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a1.0_b0.1.K30.s2.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a10.0_b1.0.K10.s1.mediana,18.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a10.0_b1.0.K10.s2.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a10.0_b1.0.K30.s1.mediana,17.0,resultados/lcmcr_previas.csv
+lcmcr_previa.nucleo.a10.0_b1.0.K30.s2.mediana,19.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a0.25_b0.25.K10.s1.mediana,146.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a0.25_b0.25.K10.s2.mediana,146.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a0.25_b0.25.K30.s1.mediana,146.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a0.25_b0.25.K30.s2.mediana,148.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a1.0_b1.0.K10.s1.mediana,146.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a1.0_b1.0.K10.s2.mediana,149.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a1.0_b1.0.K30.s1.mediana,147.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a1.0_b1.0.K30.s2.mediana,148.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a1.0_b10.0.K10.s1.mediana,146.5,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a1.0_b10.0.K10.s2.mediana,147.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a1.0_b10.0.K30.s1.mediana,146.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a1.0_b10.0.K30.s2.mediana,146.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a1.0_b0.1.K10.s1.mediana,147.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a1.0_b0.1.K10.s2.mediana,147.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a1.0_b0.1.K30.s1.mediana,148.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a1.0_b0.1.K30.s2.mediana,148.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a10.0_b1.0.K10.s1.mediana,151.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a10.0_b1.0.K10.s2.mediana,150.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a10.0_b1.0.K30.s1.mediana,149.0,resultados/lcmcr_previas.csv
+lcmcr_previa.marco8_cuatro_anios.a10.0_b1.0.K30.s2.mediana,149.0,resultados/lcmcr_previas.csv

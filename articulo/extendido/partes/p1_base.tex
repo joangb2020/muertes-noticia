@@ -1,0 +1,114 @@
+\section{La base: del archivo a la celda}\label{sec:base}
+
+Esta sección describe la base como un artículo de datos: de dónde sale cada víctima, cómo se recorrió el archivo de cada medio, cómo se leyó cada par de nota y víctima y con qué reglas cada celda llega a su estado. Todo lo que sigue en el documento se calcula sobre la matriz que aquí se arma.
+
+\subsection{La lista y los hechos}\label{sec:lista}
+
+La lista de referencia es la de líderes sociales, defensores de derechos humanos y firmantes del Acuerdo de Paz asesinados que publica \textcite{indepaz2026}. Indepaz la arma triangulando organizaciones en terreno, testimonios, información oficial y revisión de prensa \parencite{indepaz2025}. Para 2024 y 2025 la lista es una página web con tablas por año y rol (número, nombre, fecha, departamento, municipio y sector), consultada el 27 de noviembre de 2026 y guardada con su huella SHA-256. Tiene \senListaFilas{} filas, que corresponden a \nVic{} personas porque \senListaDuplicados{} figuran como líder y como firmante: \cifVictimasDosMilVeinticuatro{} de 2024 y \cifVictimasDosMilVeinticinco{} de 2025; \cifLideres{} líderes y \cifFirmantes{} firmantes, es decir, excombatientes de las FARC-EP en reincorporación tras el Acuerdo de 2016. La unión de las filas repetidas usa la tabla de trabajo de la lista, que conserva nombres y no se publica; el repositorio guarda su resultado.
+
+Un \emph{hecho} es el conjunto de víctimas de la lista con la misma fecha y el mismo municipio. Las \nVic{} víctimas forman \nHechos{} hechos: \cifHechosUnaVictima{} de una víctima y \cifHechosVariasVictimas{} con dos o más, que reúnen a \cifVictimasEnHechosColectivos{} víctimas y dan \cifParesVictimasMismoHecho{} pares de víctimas de un mismo hecho; el hecho mayor aporta \senParesMayor{} de esos pares. El hecho importa porque una nota sobre un ataque suele nombrar a todas sus víctimas, y por eso todo remuestreo de este trabajo sortea hechos completos (Sección~\ref{sec:intervalos}). La definición es operativa: dos víctimas de un mismo ataque con fechas distintas en la lista quedan en hechos distintos.
+
+La región de cada víctima es una de cinco macrorregiones construidas con su departamento. Antioquia y Chocó forman una; el Caribe reúne Atlántico, Bolívar, Cesar, Córdoba, La Guajira, Magdalena y Sucre; el Nororiente, Arauca, Norte de Santander y Santander; el Suroccidente, Cauca, Nariño y Valle del Cauca; y Centro, sur y oriente reúne Bogotá, Boyacá, Caldas, Caquetá, Casanare, Cundinamarca, Guaviare, Huila, Meta, Putumayo, Quindío, Risaralda, Tolima y Vichada. Solo se nombran los departamentos con víctimas en el núcleo. La partición es la de la columna de región de la base y no se contrastó con una fuente oficial de macrorregiones.
+
+\subsection{Los medios y sus mapas del sitio}\label{sec:medios}
+
+Se eligieron por conveniencia once medios digitales con mapas del sitio fechados: cinco comerciales de alcance nacional (Caracol Radio, Infobae en su edición para Colombia, Blu Radio, El Espectador y Cambio), dos diarios con sede regional (El Heraldo, en el Caribe, y Vanguardia, en el Nororiente) y cuatro independientes (La Silla Vacía, Las2orillas, Colombia Informa y Verdad Abierta). Un mapa del sitio es la lista de direcciones que el medio publica para los buscadores, casi siempre con fecha; recorrerlo da un catálogo de lo publicado sin usar el buscador interno del medio. Quedan fuera grandes medios cuyos mapas solo listan los últimos días. Para cada año se recorrió del 29 de diciembre del año anterior al 21 de enero del siguiente.
+
+La disponibilidad del archivo varió por medio y fecha. Los mapas del sitio de El Heraldo no listan notas anteriores a septiembre de 2024, y para ese tramo se usó la copia del archivo de Internet; esa regla define una de las dos máscaras de la Sección~\ref{sec:mascaras}. Los cuatro independientes difieren mucho en tamaño: con la máscara de la red, Verdad Abierta tiene \senAristasVerdadAbierta{} arista en el núcleo y Las2orillas \senAristasLasDosOrillas.
+
+\subsection{Candidatas}\label{sec:candidatas}
+
+La primera pasada aplica tres reglas al último segmento de la dirección, que en la prensa digital suele repetir el titular, y al titular cuando el mapa lo trae. No usa las carpetas de la dirección, para que una sección llamada «judicial» no cuente como palabra de violencia. Las tres exigen una palabra de muerte o violencia de un léxico fijo (asesinan, matan, homicidio, masacre, hallan muerto, sepelio, entre otras):
+\begin{itemize}
+\item \textbf{N, nombre:} el nombre de la víctima como secuencia contigua, o un apellido que no sea palabra común ni lugar junto con un segundo ancla (rol o municipio);
+\item \textbf{P, lugar:} el municipio de la víctima, con control de departamento;
+\item \textbf{R, rol:} un rol núcleo (líder social, firmante, comunal, indígena, campesino, defensor, presidente de junta).
+\end{itemize}
+Una coincidencia es \emph{ambigua} cuando el rol es solo genérico, cuando la nota nombra otro departamento, cuando el municipio tiene homónimos sin departamento, cuando la nota nombra a otra víctima de la lista o cuando su número de víctimas no alcanza a cubrir a todas las posibles. Las ambiguas no se descartan: se leen. Hay además candidatas \emph{extra} (un apellido raro con rol y violencia; violencia y municipio sin rol, salvo en ciudades grandes; las de fecha por confirmar en los medios cuyo mapa da la fecha de última modificación) y una \emph{búsqueda ampliada} en cinco prioridades: un apellido, el municipio, un rol núcleo sin lugar, otro oficio sin lugar y solo el departamento. En el núcleo se leen todas las candidatas de las prioridades uno a tres; las de cuatro y cinco, en una muestra estratificada por año.
+
+Una nota es candidata de una víctima solo si su fecha cae entre tres días antes y veintiún días después del hecho. En el núcleo se proponen \nCand{} pares nota y víctima sobre \nNotasCand{} notas distintas: \exProtOnceAmpliada{} de la búsqueda ampliada y \exProtOnceArchivo{} de la copia del archivo de Internet para El Heraldo. Se leen \nLeidos; los \cifParesSinLeer{} restantes son \exSinLeerArchivo{} direcciones del archivo de Internet que no se bajaron y \exSinLeerResto{} pares más, de los cuales \exSinLeerRestoNota{} están en celdas que ya tienen nota, \exSinLeerRestoSinObs{} en celdas sin observar y \exSinLeerRestoCorte{} en ceros por corte.
+
+\paragraph{Descarga y texto.} Cada candidata se baja una vez y se guarda en una caché local; el identificador de la nota es una huella de su dirección canónica. El texto principal se extrae con una librería de extracción, y cada párrafo recibe un papel (cuerpo, pie de foto, relacionado, avisos o plantilla del sitio; una plantilla es un párrafo que se repite en cinco notas o más del medio). La fecha de publicación sale de los datos estructurados de la página y se pasa a la hora de Bogotá antes de cortar al día. De una nota de pago se conserva solo lo que el sitio muestra sin pagar.
+
+\subsection{Lectura}\label{sec:lectura}
+
+La unidad de lectura es el par nota y víctima, con cuatro códigos: 1 (la nota nombra a la víctima y trata de su muerte o de sus consecuencias inmediatas), M (la nombra sin tratar de su muerte), 0 (no trata de ella) y X (podría ser ella, pero los datos no alcanzan). Ningún par recibe 1 sin el nombre de la víctima en el texto. Leen tres lectores automáticos, descritos en las declaraciones:
+\begin{enumerate}
+\item un \emph{lector de reglas} determinista, que busca las posiciones del nombre en el titular y los párrafos con coincidencia por palabra (clave fonética o distancia de edición), un término de muerte y otras víctimas de la lista, y lee los \nLeidos{} pares;
+\item un \emph{segundo lector}, un modelo de lenguaje local de pesos abiertos con temperatura cero y salida obligada a un esquema, que no ve el código del primero; lee por regla los \nLeidosB{} pares que podían ser nota: los de primera pasada, los extra, los de la búsqueda ampliada con el nombre en el cuerpo y las copias del archivo de Internet. No lee \exSoloAAmpliada{} pares ampliados sin el nombre en el cuerpo, que por la regla del nombre no pueden ser 1, ni \exSoloAArchivo{} copias del archivo con solo el código del primero; de los \nSoloA{} pares con un solo lector, \exSoloACero{} quedan en 0 y \exSoloAX{} en X;
+\item un \emph{adjudicador}, otro modelo de lenguaje, que decide los desacuerdos viendo los dos códigos rotulados al azar, sin saber de qué lector es cada uno, y debe citar el párrafo que decide. Dio el código final de \nAdjud{} de los \nDesac{} desacuerdos: eligió el del lector de reglas en \nAdjA, el del segundo lector en \nAdjB{} y otro en \nAdjOtro. Como ve los dos códigos, es un desempate más que una tercera lectura independiente.
+\end{enumerate}
+Los códigos finales dejan \cifParesCodigoUno{} pares en 1. Los desacuerdos sin adjudicación son \senDesacuerdosNoAdjudicados; la Tabla~\ref{tab:embudo} da el destino de todos, y la Figura~\ref{fig:embudo} recorre el camino completo. De esos \senDesacuerdosNoAdjudicados, \senNoAdjudicadosEnCeldaConNota{} caen en celdas que ya tienen nota por otro par, porque la lectura de una celda se detiene al hallar un 1 y su adjudicación no cambiaría la celda; los demás están en celdas sin observar, y ninguno cae en una celda con cero.
+
+\begin{table}[tbp]
+\centering
+\caption{Destino de los \nDesac{} desacuerdos entre los dos lectores y estado de la celda en que cae cada uno. Casillas de 1 a 4: «<5».}\label{tab:embudo}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & & \multicolumn{5}{c}{Celda en que cae el par} \\
+\cmidrule(lr){3-7}
+Destino & Pares & Nota & Cero leído & Cero, corte & Sin decidir & Sin archivo \\
+\midrule
+\filas{tablas/generadas/tab_embudo.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[tbp]
+\centering
+\figcorto{3}
+\figura{fig02}{\textwidth}
+\caption{Del archivo a la celda. (a) Pares nota y víctima en bandas de ancho proporcional, desde los candidatos hasta los desacuerdos con adjudicación registrada; al pie, el kappa binario con su intervalo por remuestreo de hechos, el acuerdo y los desacuerdos binarios, con la glosa de los cuatro códigos. (b) Las \nCeldas{} celdas en sus tres estados, con los ceros y las celdas sin observar desglosados por su origen. \emph{Cómo leerla:} cada celda llega a su estado por un camino contado.}\label{fig:embudo}
+\end{figure}
+
+\subsection{Reglas de cierre: el estado de cada celda}\label{sec:estados}
+
+Una sola función, igual para todos los medios, decide el estado de cada celda a partir de los códigos de sus candidatas dentro de la ventana. La Tabla~\ref{tab:estados} es su diccionario. El orden de las reglas importa: un 1 cierra la celda aunque queden candidatas sin leer; una celda sin archivo para la ventana queda sin observar aunque tenga candidatas de otra fuente; y el cero por corte es una regla declarada del protocolo, que cuenta como cero aunque queden candidatas ampliadas sin leer.
+
+\begin{table}[tbp]
+\centering
+\caption{Diccionario de estados de la celda víctima por medio en el núcleo (régimen de observación de la base).}\label{tab:estados}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.6cm}Lr}
+\toprule
+Estado & Regla & Celdas \\
+\midrule
+Con nota & Alguna candidata de la ventana tiene código final 1 & \nUnos \\
+Cero leído & Hubo candidatas y todas las leídas quedaron en 0, M o X, sin un 1 & \nCeroLeido \\
+Cero sin candidatas & El archivo del medio cubre la ventana y ninguna nota fue candidata & \nCeroSinCand \\
+Cero por corte & Las candidatas de primera pasada y extra se resolvieron sin un 1 y quedan candidatas de la búsqueda ampliada sin leer & \nCeroCorte \\
+Sin archivo & El archivo del medio no cubre la ventana del hecho & \nSinArchivo \\
+Sin decidir & Queda una candidata cuyo código no se pudo cerrar & \nSinDecidir \\
+\midrule
+Observadas & Con nota o en cero & \nObs \\
+Sin observar & Sin archivo o sin decidir & \nNA \\
+Total & \nVic{} víctimas por \cifMedios{} medios & \nCeldas \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+La densidad sobre las celdas observadas es \cifDensidad; con la máscara de la red, \cifSimetricaDensidad. De las \nNA{} celdas sin observar, \cifHeraldoSinObservar{} son de El Heraldo (Figura~\ref{fig:grados}b).
+
+\subsection{Acuerdo entre lectores}\label{sec:kappa}
+
+En los \nLeidosB{} pares que leyeron los dos lectores, la decisión binaria (1 frente a lo demás) coincide en el \acuerdoBin\,\% de los pares. Si $p_{A,c}$ y $p_{B,c}$ son las proporciones con que cada lector usa la categoría $c$, la coincidencia esperada por azar es $p_e=\sum_c p_{A,c}\,p_{B,c}=\pEsperado$, y el kappa de \textcite{cohen1960} es
+\begin{equation}\label{eq:kappa}
+\kappa=\frac{p_o-p_e}{1-p_e}=\kappaBin,
+\end{equation}
+con un intervalo del 95\,\% de \kappaBinInf{} a \kappaBinSup{} remuestreando hechos (\kappaBoot{} réplicas). Con los cuatro códigos es \kappaCuatro{} (de \cifKappaCuatroInf{} a \cifKappaCuatroSup), y de los \nDesac{} desacuerdos, \cifDesacuerdosBinarios{} lo son en la decisión binaria. El conjunto es seleccionado por regla: son los pares que podían ser nota, donde cerca de un tercio son unos según cada lector. El kappa mide acuerdo entre dos lectores automáticos que leen el mismo texto; no dice nada de los \nSoloA{} pares con un solo lector ni de las notas que nunca fueron candidatas. La tasa de error del instrumento frente a una lectura de referencia no está estimada; la Sección~\ref{sec:escenarios} dice cuánto cambiaría la cifra si una clase de códigos estuviera mal.
+
+\subsection{Covariables, privacidad y grados}\label{sec:grados}
+
+A cada víctima se le asignaron covariables de su municipio desde fuentes públicas: si pertenece a los municipios de los Programas de Desarrollo con Enfoque Territorial (PDET), que el Acuerdo priorizó por conflicto, pobreza y débil presencia del Estado \parencite{colombia2017pdet}; la proporción de población fuera de la cabecera; y la región. \pdetN{} víctimas son de municipios PDET.
+
+La base no guarda nombres ni texto de notas. La tabla de víctimas conserva fecha, municipio, región, coordenadas y sexo inferido porque los cálculos los usan; la tabla de hechos no guarda fecha ni municipio, y ninguna tabla ni figura de este documento muestra esos atributos. Toda casilla con una a cuatro víctimas se escribe «<5».
+
+La cobertura es muy desigual entre víctimas (Figura~\ref{fig:grados}a): en la base, \nSinNota{} no tienen nota localizada, \cifGradoUno{} la tienen en un único medio, \cifGradoDosACinco{} en dos a cinco y \cifGradoSeisOMas{} en seis o más; el grado medio es \cifGradoMedio{} con desviación \cifGradoDesviacion. Entre medios la desigualdad es igual de marcada (Figura~\ref{fig:grados}b): Caracol Radio cubre a más víctimas que ningún otro, y los dos independientes más pequeños tienen una o pocas aristas.
+
+\begin{figure}[tbp]
+\centering
+\figura{ext01}{\textwidth}
+\caption{Grados del núcleo. (a) Víctimas según el número de medios con nota localizada (máscara de la base); en ámbar, las \nSinNota{} sin nota; barras rayadas: casillas de 1 a 4, rotuladas «<5». (b) Para cada medio, sus \nVic{} celdas: con nota (verde, con su número), en cero y sin observar (ámbar, con su número). \emph{Cómo leerla:} la cola de víctimas muy cubiertas es corta y la falta de observación se concentra en El Heraldo.}\label{fig:grados}
+\end{figure}

@@ -1,0 +1,8 @@
+"clave","valor"
+"sigma",1.53978518978788
+"f0_esperado_rasch",71.5749434312799
+"verdad_sim_mediana",71
+"verdad_sim_p2_5",57
+"verdad_sim_p97_5",86
+"simulaciones",500
+"prob_verdad_sim_ge_64",0.826

@@ -1,0 +1,21 @@
+clave,valor_dibujado,nota
+cifParesCandidatos,21477,pares; pares candidatos nota y víctima (6 539 notas)
+cifParesLeidos,17539,pares; leídos por el lector de reglas (3 938 sin leer)
+cifParesLectorB,4286,pares; leídos también por el segundo lector
+cifDesacuerdos,769,pares; desacuerdos en cuatro categorías entre los dos lectores
+06_flujo_lectura.json:desacuerdos_con_adjudicacion_registrada,390,pares; con adjudicación registrada (379 sin ella)
+cifNotasCandidatas,6539,notas distintas
+cifParesSinLeer,3938,pares sin leer
+cifParesCodigoUno,1373,pares en 1
+cifCeldas,4598,celdas
+cifCeldasNota,1075,celdas
+cifCeroLeido,2193,celdas
+cifCeroSinCandidata,975,celdas
+cifCeroPorCorte,100,celdas
+cifCeros,3268,celdas
+cifSinArchivo,209,celdas
+cifSinResolver,46,celdas
+cifSinObservar,255,celdas
+cifKappaBinario,0.851,punto
+cifKappaBinarioInf,0.801,remuestreo por hechos
+cifKappaBinarioSup,0.894,remuestreo por hechos

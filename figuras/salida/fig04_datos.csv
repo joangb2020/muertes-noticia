@@ -1,0 +1,14 @@
+clave,valor_dibujado,nota
+cifSinNota,64.0,punto lleno: conteo
+cifSinNotaPct,15.3,porcentaje de 418
+cifCotaInferior,28.0,"barra de identificación, extremo inferior"
+cifEscenarioAbajoMin,53.0,"escenario de lectura, mínimo"
+cifEscenarioArribaMax,68.0,"escenario de lectura, máximo"
+senEscenarioMinimo,23.0,"envolvente de escenarios combinados, mínimo (k3_cota_ceros_por_corte: escenario10_mas_sin_observar)"
+cifEscenarioCensoSinNota,61.0,punto: resultado de la búsqueda en el cuerpo de las notas
+exMarcoMixSin,53.0,rombo: marco ampliado
+exMarcoMixCota,17.0,cota del marco ampliado
+exMarcoMixPct,12.7,porcentaje de 418
+senCotaCorteSinObservar,24.0,marca en la fila 1 (k3_cota_ceros_por_corte: cota_0_corte_sin_observar)
+mTodo,38.0,rombo: escenario acumulado
+calculado:mTodo/cifVictimas,9.1,porcentaje de 418

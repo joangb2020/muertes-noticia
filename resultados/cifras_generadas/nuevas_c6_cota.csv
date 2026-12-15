@@ -1,0 +1,5 @@
+clave,valor,texto,unidad,denominador,clase,metodo,semilla,guion,origen
+cotaInferiorMascaraRed,28,28,víctimas,418,conteo,sin nota con las once celdas observadas,no aplica,analisis/a01_base_y_cifra/c6_cota_mascara_red.py,resultados/para_figuras/cota_mascaras.csv
+sinNotaMascaraRed,64,64,víctimas,418,conteo,sin nota con la máscara de la red,no aplica,analisis/a01_base_y_cifra/c6_cota_mascara_red.py,resultados/para_figuras/cota_mascaras.csv
+celdasSinObservarMascaraRed,288,288,celdas,4598,conteo,celdas sin observar,no aplica,analisis/a01_base_y_cifra/c6_cota_mascara_red.py,resultados/para_figuras/cota_mascaras.csv
+aristasMascaraRed,1042,1042,aristas,,conteo,celdas con nota observadas,no aplica,analisis/a01_base_y_cifra/c6_cota_mascara_red.py,resultados/para_figuras/cota_mascaras.csv

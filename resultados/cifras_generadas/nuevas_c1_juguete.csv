@@ -1,0 +1,9 @@
+clave,valor,texto,unidad,denominador,clase,metodo,semilla,guion,origen
+jugMatrices,188,188,matrices,,conteo exacto,enumeración completa,no aplica,analisis/a02_red/20_juguete.py,resultados/para_figuras/juguete_resumen.csv
+jugNodfObs,60.18518518518518,"60{,}19",NODF,,conteo exacto,observado (máximo),no aplica,analisis/a02_red/20_juguete.py,resultados/para_figuras/juguete_resumen.csv
+jugNodfMedia,55.38481744155503,"55{,}38",NODF,matrices,conteo exacto,media de la distribución exacta,no aplica,analisis/a02_red/20_juguete.py,resultados/para_figuras/juguete_resumen.csv
+jugNodfMin,45.06172839506173,"45{,}06",NODF,matrices,conteo exacto,mínimo de la distribución exacta,no aplica,analisis/a02_red/20_juguete.py,resultados/para_figuras/juguete_resumen.csv
+jugLlegan,24,24,matrices,188,conteo exacto,matrices con NODF mayor o igual,no aplica,analisis/a02_red/20_juguete.py,resultados/para_figuras/juguete_resumen.csv
+jugP,0.1276595744680851,"0{,}128",,,conteo exacto,"p exacto de una cola, llegan / matrices",no aplica,analisis/a02_red/20_juguete.py,resultados/para_figuras/juguete_resumen.csv
+jugParComunes,2,2,medios,,conteo exacto,par a mano: medios compartidos,no aplica,analisis/a02_red/20_juguete.py,resultados/para_figuras/juguete_resumen.csv
+jugParAporte,100.0,"100{,}0",%,,conteo exacto,par a mano: aporte al NODF,no aplica,analisis/a02_red/20_juguete.py,resultados/para_figuras/juguete_resumen.csv

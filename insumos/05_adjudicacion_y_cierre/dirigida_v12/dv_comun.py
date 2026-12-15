@@ -8,7 +8,7 @@
 # Nada de esta carpeta escribe en 02_datos\base_v10_cerrada\.
 import csv, json, hashlib, pathlib, datetime as dt
 
-RAIZ = pathlib.Path(r"D:\proyecto\MuertesNoticia")
+RAIZ = pathlib.Path(r"<raiz_de_trabajo>")
 DATOS = RAIZ / "02_datos"
 CERRADA = DATOS / "base_v10_cerrada"
 INT = DATOS / "intermedios"

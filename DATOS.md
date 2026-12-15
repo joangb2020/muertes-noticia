@@ -11,8 +11,22 @@
 | `insumos/04_cuerpos_y_lectura/codificacion_v10/prompts/` | Instrucciones, esquemas de salida y configuración de los lectores automáticos | Versionadas durante la calibración |
 | `docs/libro_de_codigos_v10.md` | Libro de códigos de la lectura de notas | |
 
-La base ya viene sin nombres, sin direcciones de notas y sin texto: las notas se identifican por un identificador
-interno (`id_nota`, huella de su dirección) y las víctimas por un identificador interno (`id_victima`).
+La base viene sin nombres, sin direcciones de notas y sin texto: las notas se identifican por un identificador
+interno (`id_nota`) y las víctimas por un identificador interno (`id_victima`). Eso no la vuelve anónima. La tabla de
+víctimas conserva fecha, municipio, región, coordenadas y sexo inferido porque los cálculos los usan (la fecha para el
+corte de un medio, las coordenadas para la cercanía regional, el lugar para la región y PDET, el sexo para los
+modelos); cruzada con la lista pública de origen, identifica a las personas. Por eso el repositorio es privado y la
+base no se redistribuye (ver «Licencia de los datos»).
+
+`id_nota` es un seudónimo con clave. En la base de trabajo es el SHA-1 de la dirección canónica de la nota; como los
+mapas del sitio son públicos, ese SHA-1 se invierte recalculándolo sobre sus direcciones. La copia de `datos/base/`
+lleva en su lugar `HMAC-SHA-256(sal, SHA-1 de la dirección)`, truncado a 16 hexadecimales
+(`herramientas/seudonimizar_id_nota.py`). La sal (32 bytes aleatorios) vive en `herramientas/sal_id_nota_LOCAL.txt`,
+fuera de git y del comprimido (otra ruta con la variable `MN_SAL_ID_NOTA`). Sin ese archivo el seudónimo no se puede
+revertir ni volver a enlazar con la base de trabajo, la caché de páginas o los mapas del sitio; con él, el enlace se
+rehace aplicando la misma función al SHA-1 de la base de trabajo. Ningún cálculo del repositorio recalcula `id_nota`
+desde una dirección: las cifras salen iguales (lo comprueban `comprobar.py` y `cifras/comparar_cifras.py`). Los guiones
+de la etapa local que calculan el SHA-1 de una dirección leen la base de trabajo, no esta copia.
 
 Un archivo de la base cambió al copiarlo: en `comparacion_resumen.json` se renombraron cuatro claves de texto; los
 valores son los mismos. El manifiesto guarda la huella del archivo de origen. Por eso la copia de
@@ -26,11 +40,12 @@ tiene la misma estructura que el manifiesto que escribe `a9_base_ampliada.py`.
 |---|---|
 | Nombres de las víctimas, la lista de Indepaz con nombres (`victimas_todas_filas.csv`) y las páginas y PDF crudos de Indepaz | Son datos personales de terceros. Entra el guion que los baja y los procesa (`insumos/01_lista_indepaz/`) |
 | Texto de las notas, cachés de HTML y cuerpos extraídos | Derechos de los medios. Entra el código que los baja y los limpia |
-| Direcciones y titulares de las notas, incluidos los mapas del sitio guardados (la dirección de una nota lleva su titular) | Permitirían reconstruir el corpus nota por nota |
+| Direcciones y titulares de las notas, incluidos los mapas del sitio guardados (la dirección de una nota lleva su titular), y la sal del seudónimo `id_nota` | Permitirían reconstruir el corpus nota por nota |
 | Bitácoras de peticiones | Llevan la dirección de cada página pedida. Entra el resumen por sitio |
 | Salidas crudas de los lectores automáticos y lotes de adjudicación | Llevan citas de las notas y nombres |
 | Archivos de trabajo marcados como locales | Llevan nombres, coordenadas u otros datos que no salen de la máquina |
 | Fotos, claves, credenciales y correos | No aplica |
+| Columnas de la base que ningún cálculo lee: `responsable_lista` de `victimas_v10.csv`; `fecha`, `departamento`, `municipio` y `divipola_mpio` de `hechos_v10.csv`; dieciocho salidas del segundo lector en `pares_v10.csv` (`B_regla_sin_nombre`, `B_es_otra_victima`, `B_apellido_coincide`, `B_trata_muerte`, `B_responsable`, `B_atribuye`, `B_voces`, `B_estigma`, `B_quien_estigma`, `B_agencia`, `B_organizacion_social`, `B_hecho_colectivo`, `B_replica_agencia`, `B_formato`, `B_version`, `B_huella`, `B_modelo`, `B_digest`) | Ningún guion de `analisis/`, `figuras/` ni `pruebas/` las usa. Las quita `herramientas/reducir_base.py`, que anota la lista en `datos/base/MANIFIESTO.json`; todas las cifras salen iguales sin ellas. Quitar el lugar y la fecha de `hechos_v10.csv` no protege por sí solo: las mismas columnas siguen en `victimas_v10.csv`, unidas por `id_hecho`, porque algún cálculo las lee (coordenadas para la cercanía a 250 km, fecha y lugar para el orden del núcleo, la máscara de la red, la región y PDET, sexo inferido para los modelos). La protección es que la base no se redistribuye |
 
 Por eso las etapas de insumos no se pueden repetir desde aquí: requieren la red (y los sitios cambian) o la caché
 local de páginas. La etapa de cálculos sí se repite completa desde `datos/`.
@@ -87,8 +102,7 @@ Llaves: `id_victima` (víctima), `id_hecho` (hecho; varias víctimas pueden comp
 
 ### `hechos_v10.csv` (una fila por hecho, 969)
 
-`id_hecho`, `anio`, `fecha`, `departamento`, `municipio`, `divipola_mpio`, víctimas en la lista y en Indepaz, líderes,
-firmantes y víctimas con nota nacional y regional.
+`id_hecho`, `anio`, víctimas en la lista y en Indepaz, líderes, firmantes y víctimas con nota nacional y regional.
 
 ### `medios_v10.csv` (una fila por medio, 20)
 

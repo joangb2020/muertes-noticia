@@ -1,0 +1,101 @@
+"grupo","id","f0","lo","hi","nota","metodo","tratamiento","verdad","cota","universo","error","ic_cubre_verdad","en_rango"
+"2022","chao",70.0460526315789,39.1761380858155,125.240764633776,"IC log-normal de Chao","Chao, cota inferior","i",81,72,231,-10.9539473684211,TRUE,FALSE
+"2022","cobertura",122.770409765713,73.180896868176,194.144548289405,"bootstrap de seudopoblación","Cobertura de muestra (Lee y Chao)","i",81,72,231,41.7704097657129,TRUE,FALSE
+"2022","Mt",17.2475605069999,7.25863110221073,29.3290344440978,"AIC 181.4; BIC 205.5; IC de perfil","Log-lineal Mt","i",81,72,231,-63.7524394930001,FALSE,FALSE
+"2022","Mth Darroch",112.286186256335,55.0495404912894,202.062992708136,"AIC 135.0; BIC 162.1; IC de perfil","Log-lineal Mth Darroch (= Rasch condicional, Darroch y otros 1993)","i",81,72,231,31.2861862563346,TRUE,FALSE
+"2022","MthD_BIC",112.286186256335,55.0495404912894,202.062992708136,"pares: 0","Mth Darroch + pares por BIC","i",81,72,231,31.2861862563346,TRUE,FALSE
+"2022","MthD_AIC",112.286186256335,55.0495404912894,202.062992708136,"pares: 0","Mth Darroch + pares por AIC","i",81,72,231,31.2861862563346,TRUE,FALSE
+"2022","huggins_mt",17.247561418866,9.24639582740374,32.1723599606142,"IC delta log-normal","Mt condicional (Huggins)","i",81,72,231,-63.752438581134,FALSE,FALSE
+"2022","rasch_ht",224.188791753624,69.9947308455158,718.062827598825,"sigma 2.29","Rasch con efecto aleatorio normal (verosimilitud truncada)","i",81,72,231,143.188791753624,TRUE,FALSE
+"2022","lcmcr",21,10,43.0249999999996,"mediana e intervalo de credibilidad 95 %","Clases latentes bayesianas (LCMCR, K = 10)","i",81,72,231,-60,FALSE,FALSE
+"2022","chao",63.0514705882353,34.1899712382138,116.276434268998,"IC log-normal de Chao","Chao, cota inferior","ii",72,72,210,-8.9485294117647,TRUE,FALSE
+"2022","cobertura",106.577166416173,63.1281679195705,170.1539900114,"bootstrap de seudopoblación","Cobertura de muestra (Lee y Chao)","ii",72,72,210,34.5771664161726,TRUE,FALSE
+"2022","Mt",13.6808121725743,5.03091734671725,24.1819765704197,"AIC 180.6; BIC 204.0; IC de perfil","Log-lineal Mt","ii",72,72,210,-58.3191878274257,FALSE,FALSE
+"2022","Mth Darroch",91.6322771676772,43.0756788600064,168.511985929727,"AIC 135.0; BIC 161.4; IC de perfil","Log-lineal Mth Darroch (= Rasch condicional, Darroch y otros 1993)","ii",72,72,210,19.6322771676772,TRUE,FALSE
+"2022","MthD_BIC",91.6322771676772,43.0756788600064,168.511985929727,"pares: 0","Mth Darroch + pares por BIC","ii",72,72,210,19.6322771676772,TRUE,FALSE
+"2022","MthD_AIC",101.328972108705,46.8767512933586,190.738567643848,"pares: 1","Mth Darroch + pares por AIC","ii",72,72,210,29.3289721087048,TRUE,FALSE
+"2022","huggins_mt",13.6808019581086,6.93463439887176,26.9897923165842,"IC delta log-normal","Mt condicional (Huggins)","ii",72,72,210,-58.3191980418914,FALSE,FALSE
+"2022","rasch_ht",182.611896018548,56.5570648948255,589.618726316542,"sigma 2.30","Rasch con efecto aleatorio normal (verosimilitud truncada)","ii",72,72,210,110.611896018548,TRUE,FALSE
+"2022","lcmcr",17,7,44,"mediana e intervalo de credibilidad 95 %","Clases latentes bayesianas (LCMCR, K = 10)","ii",72,72,210,-55,FALSE,FALSE
+"2022","huggins_mt",17.5127847198618,9.41103316650464,32.5891560701124,"IC delta log-normal","Mt condicional (Huggins)","iii",81,72,231,-63.4872152801382,FALSE,FALSE
+"2022","rasch_ht",217.983383999629,68.6259124831648,692.402533978493,"sigma 2.30","Rasch con efecto aleatorio normal (verosimilitud truncada)","iii",81,72,231,136.983383999629,TRUE,FALSE
+"2023","chao",129.696875,68.9209702759088,244.066201004217,"IC log-normal de Chao","Chao, cota inferior","i",110,65,228,19.696875,TRUE,FALSE
+"2023","cobertura",178.048140546753,103.385453613811,298.830214526421,"bootstrap de seudopoblación","Cobertura de muestra (Lee y Chao)","i",110,65,228,68.0481405467531,TRUE,FALSE
+"2023","Mt",25.7957278879088,11.6609607113669,44.1336594159167,"AIC 153.0; BIC 178.0; IC de perfil","Log-lineal Mt","i",110,65,228,-84.2042721120912,FALSE,FALSE
+"2023","Mth Darroch",115.22894657775,49.7712307652776,226.048636621053,"AIC 133.1; BIC 160.8; IC de perfil","Log-lineal Mth Darroch (= Rasch condicional, Darroch y otros 1993)","i",110,65,228,5.22894657775021,TRUE,FALSE
+"2023","MthD_BIC",115.22894657775,49.7712307652776,226.048636621053,"pares: 0","Mth Darroch + pares por BIC","i",110,65,228,5.22894657775022,TRUE,FALSE
+"2023","MthD_AIC",163.122925308691,59.209972569376,387.092624310457,"pares: 4","Mth Darroch + pares por AIC","i",110,65,228,53.1229253086912,TRUE,FALSE
+"2023","huggins_mt",25.795719263053,14.0178089027045,47.4695536882273,"IC delta log-normal","Mt condicional (Huggins)","i",110,65,228,-84.204280736947,FALSE,FALSE
+"2023","rasch_ht",277.105211754456,62.8551310349955,1221.65521123056,"sigma 2.03","Rasch con efecto aleatorio normal (verosimilitud truncada)","i",110,65,228,167.105211754456,TRUE,FALSE
+"2023","lcmcr",24,11,48,"mediana e intervalo de credibilidad 95 %","Clases latentes bayesianas (LCMCR, K = 10)","i",110,65,228,-86,FALSE,FALSE
+"2023","chao",77.5384615384615,35.4286641751221,169.699116738735,"IC log-normal de Chao","Chao, cota inferior","ii",65,65,141,12.5384615384615,TRUE,FALSE
+"2023","cobertura",100.080766180687,49.6902470937797,192.058153361605,"bootstrap de seudopoblación","Cobertura de muestra (Lee y Chao)","ii",65,65,141,35.0807661806869,TRUE,FALSE
+"2023","Mt",16.0232181280583,5.59312130626081,30.1499725868417,"AIC 137.4; BIC 158.4; IC de perfil","Log-lineal Mt","ii",65,65,141,-48.9767818719417,FALSE,FALSE
+"2023","Mth Darroch",76.5659873777044,27.8779031245814,166.832090471758,"AIC 121.7; BIC 145.0; IC de perfil","Log-lineal Mth Darroch (= Rasch condicional, Darroch y otros 1993)","ii",65,65,141,11.5659873777044,TRUE,FALSE
+"2023","MthD_BIC",76.5659873777044,27.8779031245814,166.832090471758,"pares: 0","Mth Darroch + pares por BIC","ii",65,65,141,11.5659873777044,TRUE,FALSE
+"2023","MthD_AIC",144.586136379668,43.8394247849868,413.115646907136,"pares: 3","Mth Darroch + pares por AIC","ii",65,65,141,79.5861363796679,TRUE,FALSE
+"2023","huggins_mt",16.0232252523776,7.70164334517302,33.3362291632662,"IC delta log-normal","Mt condicional (Huggins)","ii",65,65,141,-48.9767747476224,FALSE,FALSE
+"2023","rasch_ht",209.320332377992,35.608730657391,1230.4567092941,"sigma 2.15","Rasch con efecto aleatorio normal (verosimilitud truncada)","ii",65,65,141,144.320332377992,TRUE,FALSE
+"2023","lcmcr",14,5,32,"mediana e intervalo de credibilidad 95 %","Clases latentes bayesianas (LCMCR, K = 10)","ii",65,65,141,-51,FALSE,FALSE
+"2023","huggins_mt",25.7374465201971,13.9817883451136,47.3770691580744,"IC delta log-normal","Mt condicional (Huggins)","iii",110,65,228,-84.2625534798029,FALSE,FALSE
+"2023","rasch_ht",303.461415438064,64.8110745891015,1420.88109545338,"sigma 2.12","Rasch con efecto aleatorio normal (verosimilitud truncada)","iii",110,65,228,193.461415438064,TRUE,FALSE
+"2024","chao",27.6430921052632,13.4662830120716,56.7447261025973,"IC log-normal de Chao","Chao, cota inferior","i",75,67,196,-47.3569078947368,FALSE,FALSE
+"2024","cobertura",53.2345582907358,24.6936624745379,89.3805550906727,"bootstrap de seudopoblación","Cobertura de muestra (Lee y Chao)","i",75,67,196,-21.7654417092642,TRUE,FALSE
+"2024","Mt",9.51033241600666,2.69577202375193,17.6967275377942,"AIC 192.1; BIC 217.3; IC de perfil","Log-lineal Mt","i",75,67,196,-65.4896675839933,FALSE,FALSE
+"2024","Mth Darroch",54.1025664617012,22.5831356600243,104.139392984534,"AIC 160.9; BIC 188.8; IC de perfil","Log-lineal Mth Darroch (= Rasch condicional, Darroch y otros 1993)","i",75,67,196,-20.8974335382988,TRUE,FALSE
+"2024","MthD_BIC",68.609439518954,28.7570264420842,137.450702268357,"pares: 3","Mth Darroch + pares por BIC","i",75,67,196,-6.39056048104598,TRUE,TRUE
+"2024","MthD_AIC",60.5877005977541,25.1746837855998,120.991235639165,"pares: 4","Mth Darroch + pares por AIC","i",75,67,196,-14.4122994022459,TRUE,FALSE
+"2024","huggins_mt",9.51027584662123,4.44182704734039,20.362194591296,"IC delta log-normal","Mt condicional (Huggins)","i",75,67,196,-65.4897241533788,FALSE,FALSE
+"2024","rasch_ht",70.4405637171344,27.4345925516636,180.861917575182,"sigma 1.59","Rasch con efecto aleatorio normal (verosimilitud truncada)","i",75,67,196,-4.55943628286559,TRUE,TRUE
+"2024","lcmcr",14,5,28,"mediana e intervalo de credibilidad 95 %","Clases latentes bayesianas (LCMCR, K = 10)","i",75,67,196,-61,FALSE,FALSE
+"2024","chao",29.8629032258065,14.2641874667632,62.5197187818681,"IC log-normal de Chao","Chao, cota inferior","ii",67,67,170,-37.1370967741936,FALSE,FALSE
+"2024","cobertura",58.1789811029898,28.249839201596,97.9183346329712,"bootstrap de seudopoblación","Cobertura de muestra (Lee y Chao)","ii",67,67,170,-8.82101889701019,TRUE,FALSE
+"2024","Mt",9.31102625766749,2.49647753072914,17.6462117592683,"AIC 190.7; BIC 214.4; IC de perfil","Log-lineal Mt","ii",67,67,170,-57.6889737423325,FALSE,FALSE
+"2024","Mth Darroch",65.5334149505944,27.4769935931544,128.840021140632,"AIC 152.4; BIC 178.7; IC de perfil","Log-lineal Mth Darroch (= Rasch condicional, Darroch y otros 1993)","ii",67,67,170,-1.46658504940564,TRUE,FALSE
+"2024","MthD_BIC",64.7383969606834,27.2327786244994,127.827170060281,"pares: 2","Mth Darroch + pares por BIC","ii",67,67,170,-2.26160303931664,TRUE,FALSE
+"2024","MthD_AIC",66.3186215951899,28.0375226777447,130.387560027635,"pares: 3","Mth Darroch + pares por AIC","ii",67,67,170,-0.681378404810104,TRUE,FALSE
+"2024","huggins_mt",9.31103239249028,4.25625132136684,20.3689391598619,"IC delta log-normal","Mt condicional (Huggins)","ii",67,67,170,-57.6889676075097,FALSE,FALSE
+"2024","rasch_ht",106.747298072857,33.9762447217168,335.380962174788,"sigma 1.97","Rasch con efecto aleatorio normal (verosimilitud truncada)","ii",67,67,170,39.7472980728574,TRUE,FALSE
+"2024","lcmcr",18,7,37,"mediana e intervalo de credibilidad 95 %","Clases latentes bayesianas (LCMCR, K = 10)","ii",67,67,170,-49,FALSE,FALSE
+"2024","huggins_mt",9.5921917031506,4.48935183532538,20.4951950849543,"IC delta log-normal","Mt condicional (Huggins)","iii",75,67,196,-65.4078082968494,FALSE,FALSE
+"2024","rasch_ht",85.6330907610474,31.7815949645582,230.731850980649,"sigma 1.78","Rasch con efecto aleatorio normal (verosimilitud truncada)","iii",75,67,196,10.6330907610474,TRUE,FALSE
+"2025","chao",42.0343137254902,22.9158789453217,77.1030225193977,"IC log-normal de Chao","Chao, cota inferior","i",65,60,222,-22.9656862745098,TRUE,FALSE
+"2025","cobertura",84.5206863366549,46.7136050682104,130.319599651228,"bootstrap de seudopoblación","Cobertura de muestra (Lee y Chao)","i",65,60,222,19.5206863366549,TRUE,FALSE
+"2025","Mt",15.9987397176122,6.68186047173063,27.0609442670235,"AIC 202.0; BIC 226.5; IC de perfil","Log-lineal Mt","i",65,60,222,-49.0012602823878,FALSE,FALSE
+"2025","Mth Darroch",78.716334457559,37.8912778265484,139.953701436308,"AIC 167.8; BIC 195.4; IC de perfil","Log-lineal Mth Darroch (= Rasch condicional, Darroch y otros 1993)","i",65,60,222,13.716334457559,TRUE,FALSE
+"2025","MthD_BIC",77.772979367428,37.2929255168975,138.521193782936,"pares: 1","Mth Darroch + pares por BIC","i",65,60,222,12.772979367428,TRUE,FALSE
+"2025","MthD_AIC",76.8528055193644,36.4758540383615,137.961559997747,"pares: 3","Mth Darroch + pares por AIC","i",65,60,222,11.8528055193644,TRUE,FALSE
+"2025","huggins_mt",15.9986364270746,8.59449790332873,29.7814218357754,"IC delta log-normal","Mt condicional (Huggins)","i",65,60,222,-49.0013635729254,FALSE,FALSE
+"2025","rasch_ht",103.928187355354,44.381259948542,243.370020127703,"sigma 1.56","Rasch con efecto aleatorio normal (verosimilitud truncada)","i",65,60,222,38.9281873553535,TRUE,FALSE
+"2025","lcmcr",28,14,51,"mediana e intervalo de credibilidad 95 %","Clases latentes bayesianas (LCMCR, K = 10)","i",65,60,222,-37,FALSE,FALSE
+"2025","chao",35,18.2136136096554,67.257383748967,"IC log-normal de Chao","Chao, cota inferior","ii",60,60,197,-25,TRUE,FALSE
+"2025","cobertura",72.4636408809925,37.2922036873726,114.904493649854,"bootstrap de seudopoblación","Cobertura de muestra (Lee y Chao)","ii",60,60,197,12.4636408809925,TRUE,FALSE
+"2025","Mt",12.5342191143106,4.47421430696531,22.1865034567533,"AIC 195.5; BIC 218.8; IC de perfil","Log-lineal Mt","ii",60,60,197,-47.4657808856894,FALSE,FALSE
+"2025","Mth Darroch",70.4297178122497,32.3299475044678,129.061136841186,"AIC 159.0; BIC 185.3; IC de perfil","Log-lineal Mth Darroch (= Rasch condicional, Darroch y otros 1993)","ii",60,60,197,10.4297178122497,TRUE,FALSE
+"2025","MthD_BIC",74.4803476028877,34.2220470762122,137.303134895609,"pares: 1","Mth Darroch + pares por BIC","ii",60,60,197,14.4803476028877,TRUE,FALSE
+"2025","MthD_AIC",80.6313041964165,36.8507988654691,150.552085094952,"pares: 3","Mth Darroch + pares por AIC","ii",60,60,197,20.6313041964165,TRUE,FALSE
+"2025","huggins_mt",12.53428071863,6.31175231982386,24.89137487857,"IC delta log-normal","Mt condicional (Huggins)","ii",60,60,197,-47.46571928137,FALSE,FALSE
+"2025","rasch_ht",98.6335294775556,38.977283933317,249.595973743159,"sigma 1.71","Rasch con efecto aleatorio normal (verosimilitud truncada)","ii",60,60,197,38.6335294775556,TRUE,FALSE
+"2025","lcmcr",23,10,44,"mediana e intervalo de credibilidad 95 %","Clases latentes bayesianas (LCMCR, K = 10)","ii",60,60,197,-37,FALSE,FALSE
+"2025","huggins_mt",16.3669163799673,8.82739858647912,30.3459676329949,"IC delta log-normal","Mt condicional (Huggins)","iii",65,60,222,-48.6330836200327,FALSE,FALSE
+"2025","rasch_ht",96.6374345443426,41.8382415016554,223.211909012538,"sigma 1.56","Rasch con efecto aleatorio normal (verosimilitud truncada)","iii",65,60,222,31.6374345443426,TRUE,FALSE
+"todos","chao",223.440476190476,163.345278172623,305.644870538991,"IC log-normal de Chao","Chao, cota inferior","i",331,264,877,-107.559523809524,FALSE,FALSE
+"todos","cobertura",387.675328107451,296.282116064221,499.90168291005,"bootstrap de seudopoblación","Cobertura de muestra (Lee y Chao)","i",331,264,877,56.6753281074509,TRUE,FALSE
+"todos","Mt",67.7884995043385,46.9813427978419,90.7222762769464,"AIC 440.4; BIC 479.1; IC de perfil","Log-lineal Mt","i",331,264,877,-263.211500495662,FALSE,FALSE
+"todos","Mth Darroch",314.035118784811,223.017943698745,425.47889668032,"AIC 311.5; BIC 354.6; IC de perfil","Log-lineal Mth Darroch (= Rasch condicional, Darroch y otros 1993)","i",331,264,877,-16.9648812151888,TRUE,TRUE
+"todos","MthD_BIC",324.720717177918,231.5009096655,438.818369449242,"pares: 1","Mth Darroch + pares por BIC","i",331,264,877,-6.27928282208228,TRUE,TRUE
+"todos","MthD_AIC",380.98494033457,264.038351982415,531.909049369811,"pares: 4","Mth Darroch + pares por AIC","i",331,264,877,49.9849403345701,TRUE,FALSE
+"todos","huggins_mt",67.7889302632201,49.2039556896386,93.3936916620589,"IC delta log-normal","Mt condicional (Huggins)","i",331,264,877,-263.21106973678,FALSE,FALSE
+"todos","rasch_ht",484.001152095092,292.127236429692,801.900973330696,"sigma 1.66","Rasch con efecto aleatorio normal (verosimilitud truncada)","i",331,264,877,153.001152095092,TRUE,FALSE
+"todos","lcmcr",147,99,221,"mediana e intervalo de credibilidad 95 %","Clases latentes bayesianas (LCMCR, K = 10)","i",331,264,877,-184,FALSE,FALSE
+"todos","chao",178.471544715447,126.313921505141,252.166126216116,"IC log-normal de Chao","Chao, cota inferior","ii",264,264,718,-85.5284552845528,FALSE,FALSE
+"todos","cobertura",314.734039523825,238.155305689443,406.199374308378,"bootstrap de seudopoblación","Cobertura de muestra (Lee y Chao)","ii",264,264,718,50.7340395238248,TRUE,FALSE
+"todos","Mt",51.534053330682,33.8131278395151,71.2012129219409,"AIC 432.1; BIC 469.2; IC de perfil","Log-lineal Mt","ii",264,264,718,-212.465946669318,FALSE,FALSE
+"todos","Mth Darroch",259.979619769358,179.831526993654,359.52683246238,"AIC 303.9; BIC 345.1; IC de perfil","Log-lineal Mth Darroch (= Rasch condicional, Darroch y otros 1993)","ii",264,264,718,-4.02038023064188,TRUE,FALSE
+"todos","MthD_BIC",265.345377344737,184.148375392631,366.227846314054,"pares: 1","Mth Darroch + pares por BIC","ii",264,264,718,1.34537734473747,TRUE,FALSE
+"todos","MthD_AIC",469.961443410795,281.469106334066,755.162675124031,"pares: 7","Mth Darroch + pares por AIC","ii",264,264,718,205.961443410795,FALSE,FALSE
+"todos","huggins_mt",51.5339495485089,35.9643936073853,73.8438129962769,"IC delta log-normal","Mt condicional (Huggins)","ii",264,264,718,-212.466050451491,FALSE,FALSE
+"todos","rasch_ht",433.132557897485,246.544714997153,760.932201337127,"sigma 1.78","Rasch con efecto aleatorio normal (verosimilitud truncada)","ii",264,264,718,169.132557897485,TRUE,FALSE
+"todos","lcmcr",126,85,189,"mediana e intervalo de credibilidad 95 %","Clases latentes bayesianas (LCMCR, K = 10)","ii",264,264,718,-138,FALSE,FALSE
+"todos","huggins_mt",68.3997903173546,49.6852134200519,94.1634541428763,"IC delta log-normal","Mt condicional (Huggins)","iii",331,264,877,-262.600209682645,FALSE,FALSE
+"todos","rasch_ht",501.288476746276,300.21040098676,837.046738196402,"sigma 1.73","Rasch con efecto aleatorio normal (verosimilitud truncada)","iii",331,264,877,170.288476746276,TRUE,FALSE

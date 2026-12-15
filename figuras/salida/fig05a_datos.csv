@@ -1,0 +1,111 @@
+clave,valor_dibujado,nota
+escalera_peldanos:v_nodf_col:peldano0:q025,24.983495,banda 95 % central
+escalera_peldanos:v_nodf_col:peldano0:q975,27.125863,banda 95 % central
+escalera_peldanos:v_nodf_col:peldano0:media,26.049797,media del nulo
+escalera_peldanos:v_nodf_col:peldano0:observado,56.200207,observado
+escalera_peldanos:v_nodf_col:peldano0:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:v_nodf_col:peldano1:q025,40.064199,banda 95 % central
+escalera_peldanos:v_nodf_col:peldano1:q975,43.582971,banda 95 % central
+escalera_peldanos:v_nodf_col:peldano1:media,41.830062,media del nulo
+escalera_peldanos:v_nodf_col:peldano1:observado,56.200207,observado
+escalera_peldanos:v_nodf_col:peldano1:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:v_nodf_col:peldano2:q025,32.060153,banda 95 % central
+escalera_peldanos:v_nodf_col:peldano2:q975,33.04849,banda 95 % central
+escalera_peldanos:v_nodf_col:peldano2:media,32.525897,media del nulo
+escalera_peldanos:v_nodf_col:peldano2:observado,56.200207,observado
+escalera_peldanos:v_nodf_col:peldano2:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:v_nodf_col:peldano3:q025,56.353544,banda 95 % central
+escalera_peldanos:v_nodf_col:peldano3:q975,57.499899,banda 95 % central
+escalera_peldanos:v_nodf_col:peldano3:media,56.965631,media del nulo
+escalera_peldanos:v_nodf_col:peldano3:observado,56.200207,observado
+escalera_peldanos:v_nodf_col:peldano3:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:v_nodf_col:peldano4:q025,55.84811,banda 95 % central
+escalera_peldanos:v_nodf_col:peldano4:q975,57.024941,banda 95 % central
+escalera_peldanos:v_nodf_col:peldano4:media,56.484106,media del nulo
+escalera_peldanos:v_nodf_col:peldano4:observado,55.779614,observado
+escalera_peldanos:v_nodf_col:peldano4:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:v_nodf_fil:peldano0:q025,22.294042,banda 95 % central
+escalera_peldanos:v_nodf_fil:peldano0:q975,25.625339,banda 95 % central
+escalera_peldanos:v_nodf_fil:peldano0:media,24.078303,media del nulo
+escalera_peldanos:v_nodf_fil:peldano0:observado,68.325798,observado
+escalera_peldanos:v_nodf_fil:peldano0:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:v_nodf_fil:peldano1:q025,29.48707,banda 95 % central
+escalera_peldanos:v_nodf_fil:peldano1:q975,40.012253,banda 95 % central
+escalera_peldanos:v_nodf_fil:peldano1:media,34.437549,media del nulo
+escalera_peldanos:v_nodf_fil:peldano1:observado,68.325798,observado
+escalera_peldanos:v_nodf_fil:peldano1:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:v_nodf_fil:peldano2:q025,30.023521,banda 95 % central
+escalera_peldanos:v_nodf_fil:peldano2:q975,33.675111,banda 95 % central
+escalera_peldanos:v_nodf_fil:peldano2:media,32.185885,media del nulo
+escalera_peldanos:v_nodf_fil:peldano2:observado,68.325798,observado
+escalera_peldanos:v_nodf_fil:peldano2:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:v_nodf_fil:peldano3:q025,53.156372,banda 95 % central
+escalera_peldanos:v_nodf_fil:peldano3:q975,67.328677,banda 95 % central
+escalera_peldanos:v_nodf_fil:peldano3:media,61.980342,media del nulo
+escalera_peldanos:v_nodf_fil:peldano3:observado,68.325798,observado
+escalera_peldanos:v_nodf_fil:peldano3:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:v_nodf_fil:peldano4:q025,53.97576,banda 95 % central
+escalera_peldanos:v_nodf_fil:peldano4:q975,68.004525,banda 95 % central
+escalera_peldanos:v_nodf_fil:peldano4:media,62.866776,media del nulo
+escalera_peldanos:v_nodf_fil:peldano4:observado,68.968443,observado
+escalera_peldanos:v_nodf_fil:peldano4:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:hom_hecho:peldano0:q025,0.00022,banda 95 % central
+escalera_peldanos:hom_hecho:peldano0:q975,0.000794,banda 95 % central
+escalera_peldanos:hom_hecho:peldano0:media,0.000462,media del nulo
+escalera_peldanos:hom_hecho:peldano0:observado,0.002229,observado
+escalera_peldanos:hom_hecho:peldano0:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:hom_hecho:peldano1:q025,0.000273,banda 95 % central
+escalera_peldanos:hom_hecho:peldano1:q975,0.000747,banda 95 % central
+escalera_peldanos:hom_hecho:peldano1:media,0.000484,media del nulo
+escalera_peldanos:hom_hecho:peldano1:observado,0.002229,observado
+escalera_peldanos:hom_hecho:peldano1:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:hom_hecho:peldano2:q025,0.001971,banda 95 % central
+escalera_peldanos:hom_hecho:peldano2:q975,0.002371,banda 95 % central
+escalera_peldanos:hom_hecho:peldano2:media,0.002147,media del nulo
+escalera_peldanos:hom_hecho:peldano2:observado,0.002229,observado
+escalera_peldanos:hom_hecho:peldano2:dentro,1,1 si el observado cae en la banda
+escalera_peldanos:hom_hecho:peldano3:q025,0.001695,banda 95 % central
+escalera_peldanos:hom_hecho:peldano3:q975,0.00192,banda 95 % central
+escalera_peldanos:hom_hecho:peldano3:media,0.001813,media del nulo
+escalera_peldanos:hom_hecho:peldano3:observado,0.002229,observado
+escalera_peldanos:hom_hecho:peldano3:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:hom_region:peldano0:q025,0.213946,banda 95 % central
+escalera_peldanos:hom_region:peldano0:q975,0.230139,banda 95 % central
+escalera_peldanos:hom_region:peldano0:media,0.221458,media del nulo
+escalera_peldanos:hom_region:peldano0:observado,0.232799,observado
+escalera_peldanos:hom_region:peldano0:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:hom_region:peldano1:q025,0.214519,banda 95 % central
+escalera_peldanos:hom_region:peldano1:q975,0.228071,banda 95 % central
+escalera_peldanos:hom_region:peldano1:media,0.221084,media del nulo
+escalera_peldanos:hom_region:peldano1:observado,0.232799,observado
+escalera_peldanos:hom_region:peldano1:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:hom_region:peldano2:q025,0.220505,banda 95 % central
+escalera_peldanos:hom_region:peldano2:q975,0.225747,banda 95 % central
+escalera_peldanos:hom_region:peldano2:media,0.222787,media del nulo
+escalera_peldanos:hom_region:peldano2:observado,0.232799,observado
+escalera_peldanos:hom_region:peldano2:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:hom_region:peldano3:q025,0.220873,banda 95 % central
+escalera_peldanos:hom_region:peldano3:q975,0.226007,banda 95 % central
+escalera_peldanos:hom_region:peldano3:media,0.223304,media del nulo
+escalera_peldanos:hom_region:peldano3:observado,0.232799,observado
+escalera_peldanos:hom_region:peldano3:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:cercania:peldano0:q025,15.0,banda 95 % central
+escalera_peldanos:cercania:peldano0:q975,30.0,banda 95 % central
+escalera_peldanos:cercania:peldano0:media,22.5405,media del nulo
+escalera_peldanos:cercania:peldano0:observado,44.0,observado
+escalera_peldanos:cercania:peldano0:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:cercania:peldano1:q025,15.0,banda 95 % central
+escalera_peldanos:cercania:peldano1:q975,30.0,banda 95 % central
+escalera_peldanos:cercania:peldano1:media,22.3475,media del nulo
+escalera_peldanos:cercania:peldano1:observado,44.0,observado
+escalera_peldanos:cercania:peldano1:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:cercania:peldano2:q025,13.0,banda 95 % central
+escalera_peldanos:cercania:peldano2:q975,28.0,banda 95 % central
+escalera_peldanos:cercania:peldano2:media,20.349,media del nulo
+escalera_peldanos:cercania:peldano2:observado,44.0,observado
+escalera_peldanos:cercania:peldano2:dentro,0,1 si el observado cae en la banda
+escalera_peldanos:cercania:peldano3:q025,15.0,banda 95 % central
+escalera_peldanos:cercania:peldano3:q975,27.0,banda 95 % central
+escalera_peldanos:cercania:peldano3:media,20.8526,media del nulo
+escalera_peldanos:cercania:peldano3:observado,44.0,observado
+escalera_peldanos:cercania:peldano3:dentro,0,1 si el observado cae en la banda

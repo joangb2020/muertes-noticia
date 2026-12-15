@@ -1,0 +1,7 @@
+"matriz","unos","ocasiones","detectadas","f1","f2","metodo","f0","li","ls","intervalo","contiene_64"
+"base (tratamiento i publicado)",1075,11,354,91,72,"Chao",52.2790404040404,30.6570303676423,89.1507766013763,"log-normal de Chao",TRUE
+"base (tratamiento i publicado)",1075,11,354,91,72,"M0",12.0115659390558,4.9290442475139,19.7290757469107,"perfil de verosimilitud",FALSE
+"base (tratamiento i publicado)",1075,11,354,91,72,"Mt",6.07919780680578,1.19703699789346,11.4244458357486,"perfil de verosimilitud",FALSE
+"máscara de la red",1042,11,354,93,74,"Chao",53.1265356265356,31.324729503324,90.1022557075251,"log-normal de Chao",TRUE
+"máscara de la red",1042,11,354,93,74,"M0",13.9195011156684,6.20903502825041,22.3231001415065,"perfil de verosimilitud",FALSE
+"máscara de la red",1042,11,354,93,74,"Mt",6.9269955473718,1.68257731807762,12.6798558015744,"perfil de verosimilitud",FALSE

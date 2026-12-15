@@ -45,7 +45,7 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 
 16. **¿De dónde sale?** De la página pública de Indepaz con las tablas de 2024, 2025 y 2026, bajada el 27 de noviembre de
     2026. → `insumos/01_lista_indepaz/MANIFIESTO_crudos_indepaz.csv`.
-17. **¿Cuántas filas y víctimas?** 430 filas, 418 víctimas (348 líderes y 70 firmantes). → `analisis/cifras_ancla.py`.
+17. **¿Cuántas filas y víctimas?** 430 filas, 418 víctimas (348 líderes y 70 firmantes). → `analisis/a01_base_y_cifra/cifras_ancla.py`.
 18. **¿Por qué se quitaron 12 filas?** Eran personas en las tablas de líderes y de firmantes a la vez; quedan como
     firmantes con `tambien_lider = 1`. 11 por regla, 1 por nombre completo idéntico. → [COMO_SE_HIZO_LA_BASE.md](COMO_SE_HIZO_LA_BASE.md), etapa 1.
 19. **¿Cambió la lista entre consultas?** Entre el 11 y el 27 de noviembre las tablas de 2024 y 2025 no cambiaron fila a
@@ -163,7 +163,7 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 
 82. **¿Cuál es y qué intervalo tiene?** 64 de 418 sin nota localizada (15,3 %). Es un conteo sobre la lista completa, sin
     intervalo de muestreo; su incertidumbre es de medición y se expresa con escenarios: de 53 a 68 sin tocar las celdas
-    sin observar; 25 si, además de pasar X, M y solo titular a nota, todas las celdas sin observar fueran nota. → `analisis/cifras_ancla.py`; [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md), sección 4.
+    sin observar; 25 si, además de pasar X, M y solo titular a nota, todas las celdas sin observar fueran nota. → `analisis/a01_base_y_cifra/cifras_ancla.py`; [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md), sección 4.
 83. **¿Y la cota inferior?** 28 (6,7 %): las 64 que además tienen sus once celdas observadas. → ídem.
 84. **¿Por qué 28 y no 217?** 217 víctimas tienen sus once celdas observadas; 28 de ellas no tienen nota. → ídem.
 85. **¿Y con los ceros por corte como no observados?** 24. → `datos/base/comparacion_resumen.json`.
@@ -181,9 +181,9 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 
 ## I. La red y el nulo
 
-92. **¿Qué es la red?** Bipartita víctima por medio con las 1 075 celdas en 1; densidad 0,248 sobre 4 343 observadas. → `analisis/red/01_base_red.R`.
+92. **¿Qué es la red?** Bipartita víctima por medio con las 1 075 celdas en 1; densidad 0,248 sobre 4 343 observadas. → `analisis/a02_red/margenes_fijos/01_base_red.R`.
 93. **¿Está conectada?** Una componente con 354 víctimas y los 11 medios; 8 medios son puntos de articulación. → `resultados/red_base_red.txt`.
-94. **¿Qué conserva el nulo?** El grado de cada víctima, el de cada medio en cada año y las celdas sin observar. → `analisis/red/02_nulo_margenes_fijos.R`.
+94. **¿Qué conserva el nulo?** El grado de cada víctima, el de cada medio en cada año y las celdas sin observar. → `analisis/a02_red/margenes_fijos/02_nulo_margenes_fijos.R`.
 95. **¿Cómo muestrea?** Intercambios entre dos filas de medios, solo en víctimas observadas en las dos y del mismo año;
     cada red parte de la observada y recibe 400 pasos por año (sin calentamiento). 2 000 redes, semilla 20261210. → ídem; [`../METODO.md`](../METODO.md).
 96. **¿Se comprobó que muestrea uniforme?** No en `resultados/`: los márgenes se conservan por construcción, pero no hay
@@ -209,10 +209,10 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 101. **¿Qué modularidad?** Louvain (Newman, red de un modo) para la partición y Barber evaluada después: 0,2378 (semilla
      1), nulo 0,2335, p 0,339. La conclusión depende de la definición: con el mejor de cinco semillas en observado y en
      nulo (y la máscara simétrica) da p 0,034 con la bola curva y 0,036 con la cadena de lazos, que tampoco pasa la
-     corrección de la familia. → `analisis/red/03_modularidad.R`.
+     corrección de la familia. → `analisis/a02_red/margenes_fijos/03_modularidad.R`.
 102. **¿Qué es la suma de z²?** Suma sobre los 55 pares de medios del z de su co-cobertura frente al nulo: 106,77 frente a
      54,97, p 0,0015. Hay otra «suma de z²» frente a independencia (898) en los modelos: son estadísticos distintos. Ojo también con el NODF: el del nulo quita las víctimas de grado cero (56,74) y el de
-     `funciones.R` las conserva (40,69); el cuadro de modelos usa `nodf_proy`, que las quita. → `analisis/modelos/funciones.R`.
+     `funciones.R` las conserva (40,69); el cuadro de modelos usa `nodf_proy`, que las quita. → `analisis/a03_modelos/modelos/funciones.R`.
 
 ## J. Los modelos
 
@@ -228,13 +228,13 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
      covariable, donde entran como ceros. → [COMO_SE_HIZO_LA_BASE.md](COMO_SE_HIZO_LA_BASE.md), diferencias.
 108. **¿De dónde sale la previa Beta(87, 1)?** De 86 celdas en que GDELT halla el nombre; 4 de ellas son ceros leídos en
      la base, así que no son 86 éxitos. Es un supuesto, no una medición de la sensibilidad. Con previa plana
-     la sensibilidad posterior sale igual de cerca de 1, señal de que la fija el modelo. → `analisis/modelos/05_bayes.R`;
+     la sensibilidad posterior sale igual de cerca de 1, señal de que la fija el modelo. → `analisis/a03_modelos/modelos/05_bayes.R`;
      [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md), sección 4.
 
 ## K. El texto
 
 109. **¿Se analiza el texto de las notas?** Sí, pero requiere el corpus local, que no se distribuye; no forma parte de la
-     ruta verificada. → `analisis/texto/LEEME.md`.
+     ruta verificada. → `analisis/a07_texto_y_grupos/texto/LEEME.md`.
 
 ## L. Las fuentes externas
 
@@ -247,12 +247,12 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 
 ## M. Reproducibilidad
 
-114. **¿Qué corro?** `python comprobar.py` y `python correr_calculos.py`. → [`../README.md`](../README.md).
+114. **¿Qué corro?** `python comprobar.py` y `python reproducir.py`. → [`../README.md`](../README.md).
 115. **¿Qué versiones?** Python 3.14, R 4.6.2 y los paquetes de `entorno/`. → `entorno/sessionInfo_R.txt`.
 116. **¿Cuánto tarda?** Los cálculos más largos, unos 8,5 minutos cada uno. → `resultados/tiempos.csv`.
-117. **¿Qué semillas?** Están en cada guion y en `correr_calculos.py` (por ejemplo, 20261210 en el nulo). → `correr_calculos.py`.
+117. **¿Qué semillas?** Están en cada guion y en `reproducir.py` (por ejemplo, 20261210 en el nulo). → `reproducir.py`.
 118. **¿Corren los guiones de `insumos/`?** No tal cual: apuntan a la raíz de trabajo original y a la caché local. → [COMO_SE_HIZO_LA_BASE.md](COMO_SE_HIZO_LA_BASE.md).
-119. **¿Dónde está el kappa en el código?** En `analisis/ronda_2026-12-11/reanalisis/06b_kappa.py`: binario 0,851 (0,801 a
+119. **¿Dónde está el kappa en el código?** En `analisis/a01_base_y_cifra/06b_kappa.py`: binario 0,851 (0,801 a
      0,894 por remuestreo de hechos), cuatro códigos 0,670 (0,584 a 0,763). También en el fragmento de [INSTRUMENTO_DE_LECTURA.md](INSTRUMENTO_DE_LECTURA.md), 9.
 
 ## N. Ética y privacidad

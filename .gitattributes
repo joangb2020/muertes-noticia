@@ -8,3 +8,31 @@
 # los datos se guardan byte a byte: sus huellas están en datos/base/MANIFIESTO.json
 datos/** -text
 insumos/02_mapas_del_sitio/robots/** -text
+
+# Lo que no entra al comprimido de la entrega (git archive): documentos ya entregados, historia de verificaciones,
+# el video (va aparte), herramientas de la bibliografía, restos de LaTeX y archivos locales. De analisis/historico/
+# entran solo el desglose del embudo y su salida, que lee analisis/a09_cifras/x02_cifras_externos.py. Sin .git (el
+# comprimido), comprobar.py no exige las huellas de lo que aquí queda fuera.
+articulo/anteriores/** export-ignore
+analisis/historico/** export-ignore
+analisis/historico/integracion/x01_flujo.json -export-ignore
+analisis/historico/integracion/x01_flujo_desglose.py -export-ignore
+video/** export-ignore
+docs/bibliografia/herramientas/** export-ignore
+articulo/corto/cifras_provisionales/** export-ignore
+correr_calculos.py export-ignore
+resultados/tiempos.csv export-ignore
+resultados/registros/** export-ignore
+*.aux export-ignore
+*.bbl export-ignore
+*.bcf export-ignore
+*.blg export-ignore
+*.log export-ignore
+*.out export-ignore
+*.run.xml export-ignore
+*.synctex.gz export-ignore
+LOCAL export-ignore
+*_LOCAL export-ignore
+*_LOCAL/** export-ignore
+*_LOCAL.* export-ignore
+*_LOCAL_* export-ignore
