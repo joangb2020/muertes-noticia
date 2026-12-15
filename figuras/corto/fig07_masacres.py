@@ -123,9 +123,10 @@ def dibujar():
             S.conteo(ax, d["pct_mas"], y, color=COLOR_MAS, s=30, z=5)
             if max(d["pct_lis"], d["pct_mas"]) < 2:
                 # puntos casi superpuestos: los conteos exactos a la derecha
-                ax.text(6.5, y, "con nota: {} hechos y {} {}".format("<5" if d["lis_menor5"] else S.num(d["k_lis"]),
+                # (lejos de los puntos y alineados al borde derecho, para que no se lean como una leyenda)
+                ax.text(91, y, "{} hechos y {} {} con nota".format("<5" if d["lis_menor5"] else S.num(d["k_lis"]),
                                                        S.num(d["k_mas"]), "masacre" if d["k_mas"] == 1 else "masacres"),
-                        ha="left", va="center", fontsize=S.T_CHICO, color=S.TINTA_SUAVE, zorder=3,
+                        ha="right", va="center", fontsize=S.T_CHICO, color=S.TINTA_SUAVE, style="italic", zorder=3,
                         bbox=dict(facecolor="white", edgecolor="none", pad=0.4))
             base = f"m11_por_medio:2024-2025:{m}:hecho de la lista"
             if d["lis_menor5"]:
