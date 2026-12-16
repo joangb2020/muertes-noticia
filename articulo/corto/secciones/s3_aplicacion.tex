@@ -2,24 +2,24 @@
 
 \subsection{Datos y construcción de la base}\label{sec:datos}
 
-La lista de \textcite{indepaz2026} reúne a líderes sociales, defensores de derechos humanos y firmantes del Acuerdo de Paz asesinados en Colombia. En 2024 y 2025, los años del núcleo, sus \senListaFilas{} filas corresponden a \nVic{} personas. Al contar como firmantes a las \senListaDuplicados{} con ambos roles, quedan \cifLideres{} líderes y \cifFirmantes{} firmantes, excombatientes de las FARC-EP en reincorporación tras el Acuerdo.
+La lista de \textcite{indepaz2026}, \enlacetexto{https://indepaz.org.co/lideres-sociales-defensores-de-dd-hh-y-firmantes-de-acuerdo-asesinados-en-2024/}{publicada en su sitio web}, reúne a líderes sociales, defensores de derechos humanos y firmantes del Acuerdo de Paz asesinados en Colombia. En 2024 y 2025, los años del núcleo, sus \senListaFilas{} filas corresponden a \nVic{} personas. Al contar como firmantes a las \senListaDuplicados{} con ambos roles, quedan \cifLideres{} líderes y \cifFirmantes{} firmantes, excombatientes de las FARC-EP en reincorporación tras el Acuerdo.
 
 De los \nHechos{} hechos definidos por fecha y municipio, \cifHechosVariasVictimas{} reúnen a dos o más víctimas de la lista (\cifVictimasEnHechosColectivos{} en total). Por departamento se asigna a cada víctima una de cinco macrorregiones denominadas «Caribe», «Antioquia y Chocó», «Nororiente» (Santander, Norte de Santander y Arauca), «Suroccidente» y «Centro, sur y oriente».
 
-Se eligieron por conveniencia once medios digitales con mapas del sitio fechados. A los cinco comerciales nacionales (Caracol Radio, Infobae en su edición para Colombia, Blu Radio, El Espectador y Cambio) se suman dos diarios regionales (El Heraldo, con sede en el Caribe, y Vanguardia, en el Nororiente) y cuatro independientes (La Silla Vacía, Las2orillas, Colombia Informa y Verdad Abierta).
+Se eligieron por conveniencia once medios digitales con mapas del sitio fechados, índices públicos de las notas de cada día o mes (\enlacetexto{https://www.elespectador.com/sitemap.xml?yyyy=2024\&mm=05\&dd=15}{un ejemplo}). A los cinco comerciales nacionales (Caracol Radio, Infobae en su edición para Colombia, Blu Radio, El Espectador y Cambio) se suman dos diarios regionales (El Heraldo, con sede en el Caribe, y Vanguardia, en el Nororiente) y cuatro independientes (La Silla Vacía, Las2orillas, Colombia Informa y Verdad Abierta). Algunos informan también sobre la lista misma, como en \enlacetexto{https://www.lasillavacia.com/en-vivo/indepaz-45-lideres-sociales-asesinados-en-primeros-100-dias-de-abelardo/}{esta nota de La Silla Vacía}.
 
 Una nota es candidata si está fechada entre tres días antes y veintiún días después del hecho y en su titular o dirección web figura el nombre, municipio o rol de la víctima junto con un término de muerte o violencia. La búsqueda ampliada admite indicios más débiles. Cada par leído de nota y víctima recibe uno de cuatro códigos (Figura~\ref{fig:embudo}a), y el 1 exige el nombre de la víctima en el texto.
 
 El lector de reglas examinó \nLeidos{} de los \nCand{} pares candidatos y el segundo lector releyó, sin ver el primer código, los \nLeidosB{} que podían corresponder a una nota sobre la muerte. El adjudicador resolvió \nAdjud{} de los \nDesac{} desacuerdos en los cuatro códigos sin saber qué lector asignó cada uno. De los \senDesacuerdosNoAdjudicados{} restantes, \senNoAdjudicadosEnCeldaConNota{} correspondían a celdas con nota por otro par y el resto, a celdas sin observar. Ninguno quedó en una celda en cero.
 
-En la doble lectura, el acuerdo binario sobre la presencia de nota fue del \acuerdoBin\,\%. Dado el acuerdo esperado por azar de \pEsperado, el kappa de \textcite{cohen1960} fue de \kappaBin{} (de \kappaBinInf{} a \kappaBinSup{} al remuestrear hechos). Mide la concordancia entre lectores automáticos en esos pares, no la exactitud.
+En la doble lectura, el acuerdo binario sobre la presencia de nota fue del \acuerdoBin\,\%. Dado el acuerdo esperado por azar de \pEsperado, el kappa de \textcite{cohen1960} fue de \kappaBin{} (de \kappaBinInf{} a \kappaBinSup{} al remuestrear hechos). Compara entre sí a los lectores automáticos y no dice si aciertan.
 
 La regla de cierre dejó \nUnos{} de las \nCeldas{} celdas con nota, \nCeros{} en cero y \nNA{} sin observar (origen de cada grupo en la Figura~\ref{fig:embudo}b).
 
 \begin{figure}[tbp]
 \centering
 \figura{fig02}{\textwidth}
-\caption{Del archivo a la celda. (a) Pares nota y víctima en bandas de ancho proporcional, de los candidatos a los desacuerdos adjudicados, con el kappa binario y los códigos. (b) Las \nCeldas{} celdas por estado y por origen.}\label{fig:embudo}
+\caption{Construcción de la base. (a) Pares nota y víctima en bandas de ancho proporcional, de los candidatos a los desacuerdos adjudicados, con el kappa binario y los códigos. (b) Las \nCeldas{} celdas por estado y por origen.}\label{fig:embudo}
 \end{figure}
 
 \subsection{Análisis exploratorio}\label{sec:exploratorio}
@@ -32,15 +32,15 @@ Se localizó nota para cada una de las \perfilHechoVariasN{} víctimas de hechos
 
 Por región, la proporción sin nota va del \perfilCaribePct\,\% en el Caribe (\perfilCaribeSin{} de \perfilCaribeN) al \perfilNororientePct\,\% en el Nororiente (\perfilNororienteSin{} de \perfilNororienteN), las dos regiones con un diario en el estudio. En el Suroccidente, la región con más víctimas, es del \perfilSuroccidentePct\,\% (\perfilSuroccidenteSin{} de \perfilSuroccidenteN).
 
-La proporción sin nota es menor en las capitales departamentales (\perfilCapitalSin{} de \perfilCapitalN{} frente a \perfilNoCapitalSin{} de \perfilNoCapitalN{} fuera de ellas) y similar entre líderes y firmantes (\perfilLiderPct\,\% y \perfilFirmantePct\,\%). Son datos descriptivos, sin contraste, y los medios observados varían por región.
+La proporción sin nota es menor en las capitales departamentales (\perfilCapitalSin{} de \perfilCapitalN{} frente a \perfilNoCapitalSin{} de \perfilNoCapitalN{} fuera de ellas) y similar entre líderes y firmantes (\perfilLiderPct\,\% y \perfilFirmantePct\,\%). Estas diferencias no se contrastaron, y los medios observados varían por región.
 
 En los municipios PDET, priorizados tras el Acuerdo de Paz, quedaron sin nota localizada bajo el protocolo \pdetSin{} de \pdetN{} víctimas, frente a \nopdetSin{} de \nopdetN{} en los demás. La brecha fue de \pdetDif{} puntos porcentuales (intervalo del 95\,\% de \pdetDifICmun{} al remuestrear municipios). Al completar las celdas faltantes, el intervalo de \senPdetBrechaLi{} a \senPdetBrechaLs{} puntos incluye el cero y no fija el signo.
 
 \subsection{Recuento y sensibilidad}\label{sec:cifra}
 
-De las \nVic{} víctimas, \nSinNota{} quedaron sin nota localizada bajo el protocolo (\pSinNota\,\%), recuento exacto para la lista. Al completar las celdas faltantes, el intervalo de identificación va de \nCotaInf{} a \nSinNota{} víctimas, sin nivel de confianza. El mínimo corresponde a las \cifCotaInferior{} con las once celdas observadas. A las otras \cifSinNotaConSinObservar{} les falta al menos un medio donde podría localizarse una nota.
+De las \nVic{} víctimas, \nSinNota{} quedaron sin nota localizada bajo el protocolo (\pSinNota\,\%), recuento exacto para la lista. Al completar las celdas faltantes, el intervalo de identificación va de \nCotaInf{} a \nSinNota{} víctimas. El mínimo corresponde a las \cifCotaInferior{} con las once celdas observadas. A las otras \cifSinNotaConSinObservar{} les falta al menos un medio donde podría localizarse una nota.
 
-La Figura~\ref{fig:cifra} compara los recuentos en una misma escala. Los escenarios de recodificación de la lectura, sin nivel de confianza, dan de \escAbajo{} a \escArriba{} víctimas sin nota, y de \senEscenarioMinimo{} a \escArriba{} si además se completan las celdas faltantes. Buscar cada nombre en el cuerpo de las notas descargadas reduce el recuento de \nSinNota{} a \escFtres.
+La Figura~\ref{fig:cifra} compara los recuentos en una misma escala. Los escenarios de recodificación de la lectura dan de \escAbajo{} a \escArriba{} víctimas sin nota, y de \senEscenarioMinimo{} a \escArriba{} si además se completan las celdas faltantes. Buscar cada nombre en el cuerpo de las notas descargadas reduce el recuento de \nSinNota{} a \escFtres.
 
 Cambiar el marco o la búsqueda define otros dos estimandos. Con ocho medios regionales y locales adicionales y su protocolo, el recuento baja a \exMarcoMixSin{} (cota inferior de \exMarcoMixCota). Al sumar también catálogos externos y el archivo de Internet baja a \mTodo, sin cota propia porque allí la falta de hallazgos no equivale a cero.
 
@@ -52,17 +52,17 @@ Cambiar el marco o la búsqueda define otros dos estimandos. Con ocho medios reg
 
 \subsection{Estructura de la red}\label{sec:forma}
 
-Con grados fijos, la homofilia por hecho ($z=\vdZHecho$) y por región ($z=\vdZRegion$) y la cercanía regional ($z=\vdZCercania$) superan lo esperado y pasan las correcciones de Bonferroni y Holm. La cercanía duplica aproximadamente la media del nulo (\anioNucleoCercania{} aristas frente a \anioNucleoCercaniaMedia{}, Tabla~\ref{tab:anios}). El exceso de la homofilia por hecho es de cerca de una cuarta parte de su media, y el de la regional es pequeño.
+Con grados fijos, la homofilia por hecho ($z=\vdZHecho$), la homofilia por región ($z=\vdZRegion$) y la cercanía regional ($z=\vdZCercania$) superan lo esperado y pasan las correcciones de Bonferroni y Holm. La cercanía duplica aproximadamente la media del nulo (\anioNucleoCercania{} aristas frente a \anioNucleoCercaniaMedia{}, Tabla~\ref{tab:anios}). El exceso de la homofilia por hecho es de cerca de una cuarta parte de su media, y el de la regional es pequeño.
 
 Como ninguna de las \nulB{} redes simuladas alcanza los valores observados, se informan cotas superiores aproximadas del 95\,\% para $p$, que son \senCotaPHomHecho{} para el hecho, \senCotaPHomRegion{} para la región y \senCotaPCercania{} para la cercanía (Figura~\ref{fig:escalera}b).
 
 La homofilia regional y la cercanía quedan fuera de las bandas de los cuatro nulos en que se evalúan (Figura~\ref{fig:escalera}a). En cambio, la homofilia por hecho, basada en \cifHechosVariasVictimas{} hechos con varias víctimas, queda dentro al fijar solo la cobertura por víctima ($z=\escDosHomHechoZ$).
 
-Con ambos márgenes fijos, el NODF total observado (\redNodfObs) se acerca a la media del nulo (\redNodfNulo), aunque queda algo por debajo del 95\,\% central ($p=\redNodfP$, Figura~\ref{fig:juguete}c). En promedio sobre los pares, con cero en los empates, los nodos de menor grado comparten con los de mayor grado algo más de la mitad de sus vecinos.
+Con ambos márgenes fijos, el NODF total observado (\redNodfObs) se acerca a la media del nulo (\redNodfNulo), aunque queda algo por debajo del 95\,\% central ($p=\redNodfP$, Figura~\ref{fig:juguete}c). En promedio, y contando los empates como cero, los nodos de menor grado comparten con los de mayor grado algo más de la mitad de sus vecinos.
 
 El NODF entre víctimas (\anioNucleoNodfVic) casi coincide con el total por el predominio de esos pares y también queda bajo su banda (\escTresNodfVicInf{} a \escTresNodfVicSup). Entre medios, el nulo es asimétrico y el observado (\escTresNodfMedObs) supera la banda de \escTresNodfMedInf{} a \escTresNodfMedSup. Para aproximar el NODF entre víctimas se necesitan ambos márgenes, pues al fijar solo la densidad, el efecto del medio o la cobertura por víctima se simulan valores muy inferiores al observado (Figura~\ref{fig:escalera}a).
 
-Tras el ajuste de Holm, ninguno de los tres NODF es significativo, lo que no demuestra que los grados expliquen toda la estructura. Tampoco se detecta agrupación de la cobertura conjunta por rol o sector de la víctima ni mayor modularidad bipartita que en el nulo (índice de Barber sobre la partición de Louvain, $p=\redModularidadP$ sin corregir).
+Tras el ajuste de Holm, ninguno de los tres NODF es significativo. Eso no basta para saber si los grados explican toda la estructura de la red. Tampoco se detecta agrupación de la cobertura conjunta por rol o sector de la víctima ni mayor modularidad bipartita que en el nulo (índice de Barber sobre la partición de Louvain, $p=\redModularidadP$ sin corregir).
 
 Casi todas las víctimas con nota en medios independientes la tienen también en comerciales. Solo \senSoloIndependientes{} tienen nota exclusivamente en independientes, frente a \senSoloIndependientesNulo{} en el nulo ($p=\senSoloIndependientesP$), exceso que no supera la corrección.
 
@@ -102,15 +102,15 @@ A partir de las \nConNota{} víctimas con nota, los siete estimadores de captura
 
 \subsection{Masacres}\label{sec:conflicto}
 
-A igual año, departamento y medio, la razón de odds de nota localizada para una masacre frente a un hecho de la lista es \cifMasORNucleo{} (de \cifMasORNucleoLo{} a \cifMasORNucleoHi) y combina tamaño del hecho, cobertura e instrumento de búsqueda.
+A igual año, departamento y medio, las odds de nota localizada de una masacre son \cifMasORNucleo{} veces las de un hecho de la lista (de \cifMasORNucleoLo{} a \cifMasORNucleoHi).
 
-La segunda red se construye con las masacres que Indepaz registra aparte, hechos con tres o más personas asesinadas en estado de indefensión y en las mismas circunstancias de tiempo, modo y lugar \parencite{indepazmasacres2026}. Como esa lista no trae nombres, en los once medios se busca por municipio, fecha e indicios de un hecho colectivo.
+La segunda red se construye con las masacres que Indepaz registra en \enlacetexto{https://indepaz.org.co/informe-de-masacres-en-colombia-durante-el-2020-2021/}{otra lista}, hechos con tres o más personas asesinadas en estado de indefensión y en las mismas circunstancias de tiempo, modo y lugar \parencite{indepazmasacres2026}. Como esa lista no trae nombres, en los once medios se busca por municipio, fecha e indicios de un hecho colectivo.
 
 Entre 2022 y 2025 se registraron \cifMasMasacresTotal{} masacres. La doble lectura abarcó \cifMasParesKappa{} de \cifMasParesCand{} pares candidatos, con un kappa de \cifMasKappaBin{} (\cifMasKappaBinLo{} a \cifMasKappaBinHi), inferior al de la lista de víctimas. De las \cifMasMasacresNucleo{} masacres de 2024 y 2025, \cifMasSinNotaNucleo{} quedaron sin nota localizada (\cifMasPctSinNotaNucleo\,\%) y a la mayoría de estas les falta algún medio por observar, pues \cifMasCotaInfNucleo{} tienen las once celdas observadas.
 
 La comparación de esos dos años excluye los \cifMasDosListasMasacresNucleo{} hechos de la lista que coinciden con alguna masacre y conserva los \cifMasHechosListaNucleo{} restantes. El orden de los medios es casi idéntico en ambas redes (correlación de Spearman de \cifMasSpearmanNucleo{} entre sus porcentajes de hechos con nota localizada, Figura~\ref{fig:masacres}a).
 
-Las razones por grupo fueron \cifMasORComNucleo{} en comerciales, \cifMasORRegNucleo{} en los dos diarios regionales y \cifMasORAltNucleo{} en independientes. El último intervalo admite diferencias en ambos sentidos (Figura~\ref{fig:masacres}b). No se contrastaron los grupos entre sí.
+Las razones por grupo fueron \cifMasORComNucleo{} en comerciales, \cifMasORRegNucleo{} en los dos diarios regionales y \cifMasORAltNucleo{} en independientes. El último intervalo incluye el uno (Figura~\ref{fig:masacres}b), y no se contrastaron los grupos.
 
 Una masacre implica varias muertes, y el tamaño del hecho influye en la selección de noticias \parencite{earl2004}. Como también difieren las búsquedas, se compararon los protocolos para las \cifMasDosListasVictimas{} víctimas de la lista de 2022 a 2025 que murieron en una masacre registrada. Los casos de 2022 y 2023 de esa lista se leyeron con el mismo instrumento que los del núcleo.
 

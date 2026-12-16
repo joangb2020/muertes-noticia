@@ -13,7 +13,7 @@ Rcapture y LCMCR pueden ir en una biblioteca aparte indicada en `MN_RLIB_CAPTURA
 |---|---|---|
 | `verificar` | Huellas de `datos/base` y de las cachés del nulo, cifras ancla, identidad de cifras (`comprobar.py`). | segundos |
 | `rapido` (por defecto) | Lo anterior; flujo de lectura, kappa, dirección del error y cota con la máscara de la red; tablas del nulo recalculadas desde la caché con huella; juguete, escalera, tabla por año, red barajada y exportación del nulo; los generadores de cifras y el registro; figuras; artículo corto y extendido; `comprobar.py` y `pytest`. | unos 5 min con la caché del nulo, más la compilación de LaTeX |
-| `completo` | Lo anterior más lo que regenera cachés: el nulo de la familia, las cuatro cadenas de lazos y las de la bola curva (en ese orden, antes de las tablas que las leen), la cercanía con 1 000 réplicas por hechos, la verificación exacta de las cadenas, los modelos y la sensibilidad. | horas |
+| `completo` | Lo anterior más lo que regenera cachés: el nulo de la familia, las cuatro cadenas de ciclos y las de la bola curva (en ese orden, antes de las tablas que las leen), la cercanía con 1 000 réplicas por hechos, la verificación exacta de las cadenas, los modelos y la sensibilidad. | horas |
 
 Alcance: el repositorio privado reúne el código, la base de análisis seudonimizada, resultados agregados y
 documentación. Con el entorno indicado, `python reproducir.py rapido` recalcula los recuentos principales, reutiliza
@@ -30,7 +30,7 @@ el documento extendido (`articulo/extendido/compilar.py`), que se anuncia como a
 
 ## Cachés
 
-Las 20 000 redes del nulo de lazos y las de la bola curva viven en `resultados/cache/nulo/` (44 MB, versionadas en
+Las 20 000 redes del nulo de ciclos y las de la bola curva viven en `resultados/cache/nulo/` (44 MB, versionadas en
 el repositorio y en el comprimido de la entrega). Sus huellas SHA-256 están en `cifras/HUELLAS_CACHE.json`; `comprobar.py` las verifica
 y avisa si faltan. Sin la caché, los modos `verificar` y `rapido` corren sus etapas salvo siete tablas del nulo
 (`nulo_lazos_tablas`, `familia_simetrica`, `familia_actual`, `c2_escalera`, `c3_tabla_por_anio`, `c4_red_barajada`,

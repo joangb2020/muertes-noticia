@@ -102,7 +102,7 @@ es mayor, porque estos ocho medios capturan mucho menos (entre 52 % y 71 % de la
 ## Dependencia dado Rasch (cuatro años juntos)
 
 - 17 de 28 pares de medios tienen todas sus casillas de al menos cinco víctimas y se informan.
-- Razón de momios marginal: 16 de 17 mayores que 1 con intervalo que no toca 1 (mediana 3,85).
+- Razón de odds marginal: 16 de 17 mayores que 1 con intervalo que no toca 1 (mediana 3,85).
 - Dado el modelo de Rasch (cuasi simetría: efecto de medio y puntaje libre): ninguna mayor que 1 con significación;
   una menor que 1 (Colombia Informa con El Espectador, 0,28, intervalo 0,15 a 0,51); mediana 0,92.
 - El 76 % del cociente de verosimilitud de los 17 pares lo llevan cinco pares; el mayor es el negativo de Colombia

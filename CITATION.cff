@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "¿Qué muertes son noticia? Red bipartita de víctimas por medios de prensa"
+message: "Para citar este trabajo, use estos datos."
+type: software
+authors:
+  - given-names: Joan Gabriel
+    family-names: Bofill Barrera
+    affiliation: Universidad Nacional de Colombia
+repository-code: "https://github.com/joangb2020/muertes-noticia"
+license: MIT
+date-released: 2026-12-16
+keywords:
+  - redes bipartitas
+  - modelos nulos de márgenes fijos
+  - datos faltantes
+  - captura y recaptura
+  - prensa

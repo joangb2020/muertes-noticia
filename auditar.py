@@ -106,7 +106,13 @@ def cargar_nombres(ruta):
     return combos
 
 
+# Única nota enlazada a propósito: un balance de cifras de Indepaz que no trata de una víctima en particular.
+NOTAS_ADMITIDAS = {"https://www.lasillavacia.com/en-vivo/indepaz-45-lideres-sociales-asesinados-en-primeros-100-dias-de-abelardo"}
+
+
 def url_de_nota(u):
+    if u.rstrip("/") in NOTAS_ADMITIDAS:
+        return False
     m = re.match(r"https?://(?:www\.|web\.archive\.org/web/[^/]+/(?:https?://)?(?:www\.)?)?([^/]+)(/.*)?", u, re.I)
     if not m:
         return False

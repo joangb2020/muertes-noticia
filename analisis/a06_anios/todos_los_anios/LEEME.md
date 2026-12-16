@@ -10,7 +10,7 @@ y cómo se empalman con 2022 a 2026? También los medios locales y regionales po
 | Guion | Qué hace | Escribe |
 |---|---|---|
 | `g01_por_anio.py` | Víctimas sin nota localizada (bajo el protocolo), cotas, densidad, grados y brechas por año y panel | `tablas/g01_por_anio.csv` (casillas de 1 a 4 como «<5») |
-| `g02_nulo_por_anio.R` | Co-cobertura dentro del hecho, homofilia por región y cercanía regional frente al nulo de la cadena de lazos, año por año | `tablas/g02_nulo_*.csv` (las cachés `.rds` no se distribuyen) |
+| `g02_nulo_por_anio.R` | Co-cobertura dentro del hecho, homofilia por región y cercanía regional frente al nulo de la cadena de ciclos, año por año | `tablas/g02_nulo_*.csv` (las cachés `.rds` no se distribuyen) |
 | `g03_figuras.py` | Figuras agregadas | `figuras/pdf/G2_*.pdf`, `figuras/png/G2_*.png` |
 | `g05_locales.py` | Medios locales y regionales por año, sin descargas nuevas | `tablas/g05_locales_anio.csv`, `g05_regionales_medio_anio.csv`, `g05_escalera_anio.csv` |
 | `g10_sondeo.py` | Sondeo de cuánto archivo guardan cinco medios antes de 2022 (con red, tope 40) | en pantalla |

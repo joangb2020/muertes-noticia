@@ -110,7 +110,7 @@ más listas.
 ## 6. Dependencia entre medios (paso 5)
 
 - 31 de 55 pares tienen todas sus casillas de al menos cinco víctimas y se informan (figura 4).
-- Razón de momios marginal: 28 de 31 mayores que 1 con significación; mediana 3,54. A primera vista, los medios
+- Razón de odds marginal: 28 de 31 mayores que 1 con significación; mediana 3,54. A primera vista, los medios
   «se copian».
 - Dado el modelo de Rasch (log-lineal de cuasi simetría sobre la tabla completa de 2^11 historias: efecto de medio y
   puntaje libre): ninguna mayor que 1 con significación; 4 menores que 1, todas con Colombia Informa (frente a El
@@ -188,7 +188,7 @@ El orden y el tamaño de los errores no dependen de las celdas menos seguras.
   96. Solo la heterogeneidad cuadrática de Darroch (Mth Darroch, 66,5) y la cobertura de muestra (68,5) quedan a
   menos de cinco víctimas. La réplica de cuatro años mantiene el signo de cada familia pero no esa precisión.
 - **H2 (dependencia positiva que explica parte del error): no se sostiene.** La dependencia marginal es positiva
-  (mediana 3,54), pero dado Rasch desaparece: ninguna razón de momios positiva significativa, y las únicas que quedan
+  (mediana 3,54), pero dado Rasch desaparece: ninguna razón de odds positiva significativa, y las únicas que quedan
   son negativas y de un medio alternativo (Colombia Informa cubre víctimas distintas de las de los grandes medios).
   No se relaciona con el texto compartido. Añadir pares por criterio de información mueve la estimación pocas
   víctimas (de 66,5 a 64,5 o 70,3). La misma lectura sale con cuatro años y ocho medios.

@@ -88,7 +88,7 @@ Filas: 116; no cuadran: 0.
 | e08 | escrita | famN - 2 (umbral del tercero) | 23 | 23 | sí |
 | e08 | escrita | famHolmCuarto | 0,00227 | 0.00227273 | sí |
 | e08 | escrita | vdPSinRegMin | 0,0021 | 0.0021 | sí |
-| e08 | escrita | vdPSinRegMax (vdPSinReg: cadena de lazos) | 0,0023 | 0.0023 | sí |
+| e08 | escrita | vdPSinRegMax (vdPSinReg: cadena de ciclos) | 0,0023 | 0.0023 | sí |
 | e08 | escrita | pruebas que no se listan | 21 | 21 | sí |
 | e09 | escrita | cifCercAristasSuRegion | 44 | 44 | sí |
 | e09 | escrita | cifCercAristas | 156 | 156 | sí |

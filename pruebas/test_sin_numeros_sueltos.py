@@ -24,6 +24,7 @@ QUITAR = [
     r"\[[^\]]*(width|height|scale|angle|trim)[^\]]*\]",
     r"_\{[^{}]*\}|_\d",
     r"\\figura\{[^{}]*\}\{[^{}]*\}",
+    r"\\enlacetexto\{[^{}]*\}",
     r"\\[A-Za-z]+",
 ]
 # Un número suelto: no pegado a letras ni a otro número (quedan fuera rótulos como M2c, qwen3 u 8b), ni con punto

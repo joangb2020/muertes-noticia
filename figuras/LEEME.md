@@ -47,7 +47,7 @@ víctimas con nota) por 418 víctimas (columnas sin identificadores). Celda: not
 (ámbar). Los dos paneles usan la máscara de la red (288 celdas sin observar, 1 042 aristas; con el régimen de la base
 son 255 y 1 075, y El Heraldo tiene 88 víctimas con nota en lugar de 55) y comparten una sola permutación de columnas:
 grado y, para desempatar, la posición interna. (a) La red observada; la llave marca las 64 víctimas sin nota
-localizada. (b) Una red del nulo de márgenes fijos (cadena de lazos, 60 000 pasos desde la observada, semilla fija) con
+localizada. (b) Una red del nulo de márgenes fijos (cadena de ciclos, 60 000 pasos desde la observada, semilla fija) con
 los mismos grados y las mismas celdas sin observar, celda a celda. Cómo leerla: la red barajada conserva la forma
 triangular de la observada.
 
@@ -55,7 +55,7 @@ triangular de la observada.
 recuadro marca el par de víctimas 1 y 2, que aporta 100 × 2/2 = 100 %; la víctima 8, sin nota, queda fuera de los
 pares. (b) NODF total de las 188 matrices con esos grados, enumeradas: la de (a), 60,19, es una de las 24 que alcanzan
 el máximo (proporción con NODF igual o mayor: 24/188 = 0,128); la raya marca la media, 55,38. (c) NODF total de las
-20 000 redes del nulo de márgenes fijos (cuatro cadenas de lazos de 5 000 redes; banda gris, 95 % central), su media
+20 000 redes del nulo de márgenes fijos (cuatro cadenas de ciclos de 5 000 redes; banda gris, 95 % central), su media
 (56,97) y el observado (56,21). Cómo leerla: un NODF alto se juzga contra lo que dan los grados.
 
 **Figura 3 (`fig02`).** Del archivo a la celda. (a) Pares nota y víctima en bandas de ancho proporcional: 21 477
@@ -78,7 +78,7 @@ Cómo leerla: 64 es un conteo; lo no observado y la lectura dicen cuánto podrí
 **Figura 5 (`fig05`).** (a) Escalera de nulos con la máscara de la red; las filas indican la restricción (0, solo la
 densidad; 1, efecto del medio por año; 2, heterogeneidad entre víctimas; 3, ambos grados; 4, ambos grados con el hecho
 como nodo) y las columnas, el estadístico. Banda gris: 95 % central del nulo (2 000 redes por permutación exacta en
-0 a 2; 20 000 de la cadena de lazos en 3 y 4); raya: su media; línea verde: observado (en la fila 4, el de la red de
+0 a 2; 20 000 de la cadena de ciclos en 3 y 4); raya: su media; línea verde: observado (en la fila 4, el de la red de
 hechos); banda con borde: el observado cae dentro. Con el hecho como nodo, la homofilia por hecho no se define, y la región
 y la cercanía no se calcularon. (b) Los 25 contrastes de la familia, ordenados por su valor p de dos colas
 (B = 20 000), en escala logarítmica. Bigote corto: error estándar por lotes de la cadena. En los tres contrastes que
@@ -116,7 +116,7 @@ cubren más aún las masacres (Spearman de 0,95 entre las dos columnas de a), sa
 | ext02 | La escalera completa como tabla de z (cinco estadísticos por cinco peldaños) | `escalera_peldanos.csv` | `extendido/ext02_escalera_completa.py` | El anidamiento deja de sorprender solo con ambos grados; la región y la cercanía nunca. |
 | ext03 | Curva de especificaciones de captura y recaptura: las 52 filas de la tabla (tratamientos i, ii, iii y los dos de 19 listas), error frente al conteo | `captura_estimadores.csv` | `extendido/ext03_curva_captura.py` | El error va de unas 60 víctimas de menos a unas 60 de más según el estimador, en todos los tratamientos. |
 | ext04 | (a) Panel de cinco medios, 2022 a 2026; (b) razón de odds de nota de las masacres, 2022 a 2025 | `g01_por_anio.csv` (marco P5), `p12_por_anio.csv` | `extendido/ext04_panel_masacres.py` | Entre 44,6 % y 54,2 % sin nota localizada, sin tendencia; las masacres tienen más odds de nota todos los años (2,45 a 2,77). |
-| ext06 | Todos los contrastes del nulo con tres corridas (bola curva de F9, bola curva con la caché nueva, cadena de lazos), en z | `nulo_contrastes.csv`, `nulo_correcciones.csv` | `extendido/ext06_familia_contrastes.py` | Las tres corridas coinciden contraste por contraste; nada depende del muestreador. |
+| ext06 | Todos los contrastes del nulo con tres corridas (bola curva de F9, bola curva con la caché nueva, cadena de ciclos), en z | `nulo_contrastes.csv`, `nulo_correcciones.csv` | `extendido/ext06_familia_contrastes.py` | Las tres corridas coinciden contraste por contraste; nada depende del muestreador. |
 
 No hay ext05 (cercanía por semestre): `g03_series_semestre.csv` no trae la cercanía regional por semestre; la
 cercanía solo existe por año en las tablas `g02_nulo_*`.
@@ -127,7 +127,7 @@ cercanía solo existe por año en las tablas `g02_nulo_*`.
 cola de víctimas muy cubiertas es corta y la falta de observación se concentra en El Heraldo.
 
 **Ext. 2.** z del observado frente a cada peldaño de la escalera de nulos con la máscara de la red (media y desviación
-del nulo de cada peldaño; 2 000 redes por permutación exacta en 0 a 2, 20 000 de la cadena de lazos en 3 y 4). En gris,
+del nulo de cada peldaño; 2 000 redes por permutación exacta en 0 a 2, 20 000 de la cadena de ciclos en 3 y 4). En gris,
 |z| menor que 2. Cómo leerla: fijar ambos grados lleva el NODF a valores comunes; la homofilia por región y la
 cercanía siguen altas en todos los peldaños; la homofilia por hecho baja a 0,8 cuando solo se fijan los grados de las
 víctimas y vuelve a 6,8 con ambos grados.
@@ -146,6 +146,6 @@ hecho), escala logarítmica. Cómo leerla: el porcentaje sin nota se mueve sin t
 más odds que los hechos de la lista en cada año.
 
 **Ext. 6.** Todos los contrastes calculados sobre el nulo de márgenes fijos con tres corridas: bola curva de F9
-(cuadrado), bola curva con la caché nueva (triángulo) y cadena de lazos (círculo, la del documento). z del observado;
+(cuadrado), bola curva con la caché nueva (triángulo) y cadena de ciclos (círculo, la del documento). z del observado;
 banda gris, |z| menor que 2; en negrita, los 25 de la familia declarada. Cómo leerla: los tres muestreadores dan el
 mismo z en cada contraste; las conclusiones no dependen de cuál se use.

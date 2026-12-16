@@ -189,7 +189,7 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
 96. **¿Se comprobó que muestrea uniforme?** No en `resultados/`: los márgenes se conservan por construcción, pero no hay
     diagnóstico de mezcla escrito. El reanálisis con cuatro cadenas largas (R-hat de 0,9999 a 1,0004) da una media nula
     del NODF muy parecida (56,97 con otra máscara) y muestra que el curveball restringido no es
-    irreducible para toda máscara. La referencia del artículo es una cadena de lazos cuyo soporte completo y uniformidad
+    irreducible para toda máscara. La referencia del artículo es una cadena de ciclos cuyo soporte completo y uniformidad
     se comprobaron en 100 casos pequeños enumerables; con 20 000 redes de cada cadena, medias, colas y valores p
     coinciden y ninguna decisión cambia. → [LIMITES_Y_VALIDEZ.md](LIMITES_Y_VALIDEZ.md), sección 7; [estudios/2026-12-11/REANALISIS.md](estudios/2026-12-11/REANALISIS.md); [estudios/2026-12-11/NULO_DE_LA_RED.md](estudios/2026-12-11/NULO_DE_LA_RED.md).
 97. **¿Qué da el anidamiento?** NODF 56,74 frente a 57,41 nulo, p 0,028 (dos colas). → `resultados/red_nulo_victima.txt`.
@@ -200,7 +200,7 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
      declarada: son exploratorios. La familia de 24 (25 con la cercanía regional, añadida después de ver resultados) se
      fijó antes del reanálisis, pero se eligió durante la exploración de los mismos datos: es una familia declarada, no un
      registro previo. Corregida con Holm (la de referencia), Bonferroni y Westfall y Young por bloques, con 20 000 redes
-     de la cadena de lazos, pasan la homofilia por hecho y por región y la cercanía regional (con cualquier máscara); la
+     de la cadena de ciclos, pasan la homofilia por hecho y por región y la cercanía regional (con cualquier máscara); la
      región sin los dos diarios regionales y la G² de pares quedan al borde; anidamiento, asortatividad y modularidad no.
      → [estudios/2026-12-11/REANALISIS.md](estudios/2026-12-11/REANALISIS.md), [estudios/2026-12-11/NULO_DE_LA_RED.md](estudios/2026-12-11/NULO_DE_LA_RED.md).
 102b. **¿Cuánto vale la cercanía regional y en qué unidad?** En aristas: con la máscara simétrica, 44 de las 156 aristas de
@@ -208,7 +208,7 @@ salvo que se diga otra cosa; las de red y modelos son las de la corrida de este 
      Razón de odds condicional 9,1 (5,0 a 17,6 por remuestreo de hechos). → [estudios/2026-12-11/REANALISIS.md](estudios/2026-12-11/REANALISIS.md).
 101. **¿Qué modularidad?** Louvain (Newman, red de un modo) para la partición y Barber evaluada después: 0,2378 (semilla
      1), nulo 0,2335, p 0,339. La conclusión depende de la definición: con el mejor de cinco semillas en observado y en
-     nulo (y la máscara simétrica) da p 0,034 con la bola curva y 0,036 con la cadena de lazos, que tampoco pasa la
+     nulo (y la máscara simétrica) da p 0,034 con la bola curva y 0,036 con la cadena de ciclos, que tampoco pasa la
      corrección de la familia. → `analisis/a02_red/margenes_fijos/03_modularidad.R`.
 102. **¿Qué es la suma de z²?** Suma sobre los 55 pares de medios del z de su co-cobertura frente al nulo: 106,77 frente a
      54,97, p 0,0015. Hay otra «suma de z²» frente a independencia (898) en los modelos: son estadísticos distintos. Ojo también con el NODF: el del nulo quita las víctimas de grado cero (56,74) y el de

@@ -8,7 +8,7 @@ Sea $o_{ij}=1$ si se observa la celda y cero si falta. En los medios observados 
 \begin{equation}\label{eq:estimando}
 n_0^{\mathrm{obs}}=\sum_i \mathbf 1\{s_i=0\},
 \end{equation}
-donde $\mathbf 1$ es la función indicadora. La suma da el número de víctimas de la lista sin nota localizada bajo el protocolo en ninguno de los once medios. Fijados la lista, los medios y el protocolo, no tiene error de muestreo, y tampoco estima el universo de asesinatos. Como Indepaz usa en parte la prensa \parencite{indepaz2025}, una víctima sin cobertura puede tener menor probabilidad de figurar en la lista.
+donde $\mathbf 1$ es la función indicadora. La suma da el número de víctimas de la lista sin nota localizada bajo el protocolo en ninguno de los once medios. Fijados la lista, los medios y el protocolo, no tiene error de muestreo, y tampoco estima el universo de asesinatos. Como Indepaz usa en parte la prensa \parencite{indepaz2025}, una víctima sin cobertura puede figurar en ella con menor probabilidad.
 
 El recuento $n_0^{\mathrm{obs}}$ no determina qué habría registrado el mismo instrumento en las celdas faltantes. Si se asigna a cada una un valor binario $c_{ij}$ para $j\notin O_i$, el recuento completado $n_0(c)=\sum_i\mathbf 1\{s_i+\sum_{j\notin O_i}c_{ij}=0\}$ satisface
 \begin{equation}\label{eq:cotas}
@@ -40,7 +40,7 @@ La matriz pequeña de la Figura~\ref{fig:juguete}a muestra por qué hace falta e
 
 El nulo es uniforme sobre las matrices binarias con iguales grados de víctima, grados de medio por año y celdas sin observar. Si las celdas observadas son Bernoulli independientes con $\operatorname{logit}\Pr(y_{ij}=1)=\theta_i+\gamma_{j,t(i)}$, donde $\theta_i$ es el efecto de la víctima y $\gamma_{j,t(i)}$ el del medio en el año $t(i)$ del asesinato, esas matrices son equiprobables dados los márgenes. El contraste equivale entonces a la prueba condicional de Rasch \parencite{chen2005rasch} y el nulo es un modelo de configuración bipartito con celdas prohibidas \parencite{fosdick2018}.
 
-Curveball \parencite{strona2014} conserva los márgenes, pero con celdas prohibidas puede quedar atrapado en un ciclo de tres medios y tres víctimas \parencite{rao1996}. Por ello se muestrea el nulo con una cadena de ciclos, que invierte ciclos alternados sin cuerdas de cualquier longitud \parencite{aoki2005}. La simetría de las propuestas hace estacionaria la distribución uniforme. Las inversiones conectan el conjunto porque toda diferencia entre dos matrices se descompone en ciclos alternados y cada ciclo con cuerda se divide en dos más cortos hasta que no quedan cuerdas.
+Curveball \parencite{strona2014} conserva los márgenes, pero con celdas prohibidas puede quedar atrapado en un ciclo de tres medios y tres víctimas \parencite{rao1996}. Por ello se muestrea el nulo con una cadena de ciclos, que invierte ciclos alternados sin cuerdas de cualquier longitud \parencite{aoki2005}. La simetría de las propuestas hace estacionaria la distribución uniforme. Las inversiones conectan el conjunto porque toda diferencia entre dos matrices se descompone en ciclos alternados y cada ciclo con cuerda se divide en otros más cortos hasta agotarlas.
 
 En tres casos pequeños con celdas prohibidas, enumerados por completo (\senCadenaMatricesA, \senCadenaMatricesB{} y \senCadenaMatricesC{} matrices), la prueba de ji cuadrado no rechaza la uniformidad de las frecuencias simuladas con la corrección de Bonferroni para las tres pruebas ($p$ sin ajustar de \senCadenaJiPB{} a \senCadenaJiPC). Se guardaron $B=\nulB$ redes de cuatro cadenas, con diagnóstico de convergencia $\hat R\le\senRhatMax$ y tamaño efectivo mínimo de \senEssMin.
 
@@ -68,11 +68,11 @@ Los tres contrastes que pasan Holm con la cadena de ciclos pasan también Bonfer
 
 Las \nulB{} redes se dividen en \nulLotes{} lotes consecutivos, cinco por cadena. El error estándar de Monte Carlo de $p$ se estima duplicando la desviación estándar entre lotes de la proporción en la cola y dividiendo por la raíz cuadrada del número de lotes. Con la cola vacía, el error estimado es cero y no informa, por lo que se usa la cota superior.
 
-Un contraste queda «al borde» cuando su valor $p$ está a menos de dos errores estándar de su umbral de Holm. La decisión depende entonces del ruido de simulación y el contraste no se cuenta como hallazgo.
+Un contraste queda «al borde» cuando su valor $p$ está a menos de dos errores estándar de su umbral de Holm. Su decisión depende del ruido de simulación y no se cuenta como hallazgo.
 
 \subsection{Tres modelos}\label{sec:modelos}
 
-Los tres modelos parten de la misma base. El primero es el nulo condicional de la Sección~\ref{sec:nodf}, que aísla el aporte de los grados; como análisis de sensibilidad, los contrastes de la familia se repiten con Curveball.
+El primer modelo es el nulo condicional de la Sección~\ref{sec:nodf}, que aísla el aporte de los grados; como análisis de sensibilidad, los contrastes de la familia se repiten con Curveball.
 
 El segundo es una regresión logística mixta, que integra un efecto normal por víctima y permite evaluar si esa heterogeneidad mejora la predicción. En las celdas observadas,
 \begin{equation}\label{eq:mixta}
@@ -94,11 +94,11 @@ El tercer modelo es el de captura y recaptura, en el que cada medio aporta una l
 
 \subsection{Cómo se construye y se lee cada intervalo}\label{sec:intervalos}
 
-Como se analiza la lista completa, los intervalos de remuestreo describen la variación esperable entre conjuntos comparables de unidades, sin error de muestreo (Tabla~\ref{tab:intervalos}). Como una nota suele nombrar a todas las víctimas de un ataque, se remuestrean hechos completos, salvo para la brecha PDET (municipios), el kappa de masacres (masacres) y la razón del instrumento (víctimas).
+La Tabla~\ref{tab:intervalos} reúne intervalos de clases distintas. En los de remuestreo se extraen al azar y con reemplazo tantas unidades como hay en los datos, se recalcula la cantidad y se repite el proceso cientos o miles de veces; los extremos son los percentiles 2,5 y 97,5 de los valores obtenidos. Como una nota suele nombrar a todas las víctimas de un ataque, la unidad es el hecho completo, salvo en la brecha PDET (municipios), el kappa de masacres (masacres) y la razón del instrumento y la cobertura de muestra (víctimas). La lista se analiza completa y no hay error de muestreo; estos intervalos indican cuánto podría cambiar cada cantidad con otro conjunto de hechos parecido.
 
 \begin{table}[tbp]
 \centering
-\caption{Anatomía de los intervalos del artículo.}\label{tab:intervalos}
+\caption{Construcción y lectura de los intervalos del artículo.}\label{tab:intervalos}
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
 \renewcommand{\arraystretch}{1.15}
@@ -107,14 +107,14 @@ Como se analiza la lista completa, los intervalos de remuestreo describen la var
 Cantidad & Clase & Cómo se construye & Cómo se lee \\
 \midrule
 Sin nota al completar lo no observado: \nCotaInf{} a \nSinNota{} & Identificación & Faltantes completadas todas con unos o todas con ceros & Valores compatibles con los datos; sin nivel de confianza \\
-Sin nota: \escAbajo{} a \escArriba{} (\senEscenarioMinimo{} a \escArriba{} con lo no observado) & Medición (escenarios) & Recuento por escenario de lectura, algunos acumulativos & Cuánto cambiaría la cifra con otra lectura; no dice cuál es la correcta \\
-Kappa de la lista \kappaBin: \kappaBinInf{} a \kappaBinSup & Remuestreo & \kappaBoot{} réplicas de los \cifKappaHechos{} hechos con doble lectura; percentiles 2,5 y 97,5 & Acuerdo entre lectores; no mide exactitud \\
+Sin nota: \escAbajo{} a \escArriba{} (\senEscenarioMinimo{} a \escArriba{} con lo no observado) & Medición (escenarios) & Recuento por escenario de lectura, algunos acumulativos & Cuánto cambiaría la cifra con otros criterios de lectura \\
+Kappa de la lista \kappaBin: \kappaBinInf{} a \kappaBinSup & Remuestreo & \kappaBoot{} réplicas de los \cifKappaHechos{} hechos con doble lectura; percentiles 2,5 y 97,5 & Acuerdo entre los dos lectores automáticos \\
 Razón de odds de cercanía \cifCercOR: \cercORInfHechos{} a \cifCercORsupHechos & Remuestreo & \cercBoot{} réplicas de hechos con reajuste del modelo condicional; percentiles & 95\,\% con los medios fijos; referencia: uno \\
 Ganancia de $L_\sigma$ sobre $L_0$, \senGananciaMdos: \senGananciaMdosLi{} a \senGananciaMdosLs & Remuestreo & \filaBoot{} réplicas de hechos retenidos, sumando diferencias fuera de muestra & Excluye el cero; condiciona en predicciones y pliegues \\
-Captura y recaptura (Figura~\ref{fig:modelos}b) & Modelo & Intervalo del 95\,\% de cada estimador & Dentro de cada supuesto, no entre supuestos \\
-Brecha PDET, \pdetDif{} puntos: \pdetDifICmun; completada, \senPdetBrechaLi{} a \senPdetBrechaLs & Remuestreo e identificación & Réplicas de municipios; el segundo completa lo faltante en ambos sentidos & El primero excluye el cero y el segundo no: el signo no queda fijado \\
+Captura y recaptura (Figura~\ref{fig:modelos}b) & Según el estimador & Perfil de verosimilitud (sin heterogeneidad, por medio, cuasisimetría), log-normal (Chao, Rasch), \capBoot{} réplicas de víctimas (cobertura) y cuantiles posteriores (clases latentes) & 95\,\%, si se cumplen los supuestos de cada estimador \\
+Brecha PDET, \pdetDif{} puntos: \pdetDifICmun; completada, \senPdetBrechaLi{} a \senPdetBrechaLs & Remuestreo e identificación & \pdetBoot{} réplicas de municipios, percentiles; el segundo completa lo faltante en ambos sentidos & El primero excluye el cero y el segundo no: el signo no queda fijado \\
 Razón de odds de masacre frente a hecho de la lista (Sección~\ref{sec:conflicto}), \cifMasORNucleo: \cifMasORNucleoLo{} a \cifMasORNucleoHi & Modelo & Logística por celda con efectos fijos de año, departamento y medio; Wald agrupado por hecho & 95\,\% con los medios fijos; el nivel mezcla cobertura e instrumento \\
-Razón del instrumento en las masacres, \pmInstTodos: \pmInstTodosLo{} a \pmInstTodosHi & Remuestreo & Razón de odds marginal en \cifMasDosListasPareadas{} celdas pareadas de víctimas en las dos listas; réplicas de víctimas, percentiles & Odds de la búsqueda de masacres frente a la de víctimas en las mismas celdas; incluye los hallazgos por nombre \\
+Razón del instrumento en las masacres, \pmInstTodos: \pmInstTodosLo{} a \pmInstTodosHi & Remuestreo & Razón de odds marginal en \cifMasDosListasPareadas{} celdas pareadas de víctimas en las dos listas; \instBoot{} réplicas de víctimas, percentiles & Odds de la búsqueda de masacres frente a la de víctimas en las mismas celdas; incluye los hallazgos por nombre \\
 Valor $p$ de la región sin los diarios regionales, al borde: \vdPSinReg{} $\pm$ \vdPSinRegEE & Monte Carlo & Error estándar entre \nulLotes{} lotes & Precisión numérica del valor $p$ \\
 \bottomrule
 \end{tabularx}

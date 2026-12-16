@@ -16,7 +16,7 @@ hechos, 4 598 celdas. Las cifras centrales van siempre en este orden:
    fuentes y búsqueda, sin cota inferior propia y con otro estimando.
 
 En la red, frente a un nulo que conserva los grados
-de víctimas y medios y las celdas sin observar (cadena de lazos, 20 000 redes, familia de 25 contrastes con Holm como
+de víctimas y medios y las celdas sin observar (cadena de ciclos, 20 000 redes, familia de 25 contrastes con Holm como
 corrección de referencia), los grados reproducen el anidamiento, la modularidad y la asortatividad, pero no la
 co-cobertura de las víctimas de un mismo hecho ni la de los dos diarios regionales del marco con su región: 44 de sus
 156 aristas (28,2 %) van a víctimas de su región frente a 13,4 % en el nulo (máscara simétrica de El Heraldo). Esas dos,
@@ -70,6 +70,7 @@ Para responder cualquier «¿y esto cómo se hizo?» sin haber visto el proceso,
 | [`docs/DECISIONES.md`](DECISIONES.md) | Cada decisión de diseño con sus alternativas y su sensibilidad |
 | [`docs/LIMITES_Y_VALIDEZ.md`](LIMITES_Y_VALIDEZ.md) | Lo que la base no puede decir y la validación que hubo |
 | [`docs/GLOSARIO.md`](GLOSARIO.md) | Los términos del estudio |
+| [`docs/LINEAS_ABIERTAS.md`](LINEAS_ABIERTAS.md) | Seis líneas de trabajo a partir de esta base, con su primer paso |
 | [`docs/estudios/2026-12-11/`](estudios/2026-12-11/) | Estudios complementarios de diciembre de 2026: masacres, grupos armados, revisión de los ceros, serie de tiempo, reanálisis de la red, marco ampliado, diseño de la lectura humana y bibliografía; y las verificaciones posteriores a dos revisiones externas: el nulo de la red ([`NULO_DE_LA_RED.md`](estudios/2026-12-11/NULO_DE_LA_RED.md)) y el contraste de medios y búsqueda con la estabilidad de las conclusiones ([`CONTRASTE_DE_MARCO.md`](estudios/2026-12-11/CONTRASTE_DE_MARCO.md)) |
 | [`docs/estudios/2026-12-12/`](estudios/2026-12-12/) | Lo que entró en el documento de entrega: las decisiones de entrega ([`DECISIONES_DE_ENTREGA.md`](estudios/2026-12-12/DECISIONES_DE_ENTREGA.md)), todos los años de 2019 a 2026 con las masacres por año ([`TODOS_LOS_ANIOS.md`](estudios/2026-12-12/TODOS_LOS_ANIOS.md)) y los modelos con las dos máscaras, el modelo con cercanía y los medios que nombran a Indepaz ([`MODELOS_DOS_MASCARAS.md`](estudios/2026-12-12/MODELOS_DOS_MASCARAS.md)) |
 

@@ -311,6 +311,8 @@ Generado por `cifras/escribir_cifras.py`. No editar a mano: las notas viven en e
 | `kappaBoot` | `2\,000` | `analisis/a09_cifras/cifras_pedidas.py` | réplicas por hechos del kappa |
 | `pdetBoot` | `5\,000` | `analisis/a09_cifras/cifras_pedidas.py` | réplicas por municipios de la brecha |
 | `filaBoot` | `1\,000` | `analisis/a09_cifras/cifras_pedidas.py` | réplicas por hechos de la ganancia |
+| `capBoot` | `500` | `analisis/a09_cifras/cifras_pedidas.py` | réplicas de víctimas del intervalo de cobertura de muestra |
+| `instBoot` | `2\,000` | `analisis/a09_cifras/cifras_pedidas.py` | réplicas de víctimas de la razón del instrumento |
 | `jugMediaNula` | `55{,}38` | `analisis/a09_cifras/cifras_pedidas.py` | media de la distribución exacta del NODF |
 | `jugMasAltas` | `24` | `analisis/a09_cifras/cifras_pedidas.py` | matrices con NODF mayor o igual al observado |
 | `tabVicUno` | `196` | `analisis/a09_cifras/cifras_pedidas.py` | 2024, victimas |

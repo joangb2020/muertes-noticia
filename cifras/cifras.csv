@@ -1783,6 +1783,8 @@ kappaBinSup,0.894,"0{,}89",,,remuestreo por hechos (95 %),"kappa binario, límit
 kappaBoot,2000,"2\,000",,,,réplicas por hechos del kappa,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/06b_kappa.py,nuevas
 pdetBoot,5000,"5\,000",,,,réplicas por municipios de la brecha,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a01_base_y_cifra/09_brechas_error_diferencial.py,nuevas
 filaBoot,1000,"1\,000",,,,réplicas por hechos de la ganancia,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a03_modelos/modelos_dos_mascaras/guiones/01_modelos_mascara.R,nuevas
+capBoot,500,500,,,,réplicas de víctimas del intervalo de cobertura de muestra,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a04_captura/guiones/r_bateria.R,nuevas
+instBoot,2000,"2\,000",,,,réplicas de víctimas de la razón del instrumento,no aplica,analisis/a09_cifras/cifras_pedidas.py,analisis/a05_masacres/masacres_parte3/guiones/p03_instrumento_cobertura.py,nuevas
 jugMediaNula,55.38481744155503,"55{,}38",,,,media de la distribución exacta del NODF,no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/juguete_resumen.csv,nuevas
 jugMasAltas,24,24,,,,matrices con NODF mayor o igual al observado,no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/juguete_resumen.csv,nuevas
 tabVicUno,196.0,196,,,,"2024, victimas",no aplica,analisis/a09_cifras/cifras_pedidas.py,resultados/para_figuras/tabla_por_anio.csv,nuevas

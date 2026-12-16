@@ -6,8 +6,8 @@ depende del resultado? ¿Cómo se define y cuánto vale la cercanía regional? �
 vale el kappa? Solo agregados. Guiones, tablas, figuras y la tabla de cifras canónicas (`cifras_canonicas.csv` y
 `.tex`): `analisis/a01_base_y_cifra/`. Las cifras de red de `resultados/` (máscara actual, 2 000 redes, sin
 familia) quedan como corrida exploratoria. Una verificación posterior ([NULO_DE_LA_RED.md](NULO_DE_LA_RED.md)) cambió el
-muestreador de referencia a la cadena de lazos, rehízo la corrección de Westfall y Young y la prueba global, y separó lo
-declarado de lo posterior: las tablas de contrastes de abajo ya llevan las cifras de la cadena de lazos que usa el
+muestreador de referencia a la cadena de ciclos, rehízo la corrección de Westfall y Young y la prueba global, y separó lo
+declarado de lo posterior: las tablas de contrastes de abajo ya llevan las cifras de la cadena de ciclos que usa el
 artículo final, iguales a las de la bola curva de este reanálisis dentro del error de Monte Carlo.
 
 ## Resumen
@@ -34,7 +34,7 @@ artículo final, iguales a las de la bola curva de este reanálisis dentro del e
   calentamiento de 3 000 pasos y 30 pasos entre redes guardadas; cuatro cadenas de 5 000 redes por máscara (semillas
   20262211 a 20265211 la simétrica, 20362211 a 20365211 la actual); márgenes y celdas sin observar comprobados al final de
   cada cadena. R-hat de 0,9999 a 1,0004; autocorrelación de retardo 1 de 0,02 a 0,34. Este es el muestreador de bola
-  curva; la referencia del artículo final es la cadena de lazos, con 60 000 pasos de calentamiento y 3 000 entre redes
+  curva; la referencia del artículo final es la cadena de ciclos, con 60 000 pasos de calentamiento y 3 000 entre redes
   ([NULO_DE_LA_RED.md](NULO_DE_LA_RED.md)).
 - **Familia declarada antes de correr el reanálisis** (la del código previo, tal cual; elegida durante el análisis
   exploratorio de los mismos datos, así que no es un registro previo): 24 contrastes con la víctima y con el hecho
@@ -50,7 +50,7 @@ artículo final, iguales a las de la bola curva de este reanálisis dentro del e
 
 ## Contrastes, por corrección y por máscara
 
-Máscara simétrica, 20 000 redes de la cadena de lazos en cuatro cadenas de 5 000, como en el artículo final (los 25
+Máscara simétrica, 20 000 redes de la cadena de ciclos en cuatro cadenas de 5 000, como en el artículo final (los 25
 contrastes, con p ajustados y error de Monte Carlo, en `analisis/a02_red/nulo_lazos/tablas/v2_03_contrastes.csv`
 y `v2_03_correcciones.csv`; la corrida de bola curva de este reanálisis, en `tablas/familia_simetrica_contrastes.csv` y
 `familia_simetrica_correcciones.csv`). B: Bonferroni; H: Holm, la de referencia; WY: Westfall y Young por bloques. «Al
@@ -73,7 +73,7 @@ borde»: la decisión cambia entre corridas.
 | Homofilia por rol | 0,7196 | 0,7236 | −1,06 | 0,29 | no | no | no |
 | Jaccard de capas comercial y alternativa | 0,213 | 0,206 | 0,88 | 0,39 | no | no | no |
 
-Cuántos pasan en la familia de 25 con la cadena de lazos: Bonferroni 3, Holm 3, Westfall y Young por bloques 3; con la G²
+Cuántos pasan en la familia de 25 con la cadena de ciclos: Bonferroni 3, Holm 3, Westfall y Young por bloques 3; con la G²
 en lugar de la suma de z², 3, 5 y 4 (la G² queda al borde: p de 0,0019 a 0,0022 en tres corridas). Prueba global, solo
 sobre los quince estadísticos de la red por víctima, que salen de una misma red simulada: 10 de 15 con p menor que 0,05,
 frente a una media nula de 0,7 y un máximo de 8 en 20 000 redes. El «16 de 24 frente a un máximo de 10» que daba este
@@ -123,7 +123,7 @@ cuadro de modelos). En `resultados/` la primera se informa con p de una cola; aq
 | Comprobación de márgenes | Al final de cada cadena: intactos en las ocho |
 | Modularidad | Louvain de `igraph` sobre la bipartita como red de un modo (optimiza Newman); se evalúa Barber en esa partición; mismo esfuerzo en observado y nulo (semilla 1 y mejor de cinco) |
 | Coincidencia dentro del hecho | Proporción de pares de víctimas del mismo hecho con la fila idéntica en las celdas observadas por las dos: 42 de 43 |
-| Distancia a Bogotá de las aristas nacionales | 353,2 km frente a 357,8 en el nulo (z −3,45 con la cadena de lazos; −3,47 con la bola curva): en buena parte mecánica, acoplada a la cercanía |
+| Distancia a Bogotá de las aristas nacionales | 353,2 km frente a 357,8 en el nulo (z −3,45 con la cadena de ciclos; −3,47 con la bola curva): en buena parte mecánica, acoplada a la cercanía |
 | Previa Beta(87, 1) del modelo bayesiano | Cuenta 86 de 86; 4 de esas celdas son ceros en la base: 82 de 86 (o 82 de 82) |
 
 **¿Muestrea bien el nulo?** El curveball restringido no es irreducible para toda máscara: con tres medios y tres víctimas

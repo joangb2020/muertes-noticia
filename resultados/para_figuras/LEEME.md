@@ -20,6 +20,6 @@ Generado por `analisis/comun/para_figuras.py`. No editar a mano.
 | `tabla_por_anio.csv` | cálculo propio | `analisis/a02_red/22_tabla_por_anio.R` | C3: Tabla 2 por año |
 | `red_barajada_estados.csv` | cálculo propio | `analisis/a02_red/23_red_barajada.R` | C4: estados por celda (base, observado y barajado), posiciones por grado, sin identificadores; Figura 1a y 1b |
 | `cota_mascaras.csv` | cálculo propio | `analisis/a01_base_y_cifra/c6_cota_mascara_red.py` | C6: sin nota, cota inferior, celdas sin observar y aristas con las dos máscaras |
-| `nulo_lazos_estadisticos.csv, nulo_lazos_observado.csv, nulo_lazos_parametros.csv` | cálculo propio | `analisis/a02_red/24_exportar_nulo.R` | C5: los 20 000 estadísticos del nulo de lazos; Figuras 3c y 5a (peldaño 3 y hecho) |
+| `nulo_lazos_estadisticos.csv, nulo_lazos_observado.csv, nulo_lazos_parametros.csv` | cálculo propio | `analisis/a02_red/24_exportar_nulo.R` | C5: los 20 000 estadísticos del nulo de ciclos; Figuras 3c y 5a (peldaño 3 y hecho) |
 
 Las cifras sueltas que rotulan las figuras se leen de `cifras/cifras.csv` por su clave.

@@ -56,6 +56,7 @@ anioVeinticuatroNodfVicMedia
 anioVeinticuatroNodfVicZ
 anioVeinticuatroSinNota
 anioVeinticuatroVictimas
+capBoot
 capChao
 capLC
 capMt
@@ -145,6 +146,7 @@ gofMdosSinNotaHi
 gofMdosSinNotaLo
 gofMdosVar
 gofMunoSinNota
+instBoot
 jugLlegan
 jugMatrices
 jugNodfMedia
@@ -177,6 +179,7 @@ nulPMin
 nulRedesAnio
 pEsperado
 pSinNota
+pdetBoot
 pdetDif
 pdetDifICmun
 pdetN

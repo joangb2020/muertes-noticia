@@ -146,6 +146,12 @@ def main() -> None:
     pon("filaBoot", constante(ANALISIS / "a03_modelos" / "modelos_dos_mascaras" / "guiones" / "01_modelos_mascara.R",
                               r"bs <- t\(replicate\((\d+),"), 0,
         "analisis/a03_modelos/modelos_dos_mascaras/guiones/01_modelos_mascara.R", "réplicas por hechos de la ganancia")
+    pon("capBoot", constante(ANALISIS / "a04_captura" / "guiones" / "r_bateria.R", r"lcm_largo = TRUE, B = (\d+)\)"), 0,
+        "analisis/a04_captura/guiones/r_bateria.R", "réplicas de víctimas del intervalo de cobertura de muestra")
+    pon("instBoot", constante(ANALISIS / "a05_masacres" / "masacres_parte3" / "guiones" / "p03_instrumento_cobertura.py",
+                              r"for _ in range\((\d+)\)"), 0,
+        "analisis/a05_masacres/masacres_parte3/guiones/p03_instrumento_cobertura.py",
+        "réplicas de víctimas de la razón del instrumento")
 
     # Nombres del artículo para C1 a C3
     jug = {r["medida"]: float(r["valor"]) for r in leer(PARA_FIGURAS / "juguete_resumen.csv")}

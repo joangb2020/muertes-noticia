@@ -52,7 +52,7 @@ anual de nota de 0,99 (0,91 a 1,08) en el panel de cinco: sin tendencia.
 
 ### La red frente al nulo, por año
 
-Guion `guiones/g02_nulo_por_anio.R`: una cadena de lazos por año con la máscara de ese año (2 000 redes, calentamiento de
+Guion `guiones/g02_nulo_por_anio.R`: una cadena de ciclos por año con la máscara de ese año (2 000 redes, calentamiento de
 5 000 pasos y 100 pasos entre redes; márgenes y máscara comprobados al final de cada cadena); el periodo completo une la
 réplica b de cada año. Con 2 000 redes el p más pequeño posible es 0,001. Tablas `tablas/g02_nulo_P5.csv`,
 `g02_nulo_P8.csv`, `g02_nulo_M11obs.csv`; figura `figuras/png/G2_2_red_frente_al_nulo.png`. Valores z:

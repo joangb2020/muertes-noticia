@@ -14,7 +14,7 @@ tablas en `tablas/`; las salidas de consola no se incluyen). Máscara simétrica
 
 ## Resumen
 
-1. **La referencia es la cadena de lazos.** Además de los intercambios entre dos medios, voltea lazos sin cuerdas (ciclos
+1. **La referencia es la cadena de ciclos.** Además de los intercambios entre dos medios, voltea lazos sin cuerdas (ciclos
    que alternan celdas con 1 y con 0 entre g medios y g víctimas, todas observadas). En 100 casos pequeños enumerables su
    núcleo de transición exacto es simétrico, deja invariante la distribución uniforme y conecta todo el conjunto; la bola
    curva (el curveball restringido de `analisis/a02_red/margenes_fijos/`) deja el conjunto partido en dos en 7 de ellos.
@@ -27,7 +27,7 @@ tablas en `tablas/`; las salidas de consola no se incluyen). Máscara simétrica
 5. **Familia declarada, no registro previo**: la familia de 24 se fijó antes del reanálisis pero se eligió durante la
    exploración de los mismos datos; la cercanía, la G² y la suma restringida son posteriores.
 
-## 1. La cadena de lazos está bien hecha
+## 1. La cadena de ciclos está bien hecha
 
 Tres comprobaciones en casos pequeños donde se puede enumerar todo el conjunto de matrices con esos márgenes y esa
 máscara: 101 casos de 3 × 3 a 6 × 7, de 2 a 198 matrices, 62 de ellos con lazos sin cuerdas de grado 3 o más
@@ -37,11 +37,11 @@ máscara: 101 casos de 3 × 3 a 6 × 7, de 2 a 198 matrices, 62 de ellos con laz
    longitud 2g (g de 3 en adelante) del grafo de celdas observadas, contados por fuerza bruta.
 2. **Soporte completo**: con intercambios 2 × 2 más lazos el grafo de movimientos tiene una sola componente en los 101
    casos; con solo intercambios 2 × 2 (lo que alcanza la bola curva) el conjunto se parte en dos en 7 casos (dos
-   contraejemplos construidos y cinco generados al azar). Simulando desde tres inicios, la cadena de lazos visitó todas las
+   contraejemplos construidos y cinco generados al azar). Simulando desde tres inicios, la cadena de ciclos visitó todas las
    matrices, en la versión de R y en la de C++.
 3. **Distribución estacionaria uniforme, exacta** (100 casos de hasta 250 matrices): los núcleos de una propuesta 2 × 2, de
    una propuesta de lazo y de un paso de la bola curva son simétricos y doblemente estocásticos (error máximo 1e-14). Un
-   paso de la cadena de lazos (tres propuestas 2 × 2 y una de lazo) tiene una sola clase comunicante en los 100 casos; la
+   paso de la cadena de ciclos (tres propuestas 2 × 2 y una de lazo) tiene una sola clase comunicante en los 100 casos; la
    bola curva, dos en 7. Las transiciones simuladas coinciden con la fila exacta del núcleo (prueba G en 98 casos).
 
 Respaldo teórico: la diferencia entre dos matrices con los mismos márgenes y la misma máscara se descompone en ciclos
@@ -59,16 +59,16 @@ intactos en las ocho cadenas; R-hat de 0,9999 a 1,0005. La máscara tiene lazos 
 en 2025 con la víctima como nodo).
 
 **Medias y colas** (`tablas/v2_03_lazos_frente_curveball.csv`, `v2_03_colas.csv`): en los 36 estadísticos, las medias nulas
-de las dos cadenas difieren 1,2 errores de Monte Carlo como máximo; la fracción de redes de lazos más allá de los
+de las dos cadenas difieren 1,2 errores de Monte Carlo como máximo; la fracción de redes de ciclos más allá de los
 cuantiles 0,5 % y 99,5 % de la bola curva va de 0,34 % a 0,69 % en los estadísticos continuos; los cuantiles 0,1 % y
 99,9 % coinciden salvo en la homofilia por región, cuya cola es apenas más ancha con lazos (percentil 99,9 de 0,2279
 frente a 0,2275), lejos de lo observado (0,2328). Los valores p difieren 2,6 errores como máximo, lo mismo que dos
 corridas de la bola curva entre sí. En la cercanía, la media nula es 20,85 aristas con lazos y 20,83 con bola curva (0,7
-errores): la diferencia de 0,36 aristas del reanálisis venía de 2 000 redes de lazos poco mezcladas (100 pasos entre
+errores): la diferencia de 0,36 aristas del reanálisis venía de 2 000 redes de ciclos poco mezcladas (100 pasos entre
 redes).
 
 **Firmes y al borde** (`tablas/v2_03_contrastes.csv`; tres corridas de 20 000 redes: la bola curva del reanálisis, la bola
-curva y la cadena de lazos de esta verificación):
+curva y la cadena de ciclos de esta verificación):
 
 | Contraste | Observado | Media nula (lazos) | z (lazos) | Redes que llegan, de 20 000 (bola curva / lazos) | p en las tres corridas | Lectura |
 |---|---|---|---|---|---|---|
@@ -81,7 +81,7 @@ curva y la cadena de lazos de esta verificación):
 | NODF entre medios | 68,33 | 61,98 | 1,72 | 44 / 54 | 0,0044 a 0,0055 | no pasa |
 
 Ninguna de 60 000 redes nulas (tres corridas) llega a los tres firmes; la cota del 95 % de su p de dos colas, con el
-tamaño efectivo de la cadena de lazos, va de 0,0003 a 0,0005, bajo el umbral de Bonferroni de la familia de 25
+tamaño efectivo de la cadena de ciclos, va de 0,0003 a 0,0005, bajo el umbral de Bonferroni de la familia de 25
 (0,0020). Pasan Bonferroni, Holm y Westfall y Young en todas sus versiones. Los dos al borde cambian de decisión con el
 ruido de Monte Carlo: la región sin los regionales pasa Holm en una de las tres corridas; la G² pasa Bonferroni en una y
 Holm en las tres. Se tratan como indicios, no como resultados que pasan. La tabla completa de la familia, con la cadena de
@@ -104,7 +104,7 @@ réplica, 0,02). Eso no es un nulo conjunto.
   dieciséis con la cercanía; siete del hecho; uno y uno de nueve medios), cada bloque al nivel 0,05 por su fracción de la
   familia. Es válido sin suponer nada sobre la dependencia entre bloques.
 
-| Familia de 25, cadena de lazos | Bonferroni | Holm | Westfall y Young emparejado | Westfall y Young por bloques |
+| Familia de 25, cadena de ciclos | Bonferroni | Holm | Westfall y Young emparejado | Westfall y Young por bloques |
 |---|---|---|---|---|
 | Con S para los pares de medios | 3 | 3 | 4 | 3 |
 | Con G² en lugar de S | 3 | 5 | 5 | 4 |
