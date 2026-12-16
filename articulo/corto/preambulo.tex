@@ -12,23 +12,31 @@
 \usepackage{tabularx}
 \usepackage{array}
 \usepackage{multirow}
-\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage[font={footnotesize,stretch=1.02},labelfont=bf,labelsep=period]{caption}
 \usepackage{subcaption}
 \usepackage{csquotes}
 \usepackage[style=apa,backend=biber,uniquename=false]{biblatex}
 \addbibresource{referencias.bib}
-\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\definecolor{verdeMN}{HTML}{0E7C6B}
+\definecolor{azulRef}{HTML}{1F4E8C}
+\definecolor{azulEnlace}{HTML}{0B57D0}
+\usepackage[colorlinks=true,linkcolor=azulRef,citecolor=azulRef,urlcolor=azulRef]{hyperref}
+% Enlace destacado: azul y subrayado
+\newcommand{\enlace}[2]{\href{#1}{\color{azulEnlace}\underline{\texttt{#2}}}}
 \usepackage{setspace}
 \setstretch{1.1}
+\setlength{\parskip}{3pt plus 1pt}
 \usepackage{enumitem}
-\setlist{itemsep=2pt,topsep=4pt}
-\usepackage{xcolor}
+\setlist{itemsep=1pt,topsep=3pt,parsep=0pt,leftmargin=1.7em}
 \usepackage{placeins}
 \usepackage{titlesec}
 \titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.6em}{}
 \titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.6em}{}
 \titlespacing*{\section}{0pt}{1.3ex plus .3ex minus .2ex}{0.6ex}
 \titlespacing*{\subsection}{0pt}{0.9ex plus .3ex minus .2ex}{0.4ex}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.35ex plus .2ex}{0.7em}
 \setlength{\bibhang}{1.5em}
 \renewcommand*{\bibfont}{\footnotesize}
 \setlength{\bibitemsep}{0pt}
@@ -42,6 +50,12 @@
 \newcommand{\ind}{\stackrel{\text{ind}}{\sim}}
 \newcommand{\Obs}{\mathcal{O}}
 \newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+% Hallazgo: una o dos frases con la cifra principal de la subsección, con filete verde a la izquierda
+\newcommand{\hallazgo}[1]{\par\addvspace{5pt}\noindent
+  \begin{tabular}{@{}!{\color{verdeMN}\vrule width 2.2pt}@{\hspace{0.8em}}p{\dimexpr\linewidth-0.8em-2.2pt\relax}@{}}
+  #1
+  \end{tabular}\par\addvspace{5pt}}
 
 % Cifras: registro único del repositorio (incluye las de sensibilidad). Si falta, la compilación falla.
 \input{../../cifras/cifras.tex}
