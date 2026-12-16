@@ -2,33 +2,35 @@
 
 \subsection{Estimando y régimen de observación}\label{sec:estimando}
 
-\paragraph{El estimando.} Sea $i=1,\dots, \nVic$ una víctima de la lista y $j=1,\dots, \cifMedios$ un medio. Cada díada víctima y medio es una celda con uno de tres estados: con nota localizada, en cero o sin observar. Sea $o_{ij}=1$ si la celda está observada y $O_i=\{j:o_{ij}=1\}$ el conjunto de medios observados para la víctima $i$; en esas celdas, $y_{ij}=1$ si el protocolo localizó al menos una nota sobre la muerte y $y_{ij}=0$ si no. Con $s_i=\sum_{j\in O_i}y_{ij}$, el estimando es
+La matriz de incidencia $\Y$ cruza víctimas en filas ($i=1,\dots, \nVic$) con medios en columnas ($j=1,\dots, \cifMedios$), al revés que la Figura~\ref{fig:matriz}. Cada celda tiene nota localizada, cero o dato faltante.
+
+Sea $o_{ij}=1$ si se observa la celda y cero si falta. En los medios observados para $i$, $O_i=\{j:o_{ij}=1\}$, se registra $y_{ij}=1$ si el protocolo localizó alguna nota sobre su muerte y $y_{ij}=0$ en caso contrario. Si $s_i=\sum_{j\in O_i}y_{ij}$ cuenta los medios con nota, el estimando es
 \begin{equation}\label{eq:estimando}
 n_0^{\mathrm{obs}}=\sum_i \mathbf 1\{s_i=0\},
 \end{equation}
-el número de víctimas de la lista sin nota localizada bajo el protocolo en ninguno de los once medios. Fijados la lista, el marco de medios y el protocolo, es un recuento sin error de muestreo, no una estimación del universo: la lista se elabora en parte con prensa \parencite{indepaz2025}, y una víctima que ningún medio cubrió tiene menos probabilidad de figurar en ella.
+donde $\mathbf 1$ es la función indicadora. La suma da el número de víctimas de la lista sin nota localizada bajo el protocolo en ninguno de los once medios. Fijados la lista, los medios y el protocolo, no tiene error de muestreo, y tampoco estima el universo de asesinatos. Como Indepaz usa en parte la prensa \parencite{indepaz2025}, una víctima sin cobertura puede tener menor probabilidad de figurar en la lista.
 
-\paragraph{Celdas sin observar.} Lo que $n_0^{\mathrm{obs}}$ no fija es qué habría dado el mismo instrumento en las celdas sin observar. Si $c_{ij}$, uno o cero, completa la celda $j\notin O_i$, el recuento completado es $n_0(c)=\sum_i\mathbf 1\{s_i+\sum_{j\notin O_i}c_{ij}=0\}$, y sus valores posibles son
+El recuento $n_0^{\mathrm{obs}}$ no determina qué habría registrado el mismo instrumento en las celdas faltantes. Si se asigna a cada una un valor binario $c_{ij}$ para $j\notin O_i$, el recuento completado $n_0(c)=\sum_i\mathbf 1\{s_i+\sum_{j\notin O_i}c_{ij}=0\}$ satisface
 \begin{equation}\label{eq:cotas}
 \sum_i\mathbf 1\{s_i=0,\ |O_i|=\cifMedios\}\ \le\ n_0(c)\ \le\ n_0^{\mathrm{obs}} .
 \end{equation}
-El extremo inferior cuenta como nota toda celda sin observar, y el superior, como cero; se alcanzan todos los enteros intermedios. Es un intervalo de identificación sin modelo \parencite{manski2003}: no tiene nivel de confianza ni incorpora errores de lectura o medios fuera del marco. Las \cifCeroPorCorte{} celdas en cero por corte (candidatas de la búsqueda ampliada sin resolver) cuentan como cero por regla del protocolo; si se tratan como sin observar, el extremo inferior baja a \senCotaCorteSinObservar.
+El mínimo se obtiene al completar todas las celdas faltantes con unos y el máximo, con ceros; todos los enteros intermedios son posibles. Este intervalo de identificación sin modelo \parencite{manski2003} carece de nivel de confianza y no incorpora errores de lectura ni medios ajenos al marco. Si los \cifCeroPorCorte{} ceros por corte del protocolo (candidatas sin resolver de la búsqueda ampliada) se tratan como faltantes, el mínimo baja a \senCotaCorteSinObservar.
 
-\paragraph{Dos máscaras.} Una celda sin observar queda fuera de la verosimilitud y en el nulo es una celda prohibida. Excluirla es correcto si la probabilidad de que falte no depende del valor que tendría, dados el medio y el periodo \parencite{little2019,handcock2010}. Los mapas del sitio de El Heraldo no listan notas anteriores a septiembre de 2024, y en ese tramo una celda queda observada solo si el archivo de Internet trae una nota: está observada porque vale uno.
+La máscara identifica las celdas sin observar, excluidas de la verosimilitud y prohibidas en el modelo nulo. Omitirlas de la verosimilitud es válido si, dados el medio y el periodo, el patrón de faltantes no depende de los valores que faltan \parencite{little2019,handcock2010}. Los mapas del sitio de El Heraldo omiten las notas anteriores a septiembre de 2024. En ese periodo solo se observan celdas de valor uno, cuando el archivo de Internet aporta una nota.
 
-De ahí la segunda máscara. El recuento, su intervalo y la captura y recaptura usan la de la base (\nNA{} celdas sin observar); la red y los modelos usan otra que excluye todo ese tramo, haya o no hallazgo (\cifSimetricaSinObservar{} celdas, \cifSimetricaCeldasNota{} aristas), y con ella las víctimas sin nota siguen siendo \nSinNota.
+Por ello, la red y la logística mixta excluyen ese periodo de El Heraldo aun con nota (\cifSimetricaSinObservar{} celdas sin observar y \cifSimetricaCeldasNota{} aristas, una por celda con nota). El recuento, su intervalo y la captura y recaptura usan la máscara de la base (\nNA{} celdas sin observar). Con ambas, el recuento es \nSinNota.
 
 \subsection{Anidamiento y el nulo de márgenes fijos}\label{sec:nodf}
 
-\paragraph{Qué mide el NODF.} La matriz $\Y$ es la incidencia de una red de dos modos, víctimas y medios; cada celda con nota localizada es una arista. Una red está \emph{anidada} cuando se ordena como una jerarquía de inclusión: las víctimas que cubre un medio pequeño son un subconjunto de las que cubre uno grande. El NODF \parencite{almeidaneto2008} mide ese orden par por par.
+La forma triangular sugiere una jerarquía de inclusión. Con anidamiento perfecto, las víctimas cubiertas por un medio de menor grado están entre las de uno de mayor grado. Como la desigualdad de grados por sí sola puede generar mucho anidamiento \parencite{ulrich2009}, se compara la red con otras de iguales grados.
 
-En cada modo se forman los pares no ordenados de nodos con grado positivo. Sea $N_a$ el conjunto de vecinos del nodo $a$ y $k_a=|N_a|$ su grado. Cada par aporta
+El NODF \parencite{almeidaneto2008} mide el anidamiento en cada modo (víctimas o medios) en pares no ordenados de nodos de grado positivo. Si $N_a$ reúne los vecinos de $a$ y $k_a=|N_a|$ es su grado, el par $a,b$ aporta
 \[
 u_{ab}=\begin{cases}0 & \text{si } k_a=k_b,\\[2pt] |N_a\cap N_b|/\min(k_a,k_b) & \text{en otro caso,}\end{cases}
 \]
-y los empates permanecen en el denominador. El NODF de un modo es 100 veces el promedio de sus aportes; el NODF total es 100 veces la suma de los aportes de ambos modos dividida por el número conjunto de pares. Las víctimas sin nota no forman pares, y con los grados fijos esa convención no cambia ningún contraste. Unos grados desiguales producen por sí solos mucho anidamiento \parencite{ulrich2009}.
+y los empates cuentan en el denominador. El NODF es cien veces el aporte medio por par en cada modo o, para el total, en ambos modos reunidos. Con grados fijos, omitir los nodos de grado cero no altera los contrastes.
 
-\paragraph{Un ejemplo de juguete.} Con los grados de la matriz pequeña de la Figura~\ref{fig:juguete}a hay \jugMatrices{} matrices binarias, con un NODF total medio de \jugNodfMedia. El de la matriz, \jugNodfObs, es el máximo posible, y aun así \jugLlegan{} de las \jugMatrices{} lo alcanzan: la proporción exacta de matrices con un NODF igual o mayor es \jugP{} (una cola); en la red real el contraste es de dos colas.
+La matriz pequeña de la Figura~\ref{fig:juguete}a muestra por qué hace falta esa comparación. Con sus grados hay \jugMatrices{} matrices binarias, con un NODF total medio de \jugNodfMedia. El NODF de la matriz ilustrada, \jugNodfObs, es el máximo posible, y aun así lo alcanzan \jugLlegan{} matrices, una proporción de $\jugLlegan/\jugMatrices\approx\jugP$ en la cola superior. En la red real el contraste es de dos colas.
 
 \begin{figure}[tbp]
 \centering
@@ -36,65 +38,63 @@ y los empates permanecen en el denominador. El NODF de un modo es 100 veces el p
 \caption{El NODF total en un ejemplo y en la red. (a) Matriz inventada de cuatro medios por ocho víctimas; el recuadro marca un par de víctimas que aporta $100\times 2/2=100$\,\%; la víctima sin nota no forma pares. (b) NODF total de las \jugMatrices{} matrices con esos grados; la raya marca la media. (c) NODF total de las \nulB{} redes del nulo: 95\,\% central en gris, media y observado.}\label{fig:juguete}
 \end{figure}
 
-\paragraph{El nulo de la red real.} Es la distribución uniforme sobre las matrices binarias con los mismos grados de víctima, los mismos grados de medio dentro de cada año y las mismas celdas sin observar. Si las celdas observadas son Bernoulli independientes con $\operatorname{logit}\Pr(y_{ij}=1)=\theta_i+\gamma_{j,t(i)}$, con $t(i)$ el año de la víctima, todas esas matrices son igual de probables. Comparar un estadístico con su distribución en ese conjunto es entonces la prueba condicional del modelo de Rasch \parencite{chen2005rasch}; en lenguaje de redes, el conjunto es un modelo de configuración bipartito con celdas prohibidas \parencite{fosdick2018}.
+El nulo es uniforme sobre las matrices binarias con iguales grados de víctima, grados de medio por año y celdas sin observar. Si las celdas observadas son Bernoulli independientes con $\operatorname{logit}\Pr(y_{ij}=1)=\theta_i+\gamma_{j,t(i)}$, donde $\theta_i$ es el efecto de la víctima y $\gamma_{j,t(i)}$ el del medio en el año $t(i)$ del asesinato, esas matrices son equiprobables dados los márgenes. El contraste equivale entonces a la prueba condicional de Rasch \parencite{chen2005rasch} y el nulo es un modelo de configuración bipartito con celdas prohibidas \parencite{fosdick2018}.
 
-\paragraph{Cómo se muestrea.} El algoritmo Curveball \parencite{strona2014} conserva los márgenes, pero con celdas prohibidas puede quedar atrapado en un ciclo de tres medios y tres víctimas \parencite{rao1996}. Por eso el nulo se muestrea con una cadena que voltea ciclos alternados sin cuerdas de cualquier longitud \parencite{aoki2005}. Cada propuesta es simétrica, así que la uniforme es estacionaria. Toda diferencia entre dos matrices del conjunto se descompone en ciclos alternados, y un ciclo con cuerda equivale a dos sin ella; por eso los volteos conectan el conjunto. En tres casos pequeños con celdas prohibidas, enumerados por completo (\senCadenaMatricesA, \senCadenaMatricesB{} y \senCadenaMatricesC{} matrices), las frecuencias de la cadena no rechazan la uniforme (ji cuadrado, $p$ sin corregir de \senCadenaJiPB{} a \senCadenaJiPC). Se guardan $B=\nulB$ redes de cuatro cadenas ($\hat R\le\senRhatMax$; tamaño efectivo mínimo \senEssMin).
+Curveball \parencite{strona2014} conserva los márgenes, pero con celdas prohibidas puede quedar atrapado en un ciclo de tres medios y tres víctimas \parencite{rao1996}. Por ello se muestrea el nulo con una cadena de ciclos, que invierte ciclos alternados sin cuerdas de cualquier longitud \parencite{aoki2005}. La simetría de las propuestas hace estacionaria la distribución uniforme. Las inversiones conectan el conjunto porque toda diferencia entre dos matrices se descompone en ciclos alternados y cada ciclo con cuerda se divide en dos más cortos hasta que no quedan cuerdas.
 
-\paragraph{Homofilia y cercanía.} En la proyección de víctimas, sea $c_{ii'}=\sum_j y_{ij}y_{i'j}$ el número de medios que cubren a la vez a las víctimas $i$ e $i'$. La homofilia por un atributo $g$ (el hecho o la región) es $H_g=\sum_{i<i'}\mathbf 1\{g_i=g_{i'}\}\,c_{ii'}/\sum_{i<i'}c_{ii'}$, la fracción de la cobertura conjunta que cae en pares con el mismo valor. La cercanía regional es $C=\sum_{ij}r_{ij}y_{ij}$, con $r_{ij}=1$ si el medio $j$ es uno de los dos diarios regionales y la víctima $i$ es de su región; une una víctima con un medio, no dos víctimas.
+En tres casos pequeños con celdas prohibidas, enumerados por completo (\senCadenaMatricesA, \senCadenaMatricesB{} y \senCadenaMatricesC{} matrices), la prueba de ji cuadrado no rechaza la uniformidad de las frecuencias simuladas con la corrección de Bonferroni para las tres pruebas ($p$ sin ajustar de \senCadenaJiPB{} a \senCadenaJiPC). Se guardaron $B=\nulB$ redes de cuatro cadenas, con diagnóstico de convergencia $\hat R\le\senRhatMax$ y tamaño efectivo mínimo de \senEssMin.
 
-\paragraph{El valor $p$.} Es de Monte Carlo y de dos colas \parencite{phipson2010}:
+En la proyección sobre víctimas, $c_{ii'}=\sum_j y_{ij}y_{i'j}$ cuenta los medios con nota sobre $i$ e $i'$. Aquí y en adelante solo se suman celdas observadas. La homofilia $H_g=\sum_{i<i'}\mathbf 1\{g_i=g_{i'}\}\,c_{ii'}/\sum_{i<i'}c_{ii'}$ mide la fracción de cobertura conjunta en pares que coinciden en el atributo $g$, por ejemplo, el hecho o la región. Un hecho agrupa víctimas de la lista por fecha y municipio (Sección~\ref{sec:datos}).
+
+La cercanía regional $C=\sum_{ij}r_{ij}y_{ij}$ cuenta aristas entre víctimas y diarios de su región, con $r_{ij}=1$ si $j$ es uno de los dos diarios regionales e $i$ pertenece a su región y cero en otro caso.
+
+El valor $p$ de Monte Carlo a dos colas \parencite{phipson2010} se calcula como
 \[
 p=\min\{1,\ 2[1+\min(c_{\ge},c_{\le})]/(B+1)\},
 \]
-con $c_{\ge}$ y $c_{\le}$ el número de redes del nulo con un valor mayor o igual, o menor o igual, que el observado. Su menor valor, $2/(B+1)\approx\nulPMin$, es la resolución del cálculo.
+donde $c_{\ge}$ cuenta las redes con valor igual o superior al observado y $c_{\le}$, las de valor igual o inferior. El mínimo $2/(B+1)\approx\nulPMin$ fija la resolución.
 
-Cuando ninguna red alcanza el observado se informa «0 de \nulB» con una cota superior aproximada del 95\,\% del valor $p$, la de la «regla del tres» a dos colas: seis dividido por el tamaño efectivo de la cadena para ese estadístico. Ese tamaño, estimado por lotes, se toma como el de la cola y difiere entre contrastes; en la cercanía la estimación supera $B$. El $z$, la distancia al nulo en desviaciones estándar del nulo, no mide tamaño del efecto, y con un nulo asimétrico no equivale a la banda de percentiles.
+Si ninguna red alcanza el valor observado, se informa «0 de \nulB» con una cota superior aproximada del 95\,\% para $p$. La «regla del tres» bilateral divide seis por el tamaño efectivo del estadístico, estimado por lotes y usado como aproximación al de la cola. La estimación varía entre contrastes y supera $B$ para la cercanía.
+
+El valor $z$ es la diferencia entre lo observado y la media del nulo, en desviaciones estándar del nulo. No mide el tamaño del efecto y, con un nulo asimétrico, no equivale a un percentil.
 
 \subsection{Familia de contrastes y comparaciones múltiples}\label{sec:familia}
 
-\paragraph{La familia.} Se eligieron \famNFija{} estadísticos al explorar los datos de 2024 y 2025: anidamiento, asortatividad, ciclos, cobertura conjunta entre pares de medios, homofilia por hecho, región, rol y sector, y modularidad, con la víctima o el hecho como nodo. La cercanía regional se añadió al conocer los resultados, y los ajustes de los \famN{} contrastes son una referencia exploratoria.
+Al explorar los datos de 2024 y 2025 se eligieron \famNFija{} estadísticos con la víctima o el hecho como nodo. Se estudiaron anidamiento, asortatividad, ciclos, cobertura conjunta entre pares de medios, homofilia por hecho, región, rol y sector social, y modularidad. Como la cercanía regional se añadió tras conocer los resultados, los ajustes de los \famN{} contrastes son una referencia exploratoria.
 
-\paragraph{Bonferroni y Holm.} La corrección de Bonferroni rechaza un contraste si $p\le 0{,}05/\famN=\famBonf$. La de \textcite{holm1979}, que aquí es la de referencia, ordena los valores $p$ de menor a mayor y compara el de rango $k$ con $0{,}05/(\famN-k+1)$, hasta el primero que supera su umbral. Con la familia fija, mantiene en el nivel nominal la probabilidad de algún falso rechazo bajo cualquier dependencia.
+Bonferroni aplica a cada contraste el criterio de rechazo $p\le 0{,}05/\famN=\famBonf$. El procedimiento de \textcite{holm1979}, usado como referencia, ordena los valores $p$ de menor a mayor y compara el de rango $k$ con $0{,}05/(\famN-k+1)$ hasta el primero que supera su umbral. Cada rechazo relaja el umbral, de modo que, tras tres rechazos, el cuarto valor $p$ se compara con $0{,}05/\famHolmDenom$ en vez de $0{,}05/\famN$. Con familia fija y valores $p$ válidos, la probabilidad de algún falso rechazo no supera el nivel nominal bajo cualquier dependencia.
 
-La diferencia práctica es que Bonferroni exige a todos los contrastes el umbral más estricto, y Holm lo relaja un paso cada vez que uno pasa: por eso el cuarto valor $p$ se compara con $0{,}05/\famHolmDenom$ y no con $0{,}05/\famN$. Contra el mismo nulo se calcularon \senEstadisticosNulo{} estadísticos, y los tres contrastes que pasan Holm con la cadena de ciclos pasan también Bonferroni con todos ellos.
+Los tres contrastes que pasan Holm con la cadena de ciclos pasan también Bonferroni si se cuentan los \senEstadisticosNulo{} estadísticos calculados frente al mismo nulo.
 
-\paragraph{Error de Monte Carlo.} Las \nulB{} redes se parten en \nulLotes{} lotes de redes seguidas, cinco por cadena. El error estándar de simulación del valor $p$ es el doble de la desviación estándar, entre lotes, de la proporción de redes en la cola, dividida por la raíz del número de lotes. Un contraste está \emph{al borde} cuando su umbral de Holm queda a menos de dos errores estándar de su valor $p$: su decisión depende del ruido de la simulación y no se usa como hallazgo. Sin ninguna red en la cola ese error es cero y no informa; entonces se usa la cota superior.
+Las \nulB{} redes se dividen en \nulLotes{} lotes consecutivos, cinco por cadena. El error estándar de Monte Carlo de $p$ se estima duplicando la desviación estándar entre lotes de la proporción en la cola y dividiendo por la raíz cuadrada del número de lotes. Con la cola vacía, el error estimado es cero y no informa, por lo que se usa la cota superior.
+
+Un contraste queda «al borde» cuando su valor $p$ está a menos de dos errores estándar de su umbral de Holm. La decisión depende entonces del ruido de simulación y el contraste no se cuenta como hallazgo.
 
 \subsection{Tres modelos}\label{sec:modelos}
 
-Los tres parten de la misma matriz: el primero condiciona en los grados, el segundo integra un efecto normal por víctima y el tercero condiciona en las víctimas con alguna nota ($s_i\ge1$).
+Los tres modelos parten de la misma base. El primero es el nulo condicional de la Sección~\ref{sec:nodf}, que aísla el aporte de los grados; como análisis de sensibilidad, los contrastes de la familia se repiten con Curveball.
 
-\paragraph{Modelo 1: nulo condicional.} Es el nulo de la Sección~\ref{sec:nodf}. Pregunta qué parte de la forma de la red producen los grados; como sensibilidad, la familia se recalcula con Curveball.
-
-\paragraph{Modelo 2: logística mixta.} En las celdas observadas,
+El segundo es una regresión logística mixta, que integra un efecto normal por víctima y permite evaluar si esa heterogeneidad mejora la predicción. En las celdas observadas,
 \begin{equation}\label{eq:mixta}
 \operatorname{logit}\Pr(y_{ij}=1\mid\theta_i)=\gamma_j+\theta_i+\beta\,r_{ij},\qquad \theta_i\ind\Nor(0,\sigma^2),
 \end{equation}
-con $\gamma_j$ el efecto del medio y $\sigma^2$ la varianza de la heterogeneidad entre víctimas en la probabilidad de localizar una nota. Se ajusta por máxima verosimilitud marginal, con una penalización normal débil (desviación \senPenalizacionDe{} en escala logit) en los efectos de medio, en cuatro variantes:
+donde $\gamma_j$ es el efecto del medio, $\beta$ el coeficiente de cercanía y $\sigma^2$ la varianza del efecto de víctima $\theta_i$. Las cuatro variantes se ajustan por máxima verosimilitud marginal con penalización normal débil sobre los efectos de medio (desviación estándar \senPenalizacionDe{} en escala logit).
 \begin{itemize}
-\item $L_0$, sin heterogeneidad ($\sigma^2=\beta=0$);
-\item $L_\sigma$, con heterogeneidad y sin cercanía ($\beta=0$);
-\item $L_{\sigma c}$, con heterogeneidad y cercanía ($\beta$ libre);
-\item $L_h$, sobre la red de hechos por medios (con nota en un medio si alguna de sus víctimas la tiene), con efecto aleatorio por hecho y seis covariables de ajuste (municipio PDET, ruralidad, año, firmante, hecho colectivo y sexo inferido) cuyos coeficientes no se interpretan.
+\item $L_0$ excluye heterogeneidad y cercanía ($\sigma^2=\beta=0$).
+\item $L_\sigma$ incluye heterogeneidad sin cercanía ($\beta=0$).
+\item $L_{\sigma c}$ incluye heterogeneidad y cercanía ($\beta$ libre).
+\item $L_h$ cruza hechos y medios con efecto aleatorio por hecho. Se registra nota si alguna víctima la tiene en el medio. Se ajusta por municipio de los Programas de Desarrollo con Enfoque Territorial (PDET), ruralidad, año, firmante, hecho colectivo y sexo inferido, sin interpretar los seis coeficientes.
 \end{itemize}
-El ajuste se juzga con \gofB{} redes simuladas por variante con la misma máscara y los parámetros estimados; sus bandas son diagnósticos descriptivos. La validación predice hechos completos en diez pliegues y compara, pareadas sobre los mismos hechos, el área bajo la curva ROC y la suma, sobre las víctimas retenidas, del logaritmo de la verosimilitud predictiva de su fila, que integra su efecto. La razón de odds de la cercanía se estima además con la forma condicional, que elimina los $\theta_i$ condicionando en el grado de cada víctima \parencite{gail1981}; en ella solo informan las víctimas con nota en algunos medios y no en todos.
 
-\paragraph{Modelo 3: captura y recaptura.} Las \nConNota{} víctimas con alguna nota se ven como capturas en las once listas de hallazgos de la base, con la celda sin observar como ausencia de captura. Siete estimadores calculan cuántas no aparecen en ninguna:
+El ajuste se describe con las bandas de \gofB{} redes simuladas por variante, con la misma máscara y los parámetros estimados. La validación cruzada, en diez pliegues, reserva hechos completos. Las tres variantes por víctima se comparan de forma pareada, sobre los mismos hechos, con el área bajo la curva ROC y con la suma de las logoverosimilitudes predictivas de las filas reservadas, en las que se integra el efecto de cada víctima.
 
-\smallskip
-\noindent\hspace*{1.7em}\begin{tabular}{@{}l@{\hspace{2.2em}}l@{}}
-1.~sin heterogeneidad; & 5.~la cota inferior de \textcite{chao1987};\\
-2.~efecto por medio; & 6.~la cuasisimetría de \textcite{darroch1993};\\
-3.~clases latentes; & 7.~Rasch con efecto normal por víctima.\\
-4.~cobertura de muestra; &
-\end{tabular}
+La razón de odds de la cercanía se estima además con la forma condicional del modelo. Condicionar en el grado de cada víctima elimina los $\theta_i$ \parencite{gail1981}, de modo que solo informan las víctimas con nota en algunos medios observados, pero no en todos.
 
-\smallskip
-\noindent Es solo una ilustración, pues las oportunidades difieren entre víctimas; su referencia es $n_0^{\mathrm{obs}}=\nSinNota$.
+El tercer modelo es el de captura y recaptura, en el que cada medio aporta una lista y los datos faltantes cuentan como ausencias de captura. A partir de las \nConNota{} víctimas con nota ($s_i\ge1$), siete métodos estiman cuántas faltan en las once listas. A los modelos sin heterogeneidad, con efecto por medio y con clases latentes se suman la cobertura de muestra, la cota inferior de \textcite{chao1987}, la cuasisimetría de \textcite{darroch1993} y Rasch con efecto normal por víctima. La comparación con $n_0^{\mathrm{obs}}=\nSinNota$ es solo ilustrativa, pues las oportunidades de captura varían.
 
 \subsection{Cómo se construye y se lee cada intervalo}\label{sec:intervalos}
 
-La Tabla~\ref{tab:intervalos} separa las clases de incertidumbre. Se remuestrean hechos completos, porque una misma nota suele nombrar a todas las víctimas de un ataque. Hay tres excepciones: se remuestrean municipios para la brecha PDET, masacres para el kappa de las masacres y víctimas para la razón del instrumento. Como se analiza la lista completa, esos intervalos describen la variación esperable entre conjuntos comparables de las unidades indicadas, no un error de muestreo.
+Como se analiza la lista completa, los intervalos de remuestreo describen la variación esperable entre conjuntos comparables de unidades, sin error de muestreo (Tabla~\ref{tab:intervalos}). Como una nota suele nombrar a todas las víctimas de un ataque, se remuestrean hechos completos, salvo para la brecha PDET (municipios), el kappa de masacres (masacres) y la razón del instrumento (víctimas).
 
 \begin{table}[tbp]
 \centering
@@ -114,7 +114,7 @@ Ganancia de $L_\sigma$ sobre $L_0$, \senGananciaMdos: \senGananciaMdosLi{} a \se
 Captura y recaptura (Figura~\ref{fig:modelos}b) & Modelo & Intervalo del 95\,\% de cada estimador & Dentro de cada supuesto, no entre supuestos \\
 Brecha PDET, \pdetDif{} puntos: \pdetDifICmun; completada, \senPdetBrechaLi{} a \senPdetBrechaLs & Remuestreo e identificación & Réplicas de municipios; el segundo completa lo faltante en ambos sentidos & El primero excluye el cero y el segundo no: el signo no queda fijado \\
 Razón de odds de masacre frente a hecho de la lista (Sección~\ref{sec:conflicto}), \cifMasORNucleo: \cifMasORNucleoLo{} a \cifMasORNucleoHi & Modelo & Logística por celda con efectos fijos de año, departamento y medio; Wald agrupado por hecho & 95\,\% con los medios fijos; el nivel mezcla cobertura e instrumento \\
-Razón del instrumento en las masacres, \pmInstTodos: \pmInstTodosLo{} a \pmInstTodosHi & Remuestreo & Razón de odds marginal en \cifMasDosListasPareadas{} celdas pareadas de víctimas en las dos listas; réplicas de víctimas, percentiles & Cuánto más localiza la búsqueda de masacres en un mismo hecho; incluye los hallazgos por nombre \\
+Razón del instrumento en las masacres, \pmInstTodos: \pmInstTodosLo{} a \pmInstTodosHi & Remuestreo & Razón de odds marginal en \cifMasDosListasPareadas{} celdas pareadas de víctimas en las dos listas; réplicas de víctimas, percentiles & Odds de la búsqueda de masacres frente a la de víctimas en las mismas celdas; incluye los hallazgos por nombre \\
 Valor $p$ de la región sin los diarios regionales, al borde: \vdPSinReg{} $\pm$ \vdPSinRegEE & Monte Carlo & Error estándar entre \nulLotes{} lotes & Precisión numérica del valor $p$ \\
 \bottomrule
 \end{tabularx}
