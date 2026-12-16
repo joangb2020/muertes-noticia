@@ -4,10 +4,10 @@
 doble clic en Chrome o Edge. Acompaña la exposición del artículo corto (`articulo/corto/`): cada cifra que muestra como
 texto sale del registro `cifras/cifras.csv` o se calcula en vivo con la matriz incrustada.
 
-**Acceso restringido.** El archivo lleva incrustada la matriz del núcleo (418 víctimas por 11 medios) y una ficha por
+**Datos que lleva.** El archivo lleva incrustada la matriz del núcleo (418 víctimas por 11 medios) y una ficha por
 víctima con el identificador interno y unos pocos atributos (rol, sector, año y mes del hecho, región, departamento y
 víctimas del mismo hecho). No lleva nombres, municipio, día del hecho, coordenadas, titulares, textos ni direcciones de
-notas. Como la base, no debe salir del acceso restringido de este repositorio.
+notas. Como la base, cruzado con la lista pública permite identificar a las víctimas.
 
 ## Cómo se usa al presentar
 

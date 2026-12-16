@@ -78,7 +78,7 @@ está en [`docs/INSTRUMENTO_DE_LECTURA.md`](docs/INSTRUMENTO_DE_LECTURA.md), sec
 
 ## Etapa de cálculos
 
-El repositorio privado reúne el código, la base de análisis seudonimizada, resultados agregados y documentación. Con
+El repositorio, público, reúne el código, la base de análisis seudonimizada, resultados agregados y documentación. Con
 el entorno indicado, `python reproducir.py rapido` recalcula los recuentos principales desde `datos/base/`, reutiliza
 las simulaciones y los resultados guardados y regenera las tablas, las figuras y los documentos. La recolección, la
 adjudicación y algunos análisis requieren insumos locales que no se distribuyen. El alcance de cada etapa se detalla

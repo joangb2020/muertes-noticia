@@ -34,9 +34,9 @@ Tres advertencias van al frente porque condicionan todo lo demás:
 2. **Un cero no es una ausencia demostrada.** Una celda en cero quiere decir que, con el archivo del medio que pude
    recorrer y las reglas que describo, no localicé ninguna nota de esa víctima. Hay celdas que no se pudieron observar y
    se distinguen de los ceros.
-3. **Ni la lista ni las notas se redistribuyen.** Indepaz no publica sus listas con licencia abierta, así que publicar
-   atributos derivados de ellas requiere su permiso; el texto de las notas es de sus medios. La base que describo es de
-   uso analítico local.
+3. **Ni la lista ni las notas se redistribuyen.** Indepaz no publica sus listas con licencia abierta y el
+   texto de las notas es de sus medios. El repositorio publica atributos derivados de la lista, sin nombres, y cita la
+   fuente; los derechos sobre la lista son de Indepaz.
 
 Las rutas completas de cada archivo están en el anexo A; las fuentes de cada cifra, en el archivo aparte
 `FUENTES_DE_CADA_CIFRA.md` (fuera de este repositorio; aquí, cada cifra lleva su guion en `docs/PREGUNTAS_Y_RESPUESTAS.md`). Uso coma decimal y espacio para los miles. Las celdas de una tabla con 1 a 4 casos van como
@@ -161,8 +161,8 @@ sobre las tablas extraídas y no sobre el archivo.
 - Las listas publicadas no son la serie vigente de Indepaz: para años viejos, Indepaz revisa sus cifras y no actualiza las
   páginas. La base es «lo que Indepaz publicó como lista», no su cifra oficial actual. En 2024 y 2025 no encontré
   diferencias que afecten al núcleo.
-- **Permiso.** Indepaz no publica las listas con licencia abierta. El permiso de uso se gestiona antes de publicar; hasta tenerlo, nada
-  de la lista (ni nombres ni atributos por víctima) sale de este equipo.
+- **Permiso.** Indepaz no publica las listas con licencia abierta. El repositorio publica
+  atributos por víctima, sin nombres, con la fuente citada. No media un permiso expreso de Indepaz.
 
 # 3. Los medios
 

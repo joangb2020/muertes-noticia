@@ -15,8 +15,8 @@ La base viene sin nombres, sin direcciones de notas y sin texto: las notas se id
 interno (`id_nota`) y las víctimas por un identificador interno (`id_victima`). Eso no la vuelve anónima. La tabla de
 víctimas conserva fecha, municipio, región, coordenadas y sexo inferido porque los cálculos los usan (la fecha para el
 corte de un medio, las coordenadas para la cercanía regional, el lugar para la región y PDET, el sexo para los
-modelos); cruzada con la lista pública de origen, identifica a las personas. Por eso el repositorio es privado y la
-base no se redistribuye (ver «Licencia de los datos»).
+modelos); cruzada con la lista pública de origen, identifica a las personas. Los nombres ya
+son públicos en esa lista y en la prensa; aun así, se pide usar la base para análisis agregados (ver «Licencia de los datos»).
 
 `id_nota` es un seudónimo con clave. En la base de trabajo es el SHA-1 de la dirección canónica de la nota; como los
 mapas del sitio son públicos, ese SHA-1 se invierte recalculándolo sobre sus direcciones. La copia de `datos/base/`
@@ -48,24 +48,25 @@ tiene la misma estructura que el manifiesto que escribe `a9_base_ampliada.py`.
 | Columnas de la base que ningún cálculo lee: `responsable_lista` de `victimas_v10.csv`; `fecha`, `departamento`, `municipio` y `divipola_mpio` de `hechos_v10.csv`; dieciocho salidas del segundo lector en `pares_v10.csv` (`B_regla_sin_nombre`, `B_es_otra_victima`, `B_apellido_coincide`, `B_trata_muerte`, `B_responsable`, `B_atribuye`, `B_voces`, `B_estigma`, `B_quien_estigma`, `B_agencia`, `B_organizacion_social`, `B_hecho_colectivo`, `B_replica_agencia`, `B_formato`, `B_version`, `B_huella`, `B_modelo`, `B_digest`) | Ningún guion de `analisis/`, `figuras/` ni `pruebas/` las usa. Las quita `herramientas/reducir_base.py`, que anota la lista en `datos/base/MANIFIESTO.json`; todas las cifras salen iguales sin ellas. Quitar el lugar y la fecha de `hechos_v10.csv` no protege por sí solo: las mismas columnas siguen en `victimas_v10.csv`, unidas por `id_hecho`, porque algún cálculo las lee (coordenadas para la cercanía a 250 km, fecha y lugar para el orden del núcleo, la máscara de la red, la región y PDET, sexo inferido para los modelos). La protección es que la base no se redistribuye |
 
 Por eso las etapas de insumos no se pueden repetir desde aquí: requieren la red (y los sitios cambian) o la caché
-local de páginas. El repositorio privado reúne el código, la base de análisis seudonimizada, resultados agregados y
+local de páginas. El repositorio, público, reúne el código, la base de análisis seudonimizada, resultados agregados y
 documentación. Con el entorno indicado, `python reproducir.py rapido` recalcula los recuentos principales, reutiliza
 las simulaciones y los resultados guardados y regenera las tablas, las figuras y los documentos. La recolección, la
 adjudicación y algunos análisis requieren insumos locales que no se distribuyen. El alcance de cada etapa se detalla
 en [`docs/REPRODUCIR.md`](docs/REPRODUCIR.md).
 
-**Tablas por celda bajo acceso restringido.** `resultados/para_figuras/red_barajada_estados.csv` (estados de cada
+**Tablas por celda.** `resultados/para_figuras/red_barajada_estados.csv` (estados de cada
 celda en las dos máscaras junto al simulado, con año, posición, grado y medio) y
 `analisis/a05_masacres/masacres/tablas/base_celdas_masacres.csv` (celdas de masacres, enlazables con
 `base_masacres.csv` por un identificador público) no llevan identificadores directos, pero son tablas por celda: con
-ellas se recuperan perfiles completos de víctimas o de hechos. Quedan dentro del acceso restringido de este repositorio
-y no deben distribuirse fuera de él, ni en una copia para terceros que prometa solo información agregada.
+ellas se recuperan perfiles completos de víctimas o de hechos. No deben incluirse en una
+copia que prometa solo información agregada.
 
 ## Licencia de los datos
 
 El código está bajo licencia MIT (`LICENSE`). Los datos de `datos/` **no** están bajo esa licencia: son
-identificadores y atributos derivados de la lista pública de Indepaz y de la lectura de notas de prensa, y su uso
-queda reservado a la auditoría y la reproducción de este trabajo. No se redistribuyen.
+identificadores y atributos derivados de la lista pública de Indepaz y de la lectura de notas de prensa, y se
+publican para la auditoría y la reproducción de este trabajo. Indepaz no publica la lista con licencia abierta: los derechos
+sobre ella son suyos, y otro uso de esos atributos debe consultarse con Indepaz.
 
 ## Diccionario corto de las cinco tablas
 

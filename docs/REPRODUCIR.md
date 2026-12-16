@@ -15,7 +15,7 @@ Rcapture y LCMCR pueden ir en una biblioteca aparte indicada en `MN_RLIB_CAPTURA
 | `rapido` (por defecto) | Lo anterior; flujo de lectura, kappa, dirección del error y cota con la máscara de la red; tablas del nulo recalculadas desde la caché con huella; juguete, escalera, tabla por año, red barajada y exportación del nulo; los generadores de cifras y el registro; figuras; artículo corto y extendido; `comprobar.py` y `pytest`. | unos 5 min con la caché del nulo, más la compilación de LaTeX |
 | `completo` | Lo anterior más lo que regenera cachés: el nulo de la familia, las cuatro cadenas de ciclos y las de la bola curva (en ese orden, antes de las tablas que las leen), la cercanía con 1 000 réplicas por hechos, la verificación exacta de las cadenas, los modelos y la sensibilidad. | horas |
 
-Alcance: el repositorio privado reúne el código, la base de análisis seudonimizada, resultados agregados y
+Alcance: el repositorio, público, reúne el código, la base de análisis seudonimizada, resultados agregados y
 documentación. Con el entorno indicado, `python reproducir.py rapido` recalcula los recuentos principales, reutiliza
 las simulaciones y los resultados guardados y regenera las tablas, las figuras y los documentos. El modo `completo`
 vuelve a correr además las simulaciones, la cercanía, los modelos y parte de la sensibilidad, pero tampoco recalcula

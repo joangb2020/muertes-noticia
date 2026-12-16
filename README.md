@@ -110,9 +110,12 @@ El detalle está en [`docs/LIMITES_Y_VALIDEZ.md`](docs/LIMITES_Y_VALIDEZ.md).
 
 ## Privacidad, licencia y cita
 
-El repositorio no lleva nombres, direcciones de notas ni su texto. La tabla de víctimas conserva fecha, municipio,
-región, coordenadas y sexo inferido porque los cálculos los usan; cruzada con la lista pública, permite identificar a las
-personas. Por eso se accede por invitación y la base no se redistribuye ([`DATOS.md`](DATOS.md)).
+El repositorio es público. No lleva nombres de víctimas, direcciones de las notas leídas ni su texto. La tabla de víctimas
+conserva fecha, municipio, región, coordenadas de la cabecera municipal y sexo inferido porque los cálculos los usan; cruzada
+con la [lista pública de Indepaz](https://indepaz.org.co/lideres-sociales-defensores-de-dd-hh-y-firmantes-de-acuerdo-asesinados-en-2024/),
+permite identificar a las personas. Dos campos no vienen de la lista y pueden tener errores: el sexo, que se deduce del nombre, y
+el estado «sin nota localizada», que sale de una lectura automática. Se pide usar la tabla para análisis agregados
+([`DATOS.md`](DATOS.md)).
 
-El código tiene licencia MIT ([`LICENSE`](LICENSE)); los datos no. La forma de citar el trabajo está en
+El código tiene licencia MIT ([`LICENSE`](LICENSE)). Esa licencia no cubre los datos: los que provienen de la lista son de Indepaz. La forma de citar el trabajo está en
 [`CITATION.cff`](CITATION.cff).

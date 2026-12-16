@@ -5,8 +5,8 @@ bajo el protocolo, de 2024 y 2025, con 80 palabras o más de cuerpo. Se abre con
 la exposición: el artículo corto casi no trata el texto de las notas, y estas cifras son las del análisis de texto
 del informe largo (`articulo/anteriores/informe_15`, sección del texto).
 
-**Acceso restringido.** Lleva agregados por medio, por rol de la víctima y por año, y un punto por nota (sin
-identificador ni medio). No debe salir del repositorio de acceso por invitación.
+**Datos que lleva.** Lleva agregados por medio, por rol de la víctima y por año, y un punto por nota (sin
+identificador ni medio).
 
 ## Teclas
 
